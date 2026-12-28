@@ -1,0 +1,473 @@
+import math
+import time
+
+import numpy as np
+
+import cell_v1 as C1
+import fast_lib_v1 as F
+import fmir_v1 as M
+import killtree_v1 as KT
+import treep_v1 as TP
+
+Q, ONE = 1 << 30, 1 << 60
+SG = np.array([1, 1, -1, -1, -1])
+LADDER = ((32, 2, 11), (32, 4, 11), (28, 6, 12), (22, 6, 18), (14, 6, 28))
+G16 = np.arange(16)
+AM = (G16[:, None, None] + G16[None, :, None] + 0 * G16[None, None, :]).astype(float)
+AT = (0 * G16[:, None, None] + 0 * G16[None, :, None] + G16[None, None, :]).astype(float)
+HI = (F.masks(16) > 6) & (F.masks(16) < 900)
+G14 = np.arange(14)
+AM1 = (G14[:, None, None] + G14[None, :, None] + 0 * G14[None, None, :]).astype(float)
+AT1 = (0 * G14[:, None, None] + 0 * G14[None, :, None] + G14[None, None, :]).astype(float)
+HI1 = (F.masks(14) > 6) & (F.masks(14) <= 11)
+MT = [(m, t) for m in range(6) for t in range(8)]
+DEG7 = M.degs(7)
+TAILUP = 2.0
+
+def tails(C, sz, tracked):
+    hi, am, at = (HI, AM, AT) if tracked else (HI1, AM1, AT1)
+    A = np.abs(C)[:, hi] / sz[:, None]
+    e1, e2 = am[hi], at[hi]
+    return np.array([float(np.max((A * 2.0 ** (-m * e1 - t * e2)).sum(axis=1))) for m, t in MT])
+
+def rd(A, B):
+    return float(np.minimum(np.abs(A - B) / (0.5 * (np.abs(A) + np.abs(B)) + 0.02), np.abs(1 / A - 1 / B) / (0.5 * (np.abs(1 / A) + np.abs(1 / B)) + 0.02)).max())
+
+def rnd_abs(K, cE):
+    u = 2.0 ** (cE - 60)
+    return np.floor(K.real / u + 0.5) * u + 1j * (np.floor(K.imag / u + 0.5) * u)
+
+def rnd_rel(KY, yT, yK):
+
+    A = np.where(DEG7 <= yT, KY, 0)
+    out = []
+    for p in (A.real, A.imag):
+        m = np.max(np.abs(p), axis=(-3, -2, -1), keepdims=True)
+        e = np.maximum(0, np.floor(np.log2(np.maximum(m, 2.0 ** -60) * 2.0 ** 60)) + 1 - yK)
+        u = 2.0 ** (e - 60)
+        out.append(np.floor(p / u + 0.5) * u)
+    return out[0] + 1j * out[1]
+
+IX7 = [a for a in np.ndindex(7, 7, 7) if sum(a) <= 6]
+
+def to_int(ly, A):
+
+    re, im = {}, {}
+    for a in IX7:
+        z = A[a]
+        if z.real:
+            re[a] = int(z.real * 2.0 ** 60)
+        if z.imag:
+            im[a] = int(z.imag * 2.0 ** 60)
+    return ly.pack(re), ly.pack(im)
+
+def icbrt_up(n):
+    x = int(round(n ** (1.0 / 3)))
+    while x ** 3 >= n:
+        x -= 1
+    while x ** 3 < n:
+        x += 1
+    return x
+
+def icbrt_dn(n):
+    x = int(round(n ** (1.0 / 3)))
+    while x ** 3 > n:
+        x -= 1
+    while (x + 1) ** 3 <= n:
+        x += 1
+    return x
+
+TOP = ((0, 0, 0), (1, 1, 1), 0)
+
+def half(P, i, sg):
+
+    cn, hn, k = P
+    c, h = [2 * v for v in cn], [2 * v for v in hn]
+    c[i], h[i] = 2 * cn[i] + sg * hn[i], hn[i]
+    return tuple(c), tuple(h), k + 1
+
+def leaf_data(kd, P, Tc, dT):
+
+    cn, hn, k = P
+    if kd == 2:
+        T1 = Tc - ((-dT * (cn[2] + hn[2])) >> k)
+        th = icbrt_up(T1 << 60)
+        kl = ((1 << 10) * ((th << 30) ** 3 + (th ** 2 + (1 << 60)) ** 3)) // (th << 30) ** 3
+        return (kd, T1, th, kl, 0, 0, 0)
+    if kd == 3:
+        T0 = Tc + ((dT * (cn[2] - hn[2])) >> k)
+        tl = icbrt_dn(T0 << 60)
+        kh = -((-(1 << 10) * ((tl << 30) ** 3 + (tl ** 2 + (1 << 60)) ** 3)) // (tl << 30) ** 3)
+        return (kd, 0, 0, 0, T0, tl, kh)
+    return (kd, 0, 0, 0, 0, 0, 0)
+
+class Fast:
+    def __init__(self, X, dh, chk=25, pcost=8.0, npairs=8, log=print, leaf=1):
+        self.X, self.dh, self.chk, self.pcost, self.npairs, self.log, self.leaf = X, dh, chk, pcost, npairs, log, leaf
+        C1.install(X)
+        self.KI = KT.Killer(X)
+        self.st = dict(tests=0, closed=0, checked=0, bad=0, t_follow=0.0, t_tube=0.0, t_kill=0.0, t_pair=0.0, t_exact=0.0, plain=0, t_tree=0.0, trees=0, leaves=0)
+        self.n = 0
+
+    # ------------------------------------------------------------ cell
+    def cell(self, c, cell):
+        X = self.X
+        ck = [cell['m1q'], cell['m2q'], cell['hq'], cell['T0q'], cell['T1q']]
+        cc = C1.Cell(X, ck, cell['uc'])
+        self.dh = c['dh']
+        h, dh = c['H'], self.dh
+        cc.pinx[dh] = h
+        cc.pin[dh] = [C1.fl(h['ly'], p) for p in h['PINSH']]
+        cc.pin[(6, dh)] = [C1.fl(c['ly'], p) for p in c['PINS']]
+        cc.pinx[(6, 'x', dh)] = [tuple(p) for p in c['PINS']]
+        cc.kl, cc.kh = c['kl'], c['kh']
+        cc.grid(16)
+        X.P.G['pins_r'] = {1.0: c['PINS']}
+        return cc
+
+    def mirror(self, cc, sysm, K, KY, dr):
+        cen = [M.poly(K[:, q]) for q in range(sysm.n)]
+        Y = [[M.poly(KY[:, i, j]) for j in range(sysm.n)] for i in range(sysm.n)]
+        rho = M.residual(sysm, cen, Y, cc.pin[(6, self.dh)] if dr == 6 else cc.pin[dr], dr)
+        ct = M.Contr(sysm, cen, Y, cc.pin[(6, self.dh)], 6)
+        ok, rad, B, lam = M.radii(ct, rho, slack=0.015)
+        return ok, rad, lam, ct, cen, Y
+
+    def kind(self, ch, K, rad, cc, D, keep=False):
+
+        dat = self.KI.data(ch, K, rad, cc.pin[(6, self.dh)] if D == 6 else cc.pin[D], D)
+        kl, kh = cc.kl / 1024.0, cc.kh / 1024.0
+        out = []
+        for C, e in dat:
+            got = None
+            P = [(2, kl * kl * C[2] - C[3], kl * kl * e[2] + e[3], 1)]
+            if kh:
+                P.append((3, C[3] - kh * kh * C[2], kh * kh * e[2] + e[3], 1))
+            P += [(0, C[0], e[0], 0), (1, C[1], e[1], 0), (4, C[4], e[4], 1)]
+            for kd, p, er, sided in P:
+                c0 = p[0, 0, 0]
+                rest = float(np.abs(p).sum()) - abs(c0)
+                if (c0 if sided else abs(c0)) > 1.02 * (rest + er) + 1e-14:
+                    got = kd
+                    break
+            out.append(got)
+        return (out, dat) if keep else out
+
+    # ------------------------------------------------------------ exclusion trees
+    def trees(self, ch, K, rad, cc, D, c, maxleaf):
+
+        pins = cc.pin[(6, self.dh)] if D == 6 else cc.pin[D]
+        Tc, dT = c['Tcq'], c['dTq']
+        cnt = [0] * len(K)
+        dead = [False] * len(K)
+
+        def rec(ix, P, dep):
+
+            cn, hn, k = P
+            box = [(cn[i] / 2.0 ** k, hn[i] / 2.0 ** k) for i in range(3)]
+            sh = lambda a: KT.shift(a.real, box) + 1j * KT.shift(a.imag, box)
+            Ks = np.stack([sh(a) for a in K[ix]])
+            ps = [M.Mod(sh(q.c), None, q.e, q.deg) for q in pins]
+            for q in ps:
+                q.L = M.l1(q.c)
+            dat = self.KI.data(ch, Ks, rad[ix], ps, D)
+            Tm, Th = (Tc + dT * box[2][0]) / 2.0 ** 30, dT * box[2][1] / 2.0 ** 30
+            kl, kh = KT.kapT(Tm + Th) * (1 - 2e-3), KT.kapT(Tm - Th)
+            out, more = {}, {0: [], 1: [], 2: []}
+            for z, i in enumerate(ix):
+                C, e = dat[z]
+                Q_ = [(2, kl * kl * C[2] - C[3], kl * kl * e[2] + e[3], 1)]
+                if math.isfinite(kh) and kh < 1e6 and Tm - Th > 0:
+                    kq = kh * (1 + 2e-3)
+                    Q_.append((3, C[3] - kq * kq * C[2], kq * kq * e[2] + e[3], 1))
+                Q_ += [(0, C[0], e[0], 0), (1, C[1], e[1], 0), (4, C[4], e[4], 1)]
+                got, best = None, None
+                for kd, p, er, sided in Q_:
+                    c0 = p[0, 0, 0]
+                    rest = float(np.abs(p).sum()) - abs(c0)
+                    a0 = c0 if sided else abs(c0)
+                    if a0 > 1.02 * (rest + er) + 1e-14:
+                        got = kd
+                        break
+                    mg = (a0 - rest - er) / (abs(c0) + rest + er + 1e-300)
+                    if best is None or mg > best[0]:
+                        best = (mg, p)
+                if got is not None:
+                    cnt[i] += 1
+                    out[i] = ('leaf', leaf_data(got, P, Tc, dT))
+                elif dep >= 8 or cnt[i] + 2 > maxleaf:
+                    dead[i] = True
+                    out[i] = None
+                else:
+                    p = np.abs(best[1])
+                    v = [float(p.sum() - p[0].sum()), float(p.sum() - p[:, 0].sum()), float(p.sum() - p[:, :, 0].sum())]
+                    more[int(np.argmax(v))].append(i)
+            for ax, L in more.items():
+                if not L:
+                    continue
+                lo = rec(L, half(P, ax, -1), dep + 1)
+                L2 = [i for i in L if lo[i] is not None and cnt[i] < maxleaf and not dead[i]]
+                up = rec(L2, half(P, ax, 1), dep + 1) if L2 else {}
+                for i in L:
+                    a_, b_ = lo[i], up.get(i)
+                    out[i] = (ax, a_, b_) if a_ is not None and b_ is not None else None
+            return out
+        r = rec(list(range(len(K))), TOP, 0)
+        return [r[i] for i in range(len(K))], cnt
+
+    # ------------------------------------------------------------ classes
+    def try_batch(self, nid, c, cell, labs, batch=12):
+        X_, P, st = self.X, self.X.P, self.st
+        ly, out, need = c['ly'], {}, {}
+        t0 = time.process_time()
+        cc = self.cell(c, cell)
+        tr = cc.follow({k: cell['full'][k] for k in labs}, labs)
+        P.G['pins_r'] = {1.0: c['PINS']}
+        st['t_follow'] += time.process_time() - t0
+        st['tests'] += len(labs)
+        grp = {}
+        for k in labs:
+            v = tr[k]
+            chart, z0 = X_.CX.to_chart(cell['full'][k])
+            out[k] = dict(t=None, zz=(''.join(chart), [[complex(z).real, complex(z).imag] for z in z0]))
+            if v['ok']:
+                grp.setdefault(v['chart'], []).append(k)
+            else:
+                C = v['C1']
+                if v['good1']:
+                    need[k] = (tails(C, np.abs(C[:, 0, 0, 0]) + 0.05, False) * TAILUP, 1.0e-3)
+                else:
+                    need[k] = (np.array([1.0 if m < 2 else 0.0 for m, t in MT]), 0.5)
+                out[k]['why'] = 'track'
+        for ch, LL in grp.items():
+            sysm = P.system_for(ch)
+            key = X_.G.key_of(ch)
+            nzi = X_.G.nz_idx(key)
+            for a in range(0, len(LL), batch):
+                L = LL[a:a + batch]
+                t0 = time.process_time()
+                Z = np.stack([tr[k]['z'] for k in L])
+                K, KY, sz, tail, C = cc.fit(sysm, Z)
+                ok, rad, lam, _, _, _ = self.mirror(cc, sysm, K, KY, self.dh)
+                tl = [tails(C[i], sz[i], True) for i in range(len(L))]
+                best = [None] * len(L)
+                todo = [i for i in range(len(L)) if ok[i]]
+                for lev, (cE, yT, yK) in enumerate(LADDER):
+                    if not todo:
+                        break
+                    Kr, Yr = rnd_abs(K[todo], cE), rnd_rel(KY[todo], yT, yK)
+                    o2, r2, l2, ct, cen, Y = self.mirror(cc, sysm, Kr, Yr, self.dh)
+
+                    rho6 = M.residual(sysm, cen, Y, cc.pin[(6, self.dh)], 6)
+                    o6, r6, _, _ = M.radii(ct, rho6, slack=0.015)
+                    rest = []
+                    for z, i in enumerate(todo):
+                        wide = np.max(r2[z] / np.maximum(rad[i], 1e-18)) > 6.0 and lev + 1 < len(LADDER)
+                        if o2[z] and not wide:
+                            best[i] = (lev, Kr[z], Yr[z], r2[z], r6[z] if o6[z] and np.max(r6[z] / r2[z]) < 40 else None)
+                        else:
+                            rest.append(i)
+                    todo = rest
+                st['t_tube'] += time.process_time() - t0
+                t0 = time.process_time()
+                got = [i for i in range(len(L)) if best[i] is not None]
+                for i, k in enumerate(L):
+                    if best[i] is None:
+                        out[k]['why'] = 'tube' if lam[i] < 0.97 else 'contraction'
+                        need[k] = (tl[i], min(1.5e-3, 0.6 * tl[i][0]))
+                if got:
+                    KK, RR = np.stack([best[i][1] for i in got]), np.stack([best[i][3] for i in got])
+                    k6, d6 = self.kind(ch, KK, RR, cc, 6, True)
+                    miss = [z for z in range(len(got)) if k6[z] is None]
+                    kp = [None] * len(got)
+                    if self.leaf > 1:
+                        t1 = time.process_time()
+                        for z in miss:
+                            r_ = TP.propose(d6[z][0], d6[z][1], c['Tcq'], c['dTq'], self.leaf)
+                            if r_ is not None:
+                                kp[z] = (r_[1], 6, TP.nleaf(r_[1]), r_[0])
+                        st['t_tree'] += time.process_time() - t1
+                    miss = [z for z in miss if kp[z] is None or kp[z][3] > TP.OLD7]
+                    k7 = [None] * len(got)
+                    if miss:
+                        v7, d7 = self.kind(ch, KK[miss], RR[miss], cc, self.dh, True)
+                        for y_, z in enumerate(miss):
+                            k7[z] = v7[y_]
+                            if v7[y_] is None and kp[z] is None and self.leaf > 1:
+                                r_ = TP.propose(d7[y_][0], d7[y_][1], c['Tcq'], c['dTq'], max(2, self.leaf // 2))
+                                if r_ is not None:
+                                    kp[z] = (r_[1], self.dh, TP.nleaf(r_[1]), r_[0])
+                    ktree = [None] * len(got)
+                    if self.leaf > 1:
+                        t1 = time.process_time()
+                        for D in (6,):
+                            q_ = [z for z in range(len(got)) if k6[z] is None and k7[z] is None and ktree[z] is None and kp[z] is None]
+                            if q_:
+                                tr_, cn_ = self.trees(ch, KK[q_], RR[q_], cc, D, c, min(4, self.leaf))
+                                for z, t_, n_ in zip(q_, tr_, cn_):
+                                    if t_ is not None:
+                                        ktree[z] = (t_, D, n_)
+                        st['t_tree'] += time.process_time() - t1
+                    for z, i in enumerate(got):
+                        k = L[i]
+                        lev, Kr, Yr, rr, rp = best[i]
+                        cen = [to_int(ly, Kr[q]) for q in range(5)]
+                        nz = True
+                        for q in nzi:
+                            c0 = Kr[q][0, 0, 0]
+                            r_ = float(np.abs(Kr[q].real).sum() + np.abs(Kr[q].imag).sum()) - abs(c0.real) - abs(c0.imag) + rr[q]
+                            nz = nz and abs(c0) > r_ * 1.0001 + 1e-15
+                        if not nz:
+                            out[k]['why'] = 'nz'
+                            need[k] = (tl[i], tl[i][0] * 0.5)
+                            continue
+                        ri = [int(v * ONE) + 2 for v in rr]
+                        sing, sharp = None, True
+                        if rp is not None:
+                            rpi = [int(v * ONE) + 2 for v in rp]
+                            q = X_.PDA.qkill(ch, cen, rpi, c['PINS'], c['kl'], c['kh'])
+                            if q is not None:
+                                sing, sharp, ri = q, False, rpi
+                        if sing is None:
+                            if k6[z] is not None:
+                                sing = dict(kd=6, l=k6[z], lm=0)
+                            elif k7[z] is not None:
+                                sing = dict(kd=7, l=k7[z], lm=0)
+                            elif kp[z] is not None:
+                                sing = dict(kd=9, l=0, lm=0, tree=kp[z][0], lay=kp[z][1], leaves=kp[z][2], cost=kp[z][3])
+                                st['trees'] += 1
+                                st['leaves'] += kp[z][2]
+                            elif ktree[z] is None or ktree[z][2] > 3:
+                                q = X_.PDA.qkill(ch, cen, ri, c['PINS'], c['kl'], c['kh']) if rp is None else None
+                                if q is None:
+                                    R, KL = X_.R, X_.KL
+                                    hk, _ = X_.KH.hkill(P, R, KL, ch, [R.cm_adde(R.cm_mk(ly, *p)[0], r) for p, r in zip(cen, ri)], c['PINS'], c['kl'])
+                                    if hk is not None:
+                                        la, ld, ln, ls, sn = hk
+                                        q = dict(kd=3, l=la + (ld << 100) + (ln << 200), lm=ls + (sn << 100))
+                                sing = q
+                        if sing is None and self.leaf > 1 and ktree[z] is not None:
+                            sing = dict(kd=8, l=0, lm=0, tree=ktree[z][0], lay=ktree[z][1], leaves=ktree[z][2])
+                            st['trees'] += 1
+                            st['leaves'] += ktree[z][2]
+                        if sing is None:
+                            out[k]['why'] = 'kill'
+                            need[k] = (tl[i], tl[i][0] * 0.75)
+                            continue
+                        Ym = [[to_int(ly, Yr[u, v]) for v in range(5)] for u in range(5)]
+                        t = dict(label=k, key=key, sing=sing, cenD=cen, rad=ri, level=lev, Ym=Ym)
+                        if sharp:
+                            t['sharp'] = True
+                        else:
+                            st['plain'] += 1
+                        self.n += 1
+                        if self.chk and self.n % self.chk == 1:
+                            t1 = time.process_time()
+                            st['checked'] += 1
+                            if not self.exact(c, sysm, ch, t):
+                                st['bad'] += 1
+                                self.log('MIRROR_BAD class %d node %d' % (k, nid))
+                                out[k]['why'] = 'exact check'
+                                need[k] = (tl[i], tl[i][0] * 0.5)
+                                st['t_exact'] += time.process_time() - t1
+                                continue
+                            st['t_exact'] += time.process_time() - t1
+                        st['closed'] += 1
+                        hi2 = lambda A: float((np.abs(A) * (DEG7 >= 2)).sum())
+                        out[k].update(t=t, why=None, fit_ok=True, r2=[hi2(Kr[q]) + ri[q] / ONE for q in (0, 1)])
+                st['t_kill'] += time.process_time() - t0
+        self.cc, self.need = cc, need
+        return out
+
+    def exact(self, c, sysm, ch, t):
+
+        X = self.X
+        R, SDA, ly = X.R, X.SDA, c['ly']
+        Ym = [[R.cm_mk(ly, *m)[0] for m in row] for row in t['Ym']]
+        if t.get('sharp'):
+            rho = SDA.resid(ly, sysm, t['cenD'], t['Ym'], c['H'])
+            if rho is None:
+                return False
+            _, _, B = X.PG.tube_check_models(ly, sysm, t['cenD'], Ym, c['PINS'], t['rad'])
+            ok = all(rho[i] * ONE + sum(B[i][k] * t['rad'][k] for k in range(5)) < t['rad'][i] * ONE for i in range(5))
+        else:
+            ok = X.PG.tube_check_models(ly, sysm, t['cenD'], Ym, c['PINS'], t['rad'])[0]
+        if ok and t['sing']['kd'] in (6, 7):
+            ok = X.killc(c, ch, t['cenD'], t['rad'], t['sing']['kd'] == 7) is not None
+        if ok and t['sing']['kd'] == 9:
+            ok = TP.Exact(X, c, ch, t['cenD'], t['rad'], t['sing']['lay'] != 6).tree(t['sing']['tree'])
+        return bool(ok)
+
+    # ------------------------------------------------------------ pairs
+    def pairs(self, nid, c, cell, labs, opl, pst):
+
+        X, need, cc = self.X, self.need, self.cc
+        t0 = time.process_time()
+        fc = {k: min([2.0 ** (t + 2 * m) for (m, t), v in zip(MT, need[k][0]) if v <= need[k][1]] or [4096.0]) for k in opl if k in need}
+        A = {k: np.array(cell['full'][k]) for k in labs}
+        cand = []
+        for i in opl:
+            o = sorted((min(rd(A[i], A[k]), rd(A[i], A[k] * SG)), k) for k in labs if k != i)
+            if o and o[0][0] < 0.95:
+                third = o[1][0] if len(o) > 1 else 99.0
+                cand.append((o[0][0], min(i, o[0][1]), max(i, o[0][1]), third))
+        out, used, seen = [], set(), set()
+        for d, i, k, third in sorted(cand):
+            if i in used or k in used or (i, k) in seen or len(seen) >= self.npairs or fc.get(i, 1.0) + fc.get(k, 1.0) < self.pcost:
+                continue
+            seen.add((i, k))
+            pst['tried'] = pst.get('tried', 0) + 1
+            fi = list(cell['full'][i])
+            fk = A[k] if rd(A[i], A[k]) <= rd(A[i], A[k] * SG) else A[k] * SG
+            try:
+                cc.grid(16)
+                X.P.G['pins_r'] = {1.0: c['PINS']}
+                r = cc.pair(fi, list(fk), self.dh)
+            except Exception as ex:
+                r = dict(ok=False, why='exc ' + type(ex).__name__)
+            if not r['ok']:
+                w = str(r.get('why'))[:12]
+                pst[w] = pst.get(w, 0) + 1
+                continue
+            ch, s = tuple(r['chart']), r['sep']
+            KEYS = ('12', '13', '23')
+            cv = lambda f: [f[0], f[1]] + [(1 / v if q in ch else v) for q, v in zip(KEYS, f[2:])]
+            w0 = X.PT.sym(cv(fi), cv(list(fk)), s)
+            pr = dict(i=i, k=k, chart=''.join(ch), sep=s, w0=[[complex(v).real, complex(v).imag] for v in w0])
+            t1 = time.process_time()
+            why = {}
+
+            def after(cen, rad, ch=ch, s=s):
+                kd, w = X.PDB.kill(ch, s, cen, rad, c['PINS'], c['kl'], c['kh'])
+                why['w'] = w
+                return kd
+            try:
+                t, w = X.SDA.tube(c['ly'], X.KITP.system(ch, s), r['zt'], c['PINS'], c['H'], after)
+            except Exception as ex:
+                t, w = None, 'exc ' + type(ex).__name__
+            self.st['t_exact'] += time.process_time() - t1
+            if t is None:
+                pst['exact ' + str(w)[:10]] = pst.get('exact ' + str(w)[:10], 0) + 1
+                continue
+            pst['closed'] = pst.get('closed', 0) + 1
+            q = dict(chart=ch, sep=s, cen=t['cen'], rad=t['rad'], Y=t['Y'], level=t['level'], maxB=t['maxB'], sharp=True, **t['kill'])
+            q.update(i=i, k=k)
+            used |= {i, k}
+            out.append((q, dict(pr, tests=[('K1', 'K2', 'K3', 'H', 'K3n')[q['kd']]], d=round(d, 4), third=round(third, 3))))
+        self.st['t_pair'] += time.process_time() - t0
+        return out
+
+    # ------------------------------------------------------------ shape
+    def split(self, opl, mlev, mmax):
+
+        cT = cM = 0.0
+        for k in opl:
+            if k in self.need:
+                tl, th = self.need[k]
+                f = lambda dm, dt: min([2.0 ** (t + 2 * m) for (m, t), v in zip(MT, tl) if v <= th and m >= dm and t >= dt] or [2.0 ** 14])
+                cT += f(0, 1)
+                cM += f(1, 0)
+        if cT == cM == 0.0:
+            return None
+        self.last = (cT, cM)
+        return cT <= cM or mlev >= mmax

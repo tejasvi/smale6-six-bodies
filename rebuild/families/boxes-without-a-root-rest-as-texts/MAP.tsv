@@ -1,0 +1,2 @@
+list:names/top-files.txt	1847	texts	NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-j 1 -DElab.async=false	theorem ok : HasBox (LeadCoreSU 1) (PinBoxQ ..) (UDiscQ ..): some pieces serve the box with the root disc
+list:names/parts.txt	42108	texts	CSFRB.<field>.ok of their field	-j 1 -DElab.async=false	theorem ex : Ex (PtR ..) B0 U0: no point over the base box B0 has its root in the disc U0

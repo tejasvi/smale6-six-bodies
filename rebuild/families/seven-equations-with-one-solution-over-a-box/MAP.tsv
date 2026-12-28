@@ -1,0 +1,4 @@
+HoTMP1\.Prod\.CertB[0-9]+V1	1455	program	F2RKP.*, HoTMP1.Prod.Slot*	--threads=1 -DElab.async=false	100 certificates: at every point of a box of three real parameters seven equations have a solution within stated radii of polynomial centres, and only one (theorems c<i>_root)
+HoTMP1\.Prod\.SlotB[0-9]+V1	1455	program	HoTMP1.Prod.Fin*	--threads=1 -DElab.async=false	ranges for nine or ten quantities at the solution of each of these certificates, joined with it to one certificate under two premises on the equations (c<i>_single)
+HoTMP1\.Prod\.FinB[0-9]+V1	1455	program	HoTMP1.Prod.Real*	--threads=1 -DElab.async=false	the same certificates with the two premises put in (c<i>_final), and the facts on their boxes and ranges that the next files ask for
+HoTMP1\.Prod\.RealB[0-9]+V1	1454	program	ISOH.*	--threads=1 -DElab.async=false	each of these certificates realizes its record of box and ranges (theorems c<i>_real)

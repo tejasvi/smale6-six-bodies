@@ -1,0 +1,5 @@
+#!/bin/bash
+# bash make.sh MODULE OUT             writes the Lean text of one module to OUT/<module>.lean
+# bash make.sh --all LIST OUT [JOBS]  the same for every module named in LIST, one name a line, JOBS at a time
+# Needs python3 (3.8 or newer, no other library).
+exec python3 -B "$(dirname "$0")/program/write_text.py" "$@"

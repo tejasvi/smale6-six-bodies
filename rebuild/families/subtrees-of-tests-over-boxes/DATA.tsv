@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/subtrees-of-tests-over-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.zst	1109300	df938621bb5895ce56362b80d90ce1ef1fef969cbd210baa8c3737a3bc0681d6	tables.10309.tar
+data/subtrees-of-tests.book.zst	1096658450	14ff6fab1f3c325fada98afd4ee76eb617df6e5db7cbe7f0ca92d514885aae03	subtrees-of-tests-over-boxes.subtrees-of-tests.book.zst
+samples/Y2R0C/Ap02/S00001.lean	370756	9353ce6bfca0078cfc1141b956bd1b83e6b57a573504ce8fe867e0b5998b4013	tables.10309.tar
+samples/Y2R0C/Qb5S0003p3t19.lean	1024572	3a8110b3c37844ed557ce2662df511ac687a5f62f2c72a5b2132f63badfb4554	tables.10309.tar

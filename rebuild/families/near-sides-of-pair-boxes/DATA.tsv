@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/near-sides-of-pair-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates.json.xz	715168	79d09b6cb6f2f9617479567e18e202b984b8e82f18458e21f197a441bdff6def	tables.10309.tar
+data/tubes.tar.xz	1551308	bf42ef26d93ca5250a185b277291b4dfd3fab1e775d1a11345382ae717014577	tables.10309.tar

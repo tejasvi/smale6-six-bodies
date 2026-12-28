@@ -1,0 +1,141 @@
+import WT1LB.PFC2.TRH500790L
+import WT1LB.PFC2.TRH500790U0
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace WT1LB.PFC2.TRH500790
+
+open MIXC K03HG.Count T85BP1 C143L1 GBQ1E1C RCLOC MixTM5 MixTMS A2FL2.KT A2FL2.KR A2FL2.MB A2FL2.K2C A2FL2.K2H A2FL2.K2H2 A2FL2.K2H5
+
+def Sep120 (i : Fin 120) : ℝ → ℝ → RG.BK → Prop := A2FL2.K2H5.SepChZ (WT1LB.PFC2.TRH500790L.C120 i.val)
+
+theorem hsep : ∀ i j : Fin 120, i ≠ j → ∀ (ρ2 ρ3 : ℝ), 0 < ρ2 → 0 < ρ3 → ∀ x y,
+    Sep120 i ρ2 ρ3 x → Sep120 j ρ2 ρ3 y → liftOf y ≠ liftOf x ∧ ¬ NegRel (liftOf y) (liftOf x) :=
+  A2FL2.K2H5.hsep_of_rowOKChZU WT1LB.PFC2.TRH500790L.C120 (fun i => match i with
+    | ⟨0, _⟩ => WT1LB.PFC2.TRH500790U0.row_0
+    | ⟨1, _⟩ => WT1LB.PFC2.TRH500790U0.row_1
+    | ⟨2, _⟩ => WT1LB.PFC2.TRH500790U0.row_2
+    | ⟨3, _⟩ => WT1LB.PFC2.TRH500790U0.row_3
+    | ⟨4, _⟩ => WT1LB.PFC2.TRH500790U0.row_4
+    | ⟨5, _⟩ => WT1LB.PFC2.TRH500790U0.row_5
+    | ⟨6, _⟩ => WT1LB.PFC2.TRH500790U0.row_6
+    | ⟨7, _⟩ => WT1LB.PFC2.TRH500790U0.row_7
+    | ⟨8, _⟩ => WT1LB.PFC2.TRH500790U0.row_8
+    | ⟨9, _⟩ => WT1LB.PFC2.TRH500790U0.row_9
+    | ⟨10, _⟩ => WT1LB.PFC2.TRH500790U0.row_10
+    | ⟨11, _⟩ => WT1LB.PFC2.TRH500790U0.row_11
+    | ⟨12, _⟩ => WT1LB.PFC2.TRH500790U0.row_12
+    | ⟨13, _⟩ => WT1LB.PFC2.TRH500790U0.row_13
+    | ⟨14, _⟩ => WT1LB.PFC2.TRH500790U0.row_14
+    | ⟨15, _⟩ => WT1LB.PFC2.TRH500790U0.row_15
+    | ⟨16, _⟩ => WT1LB.PFC2.TRH500790U0.row_16
+    | ⟨17, _⟩ => WT1LB.PFC2.TRH500790U0.row_17
+    | ⟨18, _⟩ => WT1LB.PFC2.TRH500790U0.row_18
+    | ⟨19, _⟩ => WT1LB.PFC2.TRH500790U0.row_19
+    | ⟨20, _⟩ => WT1LB.PFC2.TRH500790U0.row_20
+    | ⟨21, _⟩ => WT1LB.PFC2.TRH500790U0.row_21
+    | ⟨22, _⟩ => WT1LB.PFC2.TRH500790U0.row_22
+    | ⟨23, _⟩ => WT1LB.PFC2.TRH500790U0.row_23
+    | ⟨24, _⟩ => WT1LB.PFC2.TRH500790U0.row_24
+    | ⟨25, _⟩ => WT1LB.PFC2.TRH500790U0.row_25
+    | ⟨26, _⟩ => WT1LB.PFC2.TRH500790U0.row_26
+    | ⟨27, _⟩ => WT1LB.PFC2.TRH500790U0.row_27
+    | ⟨28, _⟩ => WT1LB.PFC2.TRH500790U0.row_28
+    | ⟨29, _⟩ => WT1LB.PFC2.TRH500790U0.row_29
+    | ⟨30, _⟩ => WT1LB.PFC2.TRH500790U0.row_30
+    | ⟨31, _⟩ => WT1LB.PFC2.TRH500790U0.row_31
+    | ⟨32, _⟩ => WT1LB.PFC2.TRH500790U0.row_32
+    | ⟨33, _⟩ => WT1LB.PFC2.TRH500790U0.row_33
+    | ⟨34, _⟩ => WT1LB.PFC2.TRH500790U0.row_34
+    | ⟨35, _⟩ => WT1LB.PFC2.TRH500790U0.row_35
+    | ⟨36, _⟩ => WT1LB.PFC2.TRH500790U0.row_36
+    | ⟨37, _⟩ => WT1LB.PFC2.TRH500790U0.row_37
+    | ⟨38, _⟩ => WT1LB.PFC2.TRH500790U0.row_38
+    | ⟨39, _⟩ => WT1LB.PFC2.TRH500790U0.row_39
+    | ⟨40, _⟩ => WT1LB.PFC2.TRH500790U0.row_40
+    | ⟨41, _⟩ => WT1LB.PFC2.TRH500790U0.row_41
+    | ⟨42, _⟩ => WT1LB.PFC2.TRH500790U0.row_42
+    | ⟨43, _⟩ => WT1LB.PFC2.TRH500790U0.row_43
+    | ⟨44, _⟩ => WT1LB.PFC2.TRH500790U0.row_44
+    | ⟨45, _⟩ => WT1LB.PFC2.TRH500790U0.row_45
+    | ⟨46, _⟩ => WT1LB.PFC2.TRH500790U0.row_46
+    | ⟨47, _⟩ => WT1LB.PFC2.TRH500790U0.row_47
+    | ⟨48, _⟩ => WT1LB.PFC2.TRH500790U0.row_48
+    | ⟨49, _⟩ => WT1LB.PFC2.TRH500790U0.row_49
+    | ⟨50, _⟩ => WT1LB.PFC2.TRH500790U0.row_50
+    | ⟨51, _⟩ => WT1LB.PFC2.TRH500790U0.row_51
+    | ⟨52, _⟩ => WT1LB.PFC2.TRH500790U0.row_52
+    | ⟨53, _⟩ => WT1LB.PFC2.TRH500790U0.row_53
+    | ⟨54, _⟩ => WT1LB.PFC2.TRH500790U0.row_54
+    | ⟨55, _⟩ => WT1LB.PFC2.TRH500790U0.row_55
+    | ⟨56, _⟩ => WT1LB.PFC2.TRH500790U0.row_56
+    | ⟨57, _⟩ => WT1LB.PFC2.TRH500790U0.row_57
+    | ⟨58, _⟩ => WT1LB.PFC2.TRH500790U0.row_58
+    | ⟨59, _⟩ => WT1LB.PFC2.TRH500790U0.row_59
+    | ⟨60, _⟩ => WT1LB.PFC2.TRH500790U0.row_60
+    | ⟨61, _⟩ => WT1LB.PFC2.TRH500790U0.row_61
+    | ⟨62, _⟩ => WT1LB.PFC2.TRH500790U0.row_62
+    | ⟨63, _⟩ => WT1LB.PFC2.TRH500790U0.row_63
+    | ⟨64, _⟩ => WT1LB.PFC2.TRH500790U0.row_64
+    | ⟨65, _⟩ => WT1LB.PFC2.TRH500790U0.row_65
+    | ⟨66, _⟩ => WT1LB.PFC2.TRH500790U0.row_66
+    | ⟨67, _⟩ => WT1LB.PFC2.TRH500790U0.row_67
+    | ⟨68, _⟩ => WT1LB.PFC2.TRH500790U0.row_68
+    | ⟨69, _⟩ => WT1LB.PFC2.TRH500790U0.row_69
+    | ⟨70, _⟩ => WT1LB.PFC2.TRH500790U0.row_70
+    | ⟨71, _⟩ => WT1LB.PFC2.TRH500790U0.row_71
+    | ⟨72, _⟩ => WT1LB.PFC2.TRH500790U0.row_72
+    | ⟨73, _⟩ => WT1LB.PFC2.TRH500790U0.row_73
+    | ⟨74, _⟩ => WT1LB.PFC2.TRH500790U0.row_74
+    | ⟨75, _⟩ => WT1LB.PFC2.TRH500790U0.row_75
+    | ⟨76, _⟩ => WT1LB.PFC2.TRH500790U0.row_76
+    | ⟨77, _⟩ => WT1LB.PFC2.TRH500790U0.row_77
+    | ⟨78, _⟩ => WT1LB.PFC2.TRH500790U0.row_78
+    | ⟨79, _⟩ => WT1LB.PFC2.TRH500790U0.row_79
+    | ⟨80, _⟩ => WT1LB.PFC2.TRH500790U0.row_80
+    | ⟨81, _⟩ => WT1LB.PFC2.TRH500790U0.row_81
+    | ⟨82, _⟩ => WT1LB.PFC2.TRH500790U0.row_82
+    | ⟨83, _⟩ => WT1LB.PFC2.TRH500790U0.row_83
+    | ⟨84, _⟩ => WT1LB.PFC2.TRH500790U0.row_84
+    | ⟨85, _⟩ => WT1LB.PFC2.TRH500790U0.row_85
+    | ⟨86, _⟩ => WT1LB.PFC2.TRH500790U0.row_86
+    | ⟨87, _⟩ => WT1LB.PFC2.TRH500790U0.row_87
+    | ⟨88, _⟩ => WT1LB.PFC2.TRH500790U0.row_88
+    | ⟨89, _⟩ => WT1LB.PFC2.TRH500790U0.row_89
+    | ⟨90, _⟩ => WT1LB.PFC2.TRH500790U0.row_90
+    | ⟨91, _⟩ => WT1LB.PFC2.TRH500790U0.row_91
+    | ⟨92, _⟩ => WT1LB.PFC2.TRH500790U0.row_92
+    | ⟨93, _⟩ => WT1LB.PFC2.TRH500790U0.row_93
+    | ⟨94, _⟩ => WT1LB.PFC2.TRH500790U0.row_94
+    | ⟨95, _⟩ => WT1LB.PFC2.TRH500790U0.row_95
+    | ⟨96, _⟩ => WT1LB.PFC2.TRH500790U0.row_96
+    | ⟨97, _⟩ => WT1LB.PFC2.TRH500790U0.row_97
+    | ⟨98, _⟩ => WT1LB.PFC2.TRH500790U0.row_98
+    | ⟨99, _⟩ => WT1LB.PFC2.TRH500790U0.row_99
+    | ⟨100, _⟩ => WT1LB.PFC2.TRH500790U0.row_100
+    | ⟨101, _⟩ => WT1LB.PFC2.TRH500790U0.row_101
+    | ⟨102, _⟩ => WT1LB.PFC2.TRH500790U0.row_102
+    | ⟨103, _⟩ => WT1LB.PFC2.TRH500790U0.row_103
+    | ⟨104, _⟩ => WT1LB.PFC2.TRH500790U0.row_104
+    | ⟨105, _⟩ => WT1LB.PFC2.TRH500790U0.row_105
+    | ⟨106, _⟩ => WT1LB.PFC2.TRH500790U0.row_106
+    | ⟨107, _⟩ => WT1LB.PFC2.TRH500790U0.row_107
+    | ⟨108, _⟩ => WT1LB.PFC2.TRH500790U0.row_108
+    | ⟨109, _⟩ => WT1LB.PFC2.TRH500790U0.row_109
+    | ⟨110, _⟩ => WT1LB.PFC2.TRH500790U0.row_110
+    | ⟨111, _⟩ => WT1LB.PFC2.TRH500790U0.row_111
+    | ⟨112, _⟩ => WT1LB.PFC2.TRH500790U0.row_112
+    | ⟨113, _⟩ => WT1LB.PFC2.TRH500790U0.row_113
+    | ⟨114, _⟩ => WT1LB.PFC2.TRH500790U0.row_114
+    | ⟨115, _⟩ => WT1LB.PFC2.TRH500790U0.row_115
+    | ⟨116, _⟩ => WT1LB.PFC2.TRH500790U0.row_116
+    | ⟨117, _⟩ => WT1LB.PFC2.TRH500790U0.row_117
+    | ⟨118, _⟩ => WT1LB.PFC2.TRH500790U0.row_118
+    | ⟨119, _⟩ => WT1LB.PFC2.TRH500790U0.row_119
+    | ⟨_ + 120, hv⟩ => absurd hv (by omega))
+
+end WT1LB.PFC2.TRH500790
+
+#print axioms WT1LB.PFC2.TRH500790.hsep
+

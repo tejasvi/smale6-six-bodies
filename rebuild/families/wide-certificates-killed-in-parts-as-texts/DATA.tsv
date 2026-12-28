@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/wide-certificates-killed-in-parts-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+names/whole-lifts.zst	326291	c5100e99945be31125fac77b9d128052306c7186af59d4e0a659b3b916c3c2fd	tables.10309.tar
+table.tsv.zst	8688266	707ae142e910189cb162e2a3a8d9c1a0e2f38a69f9c9bfad512436e9b0deeba7	tables.10309.tar

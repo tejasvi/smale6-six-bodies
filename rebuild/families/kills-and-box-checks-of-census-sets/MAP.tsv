@@ -1,0 +1,8 @@
+HE2EQ\.P2_\S+	7040	program	HE2EQ.KP_.. of the same batch, and the leaves of the census in input 3	--threads=1 -DElab.async=false	for each certificate of a batch: it passes its test, and `a2`, `P`, `e` and `d35` do not vanish on its box (`CornerChecks`)
+HE2EQ\.KP_\S+	6473	program	the tables of the census sets whose members have no end or are closed elsewhere, in input 3	--threads=1 -DElab.async=false	for each certificate of a batch and each side that is killed: no end of a curve of solutions has its point in the set of the certificate, whatever the masses, apart from three special kinds of ends (`RG.RestBoxKillAll`)
+HE2EQ\.P2Q_\S+	2478	program	HE2EQ.QKill_.. and the leaves of the census in input 3	--threads=1 -DElab.async=false	the same checks for one packed record (`CornerChecksQ`)
+HE2EQ\.P2QB_\S+	431	program	HE2EQ.QKill_.. of the same batch, in input 3	--threads=1 -DElab.async=false	the same checks for up to 25 packed records
+HE2EQ\.QKill_\S+	531	program	the tables of the census sets whose members have no end or are closed elsewhere, in input 3	--threads=1 -DElab.async=false	the same kills for up to 25 packed records
+HE2EQ\.QKillXM2_\S+	82	program	the tables of the census sets whose members have no end or are closed elsewhere, in input 3	--threads=1 -DElab.async=false	the same for up to 8 records in the charts of two equal masses
+HE2EQ\.QKillColl_\S+	22	program	the tables of the census sets whose members have no end or are closed elsewhere, in input 3	--threads=1 -DElab.async=false	the same for up to 25 records in the charts of two bodies that fall together
+HE2EQ\.X2(Sem|Trees|LDrop|MDrop)V[12]	4	texts	HE2EQ.QKillXM2_.. in input 3	--threads=1 -DElab.async=false	written by hand: definitions and lemmas for the charts of two equal masses

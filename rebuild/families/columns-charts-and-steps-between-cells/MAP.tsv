@@ -1,0 +1,14 @@
+P2C93A\.N\..*	871	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	up to 64 cells as records EscCell: a box, the tubes over it, and that every zero over the box outside of these tubes is bounded
+P2C93A\.E\..*	373	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	up to 64 steps between two neighbouring cells as records EEdgeEE: a common point of both boxes at which every zero in the tubes of the first cell lies in the tubes of the second
+P2C93A\.(?![NE]\.).*	20	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	tubes of other families restated on smaller boxes, for the cells and steps of the same family
+list:names/cut-6.txt.zst	3	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	the tree of boxes of such a tube and that its image is a valid tube (theorem tube_ok)
+P2G21K\.E3PBoxG.*	80	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?; stored head changed	the box, the numbers and the tube of such a zero as one record for the files above
+list:names/cut-8.txt.zst	1071	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	one zero in a chart of fourteen unknowns over a small box of parameters: the numbers, the test row by row, the tube about the zero, expressions with positive real part, and the facts that exclude the box
+P2G(?:01|04|06|12|20)K\..*	25	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	tubes and steps at single cells, put together from the pieces of other families
+list:names/cut-10.txt.zst	5	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	small boxes of a tube in a chart: each passes its test, and the expressions that must not vanish are bounded away from 0 on it, computed in the kernel
+list:names/cut-11.txt.zst	5	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	parts of the tree of boxes of such a tube, and that the tube and its mirror image are valid tubes
+Z4C93\..*	684	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	at single points: a pair of zeros in the tube of one cell lies in the tube of the next cell
+Cp2h[34]Col\.[A-Z][0-9]+\.(?:K|L|Trees|Tubes)	96	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	tubes about an ordinary and an explicit collinear zero: the lists and trees of their boxes, and the four facts of a valid tube for each (theorems tube_ok)
+Cp2h[34]Col\.(?![A-Z][0-9]+\.(?:D[0-9]+|K|L|Trees|Tubes)$).*	15	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?; stored head changed	single points at which such a tube passes into the tube of a neighbouring cell
+P77NX\..*	10	texts	P6WD.HDW15V34, beside the 39 inputs	-DElab.async=false ?; stored head changed	boxes, a cover and the sources of zeros of one region close to a wall, for a statement beside the 39 inputs
+Z3C13\..*	6	texts	D3ASM1.LastThmR23 in input 33	-DElab.async=false ?; stored head changed	one chart at a corner and the calculation in it: its steps and data, the value of each step, and tubes about its zeros

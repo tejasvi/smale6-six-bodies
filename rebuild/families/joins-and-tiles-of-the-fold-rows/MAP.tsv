@@ -1,0 +1,6 @@
+HDP1\.KP\..*	14539	texts	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	the results for all certificates of one root or pair of roots put together: every block over the region of the root is dead (RCLOC.BlockDead: with the relations of the problem its ratio m5/m1 is not a positive real number) or lies in one of the sets of a list, which other files close (statements KillSplitP and its relatives)
+list:names/cut-2.txt.zst	12	texts	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	the library of these files: the forms, the tests and their proofs, the charts and their rows
+W0AB\.T0P\..*	7410	texts	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	one piece of a row that begins at t = 0: its tiles, the certificates that serve them, and the cover of the piece
+W0AB\.(T0|T0S|T0SB|T0T)\..*	2580	texts	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	one such row: its box, the certificates that all its pieces share, and its pieces put together
+list:names/W0AB_JOINS.txt	450	texts	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	cells and boxes of the band and of the seam put together out of their certificates
+W0AB\.[A-Za-z0-9]+	75	texts	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	the library of the package: charts as lists of steps, checks and their proofs, clusters, tiles

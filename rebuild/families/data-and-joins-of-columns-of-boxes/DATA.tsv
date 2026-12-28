@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/data-and-joins-of-columns-of-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tables/000.tab.gz	1251286	a8f7ac63d80462148268060f8909907bf0173caa645e5fd5d9561bc914ad4b13	tables.10309.tar
+data/tables/001.tab.gz	1268095	a62fac71df5014e17d2b5bdb9284ac63118d2e3e416e2842b1180a859bf38f9e	tables.10309.tar
+data/tables/002.tab.gz	433287	cc0d9b75f55afa4af2dab80a32e9990a67ed783a24064792757cc32b73117a96	tables.10309.tar
+samples/VQ2GTC00k1N1J12330D.lean	369394	4729d94ac579e2db66e9210c9c46bab7adf968ebbd336f2120a6be48fc66d2a1	tables.10309.tar

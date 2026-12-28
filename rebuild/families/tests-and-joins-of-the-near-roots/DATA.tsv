@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tests-and-joins-of-the-near-roots`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/names.tsv.xz	413320	d5322c8b11fa6ccd3a7acc3ada168f1d952a54eae574a8fad2ae95eb722730e3	tables.10104.tar

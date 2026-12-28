@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/solutions-followed-in-the-lower-neck`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.tsv.zst	7308609	41e52d4213449b6e1322369b00bbefaf462d8ebc2c9806972b5cf6a20a07aaa4	tables.8004.tar
+data/starts.tsv.zst	1734948	4e3f21f006c891d3166438a428c36479225e3c988e7c83cfa8d3679e5cbfc02d	tables.8004.tar
+texts/texts.tar.zst	10065751	f0b71b79065085f00715e3fcd0de057af55506d9ff2ef18141344933ee4cce7b	tables.8004.tar

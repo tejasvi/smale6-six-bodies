@@ -1,0 +1,129 @@
+INPUT 38
+theorem KitesV1.input38
+module KitesJoin
+class 127 of the files, diagram 88 of Chang and Chen: X and Y symmetric kites, relation of order one of the class OO without the antiphase class: no end
+
+STATEMENT, printed by Lean out of a compiled file of an earlier, longer version of the proof, where another theorem has the same statement:
+  ∃ c, GBC127C1.CensusHiOO c ∧ GBC127C1.EndLoOO c
+
+OWN DEFINITIONS THAT IT USES: 34; NAMES FROM LEAN AND MATHLIB: 78
+
+## C127AsmCoreD2_c116L_v1 | theorem | C127Asm.HCore._proof_1 : NeZero (3 + 1)
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.HoldC : (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℂ) → Prop
+   := fun m4 P ↦
+  0 < (Smale6AllMasses.Class127Dziobek.k4CoreEnergy m4 P).re ∧
+    (m4 0 * m4 1 + m4 0 * m4 2 + m4 0 * m4 3 + m4 1 * m4 2 + m4 1 * m4 3 + m4 2 * m4 3) ^ 3 <
+      (m4 0 + m4 1 + m4 2 + m4 3) * (Smale6AllMasses.Class127Dziobek.k4CoreEnergy m4 P).re ^ 3
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.RConjC : (Fin 4 → ℂ) → (Fin 4 → ℂ) → ℂ → Prop
+   := fun Z W c ↦ ∀ (k : Fin 4), W k = c * (starRingEnd ℂ) (Z k)
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.RealPC : (Fin 4 → Fin 4 → ℂ) → Prop
+   := fun P ↦ (P 0 1).im = 0 ∧ (P 0 2).im = 0 ∧ (P 0 3).im = 0 ∧ (P 1 2).im = 0 ∧ (P 1 3).im = 0 ∧ (P 2 3).im = 0
+## C127AsmCxKite_c116L_v1 | def | C127Asm.KiteCore : (Fin 4 → ℝ) → (Fin 4 → ℂ) → Prop
+   := fun mv Z ↦ mv 0 = mv 1 ∧ Z 1 = (starRingEnd ℂ) (Z 0) ∧ (Z 0).im ≠ 0 ∧ 0 < (Z 2).re ∧ (Z 2).im = 0 ∧ 0 < (Z 3).re ∧ (Z 3).im = 0
+## C127AsmCxKite_c116L_v1 | theorem | C127Asm.KiteCore._proof_1 : NeZero (3 + 1)
+## C127AsmCxKite_c116L_v1 | def | C127Asm.KiteT1Core : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → ℝ → Prop
+   := fun mv Z y α β mu ↦
+  (∀ (k : Fin 4), y k ^ 2 * Z k = 1) ∧
+    y 1 = (starRingEnd ℂ) (y 0) ∧
+      (y 2).im = 0 ∧
+        (y 3).im = 0 ∧ (∀ (k : Fin 4), α k = 1 ∨ α k = -1) ∧ (∀ (k : Fin 4), β k = 1 ∨ β k = -1) ∧ C127Asm.PsumK mv α y * ↑mu + Complex.I * C127Asm.PsumK mv β y = 0
+## C127AsmCxKite_c116L_v1 | def | C127Asm.PsumK : (Fin 4 → ℝ) → (Fin 4 → ℝ) → (Fin 4 → ℂ) → ℂ
+   := fun mv a y ↦ ↑(mv 0 * a 0) * y 0 + ↑(mv 1 * a 1) * y 1 + ↑(mv 2 * a 2) * y 2 + ↑(mv 3 * a 3) * y 3
+## C127AsmCxKite_c116L_v1 | def | C127Asm.ResOO : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → Prop
+   := fun mv Z y α β ↦
+  α 0 = -α 1 ∧
+    β 0 = -β 1 ∧
+      (mv 2 * α 2 * (y 2).re + mv 3 * α 3 * (y 3).re) * (mv 2 * β 2 * (y 2).re + mv 3 * β 3 * (y 3).re) + 4 * mv 0 ^ 2 * α 0 * β 0 * (y 0).im ^ 2 = 0 ∧
+        ¬(α 0 * β 0 = α 2 * β 2 ∧ α 0 * β 0 = α 3 * β 3)
+## C127AsmCxKite_c116L_v1 | theorem | C127Asm.ResOO._proof_1 : (3 + 1).AtLeastTwo
+## C127AsmKitePK4C_c116L_v1 | def | C127Asm.NonRealKite : (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → Prop
+   := fun Z W P ↦ ¬(C127Asm.RealPC P ∧ ∃ c, C127Asm.RConjC Z W c)
+## C127AsmKitePK4_c116L_v1 | def | C127Asm.K42HData : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Prop
+   := fun mv Z W P B C ↦
+  ∃ dzB dwB dzC dwC,
+    dzB 2 = 0 ∧
+      dzC 2 = 0 ∧
+        (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowZ (C127Asm.k42mv mv) Z W P dzB dwB i = 0) ∧
+          (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowW (C127Asm.k42mv mv) Z W P dzB dwB i = B i) ∧
+            (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowZ (C127Asm.k42mv mv) Z W P dzC dwC i = 0) ∧
+              (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowW (C127Asm.k42mv mv) Z W P dzC dwC i = C i) ∧
+                (B 0 * dzB 0 + B 1 * dzB 1 + B 2 * dzB 2 + B 3 * dzB 3).re = (C 0 * dzC 0 + C 1 * dzC 1 + C 2 * dzC 2 + C 3 * dzC 3).re ∧
+                  (B 0 * dzC 0 + B 1 * dzC 1 + B 2 * dzC 2 + B 3 * dzC 3).re = 0
+## C127AsmKitePK4_c116L_v1 | def | C127Asm.k42BpOO : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → Fin 4 → ℂ
+   := fun mv Z y α β k ↦
+  if k = 0 ∨ k = 1 then ↑(C127Asm.k42mv mv k) * (-Complex.I * ↑(C127Asm.k42Qim mv y β * α k)) * (y k / Z k)
+  else ↑(C127Asm.k42mv mv k) * ↑(C127Asm.k42Sa mv y α * β k) * (y k / Z k)
+## C127AsmKitePK4_c116L_v1 | def | C127Asm.k42CpOO : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → Fin 4 → ℂ
+   := fun mv Z y α β k ↦
+  if k = 0 ∨ k = 1 then ↑(C127Asm.k42mv mv k) * (-Complex.I * ↑(C127Asm.k42Sa mv y α * β k)) * (y k / Z k)
+  else ↑(C127Asm.k42mv mv k) * ↑(-(C127Asm.k42Qim mv y β * α k)) * (y k / Z k)
+## C127AsmKitePK4_c116L_v1 | def | C127Asm.k42Qim : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → ℝ
+   := fun mv y γ ↦ 2 * mv 0 * γ 0 * (y 0).im
+## C127AsmKitePK4_c116L_v1 | theorem | C127Asm.k42Qim._proof_1 : (1 + 1).AtLeastTwo
+## C127AsmKitePK4_c116L_v1 | def | C127Asm.k42Sa : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → ℝ
+   := fun mv y γ ↦ mv 2 * γ 2 * (y 2).re + mv 3 * γ 3 * (y 3).re
+## C127AsmKitePK4_c116L_v1 | def | C127Asm.k42mv : (Fin 4 → ℝ) → Fin 4 → ℝ
+   := fun mv ↦ ![mv 0, mv 0, mv 2, mv 3]
+## C127AsmKitePK4_c116L_v1 | theorem | C127Asm.k42mv._proof_1 : NeZero (3 + 1)
+## C127CensusGlue_c116L_v1 | def | C127CensusGlue.NormOO : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → ℝ → Prop
+   := fun mv Z W P y al be mu ↦
+  0 < mu ∧
+    mv 0 = 1 ∧
+      mv 1 = 1 ∧
+        Z 2 = 1 ∧
+          0 < (Z 0).im ∧
+            C127Asm.KiteCore mv Z ∧
+              C127Asm.HoldC mv P ∧
+                C127Asm.NonRealKite Z W P ∧
+                  Smale6AllMasses.Class127Dziobek.ComplexKiteSym 1 (mv 2) (mv 3) Z W P ∧
+                    C127Asm.KiteT1Core mv Z y al be mu ∧
+                      C127Asm.ResOO mv Z y al be ∧
+                        (al 0 * be 0 * al 2 * be 2 = 1 ∧ al 0 * be 0 * al 3 * be 3 = -1) ∧
+                          C127Asm.K42HData mv Z W P (C127Asm.k42BpOO mv Z y al be) (C127Asm.k42CpOO mv Z y al be)
+## C127CensusGlue_c116L_v1 | theorem | C127CensusGlue.NormOO._proof_1 : NeZero (3 + 1)
+## Class127AllPSubleadingKernelTorque_v1 | def | Smale6AllMasses.Class127Dziobek.K4LinRowW : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m Z W P dz dw i ↦
+  ↑(m i) * dw i -
+    ∑ j,
+      if j = i then 0 else ↑(m i) * ↑(m j) * (P i j ^ 3 * (dw i - dw j) - 3 / 2 * P i j ^ 5 * ((dz i - dz j) * (W i - W j) + (Z i - Z j) * (dw i - dw j)) * (W i - W j))
+## Class127AllPSubleadingKernelTorque_v1 | def | Smale6AllMasses.Class127Dziobek.K4LinRowZ : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m Z W P dz dw i ↦
+  ↑(m i) * dz i -
+    ∑ j,
+      if j = i then 0 else ↑(m i) * ↑(m j) * (P i j ^ 3 * (dz i - dz j) - 3 / 2 * P i j ^ 5 * ((dz i - dz j) * (W i - W j) + (Z i - Z j) * (dw i - dw j)) * (Z i - Z j))
+## Class127AllPSubleadingKernelTorque_v1 | theorem | Smale6AllMasses.Class127Dziobek.K4LinRowZ._proof_1 : (2 + 1).AtLeastTwo
+## Class127AllPSubleadingKernelTorque_v1 | theorem | Smale6AllMasses.Class127Dziobek.K4LinRowZ._proof_2 : (1 + 1).AtLeastTwo
+## Class127ComplexDziobek_v1 | inductive | Smale6AllMasses.Class127Dziobek.Complex4BodyCore : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → Prop
+## Class127ComplexDziobek_v1 | constructor | Smale6AllMasses.Class127Dziobek.Complex4BodyCore.mk : ∀ {m : Fin 4 → ℝ} {Z W : Fin 4 → ℂ} {P : Fin 4 → Fin 4 → ℂ},
+  (∀ (k : Fin 4), 0 < m k) →
+    (∀ (i j : Fin 4), P i j = P j i) →
+      (∀ (i j : Fin 4), ¬i = j → P i j ^ 2 * (Z i - Z j) * (W i - W j) = 1) →
+        (∀ (i : Fin 4), (↑(m i) * Z i - ∑ j, if j = i then 0 else ↑(m i) * ↑(m j) * P i j ^ 3 * (Z i - Z j)) = 0) →
+          (∀ (i : Fin 4), (↑(m i) * W i - ∑ j, if j = i then 0 else ↑(m i) * ↑(m j) * P i j ^ 3 * (W i - W j)) = 0) →
+            Smale6AllMasses.Class127Dziobek.Complex4BodyCore m Z W P
+## Class127ComplexDziobek_v1 | theorem | Smale6AllMasses.Class127Dziobek.dzDC._proof_1 : NeZero (3 + 1)
+## Class127ComplexDziobek_v1 | def | Smale6AllMasses.Class127Dziobek.k4CoreEnergy : (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℂ) → ℂ
+   := fun m P ↦ ↑(m 0 * m 1) * P 0 1 + ↑(m 0 * m 2) * P 0 2 + ↑(m 0 * m 3) * P 0 3 + ↑(m 1 * m 2) * P 1 2 + ↑(m 1 * m 3) * P 1 3 + ↑(m 2 * m 3) * P 2 3
+## Class127ComplexKiteRigidityAndT1_v1 | inductive | Smale6AllMasses.Class127Dziobek.ComplexKiteSym : ℝ → ℝ → ℝ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → Prop
+## Class127ComplexKiteRigidityAndT1_v1 | constructor | Smale6AllMasses.Class127Dziobek.ComplexKiteSym.mk : ∀ {m0 m2 m3 : ℝ} {Z W : Fin 4 → ℂ} {P : Fin 4 → Fin 4 → ℂ},
+  0 < m0 →
+    0 < m2 →
+      0 < m3 →
+        Smale6AllMasses.Class127Dziobek.Complex4BodyCore ![m0, m0, m2, m3] Z W P →
+          Z 1 = (starRingEnd ℂ) (Z 0) →
+            ¬(Z 0).im = 0 →
+              (Z 2).im = 0 →
+                (Z 3).im = 0 →
+                  W 1 = (starRingEnd ℂ) (W 0) →
+                    (W 2).im = 0 →
+                      (W 3).im = 0 → P 1 2 = (starRingEnd ℂ) (P 0 2) → P 1 3 = (starRingEnd ℂ) (P 0 3) → Smale6AllMasses.Class127Dziobek.ComplexKiteSym m0 m2 m3 Z W P
+## GBC127C1KiteFieldsV1 | def | GBC127C1.CensusHiOO : ℝ → Prop
+   := fun c ↦
+  ∀ (mv : Fin 4 → ℝ) (Z W : Fin 4 → ℂ) (P : Fin 4 → Fin 4 → ℂ) (y : Fin 4 → ℂ) (al be : Fin 4 → ℝ) (mu : ℝ), C127CensusGlue.NormOO mv Z W P y al be mu → c ≤ mv 2 → False
+## GBC127C1KiteFieldsV1 | theorem | GBC127C1.CensusHiOO._proof_1 : NeZero (3 + 1)
+## GBC127C1KiteFieldsV1 | def | GBC127C1.EndLoOO : ℝ → Prop
+   := fun c ↦
+  ∀ (mv : Fin 4 → ℝ) (Z W : Fin 4 → ℂ) (P : Fin 4 → Fin 4 → ℂ) (y : Fin 4 → ℂ) (al be : Fin 4 → ℝ) (mu : ℝ), C127CensusGlue.NormOO mv Z W P y al be mu → mv 2 < c → False
+
+NAMES FROM LEAN AND MATHLIB: [False, Real.instLE, Real, instHDiv, HMul.hMul, Finset.univ, Real.instZero, CommSemiring.toSemiring, Complex.im, instDecidableEqFin, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, RingHom, Complex.instDivInvMonoid, Exists, Complex.instMul, Fin.instOfNat, HDiv.hDiv, Ne, instOfNatNat, LE.le, Complex.instNatCast, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instAdd, Complex.re, Real.instOne, Real.instMonoid, instHAdd, And, RingHom.instFunLike, instHSub, HPow.hPow, HAdd.hAdd, Nat.instNeZeroSucc, Complex.instCommSemiring, Nat, Real.instMul, LT.lt, Real.instNeg, Complex.instStarRing, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, One.toOfNat1, instAddNat, Zero.toOfNat0, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, NeZero, starRingEnd, OfNat.ofNat, Fin, Semiring.toNonAssocSemiring, Eq, DFunLike.coe, instDecidableOr, Matrix.vecCons, instOfNatAtLeastTwo, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, Complex.instNeg, Finset.sum, Neg.neg, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Complex.I, Real.instNatCast, ite]
+MODULES THAT HOLD THESE DEFINITIONS: [C127AsmKitePK4C_c116L_v1, GBC127C1KiteFieldsV1, C127AsmKitePK4_c116L_v1, Class127ComplexKiteRigidityAndT1_v1, Class127AllPSubleadingKernelTorque_v1, C127AsmCxKite_c116L_v1, C127CensusGlue_c116L_v1, C127AsmCoreD2_c116L_v1, Class127ComplexDziobek_v1]

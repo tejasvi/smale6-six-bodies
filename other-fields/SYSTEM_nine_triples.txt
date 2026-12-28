@@ -1,0 +1,58 @@
+A STATEMENT USED BEFORE THE FIELDS, FOR THE TYPES T(a,b;c)
+theorem Smale6AllMasses.Cell170FourMc.cell170_4mC_blockK_and_quartic_impossible
+module Cell170FourMcU3AndMaster_v1
+the equations of the cluster and the four polynomials of degree 4, for t = 4 and for t^3 = 44 t^2 + 80 t + 64; the theorem says that they have no common solution
+
+STATEMENT, printed by Lean out of the compiled file:
+  ∀ {K : Type u_1} [inst : Field K] [CharZero K] (lam t x2 x3 y1 y2 y3 d12 d13 d23 d15 d25 d35 : K),
+  t = 4 ∨ t ^ 3 = 44 * t ^ 2 + 80 * t + 64 →
+    ¬t = 0 →
+      t * x3 = -(1 + x2) →
+        (1 - x2) * (y1 - y2) * d12 ^ 2 = 1 →
+          (1 - x3) * (y1 - y3) * d13 ^ 2 = 1 →
+            (x2 - x3) * (y2 - y3) * d23 ^ 2 = 1 →
+              1 * y1 * d15 ^ 2 = 1 →
+                x2 * y2 * d25 ^ 2 = 1 →
+                  x3 * y3 * d35 ^ 2 = 1 →
+                    lam - d12 ^ 3 * (1 - x2) - t * d13 ^ 3 * (1 - x3) - d15 ^ 3 = 0 →
+                      lam * x2 - d12 ^ 3 * (x2 - 1) - t * d23 ^ 3 * (x2 - x3) - x2 * d25 ^ 3 = 0 →
+                        d15 ^ 3 + x2 * d25 ^ 3 + t * x3 * d35 ^ 3 = 0 →
+                          lam * (y1 - y2) - 2 * d12 ^ 3 * (y1 - y2) - t * d13 ^ 3 * (y1 - y3) + t * d23 ^ 3 * (y2 - y3) - (d15 ^ 3 * y1 - d25 ^ 3 * y2) = 0 →
+                            Smale6AllMasses.Cell170FourMc.quarticP1 t x2 = 0 ∨
+                                Smale6AllMasses.Cell170FourMc.quarticP2 t x2 = 0 ∨
+                                  Smale6AllMasses.Cell170FourMc.quarticP3 t x2 = 0 ∨ Smale6AllMasses.Cell170FourMc.quarticP4 t x2 = 0 →
+                              False
+
+OWN DEFINITIONS THAT IT USES: 7; NAMES FROM LEAN AND MATHLIB: 55
+
+## Cell170FourMcPsubQuartics_v1 | def | Smale6AllMasses.Cell170FourMc.quarticP1 : {A : Type u_1} → [CommRing A] → A → A → A
+   := fun {A} [CommRing A] t x ↦ (-x ^ 2 - (2 + t ^ 3) * x - 1) ^ 2 - 4 * x * (1 + x) ^ 2
+## Cell170FourMcPsubQuartics_v1 | theorem | Smale6AllMasses.Cell170FourMc.quarticP1._proof_1 : (1 + 1).AtLeastTwo
+## Cell170FourMcPsubQuartics_v1 | theorem | Smale6AllMasses.Cell170FourMc.quarticP1._proof_2 : (3 + 1).AtLeastTwo
+## Cell170FourMcPsubQuartics_v1 | def | Smale6AllMasses.Cell170FourMc.quarticP2 : {A : Type u_1} → [CommRing A] → A → A → A
+   := fun {A} [CommRing A] t x ↦ (x ^ 2 - t ^ 3 * x - 1) ^ 2 + 4 * x * (1 + x) ^ 2
+## Cell170FourMcPsubQuartics_v1 | def | Smale6AllMasses.Cell170FourMc.quarticP3 : {A : Type u_1} → [CommRing A] → A → A → A
+   := fun {A} [CommRing A] t x ↦ (-x ^ 2 - (2 - t ^ 3) * x - 1) ^ 2 - 4 * x * (1 + x) ^ 2
+## Cell170FourMcPsubQuartics_v1 | def | Smale6AllMasses.Cell170FourMc.quarticP4 : {A : Type u_1} → [CommRing A] → A → A → A
+   := fun {A} [CommRing A] t x ↦ (-x ^ 2 - t ^ 3 * x + 1) ^ 2 + 4 * x * (1 + x) ^ 2
+## Cell170FourMcU3AndMaster_v1 | theorem | Smale6AllMasses.Cell170FourMc.cell170_4mC_blockK_and_quartic_impossible : ∀ {K : Type u_1} [inst : Field K] [CharZero K] (lam t x2 x3 y1 y2 y3 d12 d13 d23 d15 d25 d35 : K),
+  t = 4 ∨ t ^ 3 = 44 * t ^ 2 + 80 * t + 64 →
+    ¬t = 0 →
+      t * x3 = -(1 + x2) →
+        (1 - x2) * (y1 - y2) * d12 ^ 2 = 1 →
+          (1 - x3) * (y1 - y3) * d13 ^ 2 = 1 →
+            (x2 - x3) * (y2 - y3) * d23 ^ 2 = 1 →
+              1 * y1 * d15 ^ 2 = 1 →
+                x2 * y2 * d25 ^ 2 = 1 →
+                  x3 * y3 * d35 ^ 2 = 1 →
+                    lam - d12 ^ 3 * (1 - x2) - t * d13 ^ 3 * (1 - x3) - d15 ^ 3 = 0 →
+                      lam * x2 - d12 ^ 3 * (x2 - 1) - t * d23 ^ 3 * (x2 - x3) - x2 * d25 ^ 3 = 0 →
+                        d15 ^ 3 + x2 * d25 ^ 3 + t * x3 * d35 ^ 3 = 0 →
+                          lam * (y1 - y2) - 2 * d12 ^ 3 * (y1 - y2) - t * d13 ^ 3 * (y1 - y3) + t * d23 ^ 3 * (y2 - y3) - (d15 ^ 3 * y1 - d25 ^ 3 * y2) = 0 →
+                            Smale6AllMasses.Cell170FourMc.quarticP1 t x2 = 0 ∨
+                                Smale6AllMasses.Cell170FourMc.quarticP2 t x2 = 0 ∨
+                                  Smale6AllMasses.Cell170FourMc.quarticP3 t x2 = 0 ∨ Smale6AllMasses.Cell170FourMc.quarticP4 t x2 = 0 →
+                              False
+
+NAMES FROM LEAN AND MATHLIB: [NegZeroClass.toNeg, False, CommRing, HMul.hMul, AddGroupWithOne.toAddGroup, CommSemiring.toSemiring, Nat.instAtLeastTwoHAddOfNat, AddGroupWithOne.toAddMonoidWithOne, HSub.hSub, Field.toDivisionRing, Distrib.toAdd, AddMonoidWithOne.toNatCast, DivisionRing.toRing, SubtractionMonoid.toSubNegZeroMonoid, instOfNatNat, SubNegZeroMonoid.toNegZeroClass, SubtractionCommMonoid.toSubtractionMonoid, Field.toSemifield, Field.toCommRing, NPow.toPow, CharZero, instDistribOfSemiring, SubNegMonoid.toSub, AddMonoidWithOne.toOne, instHAdd, CommRing.toCommSemiring, instHSub, AddGroup.toSubNegMonoid, HPow.hPow, Distrib.toMul, HAdd.hAdd, Nat.instNeZeroSucc, Ring.toAddCommGroup, Nat, Semiring.toMonoid, One.toOfNat1, instAddNat, Zero.toOfNat0, Semifield.toCommSemiring, Or, instHPow, CommRing.toRing, AddCommGroup.toDivisionAddCommMonoid, OfNat.ofNat, Eq, Field, Ring.toAddGroupWithOne, instOfNatAtLeastTwo, Not, Monoid.toNPow, Neg.neg, MulZeroClass.toZero, Nat.AtLeastTwo, instMulZeroClassOfSemiring, instHMul]
+MODULES THAT HOLD THESE DEFINITIONS: [Cell170FourMcPsubQuartics_v1, Cell170FourMcU3AndMaster_v1]

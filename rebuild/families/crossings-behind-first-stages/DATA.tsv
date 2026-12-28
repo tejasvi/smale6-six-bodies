@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/crossings-behind-first-stages`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/records/000.xz	364340	039ef4edf62c5b4d62176702d52a688eea7cee3369b88266050241be4eb0f3ee	tables.10604.tar
+data/records/001.xz	305104	82ae993b20c762e340799e342bc9c057d62f4a25107e6226c6b58882b408caff	tables.10604.tar
+data/records/002.xz	309832	434d1d04852c4def7cc03d372c52c39a9083d7f7f9a653f1a334ffe11ef69d24	tables.10604.tar
+data/records/003.xz	343528	6e483e5586427bc6e8b81b747f5f11364c0853019bc03c54a66b68c55c5a7e8f	tables.10604.tar
+data/records/004.xz	322200	28fcb00141c1196049f4314eadf6ff32a60729cf0711d2e9cf0cf94f367f1aff	tables.10604.tar
+data/records/005.xz	311672	5b9b82001a03ab98c4f3386c1b623e23b647b03e8ff8654e7f68dd37514d6aca	tables.10604.tar
+data/records/006.xz	302288	fa3f80d615f876241a736392db94b45636210c0bb5eb9888d03797b2b2b77c52	tables.10604.tar
+data/records/007.xz	301308	f1885db989c5d99ad30b225917ebb39c96a35477e6d599f2b38397c39f87d40e	tables.10604.tar
+samples/MonoProd1/FPN/RCHg1158S11G0O1b.lean	513701	1dc586c7cb8f79c4ee1f4fbfb2eb1739581eff7d4f890df7bc32349cb5e7d485	tables.10604.tar

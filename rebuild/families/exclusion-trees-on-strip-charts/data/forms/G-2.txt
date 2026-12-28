@@ -1,0 +1,31 @@
+/- {{name}}: from the {{checks}} checks in {{files}} files to the statement about the whole box.
+   {{head}} -/
+import HLQSlab{{chart}}_v2
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSO2.HLQ.Box{{chart}}
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+open Smale6AllMasses.CaseIpB2.NSO2.HLQSlabB.{{chart}}
+
+theorem allOK : forall k, k < M -> okAt {{test}} ts bs ks cs M k = true := by
+{{blocks}}  exact okAt_of_range {{test}} ts bs ks cs M M {{whole}}
+
+theorem rootBox : boxAt bs 0 = ({{box}} : Box) := by decide
+
+theorem root_{{name}} (Reg : NSDFormPoint -> Prop) (mlo mhi : Real) (hReg : forall p, HandReg{{chart}} mlo mhi ((({{kn}} : Int) : Real) / (({{kd}} : Int) : Real)) ((({{r12}} : Int) : Real) / 25) ((({{rq}} : Int) : Real) / 100) p -> Reg p) :
+    KillOK{{chart}} Reg mlo mhi {{tr}} {{tk}} ({{box}} : Box) := by
+  rw [← rootBox]
+  exact slab_root {{test}} (by decide) (by decide) (by decide) (by decide) (by decide) (by decide) ts bs ks cs M (by decide) allOK
+    (by decide) Reg mlo mhi hReg
+
+end Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}.root_{{name}}

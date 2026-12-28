@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/families-near-a-very-large-mass`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/W0AB/T0K/R793L1971.lean	473063	dc859af3d67308d7a0c4376bbe1ee035646da008bc739c87ed860c3942a4afa7	tables.6901.tar
+data/W0AB/T0K/R793L20.lean	443199	c79984ba8854cc13c8e8bf5ebc93a26427d10d276c06fce3962d36000d086850	tables.6901.tar
+data/W0AB/T0K5/R793K0.lean	408822	88f8e613f631c7cbc16505cb1085073c95925ce8325effdab80fb453b0459ea5	tables.6901.tar
+data/W0AB/T0K5/R793K46.lean	400867	de168f29e908c7ed856f6a32e84702f5d84d5371208b1d21b4e92f3d7300a286	tables.6901.tar
+data/W0AB/T0K5/R793K63.lean	379305	dbb80eca99b5f3dbcfd4dc6a5aecbf9aae0f4c77aaf6c630e327568bcef60960	tables.6901.tar
+data/W0AB/T0K5/R793K83.lean	380582	789a670431a8190a00067f1709d2ee64cb690c8930c02141b3c9f69ec7e2ed82	tables.6901.tar
+data/W0AB/T0K5/R793K89.lean	398136	2f8fe44c6cc665a9a820f33ceb923350ac1eb17cece7fbf8a970cb86486bc417	tables.6901.tar
+data/W0AB/T0K5/R96283K1.lean	399437	357a21ee6529d22b0c98dfffc8919cd81827dd81a859b8bea4f297e0e1afa514	tables.6901.tar
+data/W0AB/T0K5/R980293K392.lean	613822	1409624995123d2e8e285698c56f03691f13e6859ee915062c9e51ff5b5d6f4e	tables.6901.tar
+data/table.tsv.xz	956464	ff84ab732ec37265406033a5af3fced44d2c5b054134bafbae053eb1295eaa19	tables.6901.tar

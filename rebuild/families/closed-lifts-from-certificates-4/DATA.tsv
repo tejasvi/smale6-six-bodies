@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/closed-lifts-from-certificates-4`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+certificates_1.tar	1199226880	cd18f3ef7fe44a14ec16c00fb83a92529400edef24fa93d8da79909a94c1e836	closed-lifts-from-certificates-4.certificates_1.tar
+certificates_2.tar	1054924800	8e314215963f522c78e739454a9feeee73912a871b1ae7f7c9605b044fcb76b2	closed-lifts-from-certificates-4.certificates_2.tar
+data/files.tsv	1470678	ac7b6e64cccc38c4021c6c235b8169223f228c7ae133514b663bd64a28ed1a3f	tables.9604.tar
+data/lifts.tsv	477626	8311b954ac49629dd86572afe10e1011c4726913bdc6007fbbce38bd3f75c0bd	tables.9604.tar
+program/finished/okform_gcall.tsv	1125127	9095217dbc48867415e76f4e108844e9be01b4b66140ffd8fef6ee5c27596fd3	tables.9604.tar
+samples/SMKF214/G012.lean	640384	56f9fabdd55853d036d8f38a6d8c7a11f32ba78eea14598481c0c7e6307f7301	tables.9604.tar
+samples/SMKF488/G001.lean	2886301	6c19a702dcf70cbaeab6e38f7dab7aa024f1c2caa478b68c5ed5eb1ea7631e66	tables.9604.tar

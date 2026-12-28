@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-with-216-solutions`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv	1088179	b7f7157e75d11f81f178db39aa579151f02f80c7fc5d5838be27554abd67a194	tables.10006.tar
+data/seeds.bin.zst	87164318	472131ddb5177d5f6dbfbbe7ea5700bba3c3faf8640738e564005ddb5e3689bd	tables.10006.tar
+data/sums.xz	1507732	35bed413154b7a6efe073b661a1fb74bd05e8c62280eaa384961ef51fb63c884	tables.10006.tar
+samples/PTMBoxV4/k10_229_379.lean	1800394	78f949010a9c7057ecc4e9de85845f96e4a2cbe37601a0ad7538fac4505fb02c	tables.10006.tar
+samples/PTMBoxV4/k15_8397_11215.lean	809387	b9fbab5e1935a4a24c46f99fcc0a283c7eb482cb9670cc9956917bd8de6bf2d3	tables.10006.tar
+samples/PTMBoxV4/k24_4924741_4930163.lean	451437	35d9d2a1291a08dcfa076431d70bd976979bb1a4c763cc36abd29cda8917592f	tables.10006.tar

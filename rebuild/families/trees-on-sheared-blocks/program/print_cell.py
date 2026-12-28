@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""print_cell.py TABLE OUTDIR [MODULE ..]
+
+Writes the Lean files of ONE cell of the family W1Fc from its table (plain text; "-" reads the table from standard input).
+Without MODULE all files of the cell are written, else only the named ones (for instance W1Fc2025_P0M000_v1).
+
+The lines of a table:
+  cell NAME | module of the shared block constant | its namespace | form of the file All (0, 1 or 2) | 1 if the file Blk has no limit of heartbeats
+  leaves   leaves a list in the files M
+  c0, s, d, ta, tb, kappa, rW3, rv02, rn03      rational numbers of the block
+  W3c, v02c, n03c                               pairs of rational numbers of the block
+  top      the upper part of the tree in the order root, first half, second half: 0 to 5 = coordinate that is halved, 9 = one file M
+  m        the part of the tree of one file M, in the same order: 0 to 5, and i, o, n = kind of a leaf
+"""
+import os
+import re
+import sys
+from array import array
+from fractions import Fraction as Fr
+
+ONE = 1 << 56                                   # unit 2^-56
+CODE = {'i': '6', 'o': '7', 'n': '8'}
+
+
+def quot(x):
+    return Fr(x)
+
+
+def units(x):
+    v = x * ONE
+    assert v.denominator == 1, x
+    return int(v)
+
+
+def down(x):
+    return x.numerator // x.denominator
+
+
+def up(x):
+    return -((-x.numerator) // x.denominator)
+
+
+def near(x, g):
+    """the nearest multiple of 2^g (x a rational number)"""
+    s = 1 << g
+    return down(x / s + Fr(1, 2)) * s
+
+
+def square(c, r, g):
+    """centre, inner and outer radius of a square in units"""
+    a, b = near(c[0] * ONE, g), near(c[1] * ONE, g)
+    err = max(abs(c[0] * ONE - a), abs(c[1] * ONE - b))
+    return a, b, down(r * ONE - err), up((r * ONE + err) / (1 << g)) * (1 << g)
+
+
+def halves(leaf, k):
+    c, r = leaf[k]
+    assert r > 0 and r % 2 == 0
+    h = r // 2
+    a, b = list(leaf), list(leaf)
+    a[k], b[k] = (c - h, h), (c + h, h)
+    return a, b
+
+
+def lint(x):
+    return '(%d)' % x if x < 0 else str(x)
+
+
+def leaf(v):
+    return '⟨' + ', '.join(lint(x) for p in v for x in p) + '⟩'
+
+
+def codes(s):
+    return '[' + ', '.join(CODE.get(ch, ch) for ch in s) + ']'
+
+
+def parts(tree, limit):
+    """the parts of a tree with at most `limit` leaves, the largest ones: (upper part, first and last position of every part)"""
+    end, lv, st = array('i', bytes(4 * len(tree))), array('i', bytes(4 * len(tree))), []
+    for i, ch in enumerate(tree):
+        if ch in CODE:
+            end[i], lv[i] = i + 1, 1
+            e, n = i + 1, 1
+            while st:
+                t = st[-1]
+                t[2] += n
+                t[1] -= 1
+                if t[1]:
+                    break
+                st.pop()
+                end[t[0]], lv[t[0]] = e, t[2]
+                n = t[2]
+        else:
+            st.append([i, 2, 0])
+    assert not st and end[0] == len(tree)
+    top, out, p = [], [], 0
+    while p < len(tree):
+        if lv[p] <= limit or tree[p] in CODE:
+            top.append('9')
+            out.append((p, end[p]))
+            p = end[p]
+        else:
+            top.append(tree[p])
+            p += 1
+    return ''.join(top), out
+
+
+def boxes(top, root):
+    out, st = [], [root]
+    for ch in top:
+        b = st.pop()
+        if ch == '9':
+            out.append(b)
+        else:
+            a, c = halves(b, int(ch))
+            st += [c, a]
+    return out
+
+
+class Cell:
+    def __init__(self, t):
+        self.__dict__.update(t)
+        self.P = 'W1F' + self.id
+        q = {k: quot(t[k]) for k in ('c0', 's', 'd', 'ta', 'tb', 'kappa', 'rW3', 'rv02', 'rn03')}
+        c = {k: [quot(x) for x in t[k].split()] for k in ('W3c', 'v02c', 'n03c')}
+        w, v, n = square(c['W3c'], q['rW3'], 30), square(c['v02c'], q['rv02'], 30), square(c['n03c'], q['rn03'], 0)
+        k2, rr = q['kappa'] ** 2 * ONE * ONE, up(q['kappa'] * ONE / (1 << 30)) * (1 << 30)
+        self.blk = [down(k2), up(k2), w[0], w[1], w[2], w[3], v[0], v[1], v[2], v[3], n[0], n[1], n[2], n[3], units(q['c0'] - q['s'] * q['ta']), units(q['s'])]
+        root = [(0, units(q['d'])), (units((q['ta'] + q['tb']) / 2), units((q['tb'] - q['ta']) / 2)), (0, rr), (0, rr), (w[0], w[3]), (w[1], w[3])]
+        self.root, self.box, self.n = root, boxes(self.top, root), len(self.m)
+        assert len(self.box) == self.n
+
+    def names(self):
+        return [self.P + 'Blk_v1'] + ['%sM%03d_v1' % (self.P, m) for m in range(self.n)] + [self.P + 'All_v1', self.P + 'Main_v1']
+
+    def text(self, name):
+        k = name[len(self.P):-3]
+        return {'B': self.block, 'A': self.all, 'M': self.main if k == 'Main' else lambda: self.mod(int(k[1:]))}[k[0]]()
+
+    def block(self):
+        P, n = self.P, self.n
+        L = ['import BwW3Fast_v1', 'set_option maxRecDepth 100000'] + (['set_option maxHeartbeats 0'] if self.free else []) + ['',
+             '/-! W3-chart face exclusion, W1 sheared block %s: block constants (units 2^-56), root leaf and the top skeleton into %d module boxes '
+             "(generated by gbipbnd3sc's emit_w3_lean_v1.py). -/" % (self.id, n), '', 'namespace ' + P, '',
+             'def BLK : BwW3.BlkS := ⟨' + ', '.join(lint(x) for x in self.blk) + '⟩', 'def ROOT : BwF.Leaf := ' + leaf(self.root), 'def TOPSK : List Nat := ' + codes(self.top)]
+        L += ['def MBOX%d : BwF.Leaf := %s' % (m, leaf(b)) for m, b in enumerate(self.box)]
+        L += ['def MBOXES : List BwF.Leaf := [' + ', '.join('MBOX%d' % m for m in range(n)) + ']', '',
+              'theorem top_ok : BwF.skelOk TOPSK ROOT MBOXES = true := by decide +kernel', '', 'end ' + P, '']
+        return '\n'.join(L)
+
+    def mod(self, m):
+        P, t = self.P, self.m[m]
+        sk, sh = parts(t, self.leaves)
+        b, N = boxes(sk, self.box[m]), range(len(sh))
+        L = ['import %sBlk_v1' % P, 'set_option maxRecDepth 100000', '', 'namespace ' + P, '']
+        for j in N:
+            L += ['def b%d_%d : BwF.Leaf := %s' % (m, j, leaf(b[j])), 'def tr%d_%d : List Nat := %s' % (m, j, codes(t[sh[j][0]:sh[j][1]]))]
+        L += ['def MB%d : List BwF.Leaf := [' % m + ', '.join('b%d_%d' % (m, j) for j in N) + ']', 'def TR%d : List (List Nat) := [' % m + ', '.join('tr%d_%d' % (m, j) for j in N) + ']',
+              'def MSK%d : List Nat := %s' % (m, codes(sk)), 'theorem msk%d : BwF.skelOk MSK%d MBOX%d MB%d = true := by decide +kernel' % (m, m, m, m)]
+        L += ['theorem s%d_%d : BwW3.walkSF BLK tr%d_%d [b%d_%d] = true := by decide +kernel' % (m, j, m, j, m, j) for j in N]
+        L += ['theorem mod%d : BwW3.ModOkSF BLK MBOX%d MSK%d MB%d TR%d :=' % (m, m, m, m, m),
+              '  ⟨msk%d, by simp only [MB%d, TR%d, BwW3.allWalkSF]; exact ⟨' % (m, m, m) + ', '.join('s%d_%d' % (m, j) for j in N) + ', trivial⟩⟩', '\nend ' + P]
+        return '\n'.join(L) + '\n'
+
+    def all(self):
+        P, N, f = self.P, range(self.n), self.form
+        L = ['import BwW3FastEq_v1'] + ['import %sM%03d_v1' % (P, m) for m in N] + ['set_option maxRecDepth 100000' + ('0' if f else '')] + (['set_option maxHeartbeats 0'] if f == 2 else []) + ['']
+        L += (['/-! W3-chart face exclusion, block %s: module list and assembly (emit_w1_lean_v1.py; All rewritten by emit_all_only_v%d.py with a' % (self.id, f),
+               'larger simp step budget for a giant piece). -/'] if f else ['/-! W3-chart face exclusion, block %s: module list and assembly (emit_w3_lean_v1.py). -/' % self.id])
+        L += ['', 'namespace ' + P, '', 'def MODS : List BwF.Mod := [' + ', '.join('⟨MBOX%d, MSK%d, MB%d, TR%d⟩' % (m, m, m, m) for m in N) + ']', '',
+              "theorem top_ok' : BwF.skelOk TOPSK ROOT (MODS.map BwF.Mod.box) = true := top_ok", ''] + (['set_option maxHeartbeats 0 in'] if f else [])
+        L += ['theorem mods_ok : BwW3.AllModsS BLK MODS := by', '  simp %sonly [MODS, BwW3.AllModsS]' % ('(config := { maxSteps := 100000000 }) ' if f else ''),
+              '  exact ⟨' + ', '.join('BwW3.modOkS_of_F mod%d' % m for m in N) + ', trivial⟩', '', 'end ' + P, '']
+        return '\n'.join(L)
+
+    def main(self):
+        P, SB = self.P, '%s.S_%s' % (self.ns, self.id)
+        nn = 'norm_num [S, %s, BLK, ROOT, SCR]' % SB
+        L = ['import BwW3Bridge_v1', 'import %sAll_v1' % P, 'import ' + self.shared, '',
+             '/-! W3-chart face exclusion for the W1 sheared block `%s` (shared module %s): the fit of the certificate to the' % (SB, self.shared),
+             "block constants and `PSSNoFace` of the block (w1pbFace1, emit_w1_lean_v1.py; checker = gbipbnd3sc's BwW3 fast checker). -/", '',
+             'noncomputable section', '', 'namespace ' + P, '', 'open Complex Z1 HpZ1.E5BwScaledV1 HpZ1.E5BwPSSV1', '', 'def S : BwPSS := ' + SB, '', 'theorem fit : BwW3.FitS S BLK ROOT where']
+        L += ['  %s := by %s' % (x, nn) for x in ('hta', 'hκ', 'c0m', 'su', 'd_c', 'd_r', 't_lo', 't_hi', 're_c', 're_r', 'im_c', 'im_r', 'w_lo', 'w_hi', 'wi_lo', 'wi_hi', 'k2o', 'k2i')]
+        L += ['  %s := BwF.SqFit.of ' % x + ' '.join(['(by %s)' % nn] * 8) for x in ('W3', 'v02', 'n03')]
+        L += ['', '/-- **the face-exclusion target** for the block. -/', "theorem pssNoFace : PSSNoFace S := BwW3.pssNoFace_of_blockS top_ok' mods_ok fit", '',
+              '/-- the same, stated on the shared block constant. -/', 'theorem pssNoFace_blk : PSSNoFace %s := pssNoFace' % SB, '', 'end ' + P, '', 'end', '', '#print axioms %s.pssNoFace_blk' % P, '']
+        return '\n'.join(L)
+
+
+def read_table(lines):
+    t = dict(m=[])
+    for ln in lines:
+        k, _, v = ln.rstrip('\n').partition(' ')
+        if k == 'm':
+            t['m'].append(v)
+        elif k == 'cell':
+            a = v.split(' | ')
+            t.update(id=a[0], shared=a[1], ns=a[2], form=int(a[3]), free=a[4] == '1')
+        elif k == 'leaves':
+            t[k] = int(v)
+        elif k:
+            t[k] = v
+    return t
+
+
+def main():
+    src, out, only = sys.argv[1], sys.argv[2], sys.argv[3:]
+    b = Cell(read_table(sys.stdin if src == '-' else open(src, encoding='utf-8')))
+    known = set(b.names())
+    os.makedirs(out, exist_ok=True)
+    for k in only or b.names():
+        if k not in known:
+            raise SystemExit('the cell %s has no file %s' % (b.id, k))
+        with open(os.path.join(out, k + '.lean'), 'w', encoding='utf-8', newline='\n') as g:
+            g.write(b.text(k))
+
+
+if __name__ == '__main__':
+    main()

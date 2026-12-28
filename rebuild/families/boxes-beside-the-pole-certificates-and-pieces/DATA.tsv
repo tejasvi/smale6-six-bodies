@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-beside-the-pole-certificates-and-pieces`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/files.tsv.xz	2892840	1c3fe7cf31c580824704112f576f5bea418703b3c61b78235cde3a0e48ba2f79	tables.10206.tar
+data/fit.xz	27015360	9f54a6731b6a3cf99a37f5a20d03c5daf6487d42abfdeb26d81407b56ed675ff	tables.10206.tar
+data/given.json.xz	420140	a23878957824ded79ffee61118b33544192448bb98367358c394fb131f37ebae	tables.10206.tar
+samples/KTP1/PZ39ABBAAB/L110_0.lean	592245	db82cb03ecc2bd4aaa08a8e06befd43b5ff281bc931941564fcc24e0f5093368	tables.10206.tar
+samples/KTP1/SU05/L61_0.lean	430566	48d43128f191cd986ed04855739fd7238cd06124d36d5e82bada7d2a4b12b4eb	tables.10206.tar

@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/quadratic-factors-and-roots-on-tiles`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/FE1p.txt.xz	1023092	4c522a2403c3465055ba94fd4db608fb8a58b87e5b0a4bf79804fe58c34e2d3a	tables.10309.tar
+data/FE1r.txt.xz	741208	06d22d27ff86371f34dfeddbc02db9fed347622313af2397a6ca39618cce31c2	tables.10309.tar
+data/RE1p.txt.xz	5352812	9e2f458f8226ad66ec9c7cac9170137388649ce90886a545feef0701a9a58ebb	tables.10309.tar
+data/RE1r.txt.xz	2025876	e56d86337b906d8145849324e9a5e6867b862750542e14ed5ee34460201b984b	tables.10309.tar

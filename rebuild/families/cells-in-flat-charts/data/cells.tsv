@@ -1,0 +1,454 @@
+FWSE	fsg001m0	1	b	one	-	12	c001/m0
+FWSE	fsg002m0	2	b	one	-	10	c002/m0
+FWSE	fsg002m1	2	b	one	-	10	c002/m1
+FWSE	fsg003m0	3	b	one	-	8	c003/m0
+FWSE	fsg003m1	2	b	one	-	10	c003/m1
+FWSE	fsg003m2	2	b	one	-	10	c003/m2
+FWSE	fsg010m0	3	b	one	-	12	c010/m0
+FWSE	fsg010m1	2	b	one	-	10	c010/m1
+FWSE	fsg011m0	1	a	one	-	12	c011/m0
+FWSE	fsg011m1	1	d	one	-	12	c011/m1
+FWSE	fsg011m2	1	b	one	-	12	c011/m2
+FWSE	fsg012m0	2	a	one	-	24	c012/m0
+FWSE	fsg012m1	2	a	one	-	24	c012/m1
+FWSE	fsg012m2	2	b	one	-	24	c012/m2
+FWSE	fsg020p0	3	b	one	-	8	c020/p0
+FWSE	fsg020p1	3	b	one	-	8	c020/p1
+FWSE	fsg020p2	3	b	one	-	8	c020/p2
+FWSE	fsg023m0	2	a	one	-	24	c023/m0
+FWSE	fsg023m1	2	a	one	-	24	c023/m1
+FWSE	fsg023m2	2	b	one	-	24	c023/m2
+FWSE	fsg102m0	2	b	one	-	10	c102/m0
+FWSE	fsg103m0	2	a	one	-	24	c103/m0
+FWSE	fsg103m1	2	a	one	-	24	c103/m1
+FWSE	fsg104m0	2	b	one	-	32	c104/m0
+FWSE	fsg105m0	2	d	one	-	24	c105/m0
+FWSE	fsg105m1	2	d	one	-	32	c105/m1
+FWSE	fsg110p1	3	b	one	-	8	c110/p1
+FWSE	fsg113m0	2	b	one	-	10	c113/m0
+FWSE	fsg113m1	2	b	one	-	10	c113/m1
+FWSE	fsg113m2	2	a	one	-	24	c113/m2
+FWSE	fsg200p1	3	b	one	-	8	c200/p1
+FWSE	fsg202p1	3	b	one	-	12	c202/p1
+FWSE	fsg203m0	2	b	one	-	10	c203/m0
+FWSE	fsg203m2	3	b	one	-	12	c203/m2
+FWSE	fsg204m0	2	a	one	-	24	c204/m0
+FWSE	fsg205m0	2	a	one	-	24	c205/m0
+FWSE	qfk010ivsZ0461kmat	4	b	list	-	48	c010/vsZ0461kmat
+FWSE	qfk010ivsZ0461kmbt	5	a	list	-	48	c010/vsZ0461kmbt
+FWSE	qfk010ivsZ0462kmat	5	a	list	-	48	c010/vsZ0462kmat
+FWSE	qfk110ibfZ0460bmt	6	a	list	-	48	c110/bfZ0460bmt
+FWSE	qfk111ifaSc111T1foom	7	a	list	-	24	c111/faSc111T1foom
+FWSE	qfk111ifaSc111T1foum	7	d	list	-	24	c111/faSc111T1foum
+FWSE	qfk203isw021bm	8	a	list	-	3	c203/sw021bm
+FWSE	qk110osZ0461as	4	a	list	-	24	c110/k110osZ0461as
+FWSE	qk110osZ0461bs	4	a	list	-	24	c110/k110osZ0461bs
+FWSE	qk110osZ0461cs	4	a	list	-	24	c110/k110osZ0461cs
+FWSE	qk110osZ0461ds	4	b	list	-	24	c110/k110osZ0461ds
+FWSE	qk110osZ0461es	4	b	list	-	24	c110/k110osZ0461es
+FWSE	qk210owS123m0s	4	a	list	-	24	c210/k210owS123m0s
+FWSE	qk210oxS123m1s	4	a	list	-	24	c210/k210oxS123m1s
+FWSE	qk210oxS123m2s	4	a	list	-	24	c210/k210oxS123m2s
+FWSE	qk310owS123m0s	4	a	list	-	24	c310/k310owS123m0s
+FWSE	qk310oxS123m1s	4	a	list	-	24	c310/k310oxS123m1s
+FWSE	qk310oxS123m2s	4	a	list	-	24	c310/k310oxS123m2s
+FWSE	qpg000	1	a	list	-	24	c000/p2m2
+FWSE	qpg000p0w43p129q128	9	b	list	-	12	c000/p0
+FWSE	qpg000p1w43p129q128	9	b	list	-	12	c000/p1
+FWSE	qpg001p519q512	10	a	list	-	24	c001/p2m2
+FWSE	qpg002	1	b	list	-	24	c002/p2m2
+FWSE	qpg010p0w43h104p129q128	9	d	list	-	12	c010/p0
+FWSE	qpg010p129q128	9	a	list	-	12	c010/p2m2
+FWSE	qpg010p1w43h104p129q128	9	d	list	-	12	c010/p1
+FWSE	qpg100e129q128t17q16	10	d	list	-	24	c100/p2m2
+FWSE	qpg100m1q1h1470	11	a	list	-	80	c100/m1q1
+FWSE	qpg100m1w1490	11	d	list	-	12	c100/m1
+FWSE	qpg100p0p37q32	9	b	list	-	12	c100/p0
+FWSE	qpg100p0w43p129q128t133q128	9	a	list	-	12	c100/p0
+FWSE	qpg100p1w43p129q128t133q128	9	a	list	-	12	c100/p1
+FWSE	qpg100p2p37q32	9	d	list	-	12	c100/p2
+FWSE	qpg100z1360w36	9	a	list	-	12	c100/z1360
+FWSE	qpg101p519q512t135q128	10	b	list	-	24	c101/p2m2
+FWSE	qpg102m1q1bp73q64	11	d	list	-	22	c102/m1q1b
+FWSE	qpg102p517q512t17q16	10	d	list	-	24	c102/p2m2
+FWSE	qpg102z0581w156t160	9	d	list	-	12	c102/z0581
+FWSE	qpg102z1358w156t160	9	a	list	-	12	c102/z1358
+FWSE	qpg102z1360w156t160	9	a	list	-	12	c102/z1360
+FWSE	qpg103e129q128t17q16	10	a	list	-	40	c103/p2m2
+FWSE	qpg104	1	a	list	-	24	c104/p2m2
+FWSE	qpg105	1	a	list	-	24	c105/p2m2
+FWSE	qpg110p0Phs100	9	d	list	-	12	c110/p0P
+FWSE	qpg110p2hs100	9	a	list	-	12	c110/p2
+FWSE	qpg110z1360hs100	9	a	list	-	12	c110/z1360
+FWSE	qpg202p1m1q1f	11	b	list	-	40	c202/p1m1q1
+FWSE	qpg202p1m1q1s	11	b	list	-	40	c202/p1m1q1
+FWSE	qpg203m1q1ep145q128	11	a	list	HALF=1000/9199,0,-4,1:39/40,1,-1,0	30	c203/m1q1e
+FWSE	qpg203z1358h161	9	a	list	-	12	c203/z1358
+FWSE	qpg203z1360h161	9	b	list	-	12	c203/z1360
+FWSE	qpg203z376p19q16	9	d	list	-	12	c203/z376
+FWSE	qpg204T0p137q128	12	d	list	-	40	c204/T0
+FWSE	qpg204T1bp137q128	11	d	list	-	22	c204/T1b
+FWSE	qpg204T2p137q128t1183q1024	12	a	list	-	40	c204/T2
+FWSE	qpg204T3bp2371q2048	11	d	list	-	40	c204/T3b
+FWSE	qpg204p1T0p137q128	11	a	list	-	80	c204/p1T0
+FWSE	qpg204p1m1p137q128t37q32	9	b	list	-	12	c204/p1m1
+FWSE	qpg204p1m1p37q32	9	b	list	-	12	c204/p1m1
+FWSE	qpg204p1m1p517q512t35q32	9	d	list	-	12	c204/p1m1
+FWSE	qpg204q1w139	9	a	list	-	12	c204/q1
+FWSE	qpg204z1358h297t161	9	a	list	-	12	c204/z1358
+FWSE	qpg204z1360h297t161	9	a	list	-	12	c204/z1360
+FWSE	qpg205T0p137q128	12	d	list	-	40	c205/T0
+FWSE	qpg205T1bp137q128	13	a	list	-	40	c205/T1b
+FWSE	qpg205T2bp137q128t1181q1024	13	a	list	-	40	c205/T2b
+FWSE	qpg205T3dp2371q2048	11	a	list	-	40	c205/T3d
+FWSE	qpg205p1m1p1031q1024t35q32	9	d	list	-	12	c205/p1m1
+FWSE	qpg205p1m1p137q128	9	b	list	-	12	c205/p1m1
+FWSE	qpg205z1358w31t17	9	b	list	-	12	c205/z1358
+FWSE	qpg205z1360w31t17	9	b	list	-	12	c205/z1360
+FWSE	wf011p2v519	1	b	one	-	24	c011/p2
+FWSE	wf012p2v516	1	a	one	-	24	c012/p2
+FWSE	wf023p1p16393q16384	1	d	one	-	24	c023/p1
+FWSE	wf105p2p4111q4096	1	b	one	-	24	c105/p2
+FWSE	wf113p0p4111q4096	1	b	one	-	8	c113/p0
+FWSE	wf113p2p4111q4096	1	b	one	-	8	c113/p2
+FWSE	wf203p0v514	1	b	one	-	24	c203/p0
+FWSE	wg001m2v519	1	d	one	-	8	c001/m2
+FWSE	wg002m2v516	1	d	one	-	8	c002/m2
+FWSE	wg010m2v516	1	a	one	-	8	c010/m2
+FWSE	wg013m0p16397q16384	1	b	one	-	8	c013/m0
+FWSE	wg013m1p16397q16384	1	b	one	-	8	c013/m1
+FWSE	wg013m2p16397q16384	1	b	one	-	8	c013/m2
+FWSE	wg014m0p16393q16384	1	b	one	-	8	c014/m0
+FWSE	wg014m1p16393q16384	1	d	one	-	12	c014/m1
+FWSE	wg014m2p16393q16384	1	d	one	-	8	c014/m2
+FWSE	wg024m0p65551q65536	1	b	one	-	8	c024/m0
+FWSE	wg024m1p65551q65536	1	b	one	-	8	c024/m1
+FWSE	wg024m2p65551q65536	1	d	one	-	8	c024/m2
+FWSE	wg025m0p65547q65536	1	b	one	-	8	c025/m0
+FWSE	wg025m1p65547q65536	1	d	one	-	12	c025/m1
+FWSE	wg025m2p65547q65536	1	b	one	-	8	c025/m2
+FWSE	wg100m1v516	1	d	one	-	8	c100/m1
+FWSE	wg101m1v580	1	d	one	-	8	c101/m1
+FWSE	wg101m2v519	1	d	one	-	8	c101/m2
+FWSE	wg102m1v560	1	d	one	-	12	c102/m1
+FWSE	wg102m2v517	1	d	one	-	8	c102/m2
+FWSE	wg103m2v516	1	d	one	-	8	c103/m2
+FWSE	wg104m1v516	1	d	one	-	8	c104/m1
+FWSE	wg104m2v515	1	d	one	-	8	c104/m2
+FWSE	wg105m2v515	1	d	one	-	8	c105/m2
+FWSE	wg114m0v513	1	d	one	-	8	c114/m0
+FWSE	wg114m1v513	1	d	one	-	8	c114/m1
+FWSE	wg114m2v513	1	d	one	-	8	c114/m2
+FWSE	wg115m0v513	1	d	one	-	12	c115/m0
+FWSE	wg115m1v513	1	d	one	-	12	c115/m1
+FWSE	wg115m2p1025q1024	9	d	one	-	12	c115/m2
+FWSE	wg203m1v580	1	d	one	-	12	c203/m1
+FWSE	wg204m1v516	13	a	one	-	24	c204/m1
+FWSE	wg204m2v524	1	d	one	-	12	c204/m2
+FWSE	wg205m1v516	1	d	one	-	12	c205/m1
+FWSE	wg205m2v516	1	d	one	-	8	c205/m2
+FWSE	ws015m0p3q8t16393q16384	9	d	one	-	12	c015/m0
+FWSE	ws015m1p3q8t16393q16384	9	d	one	-	12	c015/m1
+FWSE	ws015m2p3q8t16393q16384	9	d	one	-	12	c015/m2
+FWSU	ra200p0p129q128	14	d	one	GEN=flat_cell_v3k.py FZSEQ=0 MORE=63001/15625:1071017/187500:18207289/2250000+1071017/187500:18207289/2250000:4570029539/281250000+1071017/187500:268825267/23437500:4570029539/281250000+15813251/1953125:268825267/23437500:4570029539/281250000+277/64:293/64:309/64+16841/4096:8587/2048:22967/4096	48	c200/0p 129/128
+FWSU	ra200p2p129q128	15	a	one	FZSEQ=0 MORE=63001/15625:1071017/187500:18207289/2250000+1071017/187500:18207289/2250000:4570029539/281250000+1071017/187500:268825267/23437500:4570029539/281250000+15813251/1953125:268825267/23437500:4570029539/281250000+277/64:293/64:309/64+2099/512:17087/4096:2879/512	24	c200/2p 129/128
+FWSU	re100m2p17q16	16	a	one	-	24	c100/2m 17/16
+FWSU	re100p2p17q16t37q32	16	d	one	-	12	c100/2p 17/16 37/32
+FWSU	rf003p2bp1031q1024	16	a	one	-	24	c003/2p 1031/1024
+FWSU	rf012p1v532	16	d	one	-	24	c012/1p 133/128
+FWSU	rf013m0p16397q16384	17	b	one	-	32	c013/0m 16397/16384
+FWSU	rf013m1p16397q16384	17	d	one	-	32	c013/1m 16397/16384
+FWSU	rf013m2p16397q16384	17	d	one	-	32	c013/2m 16397/16384
+FWSU	rf013p1p16397q16384	17	a	one	-	32	c013/1p 16397/16384
+FWSU	rf013p2p16397q16384	17	a	one	-	32	c013/2p 16397/16384
+FWSU	rf014m0p16393q16384	17	a	one	-	32	c014/0m 16393/16384
+FWSU	rf014m1p16393q16384	17	b	one	-	32	c014/1m 16393/16384
+FWSU	rf014m2p16393q16384	16	a	one	-	48	c014/2m 16393/16384
+FWSU	rf014p0p16393q16384	17	b	one	-	32	c014/0p 16393/16384
+FWSU	rf014p1p16393q16384	17	b	one	-	32	c014/1p 16393/16384
+FWSU	rf014p2p16393q16384	17	b	one	-	32	c014/2p 16393/16384
+FWSU	rf015m0p16393q16384	17	a	one	-	20	c015/0m 16393/16384
+FWSU	rf015m1p16393q16384	17	a	one	-	20	c015/1m 16393/16384
+FWSU	rf015m2p16393q16384	17	a	one	-	20	c015/2m 16393/16384
+FWSU	rf015p1p16393q16384	17	a	one	-	20	c015/1p 16393/16384
+FWSU	rf015p2p16393q16384	17	a	one	-	20	c015/2p 16393/16384
+FWSU	rf023p0p16393q16384	16	a	one	-	24	c023/0p 16393/16384
+FWSU	rf023p1p16393q16384	17	a	one	-	20	c023/1p 16393/16384
+FWSU	rf024m0p65551q65536	17	a	one	-	32	c024/0m 65551/65536
+FWSU	rf024m1p65551q65536	17	a	one	-	32	c024/1m 65551/65536
+FWSU	rf024m2p65551q65536	17	b	one	-	32	c024/2m 65551/65536
+FWSU	rf024p1p65551q65536	17	a	one	-	32	c024/1p 65551/65536
+FWSU	rf024p2p65551q65536	17	a	one	-	32	c024/2p 65551/65536
+FWSU	rf025m0p65547q65536	17	b	one	-	32	c025/0m 65547/65536
+FWSU	rf025m1p65547q65536	17	a	one	-	32	c025/1m 65547/65536
+FWSU	rf025m2p65547q65536	17	a	one	-	32	c025/2m 65547/65536
+FWSU	rf025p1p65547q65536	18	d	one	-	48	c025/1p 65547/65536
+FWSU	rf025p2p65547q65536	16	d	one	-	48	c025/2p 65547/65536
+FWSU	rf101m2v540	17	a	one	-	16	c101/2m 135/128
+FWSU	rf101p1v532	16	b	one	-	48	c101/1p 133/128
+FWSU	rf102m2v544	17	a	one	-	16	c102/2m 17/16
+FWSU	rf102p1v532	16	a	one	-	64	c102/1p 133/128
+FWSU	rf103m2v544	17	a	one	-	16	c103/2m 17/16
+FWSU	rf103p1p1029q1024	20	a	one	-	20	c103/1p 1029/1024
+FWSU	rf104m1v516	20	d	one	-	20	c104/1m 129/128
+FWSU	rf104p0v514	20	d	one	-	20	c104/0p 257/256
+FWSU	rf104p1v514	20	d	one	-	20	c104/1p 257/256
+FWSU	rf105p1p4111q4096	20	d	one	-	20	c105/1p 4111/4096
+FWSU	rf113p2p16397q16384	17	a	one	-	20	c113/2p 16397/16384
+FWSU	rf114m0p2051q2048	20	d	one	-	20	c114/0m 8204/8192
+FWSU	rf114m1p2051q2048	20	b	one	-	20	c114/1m 8204/8192
+FWSU	rf114p1p2051q2048	20	d	one	-	20	c114/1p 8204/8192
+FWSU	rf114p2p4099q4096	17	b	one	-	32	c114/2p 4099/4096
+FWSU	rf115m0p1025q1024	17	a	one	-	20	c115/0m 1025/1024
+FWSU	rf115m1p1025q1024	17	a	one	-	20	c115/1m 1025/1024
+FWSU	rf115p1p1025q1024	17	b	one	-	20	c115/1p 1025/1024
+FWSU	rf203m1hv580	16	b	one	-	24	c203/1m 145/128
+FWSU	rf204m1hv516	16	b	one	-	48	c204/1m 129/128
+FWSU	rf204m2v524	16	b	one	-	48	c204/2m 131/128
+FWSU	rf205m2v516	16	a	one	-	48	c205/2m 129/128
+FWSU	rf205p1xp1031q1024	19	d	one	-	48	c205/1p 1031/1024
+FWSU	rs100p0p133q128t37q32	17	b	one	-	16	c100/0p 133/128 37/32
+FWSU	rs101m1p145q128t37q32	16	b	one	-	48	c101/1m 145/128 37/32
+FWSU	rs101p0p133q128t37q32	17	b	one	-	16	c101/0p 133/128 37/32
+FWSU	rs101p2p135q128t37q32	17	a	one	-	16	c101/2p 135/128 37/32
+FWSU	rs102m1p35q32t73q64	16	d	one	-	48	c102/1m 35/32 73/64
+FWSU	rs102p0p133q128t37q32	17	a	one	-	16	c102/0p 133/128 37/32
+FWSU	rs102p0p37q32t19q16	16	a	one	-	24	c102/0p 37/32 19/16
+FWSU	rs102p2p17q16t37q32	17	a	one	-	16	c102/2p 17/16 37/32
+FWSU	rs102p2p37q32t19q16	16	b	one	-	24	c102/2p 37/32 19/16
+FWSU	rs103p0p1029q1024t37q32	17	a	one	-	16	c103/0p 1029/1024 37/32
+FWSU	rs103p0p37q32t19q16	16	b	one	-	24	c103/0p 37/32 19/16
+FWSU	rs103p2p17q16t37q32	17	a	one	-	16	c103/2p 17/16 37/32
+FWSU	rs103p2p37q32t19q16	16	b	one	-	24	c103/2p 37/32 19/16
+FWSU	rs203p0p257q256t37q32	17	a	one	-	16	c203/0p 257/256 37/32
+FWSU	rs203p0p37q32t19q16	16	a	one	-	24	c203/0p 37/32 19/16
+FWSU	rs203p2p257q256t37q32	17	a	one	-	16	c203/2p 257/256 37/32
+FWSU	rs203p2p37q32t19q16	16	a	one	-	24	c203/2p 37/32 19/16
+FWSU	rs204m1sp129q128t35q32	19	d	one	-	32	c204/1m 129/128 35/32
+FWSU	rs204p0p37q32t19q16	16	a	one	-	24	c204/0p 37/32 19/16
+FWSU	rs204p0p517q512t37q32	17	a	one	-	16	c204/0p 1034/1024 37/32
+FWSU	rs204p2p37q32t19q16	16	b	one	-	24	c204/2p 37/32 19/16
+FWSU	rs204p2p4105q4096t37q32	17	a	one	-	16	c204/2p 4105/4096 37/32
+FWSU	rs205p0p1031q1024t37q32	17	a	one	-	16	c205/0p 2062/2048 37/32
+FWSU	rs205p0p37q32t19q16	16	b	one	-	24	c205/0p 37/32 19/16
+FWSU	rs205p2p37q32t19q16	16	b	one	-	24	c205/2p 37/32 19/16
+FWSU	rs205p2p4103q4096t37q32	18	b	one	-	32	c205/2p 4103/4096 37/32
+FWSW	fl000iZ1291	21	d	one	-	4	c000/Z1291
+FWSW	fl001iZ1291	21	b	one	-	6	c001/Z1291
+FWSW	fl001iZ1319	21	a	one	-	4	c001/Z1319
+FWSW	fl002iZ1291	21	d	one	-	12	c002/Z1291
+FWSW	fl003iZ1322s	21	a	one	-	8	c003/Z1322s
+FWSW	fl010iZ0890	21	d	one	-	8	c010/Z0890
+FWSW	fl010iZ1290	21	d	one	-	6	c010/Z1290
+FWSW	fl010iZ1291	21	a	one	-	6	c010/Z1291
+FWSW	fl013iZ1316	21	b	one	-	12	c013/Z1316
+FWSW	fl014iZ1322s	21	a	one	-	12	c014/Z1322s
+FWSW	fl111iZ1375	21	a	one	-	6	c111/Z1375
+FWSW	fl120iZ1416r	22	a	one	-	8	c120/Z1416
+FWSW	qfk000ieyM04rm	25	d	list	-	48	c000/eyM0_4rm
+FWSW	qfk000ipbZ1276q0xm	26	a	list	-	4	c000/pbZ1276q0xm
+FWSW	qfk001islZ0822sm	26	a	list	-	2	c001/slZ0822sm
+FWSW	qfk001islZ1424sm	26	b	list	-	4	c001/slZ1424sm
+FWSW	qfk001iz24c001sm	27	b	list	-	12	c001/z24c001sm
+FWSW	qfk001iz26c001sm	28	a	list	PERP=3	12	c001/z26c001sm
+FWSW	qfk002iZ1313	29	a	list	-	12	c002/Z1313
+FWSW	qfk002ik26c002bs	28	d	list	PERP=3	24	c002/k26c002bs
+FWSW	qfk002ik26c002cs	30	a	list	PERP=3	16	c002/k26c002cs
+FWSW	qfk002iwbZ1316q0xm	26	d	list	-	8	c002/wbZ1316q0xm
+FWSW	qfk002iz24c002ksm	28	a	list	-	32	c002/z24c002ksm
+FWSW	qfk003is8yZ1424xm	26	b	list	-	4	c003/s8yZ1424xm
+FWSW	qfk003islZ1273sm	26	d	list	-	2	c003/slZ1273sm
+FWSW	qfk010ipZ0500pmb	31	a	list	-	6	c010/pZ0500pmb
+FWSW	qfk010ivsZ0461kobm	32	a	list	-	2	c010/vsZ0461kobm
+FWSW	qfk010iweZ0529k106xm	33	d	list	-	48	c010/weZ0529k106xm
+FWSW	qfk010iz26c010sm	27	a	list	-	8	c010/z26c010sm
+FWSW	qfk011iopZ1319sm	26	b	list	-	6	c011/opZ1319sm
+FWSW	qfk011iz24c011sm	28	a	list	PERP=3	16	c011/z24c011sm
+FWSW	qfk011iz26c011sm	28	a	list	PERP=3	16	c011/z26c011sm
+FWSW	qfk012iz24c012sm	28	a	list	PERP=3	16	c012/z24c012sm
+FWSW	qfk012iz26c012sm	28	a	list	PERP=3	16	c012/z26c012sm
+FWSW	qfk013iz24c013ksm	28	a	list	-	32	c013/z24c013ksm
+FWSW	qfk013iz26c013sm	28	a	list	PERP=3	16	c013/z26c013sm
+FWSW	qfk020if24c020ns	34	d	list	PERP=3	12	c020/f24c020ns
+FWSW	qfk020ihcz2y1asmxxR	38	a	list	-	48	c020/hcz2y1asmxx
+FWSW	qfk020ihcz2y3astxo	33	a	list	-	16	c020/hcz2y3astxo
+FWSW	qfk020ihcz2y3astxux	33	a	list	-	6	c020/hcz2y3astxux
+FWSW	qfk020ihcz2y3bstxo	33	b	list	-	16	c020/hcz2y3bstxo
+FWSW	qfk020ihcz2y3bstxu	33	d	list	-	12	c020/hcz2y3bstxu
+FWSW	qfk020iktZ0889g098tt	32	b	list	-	2	c020/ktZ0889g098tt
+FWSW	qfk020ipqZ1183xm	33	a	list	-	48	c020/pqZ1183xm
+FWSW	qfk020iqsZ1356zmf	33	a	list	-	48	c020/qsZ1356zmf
+FWSW	qfk020iqsZ1356zomxm	33	a	list	-	48	c020/qsZ1356zomxm
+FWSW	qfk020iqsZ1356zootx	33	a	list	-	48	c020/qsZ1356zootx
+FWSW	qfk020ixqMB015xmf	35	a	list	-	6	c020/xqMB015xmf
+FWSW	qfk020ixqMB016xmfx	35	a	list	-	6	c020/xqMB016xmfx
+FWSW	qfk020iz26c020sm	28	a	list	PERP=3	16	c020/z26c020sm
+FWSW	qfk021iweZ1185k176h1xtxutxoR	36	a	list	-	48	c021/weZ1185k176h1xtxutxo
+FWSW	qfk021ixsMB015xmxo	37	a	list	-	16	c021/xsMB015xmxo
+FWSW	qfk021ixsMB025xmxof	37	a	list	-	48	c021/xsMB025xmxof
+FWSW	qfk021iz26c021smxo	28	a	list	PERP=3	12	c021/z26c021smxo
+FWSW	qfk021iz26c021smxu	28	a	list	PERP=3	12	c021/z26c021smxu
+FWSW	qfk022islZ0861sm	26	d	list	-	2	c022/slZ0861sm
+FWSW	qfk022ixpMB021xmxxR3	37	b	list	-	48	c022/xpMB021xmxx
+FWSW	qfk022iz24c022sm	28	a	list	PERP=3	16	c022/z24c022sm
+FWSW	qfk022iz26c022sAsmf	28	a	list	PERP=3	12	c022/z26c022sAsmf
+FWSW	qfk022iz26c022sCsmf	28	a	list	PERP=3	12	c022/z26c022sCsmf
+FWSW	qfk022iz26c022sDsmf	28	a	list	PERP=3	12	c022/z26c022sDsmf
+FWSW	qfk023ihaZ1432xotm	25	a	list	-	3	c023/haZ1432xotm
+FWSW	qfk023iqsZ1295m0zm	33	a	list	-	3	c023/qsZ1295m0zm
+FWSW	qfk023iqsZ1295m1zmxofR	38	a	list	-	6	c023/qsZ1295m1zmxof
+FWSW	qfk023iz24c023sCsmfx	28	a	list	PERP=3	16	c023/z24c023sCsmfx
+FWSW	qfk023iz24c023sDsmfx	28	a	list	PERP=3	16	c023/z24c023sDsmfx
+FWSW	qfk024islZ1050sm	26	d	list	-	2	c024/slZ1050sm
+FWSW	qfk024iz24c024rc1st	39	a	list	-	24	c024/z24c024rc1st
+FWSW	qfk024iz24c024rc2st	39	a	list	-	32	c024/z24c024rc2st
+FWSW	qfk030ihcz2y1asmxoxo	33	d	list	-	48	c030/hcz2y1asmxoxo
+FWSW	qfk030ihcz2y1asmxoxu	33	d	list	-	48	c030/hcz2y1asmxoxu
+FWSW	qfk030ihcz2y1asmxu	33	d	list	-	48	c030/hcz2y1asmxu
+FWSW	qfk030ihcz2y3dsmx	33	a	list	-	16	c030/hcz2y3dsmx
+FWSW	qfk030ihcz2y3esmxox	33	d	list	-	16	c030/hcz2y3esmxox
+FWSW	qfk030ihcz2y3esmxu	33	a	list	-	12	c030/hcz2y3esmxu
+FWSW	qfk030ihcz2y3hsmx	33	a	list	-	16	c030/hcz2y3hsmx
+FWSW	qfk030iqsZ1356zm	33	a	list	-	3	c030/qsZ1356zm
+FWSW	qfk030iweZ1183k106xm	32	d	list	-	8	c030/weZ1183k106xm
+FWSW	qfk030iz26c030sm	28	a	list	PERP=3	24	c030/z26c030sm
+FWSW	qfk031if24c031rs	34	a	list	PERP=3	16	c031/f24c031rs
+FWSW	qfk031ihcz2osmxox	33	b	list	-	16	c031/hcz2osmxox
+FWSW	qfk031ihcz2osmxu	33	d	list	-	48	c031/hcz2osmxu
+FWSW	qfk031ikmZ0861g005mmx	40	a	list	-	16	c031/kmZ0861g005mmx
+FWSW	qfk031islZ1402sm	26	a	list	-	6	c031/slZ1402sm
+FWSW	qfk031iz26c031sm	28	a	list	PERP=3	16	c031/z26c031sm
+FWSW	qfk032ikaZ1331xm	31	b	list	-	3	c032/kaZ1331xm
+FWSW	qfk032islZ1295p3sm	26	a	list	-	2	c032/slZ1295p3sm
+FWSW	qfk032islZ1372ssm	26	d	list	-	4	c032/slZ1372ssm
+FWSW	qfk032iz24c032smx	39	a	list	-	24	c032/z24c032smx
+FWSW	qfk032iz26c032sm	28	a	list	PERP=3	20	c032/z26c032sm
+FWSW	qfk033ifwZ1316sm	26	a	list	-	6	c033/fwZ1316sm
+FWSW	qfk033iopZ1182sm	26	b	list	-	6	c033/opZ1182sm
+FWSW	qfk033iz24c033ksmxo	28	a	list	-	24	c033/z24c033ksmxo
+FWSW	qfk033iz24c033ksmxu	28	a	list	-	24	c033/z24c033ksmxu
+FWSW	qfk033iz26c033smv	28	b	list	PERP=3	20	c033/z26c033sm
+FWSW	qfk034iw26c034psmf	30	a	list	PERP=3	16	c034/w26c034psmf
+FWSW	qfk034iz24c034ksmx	28	b	list	-	24	c034/z24c034ksmx
+FWSW	qfk040ilq040Pbehsmxoot	41	a	list	-	16	c040/lq040Pbehsmxoot
+FWSW	qfk040ilq040Pbehsmxuot	41	a	list	-	16	c040/lq040Pbehsmxuot
+FWSW	qfk040iqd8Z1367m1f2etf	25	d	list	-	48	c040/qd8Z1367m1f2etf
+FWSW	qfk040iqsZ1367m1zm	25	d	list	-	3	c040/qsZ1367m1zm
+FWSW	qfk040islZ1386sm	26	b	list	-	2	c040/slZ1386sm
+FWSW	qfk040iz26c040sm	28	a	list	PERP=3	12	c040/z26c040sm
+FWSW	qfk041ihcz2oC1smx	33	d	list	-	48	c041/hcz2oC1smx
+FWSW	qfk041iqsZ1295zm	33	a	list	-	3	c041/qsZ1295zm
+FWSW	qfk041is3z26ta	25	a	list	-	16	c041/s3z26ta
+FWSW	qfk041is3z26tb	25	a	list	-	16	c041/s3z26tb
+FWSW	qfk041is3z26tc	25	a	list	-	16	c041/s3z26tc
+FWSW	qfk042ifwZ1319som	26	d	list	-	2	c042/fwZ1319som
+FWSW	qfk042islZ1295sm	26	a	list	-	2	c042/slZ1295sm
+FWSW	qfk042islZ1372ssm	26	d	list	-	4	c042/slZ1372ssm
+FWSW	qfk042iz26c042smv	28	a	list	PERP=3	20	c042/z26c042sm
+FWSW	qfk043ihaZ1310xm	33	d	list	-	3	c043/haZ1310xm
+FWSW	qfk043iyZ1319	22	b	list	-	6	c043/yZ1319
+FWSW	qfk043iz24c043sm	43	d	list	PERP=3	16	c043/z24c043sm
+FWSW	qfk043iz26c043smv	28	a	list	PERP=3	20	c043/z26c043sm
+FWSW	qfk050ikaZ1319xm	33	b	list	-	6	c050/kaZ1319xm
+FWSW	qfk050iwoZ1432xmxf	33	d	list	-	12	c050/woZ1432xmxf
+FWSW	qfk051ihcz2oC1smx	33	b	list	-	16	c051/hcz2oC1smx
+FWSW	qfk051ihcz2y1bsmx	33	b	list	-	12	c051/hcz2y1bsmx
+FWSW	qfk051ihcz2y1csmxox	33	a	list	-	12	c051/hcz2y1csmxox
+FWSW	qfk051ihcz2y1csmxu	33	a	list	-	6	c051/hcz2y1csmxu
+FWSW	qfk060ihbZ1331sxombmd	44	a	list	-	32	c060/hbZ1331sxombmd
+FWSW	qfk100is3z0n1	25	b	list	-	16	c100/s3z0n1
+FWSW	qfk100is3z0n2	25	b	list	-	16	c100/s3z0n2
+FWSW	qfk100is3z0n3	25	b	list	-	16	c100/s3z0n3
+FWSW	qfk100is3z26eb	25	a	list	-	24	c100/s3z26eb
+FWSW	qfk100is3z26kb	25	a	list	-	24	c100/s3z26kb
+FWSW	qfk100is3z26kc	25	a	list	-	24	c100/s3z26kc
+FWSW	qfk100is3z26ke	25	a	list	-	24	c100/s3z26ke
+FWSW	qfk100is3z26na	25	a	list	-	24	c100/s3z26na
+FWSW	qfk100is3z26nb	25	a	list	-	24	c100/s3z26nb
+FWSW	qfk100is3z26phaxm	25	b	list	-	24	c100/s3z26phaxm
+FWSW	qfk100is3z26qhamxx	25	a	list	-	24	c100/s3z26qhamxx
+FWSW	qfk100iwA1ft	45	d	list	-	48	c100/wA1ft
+FWSW	qfk100iwA2ft	45	a	list	-	48	c100/wA2ft
+FWSW	qfk100iz24c100wsm	46	b	list	-	20	c100/z24c100wsm
+FWSW	qfk101ihcz0ay31astxx	33	d	list	-	48	c101/hcz0ay31astxx
+FWSW	qfk101islZ0559sm	26	d	list	-	2	c101/slZ0559sm
+FWSW	qfk101ivcZ1291xm	32	b	list	-	4	c101/vcZ1291xm
+FWSW	qfk101iweP131axm	25	a	list	-	12	c101/weP131axm
+FWSW	qfk101iyZ1185	22	a	list	-	6	c101/yZ1185
+FWSW	qfk101iz24c101wsm	46	a	list	-	20	c101/z24c101wsm
+FWSW	qfk102iopZ1242sm	26	d	list	-	2	c102/opZ1242sm
+FWSW	qfk102iopZ1313sm	26	d	list	-	4	c102/opZ1313sm
+FWSW	qfk102iweZ1421k103xmx	32	a	list	-	4	c102/weZ1421k103xmx
+FWSW	qfk102iz26c102smx	27	a	list	-	8	c102/z26c102smx
+FWSW	qfk103islZ1120sm	26	a	list	-	2	c103/slZ1120sm
+FWSW	qfk104islZ1120atc102sm	26	b	list	-	2	c104/slZ1120atc102sm
+FWSW	qfk105islZ1120atc102sm	26	a	list	-	2	c105/slZ1120atc102sm
+FWSW	qfk110iqsZ1293zm	41	a	list	-	3	c110/qsZ1293zm
+FWSW	qfk110islZ1147sm	26	d	list	-	2	c110/slZ1147sm
+FWSW	qfk110iwdM017xmx	25	d	list	-	24	c110/wdM017xmx
+FWSW	qfk111ihcz0x3astxo	33	a	list	-	6	c111/hcz0x3astxo
+FWSW	qfk111ihcz0x3astxu	33	a	list	-	12	c111/hcz0x3astxu
+FWSW	qfk111ihcz2oC1smx	33	d	list	-	48	c111/hcz2oC1smx
+FWSW	qfk111ixpMW078xm	35	a	list	-	3	c111/xpMW078xm
+FWSW	qfk111ixrMW125xum	35	a	list	-	3	c111/xrMW125xum
+FWSW	qfk111iz24c111mst	28	a	list	-	4	c111/z24c111mst
+FWSW	qfk111izaZ1183xotx	35	a	list	-	12	c111/zaZ1183xotx
+FWSW	qfk112ig7fl1x044sfR	52	a	list	-	16	c112/g7fl1x044sf
+FWSW	qfk112ig7fl3x065sfR	52	d	list	-	16	c112/g7fl3x065sf
+FWSW	qfk112ig7fl3x073sfR	52	d	list	-	16	c112/g7fl3x073sf
+FWSW	qfk112ig7fl3x081sfR	52	d	list	-	16	c112/g7fl3x081sf
+FWSW	qfk112ig7fl3x095sfR	52	a	list	-	16	c112/g7fl3x095sf
+FWSW	qfk112ig7fm1x063sfR	52	a	list	-	16	c112/g7fm1x063sf
+FWSW	qfk112ig7fm3x054sfR	52	b	list	-	16	c112/g7fm3x054sf
+FWSW	qfk112ig7fm3x075sf	53	a	list	-	16	c112/g7fm3x075sf
+FWSW	qfk112ig7fm3x102sf	53	b	list	-	12	c112/g7fm3x102sf
+FWSW	qfk112ig7fn1x083sfR	52	d	list	-	16	c112/g7fn1x083sf
+FWSW	qfk112ig7fn2x045sfR	52	d	list	-	16	c112/g7fn2x045sf
+FWSW	qfk112ig7fn2x055sfR	52	b	list	-	16	c112/g7fn2x055sf
+FWSW	qfk112ig7fn2x064sfR	52	a	list	-	16	c112/g7fn2x064sf
+FWSW	qfk112ig7fn2x066sf	53	d	list	-	16	c112/g7fn2x066sf
+FWSW	qfk112ig7fn2x071sfR	52	a	list	-	16	c112/g7fn2x071sf
+FWSW	qfk112ig7fn2x074sfR	52	a	list	-	16	c112/g7fn2x074sf
+FWSW	qfk112ig7fn2x076sfR	52	a	list	-	16	c112/g7fn2x076sf
+FWSW	qfk112ig7fn2x084sf	53	d	list	-	16	c112/g7fn2x084sf
+FWSW	qfk112ig7fn2x092sfR	52	a	list	-	16	c112/g7fn2x092sf
+FWSW	qfk112ig7fn2x093sf	53	a	list	-	12	c112/g7fn2x093sf
+FWSW	qfk112ig7hh2x043sfR	52	b	list	-	16	c112/g7hh2x043sf
+FWSW	qfk112ig7hh2x056sfR	52	a	list	-	16	c112/g7hh2x056sf
+FWSW	qfk112ig7hh2x067sf	53	a	list	-	16	c112/g7hh2x067sf
+FWSW	qfk112ig7hh2x086sfR	52	d	list	-	16	c112/g7hh2x086sf
+FWSW	qfk112ig7hh2x091sfR	52	a	list	-	16	c112/g7hh2x091sf
+FWSW	qfk112ig7hh2x094sf	53	b	list	-	12	c112/g7hh2x094sf
+FWSW	qfk112ig7hh3x077sfR	52	d	list	-	16	c112/g7hh3x077sf
+FWSW	qfk112ig7hh3x085sfR	52	a	list	-	16	c112/g7hh3x085sf
+FWSW	qfk112ig7hh3x087sfR	52	a	list	-	16	c112/g7hh3x087sf
+FWSW	qfk112ig7p1x082asf	41	a	list	-	12	c112/g7p1x082asf
+FWSW	qfk112ig7p1x082bsf	41	a	list	-	12	c112/g7p1x082bsf
+FWSW	qfk112ig7x1x062sfR	52	a	list	-	16	c112/g7x1x062sf
+FWSW	qfk112ig7x1x072sfR	52	a	list	-	16	c112/g7x1x072sf
+FWSW	qfk112ig7x1x103sfR	52	a	list	-	12	c112/g7x1x103sf
+FWSW	qfk120igsZ1410sm	26	a	list	-	8	c120/gsZ1410sm
+FWSW	qfk120ihcz0x3astxo	33	a	list	-	6	c120/hcz0x3astxo
+FWSW	qfk120ihcz0x3astxu	33	a	list	-	6	c120/hcz0x3astxu
+FWSW	qfk121ikaZ1185xmf	37	a	list	-	48	c121/kaZ1185xmf
+FWSW	qfk122ig7fm2T3sf	53	a	list	-	32	c122/g7fm2T3sf
+FWSW	qfk122ig7fm2T4sf	53	b	list	-	32	c122/g7fm2T4sf
+FWSW	qfk122ig7fn1T2sf	53	a	list	-	32	c122/g7fn1T2sf
+FWSW	qrtc102irTAf	54	b	list	-	32	c102/rTAf 10
+FWSW	qrtc102irTBf	54	b	list	-	32	c102/rTBf 10
+FWSW	qrtc103ikK1f	55	b	list	-	64	c103/kK1f 24
+FWSW	qrtc104iz4bt	55	b	list	-	48	c104/z4bt 16
+FWSW	qrtc105iz4bt	56	a	list	-	24	c105/z4bt 10
+FWSW	qsc100s3w4a1	57	d	list	-	12	c100/s3w4a1
+FWSW	qsc100s3w4a2	57	d	list	-	8	c100/s3w4a2
+FWSW	qsc100s3w4a3	57	a	list	-	8	c100/s3w4a3
+FWSW	qsc100s3w4a4	57	a	list	-	8	c100/s3w4a4
+FWSW	qsc100s3w4a5	57	d	list	-	8	c100/s3w4a5
+FWSW	qsc100s3w4a6	57	a	list	-	24	c100/s3w4a6
+FWSW	qsc100s3w4p1	57	d	list	-	12	c100/s3w4p1
+FWSW	qsc100s3w4p2	57	a	list	-	12	c100/s3w4p2
+FWSW	qsc100s3w4p3	57	a	list	-	12	c100/s3w4p3
+FWSW	qsc100s3w4p4	57	d	list	-	12	c100/s3w4p4
+FWSW	qsc100s3w4p5	57	d	list	-	12	c100/s3w4p5
+FWSW	qsc100s3w4w5	57	a	list	-	12	c100/s3w4w5
+FWSW	qsc100s3w4w7	57	a	list	-	16	c100/s3w4w7

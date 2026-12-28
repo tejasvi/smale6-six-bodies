@@ -1,0 +1,4 @@
+W0AB\.T0K\.R[0-9]+[LM][0-9]+	257689	program	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	certificates over one row of the fold that begins at t = 0: single solutions or pairs, two or more in a file (theorems c0_ok, c1_ok, ..)
+W0AB\.T0K5\.(?!R793K46$|R793K63$|R793K83$|R793K89$|R96283K1$|R980293K392$)R[0-9]+K[0-9]+(w[0-9]*)?	10193	program	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	one certificate of a cluster of five solutions over a part of such a row, 26 unknowns (theorem c0_ok)
+W0AB\.C0K\..*M[0-9]+	13459	program	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	certificates over one box of the seam where one mass ratio reaches its end (theorems c0_ok, c1_ok, ..)
+list:names/W0AB_K.txt	1591	program	X12HD.Dg39_3a521155 (input 3)	-DElab.async=false ?	certificates over one cell of the band beside the seam (theorems c0_ok, c1_ok, ..)

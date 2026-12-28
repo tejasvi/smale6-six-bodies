@@ -1,0 +1,2 @@
+list:names/certificate_modules.txt	5034	certificates-of-small-tubes	the certificate of the tube is read out of the text of its certificate module (lists cert in namespace T<k>); those for the samples lie in data/certificates	(BKX[A-Z][0-9]+P[0-9]+)T\.G([0-9]+)T[0-9]+.*  ->  \1C\.V\2
+BKX[A-Z][0-9]+P[0-9]+C\.C[0-9]+	173	certificates-of-small-tubes	the same for the leaves H.. (certificate modules C..)	(BKX[A-Z][0-9]+P[0-9]+)T\.H([0-9]+)T[0-9]+.*  ->  \1C\.C\2

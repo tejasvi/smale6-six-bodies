@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-four-to-a-file-input-33`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/U12D.book.zst	15304259	e12901b19c3cbeb43f34b587f6e376e588929db68f7244de74f03582d3dd2b8f	tables.8901.tar
+data/Z1DB.book.zst	259719995	18964c2be41af55b0536e62d6e6429923628e24845776f30d842b70c45ac424d	tables.8901.tar
+data/Z4D.book.zst	197070720	bdfb97ae3e1cb7a4237ac1ded02c451e412fd0bac10538d30dae6523a980a349	tables.8901.tar
+samples/FGRA833/Z1DB/Z1DBFLHB0684.lean	773044	57c2043ebbb4b4fa8f5792bbb2639690efb83aab9a6766222f55c092b1f6c22b	tables.8901.tar

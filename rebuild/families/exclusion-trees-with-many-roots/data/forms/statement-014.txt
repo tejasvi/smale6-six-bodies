@@ -1,0 +1,36 @@
+/- {{name}}: from its {{checks}} checks ({{n}} portions) to the statement about the box
+   of every tree. -/
+import NSZUp3TreeFh4_v1
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSO2
+open Smale6AllMasses.CaseIpB2.NSO2.ZU
+open Smale6AllMasses.CaseIpB2.NSO2.ZU.ZUp3h.W4F
+
+noncomputable def OK (B : Box) (A : Nat) : Prop :=
+  forall (u : Unit), forall e, Nat.testBit A e = true -> Smale6AllMasses.CaseIpB2.NSO2.ZU.KillOKU0Z true (Smale6AllMasses.CaseIpB2.NSO2.ZU.ZUp3h.RegZUh (2 / 25)) B
+
+theorem ok_of (B : Box) (A : Nat) (t : NSTree) (L : List (Prod Box Nat))
+    (hc : tcK B A t = (true, L)) (hL : forall x, x ∈ L -> OK x.1 x.2) : OK B A :=
+  fun u => Smale6AllMasses.CaseIpB2.NSO2.ZU.ZUp3h.W4F.treeCheckAll_sound_ZUp3h  0 B A t L hc (fun x hx => hL x hx u)
+
+theorem allK : forall k, k < NCH -> okAt k = true := fun k hk =>
+  {{chain}} k (Nat.zero_le k) (Nat.lt_of_lt_of_le hk (by decide))
+
+theorem allR : forall i, i < NR -> okRoot i = true := fun i hi =>
+  {{chain of roots}} i (Nat.zero_le i) (Nat.lt_of_lt_of_le hi (by decide))
+
+theorem rootsOK_{{name}} (u : Unit) :
+    forall i, i < NR -> forall e, e < 8 -> Smale6AllMasses.CaseIpB2.NSO2.ZU.KillOKU0Z true (Smale6AllMasses.CaseIpB2.NSO2.ZU.ZUp3h.RegZUh (2 / 25)) (rootBoxR i) := fun i hi =>
+  have ok_c0 : OK (rootBoxR i) 255 := Smale6AllMasses.CaseIpB2.NSO2.SlabK.roots_ok tcK boxK aK treeK kidsK rK rootBoxR NCH NR OK ok_of allK allR i hi
+  fun e he => ok_c0 u e (Smale6AllMasses.CaseIpB2.NSO2.ZU.ZUp3h.W4F.testBit_255 e he)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.rootsOK_{{name}}

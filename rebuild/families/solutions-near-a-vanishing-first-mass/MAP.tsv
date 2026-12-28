@@ -1,0 +1,3 @@
+D3PTMN3BLnLeaf_S0S_\w+_v2_s	10805	program	S0SL.S0S_* (inputs 24 to 27)	-j 1 -DElab.async=false	one cell of parameters near a vanishing first mass: the tube of the pair (u2, u3), a tube for each solution that shrinks with the mass, and for each the proof that no configuration sought belongs to it
+D3PTMN3BLnLeafB_S0S_\w+_v2_s	1978	program	S0SL.S0S_* (inputs 24 to 27)	-j 1 -DElab.async=false	the same for several small cells in one file
+S0SL\.S0[NS]_\w+\.b[0-9]+	9487	program	S0SC.* of the same row and root (inputs 24 to 27)	-j 1	cells of one row and one root: every solution as an entry of a list with its scales and discs, and the proof that it lies in them and belongs to no configuration sought; the cells of some rows are written out whole

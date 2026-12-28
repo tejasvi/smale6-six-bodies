@@ -1,0 +1,3 @@
+#!/bin/bash
+for F in "$@"; do n=0; for f in $F/S0EAB/*.lean; do x=$(basename $f .lean); [ -s $F/ol/S0EAB/$x.olean ] || [ -e $F/log/S0EAB.$x.log ] && continue; grep -q ":= S0EQ\.run\(L\|L'\|M\) g" $f || continue
+  awk '/^import S0EZ\.RunV1$/ {next} /^import S0EQ\.RunV1$/ {print; print "import S0EZ.MidRunV1"; next} /^theorem [LNM][0-9]/ {sub(/:= S0EQ\.runL /, ":= S0EZ.runL "); sub(/:= S0EQ\.runL\x27 /, ":= S0EZ.runL\x27 "); sub(/:= S0EQ\.runM /, ":= S0EZ.runM ")} {print}' $f > $f.new && mv $f.new $f && n=$((n+1)); [ -e $F/log/S0EAB.$x.log ] && echo "CHECK S0EAB.$x"; done; echo "$F changed $n of $(ls $F/S0EAB | wc -l)"; done

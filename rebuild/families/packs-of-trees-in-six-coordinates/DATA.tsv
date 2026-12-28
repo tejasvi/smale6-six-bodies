@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/packs-of-trees-in-six-coordinates`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/files.xz	10917256	2a3c1f2a8c306d552d9d8325c1ca77c613344cf49b88549021455c46d68b6cb1	tables.11004.tar
+data/new_sums.tsv.xz	5061784	b084779679e1f118bdbfd8baec9158edf9f0cd8946ad551ba04e5d85f1340809	tables.11004.tar

@@ -1,0 +1,5 @@
+# kind: first part of the module names, every run of digits written #	files in this folder	the statements (inputs) whose proof needs them	a theorem or module above them	what such a file says, one example	an example file
+T#Confine	257182	input 33	D3ASM1.LastThmR23	the kernel computes the test posTc on the numbers of this file and it answers yes; the test: `Re e > 0` on the box (order-2 Taylor model of `e` over `X(p)`)	T1Confine.FamBK.b108h2k000
+LBHCL#	81860	input 33	D3ASM1.LastThmR23	the kernel computes the test ellOK on the numbers of this file and it answers yes; the test: Krawczyk rows with tight radii `ell`	LBHCL1.K10LeafB.B12HAhopK10CpK10MCpb12p3h0000KP0
+T2H1	27826	input 33	D3ASM1.LastThmR23	the kernel computes the test leafO3 on the numbers of this file and it answers yes; the test: the order-3 leaf Bool (plain form)	T2H1.BRF.IdV1
+E1CF	16	input 33	D3ASM1.LastThmR23	a glued piece: a set of masses and a family of solutions of the ten equations over it, each of which meets an exclusion criterion in every rotation and in both orders of the bodies 2 and 3 (PieceKK)	E1CF.WinAProgB1

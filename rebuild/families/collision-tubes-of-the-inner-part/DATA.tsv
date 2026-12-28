@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/collision-tubes-of-the-inner-part`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/matrices.txt.zst	1316800	13390a059821ece517a6f52711790b532a76d104e7180c058509d8e278767552	tables.10309.tar
+data/tubes.tsv.zst	1788380	a86edcf20e2e31a587048d047a2e0c0c3a3d66721b99ad1b78dfa32cf03b9edb	tables.10309.tar

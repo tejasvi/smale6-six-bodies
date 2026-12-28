@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/whole-box-certificates-with-short-records`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells-01.xz	1299691648	78a634f3d5b7645dfa1ff22ce9b72194dcf23fb9dc42bc128f9f5e91c8fae115	whole-box-certificates-with-short-records.cells-01.xz
+data/cells-02.xz	501963296	f29c7597c912359ec962676ae3e6e6d5ba6ab0df7a203ab2fe90c66e2de1af9a	whole-box-certificates-with-short-records.cells-02.xz
+data/sums.tsv.xz	5674232	63168f92b2016895ac506a57f3006f98e3139f3c80b5820ff0181b3053d79aac	tables.9604.tar

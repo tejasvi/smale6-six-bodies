@@ -1,0 +1,27 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/one-zero-near-ends-of-the-masses-by-cells-and-trees`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/HBE/cells-000.zst	33499382	00ac62299534d0cba0a997763c600706d1ee3145bc057b91eaa971c8b986ec25	tables.8701.tar
+data/HBE/cells-001.zst	33349377	c1c34f4d05b0ca4767930ea96506e030fac2fe0794dcb51eb12dee145ca945fc	tables.8701.tar
+data/HBE/cells-002.zst	33458710	9b0ac04ba5b1ffd30ece5ffa88b1032fc8969fcab4e316f5631058d7e782414e	tables.8701.tar
+data/HBE/cells-003.zst	33512030	b3c1c36ebbc3360fb79ba431f8d8f2d24cab1232fbaf5d9231b1cd938f70e4ef	tables.8701.tar
+data/HBE/cells-004.zst	33486249	bc5330e38d310526b083fbd7d27b2ed22987f756eb187a9a8ae9255758cab904	tables.8701.tar
+data/HBE/cells-005.zst	33413826	8a6aec0d3c34e3b1880bd1fcdf01fad27671537a475e0b125ddfe56d640e936e	tables.8701.tar
+data/HBE/cells-006.zst	33401117	c2f5e9dab72849caa960a745ba53ce892813fcef74bf7739baf8da9bbeb07ce4	tables.8701.tar
+data/HBE/cells-007.zst	33424531	2766ea870d1c4203a7af2622819689efad3e593324fa8937a7a25bfb1830d4c1	tables.8701.tar
+data/HBE/cells-008.zst	14739405	7683578e32756b23f2cfa446c3437c16ae0924e52db387750d77e89acf097607	tables.8701.tar
+data/HBE/texts.zst	5093135	74cac9a0e29b94444df513ec22dd5722ea5ef6cf416470c7a3312ae511e7c6b9	tables.8701.tar
+data/HBQ4E/cells-000.zst	33526165	dfc4968d05f597e59d3b61ac596bbcd5979b8ea0e515272022cc27de6ce1f2c3	tables.8701.tar
+data/HBQ4E/cells-001.zst	33516987	2b48dc6682bee0706d4a401dae64293ed301027353193d20a09a5a593183eb2b	tables.8701.tar
+data/HBQ4E/cells-002.zst	33519225	e82332d4c5cb62a3ba7643a39824c54945d35fb4553dae419aa04d8380554dfc	tables.8701.tar
+data/HBQ4E/cells-003.zst	29524526	cede0e423d129442d73b7532d9853549678b19f7a295b01d6c919d18d9d83480	tables.8701.tar
+data/HBQ4E/texts.zst	3383934	aaa347434fc85eca33ebba58d4c66f86d423aa251ad1558250b00c879f04eb32	tables.8701.tar
+data/Q31TE/cells-000.zst	33530812	a0c0be24a20e1de584202466c2c08d1abfa8b8f88d0877a7dcb82c9fb4c27db3	tables.8701.tar
+data/Q31TE/cells-001.zst	33546715	da5f14d542132ac3ec7f271aea96ef67fe109ced77beba083dee69621088dec0	tables.8701.tar
+data/Q31TE/cells-002.zst	33520773	722ecf15411af35c7b3fc4b4d09886bee9c7a490de02a05ecc0ae14f19c1fdb9	tables.8701.tar
+data/Q31TE/cells-003.zst	33556238	1b0b0849d909dcd2c1ed009f56c0c7bf75527fdcbe2b83551a8d718eed63ae22	tables.8701.tar
+data/Q31TE/cells-004.zst	33552284	652880323444f227720bd627ae35c517c4d9046f278ac9242bc99189642e8e68	tables.8701.tar
+data/Q31TE/cells-005.zst	33519838	4208352fbb13b57888e0c8ca86379c42816b2f1c29b9b9e210875b4ea5ae3582	tables.8701.tar
+data/Q31TE/cells-006.zst	33532644	4dea0ebbf3ed9bc4c201dbf1c02bddadce3e496de2161413ddba99376c6c5a5c	tables.8701.tar
+data/Q31TE/cells-007.zst	11711356	6d4dd2f3ad747986076bb98994e910c9522c0a7f1ac9cd1cfde6f9006e9da2c2	tables.8701.tar
+data/Q31TE/texts.zst	5030783	c6039f433be6e0ba38a3609194f5c3dc8f341f4411ca6758184221f28f84ff92	tables.8701.tar
+samples/Q31TE/K0043FX2ax00c00.lean	976087	e3839d7125d220bb108c2eb3caa323a2b76df61f3150f34f3e30ef5f18361dc9	tables.8701.tar

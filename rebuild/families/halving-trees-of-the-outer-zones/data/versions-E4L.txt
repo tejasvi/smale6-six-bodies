@@ -1,0 +1,65 @@
+# cells of the kind E4L that were not searched with the main form: cell, form (see make_tree.py), files with one line more (M: all M files)
+C4_20 corner
+C4_21 corner
+C4_22 corner
+C4_23 corner
+C4_24 corner
+C5_20 corner
+C5_21 corner
+C5_22 corner
+C5_23 deep
+C6_20 deep Cell
+C6_21 main Cell
+C20_20 first
+C21_21 first
+C21_23 second M
+C22_22 first
+C22_23 first
+C22_24 first
+C22_25 second
+C22_27 second
+C22_28 second
+C23_23 first
+C23_24 first
+C23_25 first
+C23_26 second
+C23_27 second
+C23_28 second
+C24_24 first
+C24_25 first
+C24_26 first
+C24_27 first
+C24_28 second
+C24_29 second
+C25_25 first
+C25_26 first
+C25_27 first
+C25_28 first
+C25_29 first
+C25_30 second M
+C26_26 first
+C26_27 first
+C26_28 first
+C26_29 first
+C26_30 first
+C26_31 second
+C27_27 first
+C27_28 first
+C27_29 first
+C27_30 first
+C27_31 first
+C28_28 first
+C28_29 first
+C28_30 first
+C28_31 first
+C28_32 first
+C28_33 second M
+C28_144 first
+C29_29 first
+C29_30 first
+C29_31 first
+C29_32 first
+C29_33 first
+C29_145 first
+C29_148 first
+C29_149 first

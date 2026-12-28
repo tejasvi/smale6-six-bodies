@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/class-records-from-box-and-root`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/curves.json	725245	51fc6522860bf9d884f8cb374a53c874bb5c0934d99f6388c5d4ad52f2d58e30	tables.10309.tar
+data/new_sums.tsv	4874018	3daf580e8a1a58c343efa28271fc0d0f3c2c8977807d7f1219e3eae85f5e77e1	tables.10309.tar
+data/records.tsv	3410723	51f8452c19cbce2682a76ee287dd0e74d7556482218fd0d84956f0ae72bb204c	tables.10309.tar
+samples/NF2G/B11o64x57o256x63o64x1o64x1o256x1o64/R1RecV1.lean	1090299	39a6c262a189f69b6055823cf354b2bc8005945ab2cdc89f8c1eee70093be5ca	tables.10309.tar
+samples/NF2N/S1o128x229o512x15o64x1o128x1o512x1o64xf35/R2RecV1.lean	2788462	4013c7fd4b25d495f32009bd607db72be7cc1ad5c0cdb8bee9e73e8535bf3fcf	tables.10309.tar
+samples/NF2S/B11o64x385o1024x49o64x1o64x1o1024x1o64q4b1457/R2RecV1.lean	472749	91e85868bb686aa5276499302a1618ad44ce809675b44aac41bbdcc301067a82	tables.10309.tar
+samples/NFV/G4x15o64x115o256x47o128x1o64x1o256x1o128R1RecV1.lean	1282471	4114bfa74db7907c7cf733e784f1c92ce16c477377e50f90319b09f293ab1241	tables.10309.tar

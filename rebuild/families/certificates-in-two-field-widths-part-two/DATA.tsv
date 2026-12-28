@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-in-two-field-widths-part-two`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.xz	2046292	a784ddf0d3622cf4528e99d3f069a0c9d2b00549f508901d97881ae0a7d025fe	tables.10309.tar
+data/rkbox1-rec-001.book.xz	3881648	994c2bed108f164cfcadeac658701b1a0c0aa70628712d8105d52fa9251a106b	tables.10309.tar
+data/rkc1-corneru-001.book.xz	8627392	f90d961bc426fe8263e295c5398cdc86bba439db3df1b0a8e338a731d6d857b3	tables.10309.tar
+samples/RKC1/CornerU/HO0cs1_10.lean	302635	c871e86221b612929a5a9eb9708ef20812b8f6985604a070952cbc464aeffb6d	tables.10309.tar
+tables-1.tar	1389711360	518012df9a541c6eb5f98bf321f07cf024f1e8575fd69aa40bff376e3b7351dd	certificates-in-two-field-widths-part-two.v2-tables-1.tar
+tables-2.tar	912721920	edfd575f37ca6ad17542344ff9d7073ec93a7f02cebccf04ed7185c4d2c09552	certificates-in-two-field-widths-part-two.v2-tables-2.tar

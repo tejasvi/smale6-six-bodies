@@ -1,0 +1,25 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certified-cells-of-further-families`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/SUMS.tsv.zst	8548776	1e8d5d59c1867c9788e55cbdafa0cd9c9004a46f746de388feda9b61a80b2876	tables.9401.tar
+data/cells_00.zst	1398364723	59a72bd1e1fee09c441aaf0dd059a7cde6eb54a0329d9d1d9e65467ebd713cb2	certified-cells-of-further-families.cells_00.zst
+data/cells_01.zst	1399236802	2799058e0b26d1b0388f068b7e3ceaa889afe93cba45cefad9b4326ed62b64b3	certified-cells-of-further-families.cells_01.zst
+data/cells_02.zst	1398746333	b1c7da3d5882a24eef22df52e75be458c78310d155ed79d910a624bf8bab8b44	certified-cells-of-further-families.cells_02.zst
+data/cells_03.zst	694668582	8670f76d315a49202ef9a1c5718d66baef057aebf1556cb6c2a67815d738fe26	certified-cells-of-further-families.cells_03.zst
+data/cells_04.zst	797181	35139a70ae308d2d67ac24e44bcf0400a7e18b36b359e0d71a86cf89a3b93d59	tables.9401.tar
+data/charts.txt.zst	1364740	fa27d0cd7ff1165ce57e230cf6a4c174efe8cb555d061e57a09b4f7815f145da	tables.9401.tar
+data/texts_00.tar.zst	11416009	c7a1b4b61f2abb9dd3c3d424d37d7cc47b39eb44364830f64f32a92a34d06eea	tables.9401.tar
+data/texts_01.tar.zst	27520997	b8ad28b4dcacfba45701f9cd0ff50613b487f457e449b19aab2ec4891c556464	tables.9401.tar
+data/texts_02.tar.zst	14192439	7c375dd89999d23aab2a52020f1dc48e7c0034b7f426726a6b63a25977219ae3	tables.9401.tar
+data/texts_03.tar.zst	25096899	10851a4471dd6b748d84078edd2bc48cd6686fdd5f3657b363a4a10cecf80690	tables.9401.tar
+data/texts_04.tar.zst	15474326	2983b141bb0b993c3e2f50ede55b02363552af720707736635b370f47b3599d8	tables.9401.tar
+data/texts_05.tar.zst	20228766	73e56cc188f2cf4fc714d138478f8e7ec79ca68f9c55e435b239b8d701369a8e	tables.9401.tar
+data/texts_06.tar.zst	18280148	759876a5eff7a7cd6e7ebefc721d7d7b5a92759f219687e8ae5c4b84a9a61d30	tables.9401.tar
+data/texts_07.tar.zst	6605173	25e5cf73680c6ac2170aaea2a9255925cb2ec1cedb3fb4af62038ecfd3a7d7dc	tables.9401.tar
+data/texts_08.tar.zst	5807177	c96af66d0065519890b2faec58a4be09d760ec5d630b7acac11b990e411e7b36	tables.9401.tar
+data/texts_09.tar.zst	24498309	f81d364a5afdc9788a7e69cd485b96b4a463691ca01ec08737427419e26d3693	tables.9401.tar
+data/texts_10.tar.zst	16067176	e50950281900aeeb97407f8b6bd2b5d38d9a5867ceea8455ebbf795e84ddbae6	tables.9401.tar
+data/texts_11.tar.zst	35382081	a580599e168ece0f3f0ba6037906d9074bb24410e085b9e7d1f7a936b006fd3f	tables.9401.tar
+data/texts_12.tar.zst	57795380	d88043eb5dc05ba3cff00c697a27a330e9ea05c9a1d8b283544721ad38bc7427	tables.9401.tar
+data/texts_13.tar.zst	13927217	d100e55357e1fe6b29e533e8ddf258ad442f0a2ff7463a7ed4ee409cf6a28ae4	tables.9401.tar
+data/where.tsv.zst	1743049	3386109bc69473fda14692d5a3114996d06c02079aac9add7aafb207010a5adf	tables.9401.tar
+samples/B1PB/B1PLFS3pgu110n271c0.lean	375393	0170580b9141783d4c1c452a4dd4b6eca56d86e06f91f1dd49ba9da655da1bfc	tables.9401.tar

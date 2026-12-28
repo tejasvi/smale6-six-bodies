@@ -1,0 +1,18 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-round-one-zero`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+chain/p03/c/cscore_v5.c	125056	26aac9323f7a17265ca93676ed1f12378a16c75ac6f894f0d743a07732b19b23	tables.10206.tar
+chain/p04/py/kroot_gen_v3.py	60907	2dac16c2082df54bb5eff633f3710e5d32d0aef3b0077d76c17037ae3eaf254b	tables.10206.tar
+chain/p04/py/kroot_ph_v2.py	90205	5bc09401af84b40927fc90703b037436c5396d000e06874d2e07bf0cf3dfd345	tables.10206.tar
+chain/p07/regs/lean/DGBREG/BZ3V1.lean	169846	ebf456190ee26969d70e4d92422227e9984d5ffe5ccd8f5f203ae8207eb8c94e	tables.10206.tar
+chain/p18/py/pintail_v2.json	53861	2554a74eb6eaaee3d736c739c867dc553e7a0e80702f77d7d592564359488f4a	tables.10206.tar
+chain/p18/runs/caseb/caseb_tcovH_progs_v1.json	119299	41019de75ef42372573c0c842c32d0e95b22c76b844063ea7ce73c14eabc6999	tables.10206.tar
+chain/p20/sz/vmkit/okform_gcall.tsv	1125127	9095217dbc48867415e76f4e108844e9be01b4b66140ffd8fef6ee5c27596fd3	tables.10206.tar
+chain/p22/py/kroot_kl_v1.py	114138	bc8dd4f9621272a9e2bdcc4f906b2b234d5003c38f5d4759d4c54bc698c6031a	tables.10206.tar
+chain/p27/core3/UNIT_SHA_v2.tsv.gz	8982840	d923ed80be503c5be7854f74ff3cf979c0085dac0f35b7145c61d97125ae4876	tables.10206.tar
+data/example/MixTMCensusCH1KLPG34n78W192p6_1.lean	2054176	a6f70b58eb0c36528925e93c3b83fca95d0ca0373a45455a2664b63f0d69e553	tables.10206.tar
+data/lifts.tsv.zst	4081045	1de6d9e97b2469eb63bc3e2cde912b918d6ceea4f32fb2a516dd280d232ad28c	tables.10206.tar
+data/parts.tsv.zst	5096727	cd689cb5bc0fded10f8b29e3752e04c4b1319cd0dfd6dbcf291ad087cfb9c487	tables.10206.tar
+data/sums.tsv.zst	5171164	c3e69193266cad84244f153e31ab984cbd021064a51beeb21df1acd6c4b12124	tables.10206.tar
+data/ways.tsv.zst	982501	a5e4b32a8bfe455236c44090fb16d892a27cabae5ecdc1253961b279e2b1f39b	tables.10206.tar
+names/certificate-modules.zst	461986	0bc8db6579dd93d8795f56bbef7b25189eef287a64cce9486b05fd13256c37fe	tables.10206.tar
+samples/RCDZ120108/G001.lean	4365967	278885819e8105f66a029789613ff0392daf4828d05b2a5f4799c25590e1e42f	tables.10206.tar

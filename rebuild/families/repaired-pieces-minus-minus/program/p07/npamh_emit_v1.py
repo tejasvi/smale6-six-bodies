@@ -1,0 +1,778 @@
+import os
+
+def _kitmap(p):
+    return p
+import sys
+import json
+import time
+from fractions import Fraction as Fr
+sys.dont_write_bytecode = True
+sys.setrecursionlimit(1000000)
+sys.path.insert(0, '@ROOT@/program/p08')
+import npamm_kt4_emit_v2 as EM
+EM.K3, EM.MASK, EM.KMASK, EM.REKILL, EM.MAG2 = (True, False, True, False, False)
+EM.LKR = 3
+C4, E3, UTB, GA = (EM.C4, EM.E3, EM.UTB, EM.GA)
+G = C4.G
+SC = EM.SC
+KEYS, MENU8 = (EM.KEYS, EM.MENU8)
+to_tuple, sh_tree, posT4, nzT4 = (EM.to_tuple, EM.sh_tree, EM.posT4, EM.nzT4)
+INV_SLOTS = (2, 3)
+EONE = ('cst', SC, 0)
+CERT = 'NPTL1.CO43.certO43'
+ELLPP = 'HKD.P43.ellOK4_of_ellOK4PP'
+CANON = False
+CN = None
+RECT2 = False
+GT2 = None
+
+def set_rect2():
+    global RECT2, GT2, PIECEFN, PIECEMOD
+    if not (CROSS and CANON):
+        raise SystemExit('--rect2 needs --cross --canon (the only rectOK2 piece is NPAMH1.PI2T5R.pieceNR5kT43I2t5R)')
+    sys.path.insert(0, '@ROOT@/program/p03')
+    import gk_tm2_v1
+    GT2 = gk_tm2_v1
+    RECT2 = True
+    PIECEFN, PIECEMOD = ('NPAMH1.PI2T5R.pieceNR5kT43I2t5R', 'NPAMH1.PieceNRI2T5R2V1')
+
+def tm2_slot(D3, Q, c):
+    k, n = (3, D3['n'])
+    X = GT2.Ctx(k, D3['h'])
+    P = X.P
+
+    def env(t):
+        if t < k:
+            return ((D3['pc'][t], [SC if s == t else 0 for s in range(k)], {p: 0 for p in P}, 0), GT2.tconst(0, k))
+        if t < k + n:
+            j = t - k
+            return ((D3['cR'][j], list(D3['V'][j][:k]), {p: 0 for p in P}, D3['rR'][j]), (D3['cI'][j], list(D3['V'][n + j][:k]), {p: 0 for p in P}, D3['rI'][j]))
+        return (GT2.tconst(0, k), GT2.tconst(0, k))
+    return GT2.ceval(('add', ('var', 3 + c), to_tuple(Q[c])), env, X, {})
+
+def tdev2(T, h):
+    return GT2.linmag(T, h) + GT2.quadmag(T, h) + T[3]
+
+def rect2_of(D4, Q, pad=8):
+    D3 = EM.d3_of(D4)
+    h = list(D3['h'])
+    rr = []
+    for c in range(7):
+        re_, im_ = tm2_slot(D3, Q, c)
+        dr, di = (tdev2(re_, h), tdev2(im_, h))
+        mr, mi = (max(pad, dr // 1000), max(pad, di // 1000))
+        rr.append([re_[0] - dr - mr, re_[0] + dr + mr, im_[0] - di - mi, im_[0] + di + mi])
+    return rr
+
+def rect2_ok(D4, Q, rr):
+    D3 = EM.d3_of(D4)
+    h = list(D3['h'])
+    for c in range(7):
+        re_, im_ = tm2_slot(D3, Q, c)
+        dr, di = (tdev2(re_, h), tdev2(im_, h))
+        lo, hi, il, ih = rr[c]
+        if not (lo + dr < re_[0] and re_[0] + dr < hi and (il + di < im_[0]) and (im_[0] + di < ih)):
+            return False
+    return True
+
+def set_canon():
+    global CANON, CN, CERT, ELLPP, PIECEFN, PIECEMOD
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import npamh_canon_v1
+    if CROSS:
+        PIECEFN, PIECEMOD = ('NPAMH1.PI2T5C.pieceNR5kT43I2t5C', 'NPAMH1.PieceNRI2T5CV1')
+    elif TIE6 and (not TIE2):
+        PIECEFN, PIECEMOD = ('NPAMH1.PI2TC.pieceNR5kT43I2tC', 'NPAMH1.PieceNRI2TCV1')
+    else:
+        raise SystemExit('--canon needs --tie6 (w <= .87) or --cross (generic-C pieces exist only for those two forms)')
+    CN = npamh_canon_v1
+    CANON = True
+    CERT = os.environ.get('NPAMH1_CERTE', 'NPTL1.CO43E.certO43E')
+    ELLPP = 'HKD.P43C.ellOK4E_of_ellOK4PPE'
+POS = 'HKD.T43K.posT43'
+KF = 'NPAMH1.FQI2.kfQI2'
+PIECEFN = 'NPAMH1.PI2.pieceNR5kT43I2'
+PAIRFN = 'NPAMMW1.PR4.pairM'
+PIECEMOD = 'NPAMH1.PieceNRI2V1'
+FAMB = {'PNf'}
+
+def set_mag2():
+    global PIECEFN, PAIRFN, PIECEMOD
+    EM.MAG2 = True
+    PIECEFN, PAIRFN, PIECEMOD = ('NPAMH1.PI2M2.pieceNR5kT43I2m2', 'NPAMMW1.PM2.pairM2', 'NPAMH1.PieceNRI2M2V1')
+EXQ6 = [(48, 24), (42, 24), (28, 16), (6, 0), (20, 8), (14, 8)]
+TIEK = {(0, 1): 0, (1, 0): 0, (0, 2): 1, (2, 0): 1, (0, 3): 1, (3, 0): 1, (0, 4): 2, (4, 0): 2, (2, 1): 3, (1, 2): 3, (3, 1): 3, (1, 3): 3, (4, 1): 4, (1, 4): 4, (4, 2): 5, (2, 4): 5, (4, 3): 5, (3, 4): 5}
+TIE6 = False
+_TC = [[2 ** 20] * 6, [1] * 6]
+EWKNS = 'NPAMH1.PI2'
+
+def set_tie6(v1names=False):
+    global TIE6, PIECEFN, PIECEMOD, EWKNS
+    set_mag2()
+    TIE6 = True
+    if v1names:
+        PIECEFN, PIECEMOD, EWKNS = ('NPAMH1.PI2T.pieceNR5kT43I2t', 'NPAMH1.PieceNRI2TV1', 'NPAMH1.PI2')
+    else:
+        PIECEFN, PIECEMOD, EWKNS = ('NPAMH1.PI2T2.pieceNR5kT43I2t', 'NPAMH1.PieceNRI2TV2', 'NPAMH1.PI22')
+TIE2 = False
+_TC2 = [[2 ** 20] * 6, [1] * 6]
+
+def set_tie2():
+    global TIE2, PIECEFN, PIECEMOD, PAIRFN
+    set_tie6()
+    TIE2 = True
+    PIECEFN, PIECEMOD, PAIRFN = ('NPAMH1.PI2T3.pieceNR5kT43I2t3', 'NPAMH1.PieceNRI2T3V1', 'NPAMH1.PM3.pairM3')
+CROSS = False
+CROSSQ = {(1, 2): 4, (1, 3): 4, (2, 1): 4, (3, 1): 4}
+
+def set_cross():
+    global CROSS, PIECEFN, PIECEMOD, PAIRFN
+    set_tie2()
+    CROSS = True
+    PIECEFN, PIECEMOD, PAIRFN = ('NPAMH1.PI2T5.pieceNR5kT43I2t5', 'NPAMH1.PieceNRI2T5V1', 'NPAMH1.PCX.pairM5')
+
+def crossR(RA, RB, c, c2):
+    a, b = (RA[c], RB[c2])
+    vals = [xa * yb - ya * xb for xa in (a[0], a[1]) for ya in (a[2], a[3]) for xb in (b[0], b[1]) for yb in (b[2], b[3])]
+    return all((v > 0 for v in vals)) or all((v < 0 for v in vals))
+
+def pairMv(RA, RB, a, b, kap, S=EM.ALL7, SB=None):
+    SA = S
+    SB = S if SB is None else SB
+    same = a == b
+    p1 = any(((same or EM.commQ(a, b, c)) and c in SA and (c in SB) and EM.sepC(RA, RB, c, False) for c in range(7)))
+    p2 = any(((same or EM.commQ(a, b, c)) and c in SA and (c in SB) and EM.sepC(RA, RB, c, EM.SG[c]) for c in range(7)))
+    if p1 and p2:
+        return 'rect'
+    t = E3.tieQ(a, b)
+    if t is not None:
+        c, c2, rev = t
+        ln, ld = (_TC[0][TIEK[a, b]], _TC[1][TIEK[a, b]])
+        if 0 <= ln and 0 < ld and (c in SA) and (c2 in SB) and EM.magok(RA, RB, c, c2, rev, ln, ld):
+            return 'mag'
+        if TIE2:
+            ln2, ld2 = (_TC2[0][TIEK[a, b]], _TC2[1][TIEK[a, b]])
+            if 0 <= ln2 and 0 < ld2 and (c in SA) and (c2 in SB) and EM.magok(RA, RB, c, c2, not rev, ln2, ld2):
+                return 'mag2side'
+    if CROSS and (a, b) in CROSSQ:
+        cc = CROSSQ[a, b]
+        if cc in SA and cc in SB and crossR(RA, RB, cc, cc):
+            return 'cross'
+    if (a, b) in ((2, 3), (3, 2)) and 2 in SA and (2 in SB) and (EM.maxabsR(RA, 2) + EM.maxabsR(RB, 2) < kap):
+        return 'add'
+    return None
+
+def pair_alts_v(RA, RB, a, b, ln, ld, kap):
+    same = a == b
+    alts = []
+    C1 = [c for c in range(7) if (same or EM.commQ(a, b, c)) and EM.sepC(RA, RB, c, False)]
+    C2 = [c for c in range(7) if (same or EM.commQ(a, b, c)) and EM.sepC(RA, RB, c, EM.SG[c])]
+    for c in C1:
+        for c2 in C2:
+            m = 1 << c | 1 << c2
+            alts.append((m, m))
+    t = E3.tieQ(a, b)
+    if t is not None:
+        c, c2, rev = t
+        lnk, ldk = (_TC[0][TIEK[a, b]], _TC[1][TIEK[a, b]])
+        if 0 <= lnk and 0 < ldk and EM.magok(RA, RB, c, c2, rev, lnk, ldk):
+            alts.append((1 << c, 1 << c2))
+        if TIE2:
+            ln2, ld2 = (_TC2[0][TIEK[a, b]], _TC2[1][TIEK[a, b]])
+            if 0 <= ln2 and 0 < ld2 and EM.magok(RA, RB, c, c2, not rev, ln2, ld2):
+                alts.append((1 << c, 1 << c2))
+    if CROSS and (a, b) in CROSSQ:
+        cc = CROSSQ[a, b]
+        if crossR(RA, RB, cc, cc):
+            alts.append((1 << cc, 1 << cc))
+    if (a, b) in ((2, 3), (3, 2)) and EM.maxabsR(RA, 2) + EM.maxabsR(RB, 2) < kap:
+        alts.append((1 << 2, 1 << 2))
+    return frozenset(alts)
+EM.pair_alts = pair_alts_v
+
+def fam_point(key, w, q, t):
+    if key in FAMB:
+        return [w ** 2, q ** 2, t]
+    return [w ** 6, q ** 6, t]
+
+def nodes(t):
+    if t[0] in ('cst', 'var'):
+        return 1
+    return 1 + sum((nodes(x) for x in t[1:]))
+
+def inv_zeta(zeta, slots=INV_SLOTS):
+    out = []
+    for j, (a, b) in enumerate(zeta):
+        z = complex(float(a), float(b))
+        if j in slots:
+            z = 1 / z
+        out.append([repr(z.real), repr(z.imag)])
+    return out
+
+def mode_seeds(a):
+    gen, conv, W, Q, T, out = (a[0], a[1], Fr(a[2]), Fr(a[3]), Fr(a[4]), a[5])
+    nstep = int(a[6]) if len(a) > 6 else 16
+    TR = json.load(open(gen))
+    S = json.load(open(conv))
+    w0, q0, t0 = [Fr(x) for x in S['target_wqt']]
+    H = {}
+    kinds = {}
+    res = {'tool': 'npamh_emit_v1 seeds', 'source': conv, 'from_wqt': [str(w0), str(q0), str(t0)], 'target_wqt': [str(W), str(Q), str(T)], 'nstep': nstep, 'seeds': []}
+    nf = 0
+    by = {}
+    for i, s in enumerate(S['seeds']):
+        by.setdefault(s['key'], []).append(i)
+    done = {}
+    for key, L in by.items():
+        Kd = G.Kind({'rows': TR['kinds'][key]['rows'], 'kills': {}, 'ex': ['var', 3], 'ey': ['var', 4]}, 3, 7, H)
+        Z = [[complex(float(x), float(y)) for x, y in S['seeds'][i]['zeta']] for i in L]
+        good = [True] * len(L)
+        for k in range(1, nstep + 1):
+            lam = Fr(k, nstep)
+            p = fam_point(key, w0 + lam * (W - w0), q0 + lam * (Q - q0), t0 + lam * (T - t0))
+            for r in range(len(L)):
+                if good[r]:
+                    Z[r], good[r] = Kd.newton([float(x) for x in p], Z[r], 40)
+        for r, i in enumerate(L):
+            done[i] = (Z[r], good[r])
+    for i, s in enumerate(S['seeds']):
+        z, ok = done[i]
+        nf += not ok
+        res['seeds'].append({'idx': s['idx'], 'key': s['key'], 'ok': ok, 'zeta': [[repr(float(c.real)), repr(float(c.imag))] for c in z]})
+    mind = {}
+    for key in KEYS:
+        zs = [[complex(float(x), float(y)) for x, y in r['zeta']] for r in res['seeds'] if r['key'] == key]
+        m = float('inf')
+        for i in range(len(zs)):
+            for j in range(i + 1, len(zs)):
+                m = min(m, max(abs(a - b) for a, b in zip(zs[i], zs[j])))
+        mind[key] = m
+    res['min_dist'] = mind
+    res['track_failures'] = nf
+    with open(out, 'x') as fo:
+        json.dump(res, fo)
+    print('SEEDS %d tracked %s -> %s in %d steps, failures %d, min per-key distance %s' % (len(res['seeds']), res['from_wqt'], res['target_wqt'], nstep, nf, {k: '%.3g' % v for k, v in mind.items()}))
+    assert nf == 0 and all((v > 1e-06 for v in mind.values())), 'tracking failed or merged roots'
+INVKEYS = {'PNa'}
+
+def load_inv(invf):
+    IT = {'kinds': {}, 'src': {}}
+    for f in invf.split(','):
+        J = json.load(open(f))
+        for k, v in J['kinds'].items():
+            IT['kinds'][k] = v
+            IT['src'][k] = J.get('source', '')
+    return IT
+
+def spec_of(gen_tr, inv_tr, key):
+    if key in INVKEYS:
+        return inv_tr['kinds'][key]
+    return gen_tr['kinds'][key]
+
+def korder_of(spec, key):
+    if key in INVKEYS:
+        return sorted(MENU8, key=lambda kid: (nodes(to_tuple(spec['kills'][kid])), MENU8.index(kid)))
+    return EM.KORDER[key]
+
+def mode_recs(a):
+    gen, invf, seedf = (a[0], a[1], a[2])
+    w0, w1, q0, q1, t0, t1 = [Fr(x) for x in a[3:9]]
+    key, out = (a[9], a[10])
+    TR = json.load(open(gen))
+    IT = load_inv(invf)
+    spec = spec_of(TR, IT, key)
+    if key in INVKEYS:
+        assert key != 'PNa' or IT['kinds'][key].get('slots') == list(INV_SLOTS), 'PNa inverted trees are not the {2, 3} forms'
+        assert os.path.realpath(_kitmap(IT['src'][key])) == os.path.realpath(gen), ('inverted trees made from another GEN (label?)', IT['src'][key], gen)
+    BA, BB = EM.boxes(w0, w1, q0, q1, t0, t1)
+    box3 = BB if key in FAMB else BA
+    S = json.load(open(seedf))
+    wc, qc, tc = ((w0 + w1) / 2, (q0 + q1) / 2, (t0 + t1) / 2)
+    tg = [Fr(x) for x in S['target_wqt']]
+    assert all((abs(float(x - y)) < 1e-12 for x, y in zip(tg, (wc, qc, tc)))), ('seeds not at the cell centre', tg)
+    kills = {kid: to_tuple(spec['kills'][kid]) for kid in MENU8}
+    ex, ey = (to_tuple(spec['ex']), to_tuple(spec['ey']))
+    eL = to_tuple(spec['eL']) if key in INVKEYS else EONE
+    kord = korder_of(spec, key)
+    H = {}
+    n = ng = 0
+    with open(out, 'w') as fo:
+        for s in S['seeds']:
+            if s.get('key') != key:
+                continue
+            n += 1
+            t_0 = time.time()
+            r = {'key': key, 'idx': s['idx'], 'box3': box3, 'cell': [str(x) for x in (w0, w1, q0, q1, t0, t1)], 'inv': key in INVKEYS, 'version': 'npamh_emit_v1', 'canon': CANON}
+            zeta = inv_zeta(s['zeta'], IT['kinds'][key]['slots']) if key in INVKEYS else s['zeta']
+            rec = C4.build(spec, key, zeta, box3, H, want_kills=False)
+            r['ok'] = bool(rec['ok_ellOK4'])
+            r['ell_worst'] = rec['ell_worst']
+            if CANON:
+                ct = CN.canon_tune(rec['D'], spec['rows'], rec['Q'])
+                r['ok_plain'], r['ell_worst_plain'] = (r['ok'], r['ell_worst'])
+                r['ok'], r['ell_worst'] = (ct['ok'], ct['worst'])
+                rec['D']['rR'], rec['D']['rI'] = (ct['rR'], ct['rI'])
+                rec['ell'] = ct['ell']
+            if r['ok']:
+                D = rec['D']
+                Q = [to_tuple(q) for q in rec['Q']]
+                kc = None
+                for kid in kord:
+                    pk, mg = posT4(D, sh_tree(kills[kid], Q))
+                    if pk:
+                        kc, r['kill_margin'], r['kill'] = (MENU8.index(kid), mg, kid)
+                        break
+                r['kc'] = kc
+                r['nzx'] = nzT4(D, sh_tree(ex, Q))
+                r['nzy'] = nzT4(D, sh_tree(ey, Q))
+                r['nzL'] = nzT4(D, sh_tree(eL, Q))
+                if RECT2:
+                    rr = EM.rect_of(D, Q)
+                    if not rect2_ok(D, rec['Q'], rr):
+                        r2 = rect2_of(D, rec['Q'])
+                        rr = [[min(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), max(a[3], b[3])] for a, b in zip(rr, r2)]
+                        r['rect2_widened'] = True
+                    r['rect_ok'] = rect2_ok(D, rec['Q'], rr)
+                    r['rect2'] = True
+                else:
+                    rr = EM.rect_of(D, Q)
+                    r['rect_ok'] = EM.rect_ok(D, Q, rr)
+                r['rect'] = rr
+                r['D'] = D
+                r['Q'] = rec['Q']
+                r['ell'] = rec['ell']
+            r['good'] = bool(r['ok'] and r.get('kc') is not None and r.get('nzx') and r.get('nzy') and r.get('nzL') and r.get('rect_ok'))
+            ng += r['good']
+            r['secs'] = round(time.time() - t_0, 1)
+            fo.write(json.dumps(r) + '\n')
+            fo.flush()
+            print('class %s ok %s ell %.3g kill %s margin %s nz %s/%s/%s rect %s good %s secs %s' % (s['idx'], r['ok'], r['ell_worst'], r.get('kill'), '%.3g' % r['kill_margin'] if 'kill_margin' in r else '-', r.get('nzx'), r.get('nzy'), r.get('nzL'), r.get('rect_ok'), r['good'], r['secs']), flush=True)
+    print('DONE %s good %d / %d' % (key, ng, n), flush=True)
+EWA = ('var', 1)
+EWB = ('mul', ('var', 1), ('mul', ('var', 1), ('var', 1)))
+ET3 = ('mul', ('var', 2), ('mul', ('var', 2), ('var', 2)))
+
+def eCWA(cR, cI, V, pc):
+    cC, v0, v1, v2 = (('cst', cR, cI), ('cst', V[0][0], V[1][0]), ('cst', V[0][1], V[1][1]), ('cst', V[0][2], V[1][2]))
+    x0, x1 = (('var', 0), ('var', 1))
+    return ('add', ('add', ('mul', cC, x1), ('mul', v0, ('sub', ('mul', x1, ('mul', x1, x0)), ('mul', ('cst', pc[0], 0), x1)))), ('add', ('mul', v1, ('sub', ('cst', SC, 0), ('mul', ('cst', pc[1], 0), x1))), ('mul', v2, ('sub', ('mul', x1, ET3), ('mul', ('cst', pc[2], 0), x1)))))
+
+def eCWB(cR, cI, V, pc):
+    cC, v0, v1, v2 = (('cst', cR, cI), ('cst', V[0][0], V[1][0]), ('cst', V[0][1], V[1][1]), ('cst', V[0][2], V[1][2]))
+    x0 = ('var', 0)
+    return ('add', ('add', ('mul', cC, EWB), ('mul', v0, ('sub', ('mul', EWB, ('mul', EWB, ('mul', x0, ('mul', x0, x0)))), ('mul', ('cst', pc[0], 0), EWB)))), ('add', ('mul', v1, ('sub', ('cst', SC, 0), ('mul', ('cst', pc[1], 0), EWB))), ('mul', v2, ('sub', ('mul', EWB, ET3), ('mul', ('cst', pc[2], 0), EWB)))))
+
+def ePhG(eW, eCW, a):
+    d = ('sub', ('mul', eW, ('var', 3)), eCW)
+    return ('sub', ('mul', ('cst', a, 0), ('mul', eW, eW)), ('mul', d, ('conj', d)))
+
+def ePhGK(tag, cR, cI, V, pc, a):
+    if tag == 4:
+        return ePhG(EWB, eCWB(cR, cI, V, pc), a)
+    return ePhG(EWA, eCWA(cR, cI, V, pc), a)
+
+def router_of(r):
+    x0, x1, x2 = [r['D']['pc'][t] / SC for t in range(3)]
+    if r['key'] in FAMB:
+        return ((x1 * x0) ** 3, 1 / x1 ** 3, x2 ** 3)
+    return (x1 * x0, 1 / x1, x2 ** 3)
+
+def mode_emit(a):
+    gen, invf = (a[0], a[1])
+    w0, w1, q0, q1, t0, t1 = [Fr(x) for x in a[2:8]]
+    outdir, mod, rmin, batch = (a[8], a[9], float(a[10]), int(a[11]))
+    os.makedirs(outdir, exist_ok=True)
+    recfiles = a[12:]
+    TR = json.load(open(gen))
+    IT = load_inv(invf)
+    assert INVKEYS == {'PNa'}, 'emit: only key 0 has an inverted Lean kind (NPAMH1.FNRI2.kfPNaKI2)'
+    recs = []
+    for f in recfiles:
+        for l in open(f):
+            if l.strip():
+                recs.append(json.loads(l))
+    bad = [(r['key'], r['idx']) for r in recs if not r['good']]
+    if bad:
+        raise SystemExit('NOT GOOD records: %s' % bad[:10])
+    cellS = [str(x) for x in (w0, w1, q0, q1, t0, t1)]
+    assert all((r['cell'] == cellS for r in recs)), 'records of another cell'
+    assert all((bool(r.get('canon', False)) == CANON for r in recs)), 'records sized by the other ell engine (--canon mismatch)'
+    assert all((bool(r.get('rect2', False)) == RECT2 for r in recs)), 'records with the other rectangle form (--rect2 mismatch)'
+    recs.sort(key=lambda r: (KEYS.index(r['key']), r['idx']))
+    K = len(recs)
+    tags = [KEYS.index(r['key']) for r in recs]
+    rep = {'mod': mod, 'box': cellS, 'K': K, 'counts': {k: sum((1 for r in recs if r['key'] == k)) for k in KEYS}, 'version': 'npamh_emit_v1 (inverted PNa {2,3}, full-affine U, RecOK4, kmask)'}
+    assert K >= 120, rep
+    assert len(set(((r['key'], r['idx']) for r in recs))) == K, 'duplicate records'
+    lo = [q0 ** 6 * w0 ** 6, 1 / q1 ** 6, t0 ** 3]
+    hi = [q1 ** 6 * w1 ** 6, 1 / q0 ** 6, t1 ** 3]
+    pc = [(x + y) * SC // 2 for x, y in zip(lo, hi)]
+    h = []
+    for t in range(3):
+        c = Fr(pc[t], SC)
+        wdt = max(c - lo[t], hi[t] - c)
+        h.append(-(-wdt.numerator * SC // wdt.denominator))
+    sm, rm, Tm = [pc[t] / SC for t in range(3)]
+    r0 = next((r for r in recs if r['key'] == 'PNb'))
+    W = complex(r0['D']['cR'][0], r0['D']['cI'][0]) / SC
+    for _ in range(80):
+        f, df = UTB.poly_val(True, sm, rm, Tm, W, -1, -1)
+        dW = -f / df
+        W += dW
+        if abs(dW) < 1e-18 * max(1, abs(W)):
+            break
+    f, df = UTB.poly_val(True, sm, rm, Tm, W, -1, -1)
+    g = 1 / df
+    cRU, cIU = (int(round(W.real * SC)), int(round(W.imag * SC)))
+
+    def slope(i, d):
+        p = [sm, rm, Tm]
+        p[i] += d
+        fp, _ = UTB.poly_val(True, p[0], p[1], p[2], W, -1, -1)
+        p[i] -= 2 * d
+        fm, _ = UTB.poly_val(True, p[0], p[1], p[2], W, -1, -1)
+        return -((fp - fm) / (2 * d)) / df
+    vS, vR, vT = (slope(0, 1e-07), slope(1, 1e-07), slope(2, 1e-06))
+    VU = [[int(round(v.real * SC)) for v in (vS, vR, vT)], [int(round(v.imag * SC)) for v in (vS, vR, vT)]]
+    spread = 0.0
+    for r in recs:
+        x = r['rect'][0]
+        s_r, r_r, T_r = router_of(r)
+        cen = W + vS * (s_r - sm) + vR * (r_r - rm) + vT * (T_r - Tm)
+        for zr in (x[0], x[1]):
+            for zi in (x[2], x[3]):
+                spread = max(spread, abs(complex(zr, zi) / SC - cen))
+    R = max(spread * 1.5, rmin, 1e-12)
+    U, aU = (None, None)
+    Yu = [[int(round(g.real * SC)), int(round(-g.imag * SC))], [int(round(g.imag * SC)), int(round(g.real * SC))]]
+    for it in range(40):
+        Rr = int(R * SC)
+        aU = Rr * Rr // SC
+        Dd = dict(k=3, n=1, F=[UTB.rowN2(False, False)], pc=pc, h=h, cR=[cRU], cI=[cIU], V=VU, rR=[Rr], rI=[Rr], Y=Yu)
+        okph = all((posT4(r['D'], sh_tree(ePhGK(tg, cRU, cIU, VU, pc, aU), [to_tuple(q) for q in r['Q']]))[0] for r, tg in zip(recs, tags)))
+        rep.setdefault('utry', []).append([R, bool(okph)])
+        if okph:
+            okU, worstU, _ = GA.kcheckA(Dd)
+            rep['utry'][-1] += [bool(okU), worstU]
+            if okU:
+                U = Dd
+                break
+        R *= 1.25
+    assert U is not None, ('no U radius passes the shifted disc tests + kcheckA', rep.get('utry'))
+    rep['U'] = {'W': [W.real, W.imag], 'dW': [[v.real, v.imag] for v in (vS, vR, vT)], 'R': R, 'aU': aU, 'pc': pc, 'h': h, 'spread': spread}
+    MXB = max((E3.zbound(Fr(0), w1, e1) * E3.zbound(q0, q1, e2) * E3.zbound(t0, t1, 0) for e1, e2 in E3.EXQ))
+    LN = 2 ** 20
+    LD = int(Fr(LN) / MXB)
+    assert LD >= 1 and all((E3.zbound(Fr(0), w1, e1) * E3.zbound(q0, q1, e2) * E3.zbound(t0, t1, 0) * LD <= LN for e1, e2 in E3.EXQ))
+    assert sorted(EXQ6) == sorted(E3.EXQ)
+    if TIE6:
+        _TC[0] = [LN] * 6
+        _TC[1] = [int(Fr(LN) / (E3.zbound(Fr(0), w1, e1) * E3.zbound(q0, q1, e2) * E3.zbound(t0, t1, 0))) for e1, e2 in EXQ6]
+        assert all((E3.zbound(Fr(0), w1, e1) * E3.zbound(q0, q1, e2) * E3.zbound(t0, t1, 0) * _TC[1][k] <= _TC[0][k] for k, (e1, e2) in enumerate(EXQ6))) and all((d >= 1 for d in _TC[1]))
+    else:
+        _TC[0], _TC[1] = ([LN] * 6, [LD] * 6)
+    rep['tie_consts'] = {'L': list(_TC[0]), 'D': list(_TC[1]), 'bound': [d / l for l, d in zip(_TC[0], _TC[1])], 'tie6': TIE6, 'mag2': EM.MAG2}
+    if TIE2:
+        assert w0 > 0, '--tie2 needs w0 > 0 (reverse side uses 1 / w0^e1)'
+        _TC2[0] = [LN] * 6
+        _TC2[1] = [int(Fr(LN) / (E3.zbound(w0, w1, -e1) * E3.zbound(q0, q1, -e2) * E3.zbound(t0, t1, 0))) for e1, e2 in EXQ6]
+        assert all((E3.zbound(w0, w1, -e1) * E3.zbound(q0, q1, -e2) * E3.zbound(t0, t1, 0) * _TC2[1][k] <= _TC2[0][k] for k, (e1, e2) in enumerate(EXQ6))) and all((d >= 1 for d in _TC2[1]))
+        rep['tie_consts2'] = {'L2': list(_TC2[0]), 'D2': list(_TC2[1]), 'upper_ratio': [l / d for l, d in zip(_TC2[0], _TC2[1])]}
+    KAP = 2 * SC * w1.denominator ** 12 // w1.numerator ** 12
+    assert Fr(KAP) * w1 ** 12 <= 2 * SC
+    badp, how = ([], {})
+    for i in range(K):
+        for j in range(i + 1, K):
+            m = pairMv(recs[i]['rect'], recs[j]['rect'], tags[i], tags[j], KAP)
+            if m is None:
+                badp.append([i, j, recs[i]['key'], recs[j]['key'], recs[i]['idx'], recs[j]['idx']])
+            else:
+                how[m] = how.get(m, 0) + 1
+    rep['pairs'] = how
+    rep['bad_pairs'] = badp
+    if badp:
+        json.dump(rep, open(os.path.join(outdir, 'emit_%s.json' % mod.split('.')[-1]), 'w'), indent=1)
+        raise SystemExit('PAIRS FAIL %d (sample %s)' % (len(badp), badp[:5]))
+    SK = EM.min_kmask(recs, tags, LN, LD, KAP)
+    how = {}
+    for i in range(K):
+        for j in range(i + 1, K):
+            m = pairMv(recs[i]['rect'], recs[j]['rect'], tags[i], tags[j], KAP, SK[tags[i]], SK[tags[j]])
+            assert m is not None, ('mask fails pair', i, j)
+            how[m] = how.get(m, 0) + 1
+    rep['pairs_mask'] = how
+    rep['mask'] = {KEYS[x]: sorted(SK[x]) for x in sorted(SK)}
+    rep['rect_trees_per_piece'] = 4 * sum((len(SK[x]) for x in tags))
+    rep['LN_LD_KAP'] = [LN, LD, KAP]
+
+    def onl(x):
+        return '[%s]' % ', '.join(('true' if c in SK[x] else 'false' for c in range(7)))
+    ql = EM.qlean
+    base = os.path.join(outdir, *mod.split('.'))
+    os.makedirs(base, exist_ok=True)
+    L = ['import %s' % PIECEMOD, 'import NPTL1.CEEqV1', 'import HKD.P43.Row'] + (['import NPTL1.CertO43EV1'] if CANON else []) + ['', EM.HDR, '/-! # %s.UD (npaMMHi1 npamh_emit_v1): the FULL-AFFINE phase-free U tube of the inverted-PNa MM piece -/' % mod, '', 'namespace %s' % mod, '', 'open HA1.GK L8B.F1.Iv', '', 'noncomputable def U : HA1.GK.KDataA where', '  k := 3', '  n := 1', '  F := fun _ => NPAMM1.FNR.FUQ', '  pc := fun t => (%s : List Int).getD t 0' % EM.ilist(pc), '  h := fun t => (%s : List Int).getD t 0' % EM.ilist(h), '  cR := fun j => (%s : List Int).getD j 0' % EM.ilist([cRU]), '  cI := fun j => (%s : List Int).getD j 0' % EM.ilist([cIU]), '  V := fun a t => ((%s : List (List Int)).getD a []).getD t 0' % EM.ilist2(VU), '  rR := fun j => (%s : List Int).getD j 0' % EM.ilist([U['rR'][0]]), '  rI := fun j => (%s : List Int).getD j 0' % EM.ilist([U['rI'][0]]), '  Y := fun a c => ((%s : List (List Int)).getD a []).getD c 0' % EM.ilist2(U['Y']), '', 'theorem U_ok : U.kcheckA = true := by decide +kernel', '', 'noncomputable def aU : Int := %d' % aU, '', 'end %s' % mod, '']
+    open(os.path.join(base, 'UD.lean'), 'w').write('\n'.join(L))
+    nb = (K + batch - 1) // batch
+    for b in range(nb):
+        L = ['import %s.UD' % mod, '', EM.HDR, '/-! # %s.B%d (npaMMHi1 npamh_emit_v1): records %d .. %d (key 0 = PNa with x, y inverted; order-4 checks on %s; rectangle slots %s) -/' % (mod, b, b * batch, min(K, (b + 1) * batch) - 1, CERT, rep['mask']), '']
+        for i in range(b * batch, min(K, (b + 1) * batch)):
+            r = recs[i]
+            D = EM.d3_of(r['D'])
+            a_ = tags[i]
+            kc = r['kc']
+            spec = spec_of(TR, IT, r['key'])
+            rows = spec['rows']
+            kill = spec['kills'][MENU8[kc]]
+            rr = r['rect']
+            L += ['namespace %s.R%03d' % (mod, i), '', 'open HA1.GK CHTail.GK %s' % mod, '', 'noncomputable section', '', 'abbrev kfR := %s ⟨%d, by decide⟩' % (KF, a_), '']
+            for j, q in enumerate(r['Q']):
+                L.append('def Q%d : CE := %s' % (j, EM.ce_lean(q)))
+            L += ['def QL : List CE := [Q0, Q1, Q2, Q3, Q4, Q5, Q6]', 'def Qs : Nat → CE := fun j => QL.getD j (CE.cst 0 0)', '', 'def pcL : List Int := %s' % EM.ilist(D['pc']), 'def hL : List Int := %s' % EM.ilist(D['h']), 'def cRL : List Int := %s' % EM.ilist(D['cR']), 'def cIL : List Int := %s' % EM.ilist(D['cI']), 'def VL : List (List Int) := %s' % EM.ilist2(D['V']), 'def rRL : List Int := %s' % EM.ilist(D['rR']), 'def rIL : List Int := %s' % EM.ilist(D['rI']), 'def YL : List (List Int) := %s' % EM.ilist2(D['Y']), 'def Y1L : List (List (List Int)) := %s' % EM.ilist3(D['Y1']), '', 'def FL : List CE := [%s]' % ',\n  '.join((EM.ce_lean_sh(to_tuple(t)) for t in rows)), '', 'def D : HA1.GK.TM2.KDataT :=', '  { k := 3, n := 7, F := fun r => FL.getD r (CE.cst 0 0),', '    pc := fun t => pcL.getD t 0, h := fun t => hL.getD t 0,', '    cR := fun j => cRL.getD j 0, cI := fun j => cIL.getD j 0,', '    V := fun a t => (VL.getD a []).getD t 0,', '    rR := fun j => rRL.getD j 0, rI := fun j => rIL.getD j 0,', '    Y := fun a c => (YL.getD a []).getD c 0,', '    Y1 := fun t a c => ((Y1L.getD t []).getD a []).getD c 0 }', '', 'def ellL : List Int := %s' % EM.ilist(r['ell']), 'def ell : Nat → Int := fun a => ellL.getD a 0', '', 'def rlL : List Int := %s' % EM.ilist([x[0] for x in rr]), 'def rhL : List Int := %s' % EM.ilist([x[1] for x in rr]), 'def ilL : List Int := %s' % EM.ilist([x[2] for x in rr]), 'def ihL : List Int := %s' % EM.ilist([x[3] for x in rr]), 'def onL : List Bool := %s' % onl(a_), 'def R : NPTL1.PT2.RectZ :=', '  ⟨fun c => onL.getD c false, fun c => rlL.getD c 0, fun c => rhL.getD c 0,', '   fun c => ilL.getD c 0, fun c => ihL.getD c 0⟩', '', 'def KILL : CE := %s' % EM.ce_lean_sh(to_tuple(kill)), '', 'theorem kfR_k : kfR.k = 3 := rfl', 'theorem kfR_n : kfR.kd.n = 7 := rfl', '', 'theorem cok : ∃ e : Nat → Int, %s.ok D e = true := by' % CERT, '  refine ⟨ell, ?_⟩', '  rw [%s_ok]' % CERT, '  exact %s D ell (by decide +kernel)' % ELLPP, '', 'theorem ckR : kfR.k ≤ 3 := le_of_eq kfR_k', '', 'theorem cTs : HRA1.RA.shapeOK D.toKDataA 3 D.pc D.h = true := by', '  decide +kernel', '', 'theorem cTn : D.n = kfR.kd.n := by', '  rw [kfR_n]', '  rfl', '', 'theorem cTF : ∀ r < D.n, D.F r = csubst (NPTL1.PT2.shF kfR.k kfR.kd.n 3 Qs) (kfR.F r) :=', '  NPTL1.CEQ.rows_eq_of_all 7 (fun r => D.F r) (fun r => csubst (NPTL1.PT2.shF 3 7 3 Qs) (kfR.F r)) (by decide +kernel)', '', 'theorem cnz : %s.nz D (csubst (NPTL1.PT2.shF kfR.k kfR.kd.n 3 Qs) kfR.ex) = true ∧' % CERT, '    %s.nz D (csubst (NPTL1.PT2.shF kfR.k kfR.kd.n 3 Qs) kfR.ey) = true :=' % CERT, '  ⟨by decide +kernel, by decide +kernel⟩', '', 'theorem cnzL : %s.nz D (csubst (NPTL1.PT2.shF kfR.k kfR.kd.n 3 Qs) kfR.eL) = true := by' % CERT, '  decide +kernel', '', 'theorem killEq : csubst (NPTL1.PT2.shF 3 7 3 Qs) (kfR.kill %d) = KILL :=' % kc, '  NPTL1.CEQ.ceBEq_sound _ _ (by decide +kernel)', '', 'theorem kpos : %s D KILL = true := by' % POS, '  decide +kernel', '', 'theorem cP : %s.pos D (csubst (NPTL1.PT2.shF kfR.k kfR.kd.n 3 Qs) (kfR.kill %d)) = true := by' % (CERT, kc), '  rw [%s_pos, kfR_k, kfR_n, killEq]' % CERT, '  exact kpos', '', 'theorem ok : NPTL1.PT2.RecOK4 %s kfR 3 Qs D.pc D.h %d D :=' % (CERT, kc), '  ⟨cok, ckR, cTs, cTn, cTF, cnz, cnzL, cP⟩', '', 'theorem cPh : %s.pos D (csubst (NPTL1.PT2.shF 3 7 3 Qs)' % CERT, '    (NPAMMF1.UFV.ePhG (%s.eWK ⟨%d, by decide⟩) (%s.eCWK U ⟨%d, by decide⟩) aU)) = true := by' % (EWKNS, a_, EWKNS, a_), '  decide +kernel', '', 'theorem rect : HKD.RectP2.rectOK2 D (NPTL1.PT2.shF kfR.k kfR.kd.n 3 Qs) kfR.k kfR.kd.n R = true := by' if RECT2 else 'theorem rect : NPTL1.PT2.rectOK %s D (NPTL1.PT2.shF kfR.k kfR.kd.n 3 Qs) kfR.k kfR.kd.n R = true := by' % CERT, '  decide +kernel', '', 'theorem qT : NPTL1.PT.qchkK 3 D.pc D.h (NPAMMW1.FNR4.LKQ %s %s %s %s %s %s ⟨%d, by decide⟩)' % (ql(w0), ql(w1), ql(q0), ql(q1), ql(t0), ql(t1), a_), '    (NPAMMW1.FNR4.HKQ %s %s %s %s %s ⟨%d, by decide⟩) = true := by' % (ql(w1), ql(q0), ql(q1), ql(t0), ql(t1), a_), '  decide +kernel', '', 'end', '', 'end %s.R%03d' % (mod, i), '']
+        txt = '\n'.join(L).replace('\ndef ', '\nnoncomputable def ')
+        open(os.path.join(base, 'B%d.lean' % b), 'w').write(txt)
+    box6 = tuple((ql(x) for x in (w0, w1, q0, q1, t0, t1)))
+    L = ['\n'.join(('import %s.B%d' % (mod, b) for b in range(nb))), '', EM.HDR, '/-! # %s.Piece (npaMMHi1 npamh_emit_v1): the MM NR piece with the x / y inverted PNa key over w [%s, %s], q [%s, %s], t [%s, %s] -/' % (mod, w0, w1, q0, q1, t0, t1), '', 'namespace %s' % mod, '', 'open HA1.GK L8B.F1.Iv HA1.GK.TM2 HRA1.RA NPAL1.RAG NPAMM1.FNR', '', 'noncomputable section', '', 'def TL : List KDataT := [%s]' % ', '.join(('R%03d.D' % i for i in range(K))), 'def QsL : List (Nat → CE) := [%s]' % ', '.join(('R%03d.Qs' % i for i in range(K))), 'def RL : List NPTL1.PT2.RectZ := [%s]' % ', '.join(('R%03d.R' % i for i in range(K))), 'def tagL : List (Fin 5) := [%s]' % ', '.join((str(t) for t in tags)), 'def kcL : List Nat := [%s]' % ', '.join((str(r['kc']) for r in recs)), 'def T : Fin %d → KDataT := fun i => TL.getD i.val R000.D' % K, 'def Qs : Fin %d → Nat → CE := fun i => QsL.getD i.val R000.Qs' % K, 'def R : Fin %d → NPTL1.PT2.RectZ := fun i => RL.getD i.val R000.R' % K, 'def tag : Fin %d → Fin 5 := fun i => tagL.getD i.val 0' % K, 'def kc : Fin %d → Nat := fun i => kcL.getD i.val 0' % K, 'def cenT : Fin %d → Nat → Int := fun i => (T i).pc' % K, 'def widT : Fin %d → Nat → Int := fun i => (T i).h' % K, '', 'theorem okAll : ∀ i : Fin %d, NPTL1.PT2.RecOK4 %s (%s (tag i)) 3 (Qs i) (cenT i) (widT i) (kc i) (T i) :=' % (K, CERT, KF), '  fun i => match i with']
+    L += ['  | ⟨%d, _⟩ => R%03d.ok' % (i, i) for i in range(K)]
+    L += ['  | ⟨n + %d, h⟩ => absurd h (by omega)' % K, '', 'theorem cPhAll : ∀ i : Fin %d, %s.pos (T i) (CHTail.GK.csubst (NPTL1.PT2.shF 3 7 3 (Qs i))' % (K, CERT), '    (NPAMMF1.UFV.ePhG (%s.eWK (tag i)) (%s.eCWK U (tag i)) aU)) = true :=' % (EWKNS, EWKNS), '  fun i => match i with']
+    L += ['  | ⟨%d, _⟩ => R%03d.cPh' % (i, i) for i in range(K)]
+    L += ['  | ⟨n + %d, h⟩ => absurd h (by omega)' % K, '', 'theorem cRAll : ∀ i : Fin %d, HKD.RectP2.rectOK2 (T i)' % K if RECT2 else 'theorem cRAll : ∀ i : Fin %d, NPTL1.PT2.rectOK %s (T i)' % (K, CERT), '    (NPTL1.PT2.shF (%s (tag i)).k (%s (tag i)).kd.n 3 (Qs i)) (%s (tag i)).k (%s (tag i)).kd.n (R i) = true :=' % (KF, KF, KF, KF), '  fun i => match i with']
+    L += ['  | ⟨%d, _⟩ => R%03d.rect' % (i, i) for i in range(K)]
+    L += ['  | ⟨n + %d, h⟩ => absurd h (by omega)' % K, '', 'theorem hqTAll : ∀ i : Fin %d, NPTL1.PT.qchkK 3 (cenT i) (widT i)' % K, '    (NPAMMW1.FNR4.LKQ %s %s %s %s %s %s (tag i))' % box6, '    (NPAMMW1.FNR4.HKQ %s %s %s %s %s (tag i)) = true :=' % box6[1:], '  fun i => match i with']
+    L += ['  | ⟨%d, _⟩ => R%03d.qT' % (i, i) for i in range(K)]
+    IJ = '(tagL.getD i 0) (tagL.getD j 0)'
+    if TIE6:
+        TIEXS = '(NPAMH1.TQ6.tieQ6 Lf Df %s)' % IJ
+        CARGS = 'Lf Df (by decide +kernel)'
+        L += ['  | ⟨n + %d, h⟩ => absurd h (by omega)' % K, '', 'def LNL : List Int := %s' % EM.ilist(_TC[0]), 'def LDL : List Int := %s' % EM.ilist(_TC[1]), 'def Lf : Nat → Int := fun k => LNL.getD k 0', 'def Df : Nat → Int := fun k => LDL.getD k 0']
+        if TIE2:
+            TIEXS += ' (NPAMH1.TQ6R.tieQ6r L2f D2f %s)' % IJ
+            CARGS += ' (by decide +kernel) L2f D2f (by decide +kernel)'
+            L += ['def LN2L : List Int := %s' % EM.ilist(_TC2[0]), 'def LD2L : List Int := %s' % EM.ilist(_TC2[1]), 'def L2f : Nat → Int := fun k => LN2L.getD k 0', 'def D2f : Nat → Int := fun k => LD2L.getD k 0']
+            if CROSS:
+                TIEXS += ' (NPAMH1.CXQ.crossQ %s)' % IJ
+    else:
+        TIEXS, CARGS = ('(tieQ %d %d %s)' % (LN, LD, IJ), '%d %d (by decide)' % (LN, LD))
+        L += ['  | ⟨n + %d, h⟩ => absurd h (by omega)' % K]
+    L += ['', 'def check (i j : Nat) : Bool :=', '  %s (RL.getD i R000.R) (RL.getD j R000.R) (decide (tagL.getD i 0 = tagL.getD j 0))' % PAIRFN, '    (commQ (tagL.getD i 0) (tagL.getD j 0)) (%s (tagL.getD j 0)).sg (%s (tagL.getD j 0)).kd.n' % (KF, KF), '    %s (tieAQ %d (tagL.getD i 0) (tagL.getD j 0))' % (TIEXS, KAP), '', 'theorem pairsOK : pairsB %d check = true := by decide +kernel' % K, '', '/-- **the MM NR piece with the x / y inverted PNa key** -/', 'def piece : RGK1.D3G.PieceC (CHTail.LC.LeadCoreS 1) :=', '  %s %s %s %s %s %s %s (by decide +kernel)%s' % ((PIECEFN + (' ' + CERT if CANON else ''),) + box6 + (' (by norm_num)' if TIE2 else '',)), '    U (by decide +kernel) U_ok (by decide +kernel) rfl rfl aU (by decide) rfl', '    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) %s' % CARGS, '    (by decide +kernel) %d (by decide +kernel) %d tag kc T Qs cenT widT hqTAll okAll cPhAll R cRAll' % (KAP, K), '    (fun i j h => pairs_of_pairsB %d check pairsOK i j h) (by norm_num)' % K, '', 'end', '', 'end %s' % mod, '', '#print axioms %s.piece' % mod, '']
+    txt = '\n'.join(L).replace('\ndef ', '\nnoncomputable def ')
+    open(os.path.join(base, 'Piece.lean'), 'w').write(txt)
+    rep['modules'] = ['%s.UD' % mod] + ['%s.B%d' % (mod, b) for b in range(nb)] + ['%s.Piece' % mod]
+    json.dump(rep, open(os.path.join(outdir, 'emit_%s.json' % mod.split('.')[-1]), 'w'), indent=1)
+    print('EMITTED %s: K %d U R %.3g (spread %.3g) aU %d pairs %s mask %s modules %s' % (mod, K, R, spread, aU, how, rep['mask'], rep['modules']))
+
+def mode_pairdiag(a):
+    rep = json.load(open(a[0]))
+    recs = []
+    for f in a[1:]:
+        for l in open(f):
+            if l.strip():
+                recs.append(json.loads(l))
+    recs.sort(key=lambda r: (KEYS.index(r['key']), r['idx']))
+    LN, LD = (2 ** 20, None)
+    w1 = Fr(rep['box'][1])
+    q0, q1, t0, t1 = [Fr(x) for x in rep['box'][2:6]]
+    MXB = max((E3.zbound(Fr(0), w1, e1) * E3.zbound(q0, q1, e2) * E3.zbound(t0, t1, 0) for e1, e2 in E3.EXQ))
+    LD = int(Fr(LN) / MXB)
+    bound = LD / LN
+    out = {}
+    for i, j, ka, kb, ia, ib in rep['bad_pairs']:
+        a_, b_ = (KEYS.index(ka), KEYS.index(kb))
+        t = E3.tieQ(a_, b_)
+        if t is None:
+            out.setdefault((ka, kb, 'no tie'), []).append(0.0)
+            continue
+        c, c2, rev = t
+        RA, RB = (recs[i]['rect'], recs[j]['rect'])
+        DA, DB = (recs[i]['D'], recs[j]['D'])
+        if rev:
+            RA, RB, c, c2, DA, DB = (RB, RA, c2, c, DB, DA)
+        mn = EM.minabsR(RB, c2)
+        mn2 = EM.minabs2R(RB, c2)
+        r1 = EM.maxabsR(RA, c) / mn if mn > 0 else float('inf')
+        r2 = (EM.maxabs2R(RA, c) / mn2) ** 0.5 if mn2 > 0 else float('inf')
+        rc = abs(complex(DA['cR'][c], DA['cI'][c])) / max(abs(complex(DB['cR'][c2], DB['cI'][c2])), 1)
+        relA = (RA[c][1] - RA[c][0] + (RA[c][3] - RA[c][2])) / 2 / max(abs(complex(DA['cR'][c], DA['cI'][c])), 1)
+        relB = (RB[c2][1] - RB[c2][0] + (RB[c2][3] - RB[c2][2])) / 2 / max(abs(complex(DB['cR'][c2], DB['cI'][c2])), 1)
+        out.setdefault((ka, kb, 'c%d/c%d%s' % (c, c2, ' rev' if rev else '')), []).append((r1, r2, rc, relA, relB))
+    print('tie bound LD / LN = %.4f (LD %d); bad pairs %d' % (bound, LD, len(rep['bad_pairs'])))
+    for k, v in sorted(out.items()):
+        if v and isinstance(v[0], tuple):
+            n2 = sum((1 for x in v if x[1] < bound))
+            nc = sum((1 for x in v if x[2] < bound))
+            print('%s %s %s: %d pairs; ratio_L1 %.3f .. %.3f; ratio_sq %.3f .. %.3f (pass %d); CENTRE ratio %.3f .. %.3f (below the bound %d); rect rel. width A %.3g .. %.3g, B %.3g .. %.3g' % (k[0], k[1], k[2], len(v), min((x[0] for x in v)), max((x[0] for x in v)), min((x[1] for x in v)), max((x[1] for x in v)), n2, min((x[2] for x in v)), max((x[2] for x in v)), nc, min((x[3] for x in v)), max((x[3] for x in v)), min((x[4] for x in v)), max((x[4] for x in v))))
+        else:
+            print('%s %s %s: %d pairs' % (k[0], k[1], k[2], len(v)))
+
+def mode_rect2check(a):
+    global GT2
+    sys.path.insert(0, '@ROOT@/program/p03')
+    import gk_tm2_v1
+    GT2 = gk_tm2_v1
+    n = npass = 0
+    worst = 0.0
+    for f in a:
+        for l in open(f):
+            if not l.strip():
+                continue
+            r = json.loads(l)
+            if not r.get('good'):
+                continue
+            n += 1
+            ok = rect2_ok(r['D'], r['Q'], r['rect'])
+            npass += ok
+            D3 = EM.d3_of(r['D'])
+            h = list(D3['h'])
+            for c in range(7):
+                re_, im_ = tm2_slot(D3, r['Q'], c)
+                x = r['rect'][c]
+                for dev, cc, lo, hi in ((tdev2(re_, h), re_[0], x[0], x[1]), (tdev2(im_, h), im_[0], x[2], x[3])):
+                    room = min(cc - lo, hi - cc)
+                    worst = max(worst, dev / room if room > 0 else float('inf'))
+            if not ok:
+                print('FAIL %s %s' % (r['key'], r['idx']))
+    print('rect2check: %d / %d records pass with their existing rectangles; worst order-2 dev / room %.3f' % (npass, n, worst))
+
+def mode_pairwin(a):
+    rep = json.load(open(a[0]))
+    recs = []
+    for f in a[1:]:
+        for l in open(f):
+            if l.strip():
+                recs.append(json.loads(l))
+    recs.sort(key=lambda r: (KEYS.index(r['key']), r['idx']))
+    tc, tc2 = (rep['tie_consts'], rep.get('tie_consts2'))
+    out = []
+    for i, j, ka, kb, ia, ib in rep['bad_pairs']:
+        a_, b_ = (KEYS.index(ka), KEYS.index(kb))
+        t = E3.tieQ(a_, b_)
+        if t is None:
+            print('pair %s-%s (%s, %s): no tie' % (ka, kb, ia, ib))
+            continue
+        c, c2, rev = t
+        RA, RB, DA, DB = (recs[i]['rect'], recs[j]['rect'], recs[i]['D'], recs[j]['D'])
+        if rev:
+            RA, RB, c, c2, DA, DB = (RB, RA, c2, c, DB, DA)
+        k = TIEK[a_, b_]
+        rhi = (EM.maxabs2R(RA, c) / max(EM.minabs2R(RB, c2), 1)) ** 0.5
+        rlo = (EM.minabs2R(RA, c) / max(EM.maxabs2R(RB, c2), 1)) ** 0.5
+        rc = abs(complex(DA['cR'][c], DA['cI'][c])) / max(abs(complex(DB['cR'][c2], DB['cI'][c2])), 1)
+        fb = tc['D'][k] / tc['L'][k]
+        rb = tc2['L2'][k] / tc2['D2'][k] if tc2 else float('nan')
+        out.append((ka, kb, ia, ib, rlo, rc, rhi, fb, rb))
+    for x in sorted(out, key=lambda x: x[5]):
+        print('%s %s %s %s: ratio [%.4f, %.4f] centre %.4f | forward bound %.4f (need r_hi below), reverse bound %.4f (need r_lo above)' % (x[0], x[1], x[2], x[3], x[4], x[6], x[5], x[7], x[8]))
+
+def mode_uscan(a):
+    S = json.load(open(a[0]))
+    z0 = next((s['zeta'][0] for s in S['seeds'] if s['key'] == 'PNb'))
+    Wg = complex(float(z0[0]), float(z0[1]))
+    for l in open(a[1]):
+        p = l.split()
+        if len(p) < 7 or p[0].startswith('#'):
+            continue
+        name = p[0]
+        w0, w1, q0, q1, t0, t1 = [Fr(x) for x in p[1:7]]
+        lo = [q0 ** 6 * w0 ** 6, 1 / q1 ** 6, t0 ** 3]
+        hi = [q1 ** 6 * w1 ** 6, 1 / q0 ** 6, t1 ** 3]
+        pc = [(x + y) * SC // 2 for x, y in zip(lo, hi)]
+        h = []
+        for t in range(3):
+            c = Fr(pc[t], SC)
+            wdt = max(c - lo[t], hi[t] - c)
+            h.append(-(-wdt.numerator * SC // wdt.denominator))
+        sm, rm, Tm = [pc[t] / SC for t in range(3)]
+        W = Wg
+        for _ in range(80):
+            f, df = UTB.poly_val(True, sm, rm, Tm, W, -1, -1)
+            dW = -f / df
+            W += dW
+            if abs(dW) < 1e-18 * max(1, abs(W)):
+                break
+        f, df = UTB.poly_val(True, sm, rm, Tm, W, -1, -1)
+        g = 1 / df
+
+        def slope(i, d):
+            q = [sm, rm, Tm]
+            q[i] += d
+            fp, _ = UTB.poly_val(True, q[0], q[1], q[2], W, -1, -1)
+            q[i] -= 2 * d
+            fm, _ = UTB.poly_val(True, q[0], q[1], q[2], W, -1, -1)
+            return -((fp - fm) / (2 * d)) / df
+        vS, vR, vT = (slope(0, 1e-07), slope(1, 1e-07), slope(2, 1e-06))
+        VU = [[int(round(v.real * SC)) for v in (vS, vR, vT)], [int(round(v.imag * SC)) for v in (vS, vR, vT)]]
+        Yu = [[int(round(g.real * SC)), int(round(-g.imag * SC))], [int(round(g.imag * SC)), int(round(g.real * SC))]]
+        best, bR, okR = (None, None, [])
+        for k in range(45):
+            R = 0.001 * 1.25 ** k
+            Rr = int(R * SC)
+            Dd = dict(k=3, n=1, F=[UTB.rowN2(False, False)], pc=pc, h=h, cR=[int(round(W.real * SC))], cI=[int(round(W.imag * SC))], V=VU, rR=[Rr], rI=[Rr], Y=Yu)
+            okU, worst, _ = GA.kcheckA(Dd)
+            if best is None or worst < best:
+                best, bR = (worst, R)
+            if okU:
+                okR.append(R)
+        print('%s w [%s, %s] q [%s, %s] t [%s, %s]: |W| %.3f |dW/ds| %.2f |dW/dr| %.2f; best U.kcheckA worst %.3f at R %.3g; pass R %s' % (name, w0, w1, q0, q1, t0, t1, abs(W), abs(vS), abs(vR), best, bR, '%.3g .. %.3g' % (min(okR), max(okR)) if okR else 'NONE'), flush=True)
+
+def mode_tiemargins(a):
+    rep = json.load(open(a[0]))
+    recs = []
+    for f in a[1:]:
+        for l in open(f):
+            if l.strip():
+                recs.append(json.loads(l))
+    recs.sort(key=lambda r: (KEYS.index(r['key']), r['idx']))
+    tc = rep.get('tie_consts')
+    bnd = tc['bound'] if tc else None
+    st = {}
+    K = len(recs)
+    for i in range(K):
+        for j in range(i + 1, K):
+            a_, b_ = (KEYS.index(recs[i]['key']), KEYS.index(recs[j]['key']))
+            t = E3.tieQ(a_, b_)
+            if t is None:
+                continue
+            c, c2, rev = t
+            RA, RB, DA, DB = (recs[i]['rect'], recs[j]['rect'], recs[i]['D'], recs[j]['D'])
+            if rev:
+                RA, RB, c, c2, DA, DB = (RB, RA, c2, c, DB, DA)
+            mn2 = EM.minabs2R(RB, c2)
+            r2 = (EM.maxabs2R(RA, c) / mn2) ** 0.5 if mn2 > 0 else float('inf')
+            rc = abs(complex(DA['cR'][c], DA['cI'][c])) / max(abs(complex(DB['cR'][c2], DB['cI'][c2])), 1)
+            k = TIEK[a_, b_]
+            x = st.setdefault(k, [0, 0.0, 0.0, set()])
+            x[0] += 1
+            x[1] = max(x[1], rc)
+            x[2] = max(x[2], r2)
+            x[3].add((KEYS[a_], KEYS[b_]))
+    q1 = float(Fr(rep['box'][3]))
+    for k in sorted(st):
+        n, mrc, mr2, pairs = st[k]
+        e1, e2 = EXQ6[k]
+        far = ', '.join(('w %.3f: %.3g' % (w, 1 / (w ** e1 * q1 ** e2)) for w in (0.88, 0.9, 0.92)))
+        print('monomial %d w^%d q^%d (%s): %d pairs; max centre ratio %.3f, max squared rect ratio %.3f; bound here %s; bound at q1 %.3f, %s' % (k, e1, e2, ' '.join(('%s-%s' % p for p in sorted(pairs))), n, mrc, mr2, '%.4g' % bnd[k] if bnd else '-', q1, far))
+if __name__ == '__main__':
+    flags = [x for x in sys.argv[1:] if x.startswith('--')]
+    args = [x for x in sys.argv[1:] if not x.startswith('--')]
+    for f_ in flags:
+        assert f_ in ('--mag2', '--tie6', '--tie2', '--cross', '--canon', '--rect2', '--v1names') or f_.startswith('--invkeys='), 'unknown flag %s' % f_
+    if '--mag2' in flags:
+        set_mag2()
+    if '--tie6' in flags:
+        set_tie6(v1names='--v1names' in flags)
+    if '--tie2' in flags:
+        assert '--v1names' not in flags, '--tie2 exists only on the V2 chain'
+        set_tie2()
+    if '--cross' in flags:
+        assert '--v1names' not in flags, '--cross exists only on the V2 chain'
+        set_cross()
+    if '--canon' in flags:
+        assert '--v1names' not in flags, '--canon exists only on the V2 chain'
+        set_canon()
+    if '--rect2' in flags:
+        set_rect2()
+    for f_ in flags:
+        if f_.startswith('--invkeys='):
+            INVKEYS = set(f_.split('=', 1)[1].split(','))
+            assert INVKEYS <= set(KEYS), INVKEYS
+    m = args[0]
+    {'seeds': mode_seeds, 'recs': mode_recs, 'emit': mode_emit, 'pairdiag': mode_pairdiag, 'tiemargins': mode_tiemargins, 'uscan': mode_uscan, 'pairwin': mode_pairwin, 'rect2check': mode_rect2check}[m](args[1:])

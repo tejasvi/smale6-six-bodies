@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-of-covers-in-five-parameters`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/codes.xz	60100820	068d3ff32dbec5e7f537e031d398085daf5562094523f1f631023e2980ab900e	tables.9702.tar
+data/forms.json	349565	72b6e19b70ba2bd5fbeec0b6fee21b04c2b8c8eb2752cb5b6b91d34361e18590	tables.9702.tar
+data/joins.json	1105991	f6dd07289faf551d483a9a0bac8c9d4e3737523abf860eb3559c5806dc5d67eb	tables.9702.tar
+data/joins.xz	1086976	87df342e9723b160fd8370c73b3f2b136eb58d0778538fcfb6b66c647feb7e2d	tables.9702.tar
+data/plans.xz	365936	38e76c458a42936ca37d3ee596e81d459216b88a9de51670a468a44e941f3a78	tables.9702.tar
+data/sums.tsv.xz	148150696	7360214d5cabf91970c7aef8657027580c684106911e80109dcf33a3242a7f81	tables.9702.tar
+data/trees.tsv	4222152	a20ba9e71ec8f05a9fd011f4d64b7c031f45c3c58f417602249458f5f5a55dff	tables.9702.tar

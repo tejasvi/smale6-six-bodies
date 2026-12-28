@@ -1,0 +1,18 @@
+/- {{name}}: the kernel checks {{first}}..{{last}},
+   for the portions {{begin}}..{{end}}, weight {{weight}}.
+   {{head}} -/
+import KDecide_v3
+import HLQSlabDefs{{chart}}_v2
+import {{name}}D
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.HLQSlabB.{{chart}}
+
+{{lines}}
+end Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}

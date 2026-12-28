@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-of-single-solutions-in-two-scaled-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.xz	8626508	8bb5a73d9659ed183de44eedbaa37db7316f6cd1da530139f2b7d6949e6cee54	tables.10309.tar
+data/fit.xz	2072644	baf7cf70df2ce63f48150a152d7d6d9d6f77c13888d9958ee8f5aaaff2df5355	tables.10309.tar

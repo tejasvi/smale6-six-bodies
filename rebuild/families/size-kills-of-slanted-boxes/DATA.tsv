@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/size-kills-of-slanted-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv	1380757	d032f5060f193401b89c7db49b2fb2d8e3311dbd42b836398b689e3197a87ad5	tables.7401.tar
+data/plain/R3KS/LWB215/XK0.lean	360914	e1f35bb118b10308bde07156c387ef8936c643a5dbabd83d5fe67e16b2e1de06	tables.7401.tar
+data/records/part_00.zst	1280898875	19efa5366569c473e0b3f9c7c1c1cf48201aa3946fc77a64b13311a6cd16d05a	tables.7401.tar

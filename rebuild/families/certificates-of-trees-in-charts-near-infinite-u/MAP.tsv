@@ -1,0 +1,5 @@
+# names	files	way	used by	options	what such a file says
+T4(G|I|H|QR)[0-9]+(c[0-9]+c[0-9]+)?q[0-9]+N[0-9]+_m[0-9]+	11159	program	input 1, by way of NSTopFinalUinf_v8	-DElab.async=false ?	a box, a top tree that cuts it into parts, a tree of cuts for each part, and the kernel check of each part (okAt k = true), and that the stored boxes are those of the parts (boxesEqB)
+T4(G|I|QR)[0-9]+q[0-9]+N[0-9]+G	455	program	input 1, by way of NSTopFinalUinf_v8	-DElab.async=false ?	from the checks of the certificates below it: no point outside the region has its polar coordinates s, t, psi near infinite u and a number Y in the box of any of them (KT), and from these the same for the larger box (uroot)
+T4(G|I|H|QR)[0-9]+(c[0-9]+c[0-9]+)?q[0-9]+Pil	1536	program	input 1, by way of NSTopFinalUinf_v8	-DElab.async=false ?	the same (pilot_..: KT pbox) (79 of them stored text)
+T4QGrc[0-9]+	127	program	input 1, by way of NSTopFinalUinf_v8	-DElab.async=false ?	for up to 32 boxes with Y = Q/P: no point outside the region with |Q/P| <= 8/5 has s, t, psi and Q/P in the box (KillOKPol UinfAt), from the files ..Pil and a small tree (stored text)

@@ -1,0 +1,3 @@
+AnnHkL[12]r[0-9]+_[0-9]+	1205917	certificates-of-trees-in-five-parameters	the certificate files of the trees AnnHkL..r.. (boxes, trees of cases, children); make.sh looks for them in OUT; the folder named here writes them, make.sh TREE OUT	(AnnHkL[12]r[0-9]+)G_.*  ->  \1_[0-9]+
+AnnHwL[12]r[0-9]+_[0-9]+	309889	certificates-of-trees-in-five-parameters	the same for the trees AnnHwL..r..	(AnnHwL[12]r[0-9]+)G_.*  ->  \1_[0-9]+
+AnnH2L[12]r[0-9]+_[0-9]+	1133	certificates-of-trees-in-five-parameters	the same for the four trees AnnH2L..r..	(AnnH2L[12]r[0-9]+)G_.*  ->  \1_[0-9]+

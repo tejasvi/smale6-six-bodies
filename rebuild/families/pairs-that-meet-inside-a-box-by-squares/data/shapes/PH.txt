@@ -1,0 +1,35 @@
+import PKL.RecL
+import NPRLMP2.LKeyFS6MP
+import {M}.LU
+import {N}X
+import {M}.UD
+import NPRLMP2.W2SqLightMPV1
+import NPRLMP2.KeyFS6MPLV1
+
+set_option autoImplicit false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+
+/-! # {N}{c}PH (npaPairPM1 pm_tubes_emit_v1 phase): the router phase {M}.{p} of the closing box {c} on the {k} square records of {n} -/
+
+namespace {N}{c}PH
+
+{tests}
+
+theorem TP : ∀ i : Fin {k}, PKL.Tst NPRLMP2.LKeyFS6MP.k9 ({N}X.rec i) [{M}.{p}] ({N}X.rcL.getD i.val 0) :=
+  fun i => match i with
+{facts}
+  | ⟨n + {k}, h⟩ => absurd h (by omega)
+
+theorem hB : NPRL1.FS.boxOKS {B} = true := by decide +kernel
+
+/-- **the pair as ONE entry of weight 2 on the closing box {c}** (npaRLMP2 NPRLMP2.W2SqLightMPV1; router of the MP piece {M}) -/
+theorem ent : NPRLMP2.F6SEMW2L.EntW2SL (NPRL1.FS.inBoxS {B}) (NPRL1.F6SEMM.tubeU4 {M}.D4 {M}.cs) (NPRLMP2.TPFE.memS (NPRLMP2.W2SQLMP.LZt6 {N}X.rec)) ({N}X.rcL.map KT4Y.rcZ) :=
+  NPRLMP2.W2SQLMP.entW2SL_of_squares hB {M}.D4 {M}.cs {M}.hcs rfl rfl {M}.aU (by decide) (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+    (NPRL1.F6SEMM.uniqU4 hB {M}.D4 {M}.cs rfl rfl {M}.hUq (by decide +kernel))
+    (NPRLMP2.KeyFS6MPLV1.keyAll ⟨9, by decide⟩) {N}X.rec {N}X.hpair {N}X.rcL {N}X.hl {N}X.TA TP
+    (fun _ => List.mem_cons_self) (fun i => NPRLMP2.KeyFS6MPLV1.killAll ⟨9, by decide⟩ ({N}X.kcF i) ({N}X.kcLt i) ({N}X.kOKA i)) (fun _ => List.mem_cons_self)
+    (NPTL1.CEQ.ceBEq_sound _ _ (by decide +kernel))
+    (NPRLMP2.W2SQLMP.hq_of_qchk hB {N}X.rec (by decide +kernel)) {N}X.hs
+
+end {N}{c}PH

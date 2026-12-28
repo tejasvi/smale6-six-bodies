@@ -1,0 +1,1 @@
+{"kit": "RCIFOLD1.LBC.SW.kitLBC", "kit_module": "RCIFOLD1.LBC.SwKitV1", "data_modules": ["STB2L.LBC.CEV1"], "R": "STB2L.LBCL.F", "kC": 3, "nC": 9, "ps": 1, "xs": 8, "checks": ["STB2L.LBCL.h1C", "STB2L.LBCL.sep2C", "STB2L.LBCL.sep3C", "(STB2L.LBCL.ballC R2t)", "(STB2L.LBCL.rootC R2t)"], "psi1": "STB2L.LBCL.psiC", "psi2": "STB2L.LBCL.psiCW"}

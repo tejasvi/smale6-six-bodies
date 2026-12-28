@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-of-the-fold-rows`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/table.zst	240293509	7e6b1dc321228dfc5d4eabc2e27cedf7e510b2c6de187a4be70e8b167d864cd0	tables.9604.tar
+samples/W0AB/K/C1000k2b2GM3.lean	557285	129f3a0c3981bc6d05bbe52fc4513aee91886016cc52c7d6a61b67b88db0454e	tables.9604.tar
+samples/W0AB/T0K5/R100K44.lean	431809	6aa75063b3af32947eb649b9daff14c3fc8332f8cf0a29caaf42bbb054c203c1	tables.9604.tar

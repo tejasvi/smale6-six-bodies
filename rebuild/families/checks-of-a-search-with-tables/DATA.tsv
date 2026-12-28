@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/checks-of-a-search-with-tables`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tar	65484800	ebe3abd806c0f83d23e363da735bff115dc8605b4334242bcb5593afd37a4793	tables.10104.tar

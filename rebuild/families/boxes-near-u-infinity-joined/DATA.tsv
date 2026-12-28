@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-near-u-infinity-joined`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv.xz	530772	a1ecd04854d2cdf5791031c8131cc0bf49b32ffa6ad7d94f7188ccb24e9ff780	tables.10309.tar

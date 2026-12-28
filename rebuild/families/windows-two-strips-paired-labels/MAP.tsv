@@ -1,0 +1,3 @@
+SCEB1\.W\..*\.E\.Data	45210	texts	RCSA1.E1OfDiagV1 (input 3)	-DElab.async=false ?	integers of the second stage of one window: steps of the calculation, trees and bounds
+SCEB1\.W\..*\.S[0-9]+	45210	texts	RCSA1.E1OfDiagV1 (input 3)	-DElab.async=false ?	the first stage of one window: its box, tree and results, with the tests that they are right
+list:names/cut-6.txt.zst	6	texts	RCSA1.E1OfDiagV1 (input 3)	-DElab.async=false ?	windows put together to lines of the two strips, and the small library of these files

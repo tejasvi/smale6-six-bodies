@@ -1,0 +1,40 @@
+The comment at the head of the texts, one form for each edition of the program that wrote them first. The short names in it have no other meaning.
+== tight 1
+/-! # {m} (k03hgK3, tools/k03hgK3_tbemit_v1.py): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), k < {K}, of a {K} x {K} grid of its q-box. -/
+== tight 2
+/-! # {m} (k03hgK3, tools/k03hgK3_tbemit_v2.py): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), k < {K}, of a {K} x {K} grid of its q-box. -/
+== tight 3
+/-! # {m} (k03hgK3, tools/k03hgK3_tbemit_v3.py): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), k < {K}, of a {K} x {K} grid of its q-box. -/
+== tight 3c
+/-! # {m} (regBCL1 py/rbcl_tbemit_v1.py = k03hgK3 tools/k03hgK3_tbemit_v3.py with the RBCL namespace): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), k < {K}, of a {K} x {K} grid of its q-box. -/
+== tight 3d
+/-! # {m} (regBCL1 py/rbcl_tbemit_v1.py = k03hgK3 tools/k03hgK3_tbemit_v3.py with the RBCL namespace): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), k in {some}, of a {K} x {columns} (rows x columns) grid of its q-box (regBCL1 py/rbcl_tbemit_ns_v1.py). -/
+== tight 5
+/-! # {m} (k03hgK3, tools/k03hgK3_tbemit_v5.py): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), k < {K}, of a {K} x {K} grid of its q-box. -/
+== tight 5b
+/-! # {m} (k03hgK3b, tools/k3b_tbemit5_v1.py = k03hgK3 tools/k03hgK3_tbemit_v5.py with module namespace K3TB): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), k < {K}, of a {K} x {K} grid of its q-box. -/
+== tight 6
+/-! # {m} (k03hgK3, tools/k03hgK3_tbemit_v6.py): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), {c0} <= k < {c1}, of a {K} x {K} grid of its q-box. -/
+== tight 7
+/-! # {m} (k03hgK3, tools/k03hgK3_tbemit_v7.py): tight TM2 tubes of the roots in the region-{region} certificate {con}
+(k03hgB1 {stem} line {line}, chart {chart}, root {root}) over the sub-boxes ({row}, k), {c0} <= k < {c1}, of a {K} x {K} grid of its q-box. -/
+== leaves 1
+/-! # {m} (k03hgK3, tools/k03hgK3_tblemit_v1.py): 16 x 16 leaf tubes of the roots in the region-B certificate {con}
+(k03hgB1 line {line}, chart {chart}, root {root}), restricted from the 4 x 4 parent tubes {up}.R<I/4>.tight_<J/4>
+(K03HGK3.TTL.tightL_of_parent). Namespace R<I> holds leaf row I; theorem tight_<J> is leaf (I, J). -/
+== leaves 2
+/-! # {m} (k03hgK3, tools/k03hgK3_tblemit_v2.py): 16 x 16 leaf tubes of the roots in the region-B certificate {con}
+(k03hgB1 line {line}, chart {chart}, root {root}), restricted from the 4 x 4 parent tubes {up}.R<I/4>.tight_<J/4>
+(K03HGK3.TTL.tightL_of_parent). Namespace R<I> holds leaf row I; theorem tight_<J> is leaf (I, J). -/
+== leaves 4
+/-! # {m} (k03hgK3, tools/k03hgK3_tblemit_v4.py): 16 x 16 leaf tubes of the roots in the region-B certificate {con}
+(k03hgB1 line {line}, chart {chart}, root {root}), restricted from the 4 x 4 parent tubes {up}.R<I/M>.tight_<J/M>
+(K03HGK3.TTL.tightL_of_parent). Namespace R<I> holds leaf row I; theorem tight_<J> is leaf (I, J). -/

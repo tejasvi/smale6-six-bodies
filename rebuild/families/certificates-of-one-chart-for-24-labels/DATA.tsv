@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-of-one-chart-for-24-labels`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sums.tsv.xz	2317828	729f4966a053012aab35eae43e4c3405d8049d31531efb22cb0e0577ca09886a	tables.9604.tar
+data/trees.xz	42809960	d973146e3b08623b91120c026b4c453f1187847bef3251b37e9286fde99f6146	tables.9604.tar

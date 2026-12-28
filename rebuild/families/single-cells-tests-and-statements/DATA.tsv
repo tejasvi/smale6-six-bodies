@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/single-cells-tests-and-statements`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/part16.xz	17897916	4f1dd7ecbcba87ed12cc6ac7652bc157e906905fcab481161522733608f078f1	tables.10309.tar

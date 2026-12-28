@@ -1,0 +1,10 @@
+EKP3\.SH\.K_.+	1559	texts	closing files of input 33 (FMXA.*, EKA*.*, FPKILL.* and others)	--threads=1 -DElab.async=false	up to 18 boxes of the strip chart: at every solution in the tube of the box the energy inequality in its three rotations (TriHoldQ), one test a box
+EKP3\.TMI\.K_.+	1810	texts	closing files of input 33 (FMXA.*, EKA*.*, FPKILL.* and others)	--threads=1 -DElab.async=false	one box of the strip chart: the same by a sharper test with polynomials over the whole box
+EKP3\.SB\.K_.+	127	texts	closing files of input 33 (FMXA.*, EKA*.*, FPKILL.* and others)	--threads=1 -DElab.async=false	one box of the strip chart, cut into smaller boxes: on each the energy inequality or the second condition (T1P)
+EKP3\.SQ\.K_.+	740	texts	closing files of input 33 (FMXA.*, EKA*.*, FPKILL.* and others)	--threads=1 -DElab.async=false	4 to 40 boxes of the strip chart or of a corner chart: at every solution in the tube of the box the second condition (T1P)
+EKP3\.CH\..+	151	texts	closing files of input 33	--threads=1 -DElab.async=false	one box of a corner chart: the energy inequality in its three rotations at every solution in its tube
+EKP3\.CHW\..+	204	texts	closing files of input 33	--threads=1 -DElab.async=false	the same for a corner chart in which m1 may grow without bound
+EKP3\.SHV\..+	84	texts	closing files of input 33	--threads=1 -DElab.async=false	the same for a strip chart in which m1 may grow without bound
+EKP3\.SHVT\..+	12	texts	closing files of input 33	--threads=1 -DElab.async=false	the same chart, the box cut into smaller boxes: one of the conditions of LeafQ on each
+EKP3\.TMIE\..+	24	texts	closing files of input 33	--threads=1 -DElab.async=false	one box of the chart PK2.KPT0RowsE: the energy inequality in its three rotations at every solution in its tube
+EKP3\.Link[SPB][123]	6	texts	files of input 3 (CoreTopFinalV41)	--threads=1 -DElab.async=false	general lemmas: the exclusion of a solution, or of a group of three, over a box, carried from the words of one part of input 3 to those of another

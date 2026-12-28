@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/zeros-and-pairs-of-zeros-on-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tables_00.zst	43121371	1c599b40e5e1ce7dbf8a08caaa3912430dc46bf5a857973e04034f23e2c24030	tables.6901.tar
+data/tables_01.zst	44802179	e844df1f3358d5cbff6e06208b1e7e8bc8558a629815a8248f8d422fdc8beb75	tables.6901.tar
+data/tables_02.zst	44873448	4e24889120b3e3802ab56a4064c8a143358af49cb01bfe333a2b1a4127f217eb	tables.6901.tar
+data/tables_03.zst	44979696	53748677030ca9ecba811e7db627e09bf6891b505aac5cdafd58001669057dbb	tables.6901.tar
+data/tables_04.zst	44980373	d9bc23b5f0953326bdc325e76cc84cb3464cdc70661af128b1d871f509598349	tables.6901.tar
+data/tables_05.zst	44962048	4bd6256a71a66a5666c14776a8838c0b76b476aae5d494a75165d42de12e8019	tables.6901.tar
+data/tables_06.zst	43303834	87f8eeac8953b408f745484d0fb176d7a94169f4713bb10f4bc1a82e044244ce	tables.6901.tar
+data/tables_07.zst	44992453	83427d888d337fb4b70243df0def44c25fc39a9411783243bfe9788193cd3cdc	tables.6901.tar
+data/tables_08.zst	44986311	95671db63fa77755192c3f205c80d10cec8a29c88ef366c0bca26666960995e3	tables.6901.tar
+data/tables_09.zst	38916084	c1aa663e7df643549393ec8b7953aaf2ba976f2bc6f2e7d0b6007cd734a3da10	tables.6901.tar

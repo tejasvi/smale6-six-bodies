@@ -1,0 +1,18 @@
+#define main xt_main
+#include "xt.c"
+#undef main
+#include "y6.h"
+#include "yl.h"
+typedef struct { BD B; I l0, X0, Z0, e0; } BB; static int SK = 0; static BB *T_; static int BO = 1; static long long CB_ = 200000; static long NB = 0;
+int main(int ac, char **av) { if (ac > 1) Y5 = atof(av[1]); if (ac > 2) Y6 = atof(av[2]); if (ac > 3) YW = atof(av[3]); if (ac > 4) DF = atoi(av[4]); if (ac > 5) { WS = atoi(av[5]) & 1; SK = atoi(av[5]) >> 1 & 1; GN = atoi(av[5]) >> 2 & 1; } if (ac > 6) BO = atoi(av[6]); if (ac > 7) CB_ = atoll(av[7]); D1 = 12; D2 = 11; char c[4];
+  while (scanf("%3s", c) == 1) {
+    if (c[0] == 'B') { long id; long long v[19]; if (scanf("%ld", &id) != 1) return 2; for (int i = 0; i < 19; i++) if (scanf("%lld", v + i) != 1) return 2; if (id >= NB) { long n = 2 * id + 1024; T_ = realloc(T_, n * sizeof(BB)); NB = n; } D u = mk(v[6], v[7], v[8]), M = mM(v[0], v[1]), A = rng(v[2], v[3]), Tt = rng(v[4], v[5]), kd = mKd(M, Tt), ik = mI(kd), aa = mul(u, u); WB w = {v[9], v[10], v[11], v[12], v[13], v[14]}; T_[id].B = mkBD(M, A, aa, kd, ik, w); T_[id].l0 = v[16]; T_[id].e0 = v[15]; T_[id].X0 = v[17]; T_[id].Z0 = v[18]; OVF = 0; continue; }
+    if (c[0] == 'T') { long id; long long v[61]; if (scanf("%ld", &id) != 1) return 2; for (int i = 0; i < 61; i++) if (scanf("%lld", v + i) != 1) return 2; if (id >= NB) { long n = 2 * id + 1024; T_ = realloc(T_, n * sizeof(BB)); NB = n; } BB *b = T_ + id; D *d = (D *)&b->B; for (int i = 0; i < 19; i++) d[i] = mk(v[3 * i], v[3 * i + 1], v[3 * i + 2]); b->e0 = v[57]; b->l0 = v[58]; b->X0 = v[59]; b->Z0 = v[60]; continue; }
+    if (c[0] == 'L') { long id; long long cx, cy, h, hm, bd; if (scanf("%ld %lld %lld %lld %lld %lld", &id, &cx, &cy, &h, &hm, &bd) != 6) return 2; BB *b = T_ + id; BS s = {0}; HMIN = 2 * hm < 4096 ? 4096 : 2 * hm; OVF = 0; long long c = lb1(&b->B, b->e0, cx, cy, h, 12, &s, bd); bool ok = c >= 0; if (ok) { OVF = 0; NMUL = 0; long e = rlr3(&b->B, b->e0, 40, &s, 0, cx, cy, h); if (OVF || e != s.n) { ok = false; fprintf(stderr, "light reader %ld %ld\n", e, s.n); } else if (getenv("ZST")) zl1(&s, 0); }
+      if (ok) { printf("1 %lld %ld ", NMUL, s.n); hex(stdout, &s); putchar('\n'); } else puts("0"); fflush(stdout); OVF = 0; free(s.b); continue; }
+    if (c[0] == 'R') { long id; long long cx, cy, h; long nb; static char hx[4000000]; if (scanf("%ld %lld %lld %lld %ld %3999999s", &id, &cx, &cy, &h, &nb, hx) != 6) return 2; BB *b = T_ + id; BS s = {0}; long k = strlen(hx); for (long i = 0; i < nb; i++) { long q = k - 1 - i / 4; int v = q >= 0 ? (hx[q] <= '9' ? hx[q] - '0' : hx[q] - 'a' + 10) : 0; push(&s, v >> (i % 4) & 1, 1); } OVF = 0; NMUL = 0; long e = rlr3(&b->B, b->e0, 40, &s, 0, cx, cy, h); printf("%lld %d\n", NMUL, e == s.n && !OVF); fflush(stdout); OVF = 0; free(s.b); continue; }
+    if (c[0] == 'Y') { for (int i = 0; i < 12; i++) printf("%lld ", LS[i]); putchar('\n'); fflush(stdout); memset(LS, 0, sizeof LS); continue; }
+    long id, lc; int kd, m; long long cx, cy, h, hm; if (scanf("%ld %d %d %lld %lld %lld %lld %ld", &id, &kd, &m, &cx, &cy, &h, &hm, &lc) != 8) return 2; BB *b = T_ + id; I l = m ? b->l0 : 0, H = m ? b->X0 : b->Z0; E0S = SK ? b->e0 : 0; BS s = {0}; long lf = 0; LEAFCAP = lc; HMIN = 2 * hm < 4096 ? 4096 : 2 * hm; OVF = 0;
+    bool ok = BO ? b1(kd, m, &b->B, l, H, cx, cy, h, 12, &s, CB_) >= 0 : y1run(kd, m, &b->B, l, H, cx, cy, h, 12, &s, &lf); if (ok) { OVF = 0; NMUL = 0; long e = ry1(kd, m, &b->B, l, H, 40, &s, 0, cx, cy, h); if (OVF || e != s.n) { ok = false; fprintf(stderr, "reader %ld %ld\n", e, s.n); } }
+    if (ok) { printf("1 %lld %ld ", NMUL, s.n); if (s.n) hex(stdout, &s); else fputs("0", stdout); putchar('\n'); } else puts("0"); fflush(stdout); OVF = 0; free(s.b); }
+  return 0; }

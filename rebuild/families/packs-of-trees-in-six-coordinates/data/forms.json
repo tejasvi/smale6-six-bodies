@@ -1,0 +1,18 @@
+[
+{
+"start": "/- {{name}}: certificates of {{count}} trees of boxes,\n   each in a namespace of its own. -/\nimport NSO2GbUVDFChkB_v2\nimport NSVUPPack6_v1\nimport NSO2WPackGlue_v2\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\n",
+"tree": "namespace Smale6AllMasses.CaseIpB2.NSO2.Cert.{{name}}\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2W\nopen Smale6AllMasses.CaseIpB2.NSVUP.Pack6\n\nnoncomputable def R : Box6 := ({ {{box}} } : Box6)\nnoncomputable def T0 : NSTree := unpackT6 (nat_lit 0x{{T0}})\nnoncomputable def EL : List (Prod Box6 Nat) := (Smale6AllMasses.CaseIpB2.NSWV.GbUVDF.ChkB2.treeCheck 0 R 255 T0).2\nnoncomputable def TR : List Nat := [{{TR}}]\nnoncomputable def ok (j : Nat) : Bool := PackW.okB (Smale6AllMasses.CaseIpB2.NSWV.GbUVDF.ChkB2.treeCheck 0 (EL.getD j (R, 0)).1 255 (unpackT6 (TR.getD j 0)))\n\n{{checks}}\nend Smale6AllMasses.CaseIpB2.NSO2.Cert.{{name}}\n",
+"check": "theorem c{{j}} : ok {{j}} = true := by decide +kernel\n",
+"between": ", ",
+"gap": "\n",
+"end": ""
+},
+{
+"start": "/- {{name}}: certificates of {{count}} trees of boxes,\n   each in a namespace of its own. -/\nimport NSO2GbUVDFChkB_v2\nimport NSVUPPack6_v1\nimport NSO2WPackGlue_v2\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\n",
+"tree": "namespace Smale6AllMasses.CaseIpB2.NSO2.Cert.{{name}}\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2W\nopen Smale6AllMasses.CaseIpB2.NSVUP.Pack6\n\nnoncomputable def R : Box6 := ({ {{box}} } : Box6)\nnoncomputable def T0 : NSTree := unpackT6 (nat_lit 0x{{T0}})\nnoncomputable def EL : List (Prod Box6 Nat) := (Smale6AllMasses.CaseIpB2.NSWV.GbUVDF.ChkB2.treeCheck 0 R 255 T0).2\nnoncomputable def TR : List Nat := [{{TR}}]\nnoncomputable def ok (j : Nat) : Bool := PackW.okB (Smale6AllMasses.CaseIpB2.NSWV.GbUVDF.ChkB2.treeCheck 0 (EL.getD j (R, 0)).1 255 (unpackT6 (TR.getD j 0)))\n\n{{checks}}\nend Smale6AllMasses.CaseIpB2.NSO2.Cert.{{name}}\n",
+"check": "theorem c{{j}} : ok {{j}} = true := by decide +kernel\n",
+"between": ", ",
+"gap": "",
+"end": ""
+}
+]

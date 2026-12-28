@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch assembled`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/files.tsv.zst	3458050	367dd80c92bdf5442c847b980433170e17f887403a6624b3d06a2c0276076a89	tables.9503.tar
+data/parts.tsv.zst	29260413	fa9dbfa2b34e523806e74b229cacd81e287dc9cd343fad548010759d28169777	tables.9503.tar
+data/sums_and_imports_of_parts.tsv.zst	263804387	78f97ef2ca81657d5b63cd05eaa500988dbf3659baf06d70c1f6ca1eabb9b1f3	tables.9503.tar

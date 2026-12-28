@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/links-between-tubes-and-census`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tubes/PK2/R0TSD00045.lean	685336	2a3f31fae818e4787d7fbf64e5f43ac27ea3ee3015bab27eb1db7ed29ae8b11f	tables.10309.tar
+data/tubes/SMT/C0F0/B000.lean	776339	3e32fd488e8f20edf4b1e23ce96611cc17eafc90984671199457050f92a31ad6	tables.10309.tar
+data/tubes/TCP/c_76.lean	624616	647f42237c1d8c2a7b44ec7653c189ec718022a45b42818d38774bfd45f89320	tables.10309.tar

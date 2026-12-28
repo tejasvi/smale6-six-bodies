@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/checking-files-of-the-apex-cones`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/pieces.xz	3518480	57fa41eb59f00e69e78b304b4339d4d3edb20a761593a7de93bb167639545fab	tables.10705.tar
+data/sums.tsv.xz	13089288	418004e9243465b6839bdebffe39076222c8276b965154564e9b8ef1d4293163	tables.10705.tar

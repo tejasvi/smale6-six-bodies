@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/root-certificates-in-three-parameters`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/table-01.zst	1891530183	812cfaab8b19dabac557adbd70b57e928b4ffede1d33c9a2067e2f385d93cf03	root-certificates-in-three-parameters.table-01.zst
+data/table-02.zst	1890339892	8846775422fc0b42a9dc1a4def5d453718aaf1269bd56b62a747b87d3bf86dff	root-certificates-in-three-parameters.table-02.zst
+data/table-03.zst	1874991882	9de808dd7aaeb825b97cc34fe5400ccc3f5c7e73d503884a2ed4062fbcbb40d5	root-certificates-in-three-parameters.table-03.zst
+data/table-04.zst	1897159967	06ee11ec23935a730b2adbb38ea33d415527178d64d978ee4e8b2aa9e5671bfd	root-certificates-in-three-parameters.table-04.zst
+data/table-05.zst	842177433	ce4130049f0c939a813a58bbf790d745f9c9ce67277a9034e18e5063019c680a	root-certificates-in-three-parameters.table-05.zst
+samples/FLW494/K/F2_930030b1_r2xc0b1c1b1c1c0a1c0a0b1c1b1c0b1b1_L137_L176/M0.lean	813565	0001c06e7965008a325e9b3a0eead90a2737c1391998f07c68cddc876ae6516f	tables.10309.tar
+samples/FLW494/KT/P6217t_xa0c0b0a1c1a1c1b1_L361_L448_L449/M7.lean	574656	037078b883c51947d2453d316153a398744aee0c4fd154e437c2e8a07b23199a	tables.10309.tar

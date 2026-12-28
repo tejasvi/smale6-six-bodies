@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/three-solutions-in-one-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/EKT3/RC3/T847.lean	542400	09a1f257378485bd2c67551d643e09a096f12c5b81468944dd15781363918c78	tables.10309.tar
+samples/EKT3/TW/M0.lean	544881	f4d71e1d25661925d0fe6cb0234c7b3ccbf2e408df0ced186b7374349483a8f5	tables.10309.tar
+samples/EKTQ/I3/M0.lean	702185	6f558ed868bc2da144c74f1538412eb3bc72c04efa126f27cd95f8407dd9d6df	tables.10309.tar
+samples/EKTQ/I3C/M0.lean	544354	280f7460eae194d848653d4cfe39c952585fdf48f66de6b020c64e08bfe72566	tables.10309.tar

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/packed-pieces-of-further-corner-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/pieces.txt.xz	26049140	7d3849ddcf02ec4d86f829760ec92c9fba05241eeb55cf8d11bd18876ddd7d47	tables.10006.tar
+data/texts.xz	2371952	982008ff5e83c31e959e3f04406215565819a9fd47382ba541e583ed3526a1a7	tables.10006.tar

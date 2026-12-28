@@ -1,0 +1,3 @@
+^HVRKM\.CoreKill\.Block.*	3031	texts	HVRKM.CoreKill.Cell..	-j 1 -DElab.async=false	Joins the units over one block of cells of the parameter grid into one statement.
+^HVRKM\.CoreKill\.Cell.*	10910	texts	the assembly of the core	-j 1 -DElab.async=false	Joins the units and blocks over one cell (i, j, k) of the parameter grid, for all four roots of the quartic equation: no curve of solutions with positive masses ends at a point of the two-cluster kind over this cell, with the same exceptions (theorem kill: HREST.Light.CellKill).
+^HVRKM\.(?!CoreKill\.).*	80	library	all of the above	-	General definitions and lemmas of the core, written by hand.

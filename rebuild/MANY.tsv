@@ -1,0 +1,146 @@
+# How the program of a folder is called once for many files, for folders without a make_many.sh: folder TAB command. The command runs in the folder, by bash -c, with NAMES (the absolute path of a file with one module name a line), OUT (the absolute path of the folder for the texts) and JOBS (how many processes) in its environment. rebuild.py reads this table; every line was tried as it stands here.
+families/balls-without-a-solution	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/box-certificates-rotated-chart	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh --all "$1" "$OUT"' _
+families/box-certificates-rotated-chart-first-files	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh --all "$1" "$OUT"' _
+families/boxes-beside-an-edge-y-below-one	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/boxes-by-sizes-second-part	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} bash make.sh --list {} "$OUT"
+families/boxes-by-sizes-third-part	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} bash make.sh --list {} "$OUT"
+families/boxes-cut-into-leaves-printed-from-trees	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/boxes-near-u-infinity-joined	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} env LANES=1 bash make.sh list {} "$OUT"
+families/boxes-of-one-unit-put-together	bash make.sh --all "$NAMES" "$OUT" "$JOBS"
+families/boxes-with-216-solutions	bash make.sh "$NAMES" "$OUT" "$JOBS"
+families/cells-and-box-trees-input-33	if [ $(wc -l < "$NAMES") -ge 21000 ]; then bash make.sh all "$OUT"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/cells-and-columns-from-one-tree-each	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cells-around-one-solution-three-parameters	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cells-for-the-light-body	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cells-four-to-a-file-input-33	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cells-in-corner-and-band-charts	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cells-in-escape-coordinates	bash make.sh "@$NAMES" "$OUT"
+families/cells-junctions-groups-type-d	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cells-near-a-growth-line	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cells-of-leaves-with-one-root-each	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cells-of-single-solutions-in-a-corner-chart	bash make.sh "$NAMES" "$OUT" "$JOBS"
+families/cells-of-single-solutions-in-a-strip-chart	bash make.sh "$NAMES" "$OUT" "$JOBS"
+families/cells-of-single-solutions-in-a-third-chart	bash make.sh "$NAMES" "$OUT" "$JOBS"
+families/cells-of-single-solutions-in-two-scaled-charts	bash make.sh "$NAMES" "$OUT" "$JOBS"
+families/cells-of-the-mass-ratios-second-part	"${PYTHON:-python3}" -B program/write_module.py --list "$NAMES" "$OUT" "$JOBS"
+families/cells-of-trees-over-root-boxes	bash make.sh --list "$NAMES" "$OUT" "$JOBS"
+families/cells-on-five-charts	python3 -B program/cells.py -l "$NAMES" "$OUT" "$JOBS"
+families/cells-with-a-record-for-every-solution	"${PYTHON:-python3}" -B program/write.py "$OUT" --list "$NAMES" "$JOBS"
+families/cells-with-three-tests	bash make.sh --list "$NAMES" "$OUT" "$JOBS"
+families/cells-written-from-box-and-system	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/certificates-and-tight-records-from-their-boxes	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/certificates-far-region	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh "@$1" "$OUT"' _
+families/certificates-in-two-field-widths	if [ $(wc -l < "$NAMES") -ge 6100 ]; then bash make.sh all "$OUT" "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/certificates-in-two-field-widths-part-two	if [ $(wc -l < "$NAMES") -ge 2900 ]; then bash make.sh all "$OUT" "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/certificates-of-covers-in-five-parameters	awk -F"\t" 'NR==FNR{t[$1];next}{s=$1;while(s!=""&&!(s in t))s=substr(s,1,length(s)-1);if(n[s]++<20)a[s]=a[s]" "$1}END{for(s in n)if(n[s]>20)print s;else{k=split(a[s],b," ");for(i=1;i<=k;i++)print b[i]}}' data/trees.tsv "$NAMES" | xargs -r -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'
+families/certificates-of-four-families-from-stored-numbers	python3 -B program/texts.py -l "$NAMES" "$OUT" "$JOBS"
+families/certificates-of-many-smaller-trees-of-boxes	awk -F"\t" 'NR==FNR{t[$1];next}{s=$1;while(s!=""&&!(s in t))s=substr(s,1,length(s)-1);if(n[s]++<20)a[s]=a[s]" "$1}END{for(s in n)if(n[s]>20)print s;else{k=split(a[s],b," ");for(i=1;i<=k;i++)print b[i]}}' data/trees.tsv "$NAMES" | xargs -r -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'
+families/certificates-of-one-chart-for-24-labels	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/certificates-of-trees-in-charts-near-infinite-u	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/certificates-of-trees-in-five-parameters	awk '{s=$1;sub(/_[0-9]+$/,"",s);if(n[s]++<20)a[s]=a[s]" "$1}END{for(s in n)if(n[s]>20)print s;else{k=split(a[s],b," ");for(i=1;i<=k;i++)print b[i]}}' "$NAMES" | xargs -r -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'
+families/certificates-of-trees-on-faces-and-slices	awk -F"\t" 'NR==FNR{t[$1];next}{s=$1;while(s!=""&&!(s in t))s=substr(s,1,length(s)-1);if(n[s]++<20)a[s]=a[s]" "$1}END{for(s in n)if(n[s]>20)print s;else{k=split(a[s],b," ");for(i=1;i<=k;i++)print b[i]}}' data/trees.tsv "$NAMES" | xargs -r -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'
+families/certificates-of-whole-boxes-beside-the-line-e-0	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} "${PYTHON:-python3}" -B program/cells.py --list {} "$OUT"
+families/certified-cells-of-tubes-round-a-collapse	if [ $(wc -l < "$NAMES") -ge 180 ]; then bash make.sh all "$OUT" "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/checking-files-of-the-apex-cones	awk '{s=$1;sub(/_S[0-9]+_v[0-9]+$/,"",s);if(n[s]++<20)a[s]=a[s]" "$1}END{for(s in n)if(n[s]>20)print s;else{k=split(a[s],b," ");for(i=1;i<=k;i++)print b[i]}}' "$NAMES" | xargs -r -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'
+families/closing-files-for-double-solutions	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/clusters-of-one-region-joined-by-point-certificates	python3 -B program/texts.py -l "$NAMES" "$OUT" "$JOBS"
+families/clusters-of-solutions-joined-by-point-certificates	python3 -B program/texts.py -l "$NAMES" "$OUT" "$JOBS"
+families/collar-certificates-printed-from-tables	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/common-boxes-of-the-core-cells	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/contacts-of-leaves-at-single-points	bash make.sh --all "$NAMES" "$OUT" "$JOBS"
+families/corner-cells-roots-tiles-and-checks	if [ $(wc -l < "$NAMES") -ge 7700 ]; then bash make.sh all "$OUT"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/corner-certificates-over-divided-rectangles	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'JOBS=1 bash make.sh "@$1" "$OUT"' _
+families/corner-leaves-printed-from-tables	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cover-trees-in-six-coordinates	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/cover-trees-on-rectangles-fifth-part	if [ $(wc -l < "$NAMES") -ge 5700 ]; then seq 0 $((JOBS-1)) | xargs -P "$JOBS" -I{} bash make.sh all "$OUT" {} "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/cover-trees-on-rectangles-fourth-part	if [ $(wc -l < "$NAMES") -ge 2500 ]; then seq 0 $((JOBS-1)) | xargs -P "$JOBS" -I{} bash make.sh all "$OUT" {} "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/cover-trees-on-rectangles-third-part	if [ $(wc -l < "$NAMES") -ge 16000 ]; then seq 0 $((JOBS-1)) | xargs -P "$JOBS" -I{} bash make.sh all "$OUT" {} "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/discs-of-the-near-records	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/exclusion-trees-for-large-mu2-and-small-quotients	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/exclusion-trees-in-cone-charts	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/exclusion-trees-in-ring-and-seam-lanes	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/exclusion-trees-in-zoom-charts-with-many-roots	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/exclusion-trees-of-single-boxes	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/exclusion-trees-where-mu2-u-is-small	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/exclusions-of-lifts	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh - "$OUT" < "$1"' _
+families/exclusions-over-certificates-of-the-far-region	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh "@$1" "$OUT"' _
+families/extended-tubes-beside-the-second-root-curve	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} "${PYTHON:-python3}" -B program/cells.py --list {} "$OUT"
+families/facts-of-tube-families-on-boxes	if [ $(wc -l < "$NAMES") -ge 2700 ]; then bash make.sh all "$OUT"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/far-pieces-of-the-corner-cover	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/far-poles-corner-chart	"${PYTHON:-python3}" -B program/write_one.py --list "$NAMES" "$OUT" "$JOBS"
+families/far-records-beside-three-equal-masses	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'THREADS=1 bash make.sh "@$1" "$OUT"' _
+families/files-with-tiles-of-many-families	if [ $(wc -l < "$NAMES") -ge 970 ]; then bash make.sh all "$OUT" "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/finished-tubes-of-the-outer-part	if [ $(wc -l < "$NAMES") -ge 2200 ]; then bash make.sh all "$OUT" "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/forms-over-certificates	"${PYTHON:-python3}" -B program/write_many.py "$NAMES" "$OUT" "$OUT:data/certificates" "$JOBS"
+families/half-planes-and-covers-of-corner-pieces	if [ $(wc -l < "$NAMES") -ge 530 ]; then bash make.sh all "$OUT"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/joined-records-close-pairs-all	if [ $(wc -l < "$NAMES") -ge 7300 ]; then bash make.sh --all "$OUT"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/joins-of-cells-from-their-trees	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/joints-of-packed-box-trees	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh "@$1" "$OUT"' _
+families/kills-of-certified-tubes	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/kills-of-certified-tubes-on-trees	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/kills-of-single-tubes	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/leaves-in-chunks-tested-by-the-kernel	bash make.sh --all "$NAMES" "$OUT" "$JOBS"
+families/leaves-of-small-tubes-by-pairs-of-signs	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/leaves-of-the-collar-chart	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/leaves-of-the-corner-charts	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/leaves-with-forms-of-first-and-second-order	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/lifts-rays-and-corners	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/links-along-common-sides-of-many-families	if [ $(wc -l < "$NAMES") -ge 1400 ]; then bash make.sh all "$OUT"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/more-boxes-closed-by-determinant-trees	if [ $(wc -l < "$NAMES") -ge 3000 ]; then bash make.sh all "$OUT" "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/more-certified-cells-on-four-charts	python3 -B program/cells.py -l "$NAMES" "$OUT" "$JOBS"
+families/near-cells-from-box-and-root	if [ $(wc -l < "$NAMES") -ge 19000 ]; then LANES="$JOBS" bash make.sh all "$OUT"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/neck-columns-cells-and-leaves	python3 -B program/texts.py -l "$NAMES" "$OUT" "$JOBS"
+families/one-zero-boxes-in-layer-charts	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/packed-trees-of-boxes-with-exact-tests	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} env LANES=1 bash make.sh list {} "$OUT"
+families/packed-trees-of-the-zoom-chart	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/pair-boxes-tubes-and-stitches	if [ $(wc -l < "$NAMES") -ge 980 ]; then bash make.sh all "$OUT" "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/pair-tubes-saved-numbers	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/pairs-of-solutions-at-a-fold-near-a-vanishing-mass	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/records-excluded-at-the-heavy-edge	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/records-of-leaves-two-near-bodies-from-roots	LANES="$JOBS" bash make.sh list "$NAMES" "$OUT"
+families/records-of-parts-of-the-neck-boxes	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh "list:$1" "$OUT"' _
+families/records-with-own-roots-over-parts	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh "list:$1" "$OUT"' _
+families/regions-of-tip-cells	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} bash make.sh --list {} "$OUT"
+families/roots-over-corner-boxes	bash make.sh --list "$NAMES" "$OUT" "$JOBS"
+families/rows-of-certified-solutions	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/seam-squares-with-sixteen-sheets	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh "@$1" "$OUT"' _
+families/second-certificates-of-finished-tubes	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/sheets-of-one-zero-over-rectangles	if [ $(wc -l < "$NAMES") -ge 1600 ]; then bash make.sh all "$OUT" "$JOBS"; else xargs -a "$NAMES" -d "\n" -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'; fi
+families/sheets-of-solutions-in-four-more-families	"${PYTHON:-python3}" -B program/texts.py -l "$NAMES" "$OUT" "$JOBS"
+families/sheets-of-solutions-in-seven-more-families	"${PYTHON:-python3}" -B program/texts.py -l "$NAMES" "$OUT" "$JOBS"
+families/side-trees-on-sharper-tubes	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/single-tubes-along-one-face-curve	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/slab-kills-of-one-strip	bash make.sh list "$NAMES" "$OUT" "$JOBS"
+families/solution-sheets-over-cells-in-two-parameters	bash make.sh --all "$NAMES" "$OUT" "$JOBS"
+families/solutions-followed-in-the-lower-neck	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh "@$1" "$OUT"' _
+families/solutions-near-a-vanishing-first-mass	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/special-squares-by-a-second-search	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/squares-near-a-zero-weight	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/strip-tiles-meeting-points	sort -t_ -k2,2 -k3 "$NAMES" | awk -F_ '{new = ($2 != t || n >= 300); if (new) n = 0; n++; t = $2; printf "%s%s", (NR == 1 ? "" : new ? "\n" : " "), $0} END {print ""}' | xargs -P "$JOBS" -L 1 bash -c 'bash make.sh "$1" "$OUT" "${@:2}"' _
+families/subtrees-of-tests-over-boxes	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/tail-records-and-pieces	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/tests-and-joins-of-the-near-roots	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} bash make.sh {} "$OUT"
+families/tests-and-theorems-beside-certified-cells	bash make.sh --all "$NAMES" "$OUT" "$JOBS"
+families/tests-beside-cells-in-corner-charts	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/tiles-class-at-infinity	PROCESSES="$JOBS" bash make.sh "$NAMES" "$OUT"
+families/tiles-discs-and-boxes	sort -t_ -k2,2 -k3 "$NAMES" | awk -F_ '{new = ($2 != t || n >= 300); if (new) n = 0; n++; t = $2; printf "%s%s", (NR == 1 ? "" : new ? "\n" : " "), $0} END {print ""}' | xargs -P "$JOBS" -L 1 bash -c 'bash make.sh "$1" "$OUT" "${@:2}"' _
+families/tiles-that-move-with-the-masses	PROCESSES="$JOBS" bash make.sh "$NAMES" "$OUT"
+families/trees-and-certificates-over-face-cells	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh -l "$1" "$OUT"' _
+families/trees-of-boxes-at-a-corner-point	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/trees-of-cases-on-fan-charts	awk '{s=$1;sub(/^NSFan(KM8|K8|G8)/,"",s);sub(/_P?[0-9]+$/,"",s);if(n[s]++<20)a[s]=a[s]" "$1}END{for(s in n)if(n[s]>20)print s;else{k=split(a[s],b," ");for(i=1;i<=k;i++)print b[i]}}' "$NAMES" | xargs -r -n 1 -P "$JOBS" bash -c 'bash make.sh "$0" "$OUT"'
+families/tube-cells	d=$(mktemp -d) && split -e -n r/"$JOBS" "$NAMES" "$d/" && ls "$d"/* | xargs -P "$JOBS" -I{} "${PYTHON:-python3}" -B program/cells.py --list {} "$OUT"
+families/tubes-around-single-solutions-over-boxes-of-masses	bash make.sh --all "$NAMES" "$OUT" "$JOBS"
+families/tubes-at-two-singular-curves	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/tubes-of-solution-classes-on-boxes	python3 -B program/records.py -l "$NAMES" "$OUT" "$JOBS"
+families/tubes-of-solution-classes-on-slabs	python3 -B program/records.py -l "$NAMES" "$OUT" "$JOBS"
+families/tubes-of-the-face-curve	"${PYTHON:-python3}" -B program/write_tubes.py --list "$NAMES" "$OUT" "$JOBS"
+families/tubes-of-two-bodies-falling-together	bash make.sh "$NAMES" "$OUT" "$JOBS"
+families/tubes-on-ring-charts	python3 -B program/leaf.py -l "$NAMES" "$OUT" "$JOBS"
+families/tubes-records-and-leaves-on-parts	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/tubes-up-to-infinite-mass-ratios	bash make.sh --all "$NAMES" "$OUT" "$JOBS"
+families/whole-box-cells-of-the-tail	d=$(mktemp -d) && sort "$NAMES" > "$d/names" && split -e -n l/"$JOBS" "$d/names" "$d/part." && printf "%s\0" "$d"/part.* | xargs -0 -n 1 -P "$JOBS" bash -c 'bash make.sh "@$1" "$OUT"' _
+families/whole-box-certificates-with-short-records	bash make.sh --all "$NAMES" "$OUT" "$JOBS"
+families/wide-leaves-of-the-corner-charts	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/window-cells-of-the-light-chart	bash make.sh "@$NAMES" "$OUT" "$JOBS"
+families/windows-with-taylor-forms	bash make.sh "@$NAMES" "$OUT" "$JOBS"

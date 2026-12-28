@@ -1,0 +1,18 @@
+import WallTubeE1_h4s2port_v1
+import WallTubePack_h4s2port_v1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option Elab.async false
+
+/-! %NAME% (t11lean2 e1new_tube_emit_v1 = h4s2port e1tube_emit_v3): E1 cross escape tube DATA, %TABLE% row %ROW% (x2 in [%FROM%, %TO%]), arm %ARM%:
+tile certificates T<k>_<j> (tile k, x2 sub-column j) with tree values V<k>_<j>, face tiles F<n> with values VF<n>. -/
+
+namespace %NAME%
+open HpureE3Zone2 WallE1 WallTube WallTube2 WallTube3 WallTubeE1 WallTubePack
+
+%TILES%
+
+end %NAME%
+

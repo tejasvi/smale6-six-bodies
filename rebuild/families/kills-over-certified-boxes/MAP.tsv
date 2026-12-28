@@ -1,0 +1,2 @@
+HDP1\.KD\.KS\..*	197808	program	X12HD.Dg39_3a521155 (input 3)	--threads=1 -DElab.async=false	for certificates of single solutions: a test in whole numbers over a tree of small boxes, which shows that the blocks of the solution satisfy the size condition F2HD.SizeOKb (2528/10000) (theorems k0, k1, ..; larger trees in parts)
+HDP1\.KD\.K\..*	70755	program	X12HD.Dg39_3a521155 (input 3)	--threads=1 -DElab.async=false	the same for certificates of pairs of solutions

@@ -1,0 +1,14 @@
+# names	files	way	used by	options	what such a file says
+list:names/trees-01.xz	69	program	input 1, by way of NSTopFinalP06_v16	-DElab.async=false ?	some hundred to some ten thousand trees of cuts, stored in eight long whole numbers, and the functions that read them
+list:names/trees-02.xz	16	program	input 1, by way of NSTopFinalP06b_v8	-DElab.async=false ?	some hundred to some ten thousand trees of cuts, stored in eight long whole numbers, and the functions that read them
+list:names/parts-01.xz	12662	program	input 1, by way of NSTopFinalP06_v16	-DElab.async=false ?	kernel checks of a part of the portions of these trees and of their first boxes: okRangeG okAt a n = true, okRangeG okRoot a n = true
+list:names/parts-02.xz	8676	program	input 1, by way of NSTopFinalP06b_v8	-DElab.async=false ?	kernel checks of a part of the portions of these trees and of their first boxes: okRangeG okAt a n = true, okRangeG okRoot a n = true
+list:names/parts-03.xz	870	program	input 1, by way of NSTopFinalP06_v16, NSTopFinalP06b_v8	-DElab.async=false ?	kernel checks of a part of the portions of these trees and of their first boxes: okRangeG okAt a n = true, okRangeG okRoot a n = true
+list:names/joined-01.xz	69	program	input 1, by way of NSTopFinalP06_v16	-DElab.async=false ?	no point outside the region has its zoom coordinates in the box of any of these trees: RootOKZ Reg qc (rootBoxR i)
+list:names/joined-02.xz	16	program	input 1, by way of NSTopFinalP06b_v8	-DElab.async=false ?	no point outside the region has its zoom coordinates in the box of any of these trees: RootOKZ Reg qc (rootBoxR i)
+list:names/boxes-01.xz	1644	program	input 1, by way of NSTopFinalP06_v16	-DElab.async=false ?	the boxes of these trees are the boxes of a table that another file uses: rootBox i = zroot.. i (2 of them stored text)
+list:names/boxes-02.xz	182	program	input 1, by way of NSTopFinalP06b_v8	-DElab.async=false ?	the boxes of these trees are the boxes of a table that another file uses: rootBox i = zroot.. i
+list:names/boxes-03.xz	28	program	input 1, by way of NSTopFinalP06b_v8, NSTopFinalP06_v16	-DElab.async=false ?	the boxes of these trees are the boxes of a table that another file uses: rootBox i = zroot.. i
+list:names/boxes-04.xz	4	program	input 1, by way of NSTopFinalP06b_v8, NSTopFinalP06_v16	-DElab.async=false ?	the boxes of these trees are the boxes of a table that another file uses: rootBox i = zroot.. i
+list:names/final-01.xz	73	program	input 1, by way of NSTopFinalP06_v16	-DElab.async=false ?	the statement of the joining file under the names that other files use: RootOKZ Reg qc (rootBox i) (in four files RootOKR or RootOKG, see README.md)
+list:names/final-02.xz	18	program	input 1, by way of NSTopFinalP06b_v8	-DElab.async=false ?	the statement of the joining file under the names that other files use: RootOKZ Reg qc (rootBox i) (in four files RootOKR or RootOKG, see README.md)

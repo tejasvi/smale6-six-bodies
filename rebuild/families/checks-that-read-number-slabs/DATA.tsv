@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/checks-that-read-number-slabs`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/files.tsv.zst	2587748	6a471cb6c638b008f572e11f63aa43251846d6f173cb86c87a79a88077774eec	tables.10309.tar
+data/new_sums.tsv.zst	4191240	8deae1bc913744f241133dbd2e3b110c7794a543729ef280125e318cc4c172da	tables.10309.tar
+data/slabs-1.tar	1506877440	271e332cb7f5f8c13bbfe8e1fb18d13310d195b767c8b0625d650df831aeae7d	checks-that-read-number-slabs.slabs-1.tar
+data/slabs-2.tar	1392640000	aea19a0a055ef5729c5ed497b5003be727280412bb27d326fd67e37e422166c5	checks-that-read-number-slabs.slabs-2.tar
+data/slabs-3.tar	1720320	904f7ff8297b1410901424a368c31cbedeec1cb4cdca31d8c653eca1ce4b052a	tables.10309.tar
+data/texts.tar.zst	5286988	f1e67ccf3559e2ee002c44e8b47e528fe42f4da511db06a6e52088b5b06e2e7e	tables.10309.tar

@@ -1,0 +1,4 @@
+NPPF1\.RR[3-6][MP][BF]?\..*	387	texts	G1NPA.TOP.UAV1 (inputs 24 to 27)	--threads=1 -DElab.async=false	for each of up to some dozen regions of one part of the corner (named in the namespaces): wherever U passes the test of one far root, one of the listed cells holds the parameters and U
+NPPF1\.R[7-9][MP]B\..*	2989	texts	G1NPA.TOP.UAV1 (inputs 24 to 27)	--threads=1 -DElab.async=false	the same for the regions 7 to 9: wherever U passes the test of one far root, one of the listed cells or whole boxes holds the parameters and U
+NPPF1\.RTR[3-9]B?\..*	784	texts	G1NPA.TOP.UAV1 (inputs 24 to 27)	--threads=1 -DElab.async=false	for each region: the two near and the two far roots U together, each with its cells, so no configuration has its parameters in the region (route, with route_reg: the region is the given one)
+NPPF2RT\..*	1	texts	G1NPA.TOP.UAV1 (inputs 24 to 27)	--threads=1 -DElab.async=false	the same as NPPF1.RTR for one region of its own

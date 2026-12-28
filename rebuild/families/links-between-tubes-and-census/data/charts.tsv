@@ -1,0 +1,12 @@
+# charts whose name does not say how they are scaled: name TAB class TAB powers of 2 above TAB powers of 2 below; "-" = scaled in the parameters (then only the class is needed)
+ChartSE25Mx2V1	Mx2	-	-
+ChartSE25Mix1V1	Mix1	-	-
+ChartSE25Mix3V1	Mix3	-	-
+ChartCSAMix2V1	Mix2	-	-
+ChartCSBMix2V1	Mix2	-	-
+ChartCSAMix3V1	Mix2	-	-
+ChartCSBMix3V1	Mix2	-	-
+ChartSYc6Mix1V1	Mix1	-	-
+ChartSYc8Mix1V1	Mix1	-	-
+ChartSYc6Mix3V1	Mix3	-	-
+ChartSYc8Mix3V1	Mix3	-	-

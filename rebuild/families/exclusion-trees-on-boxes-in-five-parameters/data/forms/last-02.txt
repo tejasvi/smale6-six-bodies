@@ -1,0 +1,25 @@
+/- {{name}}: the statement with the box written out (W0a+QhR3K):
+   root_{{name}} instantiated with Reg := Smale6AllMasses.CaseIpB2.NSVPol.G47DomB3K.RegW0aQB3, boxK 0 = pbox by kdecide%. -/
+import {{name}}Glue
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.Regions
+open Smale6AllMasses.CaseIpB2.NSVPol
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+
+def pbox : Box := {{box}}
+
+theorem boxK0_eq : boxK 0 = pbox := kdecide%
+
+theorem pilot_{{name}} : KillOKPol (Smale6AllMasses.CaseIpB2.NSVPol.W0aAt 1) FibQh Smale6AllMasses.CaseIpB2.NSVPol.G47DomB3K.RegW0aQB3 pbox :=
+  boxK0_eq ▸ root_{{name}} Smale6AllMasses.CaseIpB2.NSVPol.G47DomB3K.RegW0aQB3 (fun _ h => h)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.pilot_{{name}}

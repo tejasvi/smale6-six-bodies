@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-over-49-boxes-in-two-masses`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/frames.tar.zst	419712	4f5032e5e581cde27b6940b1aa412072ebf5c96528cf140194b12d63ac0be1c4	tables.10104.tar
+data/trees.tsv.zst	587451	7bc2d2d01d2474f7c0720ca3d1923f191f0e9868d01d18905f6a1a649f757157	tables.10104.tar

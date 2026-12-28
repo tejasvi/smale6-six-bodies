@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/end-pieces-computed-from-their-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/forms.json.xz	310792	747809402a37ce3cec8d85dabe8aad648c6fa93ac4982e17dd9ceaf0158f652d	tables.10006.tar
+data/lines.xz	101433888	a92d1f7939b2b913a0cb3127442eb93ca902da8ca87c6f226adaf74a646d7a1c	tables.10006.tar

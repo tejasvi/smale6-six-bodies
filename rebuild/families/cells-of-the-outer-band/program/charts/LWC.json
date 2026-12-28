@@ -1,0 +1,1 @@
+{"name": "LWC", "rows": "rows_LWCx_v1.py", "imports": ["B3L.ChartLWCV1", "B3L.CseLWCP", "UEF.UnionV1"], "opens": "B3L", "mk": "B3L.mkLWC", "facts": "B3L.CseLWC.facts", "prog": "B3L.CseLWC", "w": [[-6, -2, 0], [-6, -6, 0], [-42, -26, -4]], "d": 1, "kill": "none"}

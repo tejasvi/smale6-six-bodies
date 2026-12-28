@@ -1,0 +1,6 @@
+(?:HpH2TC|B21C)\.C[0-9a-zA-Z]+\.D[0-9]+	32572	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	up to 200 small boxes of one tube: for each the numbers of a tube about a zero of the equations, and the kernel computes that its test holds (theorem ok)
+(?:HpH2TC|B21C)\.C[0-9a-zA-Z]+\.L	601	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	the list of all small boxes of one tube, and that all their tests hold (theorem hS)
+(?:HpH2TC|B21C)\.C[0-9a-zA-Z]+\.K[0-9]+	67054	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	small parts of the tree of boxes, up to 16 small boxes each: they fill the part and fit together along its cuts, computed in the kernel
+(?:HpH2TC|B21C)\.C[0-9a-zA-Z]+\.S[0-9]+	2362	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	further knots of a large tree of boxes, each with the test that both sides fit together along its cut
+(?:HpH2TC|B21C)\.C[0-9a-zA-Z]+\.Tree	601	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	the whole tree of one tube and the certificate for its box (theorem cert_ok)
+(?:HpH2TC|B21C)\.C[0-9a-zA-Z]+\.Tube	601	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	the four facts of a valid tube over the box, for an ordinary zero and one explicit collinear zero together (theorem tube_ok)

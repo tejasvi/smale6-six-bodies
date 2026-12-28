@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-that-empty-boxes-of-positions`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/T85G1R1/DataGA16S7347.lean	372064	707cd190f30735f16e0ea989dae947a1c572d92eed6b5bae55d1ef48fc2f5d24	tables.10309.tar

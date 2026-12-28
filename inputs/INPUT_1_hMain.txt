@@ -1,0 +1,1682 @@
+INPUT 1
+theorem Smale6AllMasses.CaseIpB2.NSTop.FinalI6i.HMain_v1.hMain
+module NSTopFinalHMain_v1
+class 147 of the files, diagram 94 of Chang and Chen: nondegenerate, both sides of the relation of order two are 0, the sign s_3 different from s_1 = s_2, the forces of 5 and 6 on the bodies 2 and 3 accelerate them differently, not both m5 = m6 and P_45 = P_46: no end
+
+STATEMENT, printed by Lean out of the compiled file:
+  Smale6AllMasses.CaseIpB2.CanonicalMixedRed.CaseIpB2CanonicalMixedNonSliceMainTarget_v1
+
+OWN DEFINITIONS THAT IT USES: 274; NAMES FROM LEAN AND MATHLIB: 203
+
+## ACCurveDVRPlaceBridge_v1 | inductive | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace : (K : Type u_1) →
+  (O_p : Type u_2) →
+    (K_p : Type u_3) → [inst : Field K] → [inst_1 : CommRing O_p] → [inst_2 : Field K_p] → [Algebra K O_p] → [Algebra K K_p] → Type (max (max u_1 u_2) u_3)
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.ev0 : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p →+* K
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.4
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.inj : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p →+* K_p
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.1
+## ACCurveDVRPlaceBridge_v1 | constructor | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.mk : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] →
+            [inst_3 : Algebra K O_p] →
+              [inst_4 : Algebra K K_p] →
+                (inj : O_p →+* K_p) →
+                  (∀ (c : K), inj ((Algebra.algebraMap K O_p) c) = (Algebra.algebraMap K K_p) c) →
+                    Function.Injective ⇑inj →
+                      (ev0 : O_p →+* K) →
+                        (∀ (c : K), ev0 ((Algebra.algebraMap K O_p) c) = c) →
+                          (pi_u : O_p) →
+                            ev0 pi_u = 0 →
+                              ¬inj pi_u = 0 →
+                                (∀ (u : O_p), ∃ t, u = (Algebra.algebraMap K O_p) (ev0 u) + pi_u * t) → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.pi_u : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.6
+## ACCurveDVRPlaceBridge_v1 | inductive | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint : {R : Type u_1} → {K_p : Type u_2} → [inst : CommRing R] → [inst_1 : Field K_p] → [Algebra R K_p] → R → R → R → R → R → R → Type u_2
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.E_val : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] → [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.4
+## ACCurveDVRPlaceBridge_v1 | constructor | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.mk : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] →
+          {m0 m1 m2 m3 m4 m5 : R} →
+            (z w : Fin 6 → K_p) →
+              (p : Fin 6 → Fin 6 → K_p) →
+                (E_val : K_p) →
+                  (∀ (i j : Fin 6), p i j = p j i) →
+                    (∀ (i : Fin 6),
+                        Smale6AllMasses.Cell147PsubDeduction.acForce6
+                            (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                              ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5))
+                            z p i =
+                          0) →
+                      (∀ (i : Fin 6),
+                          Smale6AllMasses.Cell147PsubDeduction.acForce6
+                              (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                                ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5))
+                              w p i =
+                            0) →
+                        (∀ (i j : Fin 6), ¬i = j → p i j ^ 2 * (z i - z j) * (w i - w j) - 1 = 0) →
+                          (let mKp := fun i ↦
+                              Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                                ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5) i;
+                            mKp 0 * mKp 1 * p 0 1 + mKp 0 * mKp 2 * p 0 2 + mKp 0 * mKp 3 * p 0 3 + mKp 0 * mKp 4 * p 0 4 + mKp 0 * mKp 5 * p 0 5 +
+                                                    mKp 1 * mKp 2 * p 1 2 +
+                                                  mKp 1 * mKp 3 * p 1 3 +
+                                                mKp 1 * mKp 4 * p 1 4 +
+                                              mKp 1 * mKp 5 * p 1 5 +
+                                            mKp 2 * mKp 3 * p 2 3 +
+                                          mKp 2 * mKp 4 * p 2 4 +
+                                        mKp 2 * mKp 5 * p 2 5 +
+                                      mKp 3 * mKp 4 * p 3 4 +
+                                    mKp 3 * mKp 5 * p 3 5 +
+                                  mKp 4 * mKp 5 * p 4 5 -
+                                E_val =
+                              0) →
+                            Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.p : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.3
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.w : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.2
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.z : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.1
+## CC6End147Energy_l6e8_v4 | def | L8.H147E.E0Of : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m0 m1 m2 m3 m4 m5 st ↦
+  m0 * m4 * st.D0_4 + m0 * m5 * st.D0_5 + m4 * m5 * st.D4_5 + m1 * m2 * st.D1_2 + m1 * m3 * st.D1_3 + m1 * m5 * st.D1_5 + m2 * m3 * st.D2_3 + m2 * m5 * st.D2_5 +
+    m3 * m5 * st.D3_5
+## CC6End147Energy_l6e8_v4 | def | L8.H147E.End147E : (m0 m1 m2 m3 m4 m5 : ℝ) → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5 → Prop
+   := fun m0 m1 m2 m3 m4 m5 Eend ↦
+  ∃ e,
+    0 < e ∧
+      Eend.pt.E_val = (Algebra.algebraMap ℝ (LaurentSeries ℂ)) e ∧
+        L8.H147E.E0Of (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace Eend) = ↑e ∧
+          (m0 * m1 + m0 * m2 + m0 * m3 + m0 * m4 + m0 * m5 + m1 * m2 + m1 * m3 + m1 * m4 + m1 * m5 + m2 * m3 + m2 * m4 + m2 * m5 + m3 * m4 + m3 * m5 + m4 * m5) ^ 3 ≤
+            (m0 + m1 + m2 + m3 + m4 + m5) * e ^ 3
+## CaseIpB2CanonicalMixedRed_v1 | def | Smale6AllMasses.CaseIpB2.CanonicalMixedRed.CaseIpB2CanonicalMixedNonSliceMainTarget_v1 : Prop
+   := ∀ (m0 m1 m2 m3 m4 m5 : ℝ) (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  Smale6AllMasses.CaseIpB2.CaseIpOffDiagHyp m0 m1 m2 m3 m4 m5 Eend →
+    ∀ (a1 a2 a3 : ℝ) (Em : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace (m0 / m5) a1 a2 a3 (m4 / m5) 1)
+      (P' : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ (PowerSeries ℂ) (LaurentSeries ℂ))
+      (Fend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P' (m0 / m5) a1 a2 a3 (m4 / m5) 1),
+      Smale6AllMasses.CaseIpB2.CaseIpB2QuadEndData_v3 (m0 / m5) a1 a2 a3 (m4 / m5) Em P' Fend →
+        a1 ≤ a2 →
+          have st' := Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend;
+          have c1_raw := st'.D1_4 / st'.D0_1;
+          have l3 := (1 + c1_raw ^ 3) / (1 - c1_raw ^ 3);
+          have s := st'.D1_5;
+          have p := st'.D2_5 / s;
+          have q := st'.D3_5 / s;
+          have T := s ^ 3;
+          have iu := 1 / st'.D0_2;
+          have iv := 1 / st'.D0_3;
+          have eta0 := s ^ 2 * st'.Y7_1;
+          have B_hat := 1 + ↑(a2 / a1) * p ^ 3 * (1 / (iu ^ 2 * p ^ 2)) + ↑(a3 / a1) * q ^ 3 * (1 / (iv ^ 2 * q ^ 2));
+          have alpha := st'.D0_5 / st'.D0_4;
+          st'.D2_4 / st'.D0_2 = c1_raw →
+            st'.D3_4 / st'.D0_3 = -c1_raw →
+              0 < c1_raw.im →
+                l3.im < 0 →
+                  Complex.normSq l3 = 1 →
+                    ¬(1 / st'.D0_3) ^ 3 - l3 * (1 / st'.D0_2) ^ 3 = 0 →
+                      ¬(m0 / m5 = m4 / m5 ∧ st'.D4_5 = st'.D0_5) →
+                        H147C.L3.yRel (m0 / m5) a1 a2 a3 (m4 / m5) 1 st' = 0 → ¬st'.Y7_1 = 0 → ↑a1 * (B_hat * T) = (alpha ^ 3 - 1) * eta0 → False
+## CaseIpB2OffDiagBridge_v3 | inductive | Smale6AllMasses.CaseIpB2.CaseIpB2QuadEndData_v3 : (m0 a1 a2 a3 m4 : ℝ) →
+  Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 a1 a2 a3 m4 1 →
+    (P' : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ (PowerSeries ℂ) (LaurentSeries ℂ)) →
+      Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P' m0 a1 a2 a3 m4 1 → Prop
+## CaseIpB2OffDiagBridge_v3 | constructor | Smale6AllMasses.CaseIpB2.CaseIpB2QuadEndData_v3.mk : ∀ {m0 a1 a2 a3 m4 : ℝ} {Em : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 a1 a2 a3 m4 1}
+  {P' : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ (PowerSeries ℂ) (LaurentSeries ℂ)}
+  {Fend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P' m0 a1 a2 a3 m4 1},
+  0 < m0 →
+    0 < a1 →
+      0 < a2 →
+        0 < a3 →
+          0 < m4 →
+            (∀ (u : PowerSeries ℂ), ¬P'.ev0 u = 0 → IsUnit u) →
+              L8.H147E.End147E m0 a1 a2 a3 m4 1 Em →
+                L8.H147E.End147E m0 a1 a2 a3 m4 1 (H147C.Conj.conjEnd Em) →
+                  H147C.Lift5v2.BkAgree
+                      (Smale6AllMasses.Cell147Branch5.cell147StateScaleXY
+                        (1 / (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace Em).X8_1)
+                        (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace Em).X8_1
+                        (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace Em))
+                      (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend) →
+                    (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_1 = 1 →
+                      (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).Y8_1 = -1 →
+                        (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D0_1 = 1 →
+                          Smale6AllMasses.Cell147FiberClosure.Cell147All28LeadPred (↑m0) (↑a1) (↑a2) (↑a3) (↑m4) 1
+                              (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend) →
+                            ¬Smale6AllMasses.Cell147BlockK.det5
+                                    (Smale6AllMasses.Cell147BlockK.jk2Mat (↑a1) (↑a2) (↑a3) 1 (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend)) =
+                                  0 →
+                              H147C.Lift5v2.CaseIpCoreRows m0 a1 a2 a3 m4 1 (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend) →
+                                ↑a1 * (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_1 *
+                                          ((Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D0_1 ^ 3 -
+                                            (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D1_4 ^ 3) +
+                                        ↑a2 * (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_2 *
+                                          ((Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D0_2 ^ 3 -
+                                            (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D2_4 ^ 3) +
+                                      ↑a3 * (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_3 *
+                                        ((Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D0_3 ^ 3 -
+                                          (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D3_4 ^ 3) =
+                                    0 →
+                                  (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_3 *
+                                            Smale6AllMasses.Cell147BlockK.det5
+                                              (Smale6AllMasses.Cell147BlockK.jk2Mat (↑a1) (↑a2) (↑a3) 1 (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend)) *
+                                          ((Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).Y7_1 *
+                                              (↑m0 * (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X7_2 +
+                                                ↑m4 * (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X7_3) +
+                                            (↑a1 * (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).Y7_2 +
+                                                    ↑a2 * (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).Y7_3 +
+                                                  ↑a3 * (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).Y7_4 +
+                                                (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).Y7_1) *
+                                              (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X7_1) +
+                                        (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).Y8_1 ^ 2 * ↑m0 ^ 2 * ↑a1 *
+                                                  (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_1 *
+                                                ↑a2 ^ 2 *
+                                              (((Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_2 -
+                                                    (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_1) *
+                                                  ((Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_2 -
+                                                    (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_3) *
+                                                (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).X8_2) *
+                                            Smale6AllMasses.Cell147BlockK.cof0_4
+                                              (Smale6AllMasses.Cell147BlockK.jk2Mat (↑a1) (↑a2) (↑a3) 1 (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend)) *
+                                          ((Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D0_1 ^ 3 -
+                                                (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D1_4 ^ 3 -
+                                              ((Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D0_2 ^ 3 -
+                                                (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend).D2_4 ^ 3)) ^
+                                            2 =
+                                      0 →
+                                    Smale6AllMasses.Cell147BlockKSecondOrder.cell147TailFreeOmega3G2 (↑m0) (↑a1) (↑a2) (↑a3) (↑m4) 1
+                                          (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend) =
+                                        0 →
+                                      ¬Smale6AllMasses.CaseIpS4.Cell147ConjSymAnyIso3Cplx a1 a2 a3 (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End P' Fend) →
+                                        Smale6AllMasses.CaseIpB2.CaseIpB2QuadEndData_v3 m0 a1 a2 a3 m4 Em P' Fend
+## CaseIpB2OffDiagBridge_v3 | inductive | Smale6AllMasses.CaseIpB2.CaseIpOffDiagHyp : (m0 m1 m2 m3 m4 m5 : ℝ) → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5 → Prop
+## CaseIpB2OffDiagBridge_v3 | constructor | Smale6AllMasses.CaseIpB2.CaseIpOffDiagHyp.mk : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} {Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5},
+  0 < m0 →
+    0 < m1 →
+      0 < m2 →
+        0 < m3 →
+          0 < m4 →
+            0 < m5 →
+              L8.H147E.End147E m0 m1 m2 m3 m4 m5 Eend →
+                L8.H147E.End147E m0 m1 m2 m3 m4 m5 (H147C.Conj.conjEnd Eend) →
+                  L8.H147E.E0Of (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5)
+                        (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace (H147C.Conj.conjEnd Eend)) =
+                      L8.H147E.E0Of (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5)
+                        (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace Eend) →
+                    ¬Smale6AllMasses.Cell147BlockK.det5
+                            (Smale6AllMasses.Cell147BlockK.jk2Mat (↑m1) (↑m2) (↑m3) (↑m5)
+                              (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace Eend)) =
+                          0 →
+                      L8.H147.CaseIpDataAt m0 m1 m2 m3 m4 m5 Eend →
+                        L8.H147.CaseIpDataAt m0 m1 m2 m3 m4 m5 (H147C.Conj.conjEnd Eend) →
+                          (¬∃ c,
+                                ∃ (hc : c ^ 3 = 1),
+                                  Smale6AllMasses.Cell147FiberClosure.RealXRealY
+                                    (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace (H147C.RotZ3.rotEnd c hc Eend))) →
+                            ¬Smale6AllMasses.CaseIpS4.Cell147ConjSymAnyIso3Cplx m1 m2 m3
+                                  (Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace Eend) →
+                              H147C.L3.OnZS m1 m2 m3 m5 → Smale6AllMasses.CaseIpB2.CaseIpOffDiagHyp m0 m1 m2 m3 m4 m5 Eend
+## CaseIpConjL3H147c_v1 | def | H147C.L3.BKRows : ℂ → ℂ → ℂ → ℂ → Smale6Cell147V2.Cell147State ℂ → Prop
+   := fun m1 m2 m3 m5 s ↦
+  s.D1_2 ^ 2 * (s.X8_1 - s.X8_2) * (s.Y7_2 - s.Y7_3) - 1 = 0 ∧
+    s.D1_3 ^ 2 * (s.X8_1 - s.X8_3) * (s.Y7_2 - s.Y7_4) - 1 = 0 ∧
+      s.D1_5 ^ 2 * s.X8_1 * (s.Y7_2 - s.Y7_1) - 1 = 0 ∧
+        s.D2_3 ^ 2 * (s.X8_2 - s.X8_3) * (s.Y7_3 - s.Y7_4) - 1 = 0 ∧
+          s.D2_5 ^ 2 * s.X8_2 * (s.Y7_3 - s.Y7_1) - 1 = 0 ∧
+            s.D3_5 ^ 2 * s.X8_3 * (s.Y7_4 - s.Y7_1) - 1 = 0 ∧
+              m1 * s.X8_1 - (m1 * m2 * s.D1_2 ^ 3 * (s.X8_1 - s.X8_2) + m1 * m3 * s.D1_3 ^ 3 * (s.X8_1 - s.X8_3) + m1 * m5 * s.D1_5 ^ 3 * s.X8_1) = 0 ∧
+                m2 * s.X8_2 - (m2 * m1 * s.D1_2 ^ 3 * (s.X8_2 - s.X8_1) + m2 * m3 * s.D2_3 ^ 3 * (s.X8_2 - s.X8_3) + m2 * m5 * s.D2_5 ^ 3 * s.X8_2) = 0 ∧
+                  m3 * s.X8_3 - (m3 * m1 * s.D1_3 ^ 3 * (s.X8_3 - s.X8_1) + m3 * m2 * s.D2_3 ^ 3 * (s.X8_3 - s.X8_2) + m3 * m5 * s.D3_5 ^ 3 * s.X8_3) = 0 ∧
+                    m5 * (m1 * s.D1_5 ^ 3 * s.X8_1 + m2 * s.D2_5 ^ 3 * s.X8_2 + m3 * s.D3_5 ^ 3 * s.X8_3) = 0 ∧
+                      m1 * s.Y7_2 - (m1 * m2 * s.D1_2 ^ 3 * (s.Y7_2 - s.Y7_3) + m1 * m3 * s.D1_3 ^ 3 * (s.Y7_2 - s.Y7_4) + m1 * m5 * s.D1_5 ^ 3 * (s.Y7_2 - s.Y7_1)) = 0 ∧
+                        m2 * s.Y7_3 - (m2 * m1 * s.D1_2 ^ 3 * (s.Y7_3 - s.Y7_2) + m2 * m3 * s.D2_3 ^ 3 * (s.Y7_3 - s.Y7_4) + m2 * m5 * s.D2_5 ^ 3 * (s.Y7_3 - s.Y7_1)) =
+                            0 ∧
+                          m3 * s.Y7_4 - (m3 * m1 * s.D1_3 ^ 3 * (s.Y7_4 - s.Y7_2) + m3 * m2 * s.D2_3 ^ 3 * (s.Y7_4 - s.Y7_3) + m3 * m5 * s.D3_5 ^ 3 * (s.Y7_4 - s.Y7_1)) =
+                              0 ∧
+                            m1 * s.X8_1 + m2 * s.X8_2 + m3 * s.X8_3 = 0
+## CaseIpConjL3H147c_v1 | def | H147C.L3.OnZS : ℝ → ℝ → ℝ → ℝ → Prop
+   := fun m1 m2 m3 m5 ↦
+  ∃ s s',
+    s.X8_1 = 1 ∧
+      s'.X8_1 = 1 ∧
+        H147C.L3.BKRows (↑m1) (↑m2) (↑m3) (↑m5) s ∧
+          H147C.L3.BKRows (↑m1) (↑m2) (↑m3) (↑m5) s' ∧
+            Smale6AllMasses.Cell147FiberClosure.cof04Lk1 (↑m1) (↑m3) (↑m5) s = 0 ∧
+              Smale6AllMasses.Cell147FiberClosure.cof04Lk1 (↑m1) (↑m3) (↑m5) s' = 0 ∧ ¬H147C.L3.Z3rel s s'
+## CaseIpConjL3H147c_v1 | def | H147C.L3.Z3rel : Smale6Cell147V2.Cell147State ℂ → Smale6Cell147V2.Cell147State ℂ → Prop
+   := fun s s' ↦
+  ∃ c,
+    c ^ 3 = 1 ∧
+      s'.X8_1 = s.X8_1 ∧
+        s'.X8_2 = s.X8_2 ∧
+          s'.X8_3 = s.X8_3 ∧
+            s'.Y7_1 = c * s.Y7_1 ∧
+              s'.Y7_2 = c * s.Y7_2 ∧
+                s'.Y7_3 = c * s.Y7_3 ∧
+                  s'.Y7_4 = c * s.Y7_4 ∧
+                    s'.D1_2 = c * s.D1_2 ∧ s'.D1_3 = c * s.D1_3 ∧ s'.D2_3 = c * s.D2_3 ∧ s'.D1_5 = c * s.D1_5 ∧ s'.D2_5 = c * s.D2_5 ∧ s'.D3_5 = c * s.D3_5
+## CaseIpConjL3H147c_v1 | def | H147C.L3.yRel : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → Smale6Cell147V2.Cell147State ℂ → ℂ
+   := fun m0 m1 m2 m3 m4 m5 st ↦
+  (1 + ↑m4 / ↑m0) * (1 + ↑m4 / ↑m0 * (st.D4_5 / st.D0_5)) * ↑m5 * st.Y7_1 * (st.D0_5 / st.D0_4) -
+    ↑m4 / ↑m0 * (↑m1 * st.Y7_2 + ↑m2 * st.Y7_3 + ↑m3 * st.Y7_4 + ↑m5 * st.Y7_1)
+## CaseIpLift5H147c_v2 | inductive | H147C.Lift5v2.BkAgree : Smale6Cell147V2.Cell147State ℂ → Smale6Cell147V2.Cell147State ℂ → Prop
+## CaseIpLift5H147c_v2 | constructor | H147C.Lift5v2.BkAgree.mk : ∀ {s t : Smale6Cell147V2.Cell147State ℂ},
+  s.X8_1 = t.X8_1 →
+    s.X8_2 = t.X8_2 →
+      s.X8_3 = t.X8_3 →
+        s.Y7_1 = t.Y7_1 →
+          s.Y7_2 = t.Y7_2 →
+            s.Y7_3 = t.Y7_3 →
+              s.Y7_4 = t.Y7_4 →
+                s.D1_2 = t.D1_2 →
+                  s.D1_3 = t.D1_3 →
+                    s.D2_3 = t.D2_3 →
+                      s.D1_5 = t.D1_5 → s.D2_5 = t.D2_5 → s.D3_5 = t.D3_5 → s.D0_4 = t.D0_4 → s.D0_5 = t.D0_5 → s.D4_5 = t.D4_5 → H147C.Lift5v2.BkAgree s t
+## CaseIpLift5H147c_v2 | def | H147C.Lift5v2.CaseIpCoreRows : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → Smale6Cell147V2.Cell147State ℂ → Prop
+   := fun m0 m1 m2 m3 m4 m5 st ↦ H147C.Lift5v2.CoreRowsC (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) st
+## CaseIpLift5H147c_v2 | def | H147C.Lift5v2.CoreRowsC : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Smale6Cell147V2.Cell147State ℂ → Prop
+   := fun M0 M1 M2 M3 M4 M5 st ↦
+  Smale6AllMasses.Cell147BlockK.cof0_4 (Smale6AllMasses.Cell147BlockK.jk2Mat M1 M2 M3 M5 st) = 0 ∧
+    Smale6AllMasses.Cell147FiberClosure.cof04Lk1 M1 M3 M5 st = 0 ∧
+      ¬Smale6AllMasses.Cell147FiberClosure.cof04Kv M1 M2 M3 M5 st = 0 ∧
+        ¬st.D2_5 ^ 3 = st.D1_5 ^ 3 ∧
+          ¬st.D3_5 ^ 3 = st.D1_5 ^ 3 ∧
+            ¬st.D2_5 ^ 3 = st.D3_5 ^ 3 ∧
+              ¬(st.D1_2 ^ 3 = st.D1_3 ^ 3 ∧ st.D1_3 ^ 3 = st.D2_3 ^ 3) ∧ (M0 = M4 ∧ st.D4_5 = st.D0_5 ∨ H147C.Lift5v2.yRelC M0 M1 M2 M3 M4 M5 st = 0 ∧ ¬st.Y7_1 = 0)
+## CaseIpLift5H147c_v2 | def | H147C.Lift5v2.yRelC : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Smale6Cell147V2.Cell147State ℂ → ℂ
+   := fun M0 M1 M2 M3 M4 M5 st ↦
+  (1 + M4 / M0) * (1 + M4 / M0 * (st.D4_5 / st.D0_5)) * M5 * st.Y7_1 * (st.D0_5 / st.D0_4) - M4 / M0 * (M1 * st.Y7_2 + M2 * st.Y7_3 + M3 * st.Y7_4 + M5 * st.Y7_1)
+## CaseIpS4ResidueSplit_v1 | def | Smale6AllMasses.CaseIpS4.Cell147ConjSymAnyIso3Cplx : ℝ → ℝ → ℝ → Smale6Cell147V2.Cell147State ℂ → Prop
+   := fun m1 m2 m3 st ↦
+  m1 = m2 ∧ Smale6AllMasses.Cell147Branch5.Cell147ConjSymIso12Cplx st ∨
+    m1 = m3 ∧ Smale6AllMasses.Cell147Branch5.Cell147ConjSymIso12Cplx (Smale6AllMasses.Cell147Branch5.cell147StateSwap23 st) ∨
+      m2 = m3 ∧
+        Smale6AllMasses.Cell147Branch5.Cell147ConjSymIso12Cplx (Smale6AllMasses.Cell147Branch5.cell147StateSwap23 (Smale6AllMasses.Cell147Branch5.cell147StateSwap12 st))
+## Cell147All28LeadDefs_v1 | inductive | Smale6AllMasses.Cell147FiberClosure.Cell147All28LeadPred : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → Prop
+## Cell147All28LeadDefs_v1 | constructor | Smale6AllMasses.Cell147FiberClosure.Cell147All28LeadPred.mk : ∀ {K : Type u_1} [inst : CommRing K] {m0 m1 m2 m3 m4 m5 : K} {st : Smale6Cell147V2.Cell147State K},
+  Smale6AllMasses.GermBridge.Cell147EndLeadingFiberPred st →
+    st.D0_4 ^ 2 * (st.X7_2 - st.X7_3) * (st.Y8_1 - st.Y8_2) - 1 = 0 →
+      st.D0_5 ^ 2 * (st.X7_2 - st.X7_1) * st.Y8_1 - 1 = 0 →
+        st.D4_5 ^ 2 * (st.X7_3 - st.X7_1) * st.Y8_2 - 1 = 0 →
+          m1 * st.X8_1 - (m1 * m2 * st.D1_2 ^ 3 * (st.X8_1 - st.X8_2) + m1 * m3 * st.D1_3 ^ 3 * (st.X8_1 - st.X8_3) + m1 * m5 * st.D1_5 ^ 3 * st.X8_1) = 0 →
+            m2 * st.X8_2 - (m2 * m1 * st.D1_2 ^ 3 * (st.X8_2 - st.X8_1) + m2 * m3 * st.D2_3 ^ 3 * (st.X8_2 - st.X8_3) + m2 * m5 * st.D2_5 ^ 3 * st.X8_2) = 0 →
+              m3 * st.X8_3 - (m3 * m1 * st.D1_3 ^ 3 * (st.X8_3 - st.X8_1) + m3 * m2 * st.D2_3 ^ 3 * (st.X8_3 - st.X8_2) + m3 * m5 * st.D3_5 ^ 3 * st.X8_3) = 0 →
+                m5 * (m1 * st.D1_5 ^ 3 * st.X8_1 + m2 * st.D2_5 ^ 3 * st.X8_2 + m3 * st.D3_5 ^ 3 * st.X8_3) = 0 →
+                  m0 * st.Y8_1 - (m0 * m4 * st.D0_4 ^ 3 * (st.Y8_1 - st.Y8_2) + m0 * m5 * st.D0_5 ^ 3 * st.Y8_1) = 0 →
+                    m4 * st.Y8_2 - (m4 * m0 * st.D0_4 ^ 3 * (st.Y8_2 - st.Y8_1) + m4 * m5 * st.D4_5 ^ 3 * st.Y8_2) = 0 →
+                      m5 * (m0 * st.D0_5 ^ 3 * st.Y8_1 + m4 * st.D4_5 ^ 3 * st.Y8_2) = 0 →
+                        m0 * st.X7_2 - (m0 * m4 * st.D0_4 ^ 3 * (st.X7_2 - st.X7_3) + m0 * m5 * st.D0_5 ^ 3 * (st.X7_2 - st.X7_1)) = 0 →
+                          m4 * st.X7_3 - (m4 * m0 * st.D0_4 ^ 3 * (st.X7_3 - st.X7_2) + m4 * m5 * st.D4_5 ^ 3 * (st.X7_3 - st.X7_1)) = 0 →
+                            m1 * st.Y7_2 -
+                                  (m1 * m2 * st.D1_2 ^ 3 * (st.Y7_2 - st.Y7_3) + m1 * m3 * st.D1_3 ^ 3 * (st.Y7_2 - st.Y7_4) +
+                                    m1 * m5 * st.D1_5 ^ 3 * (st.Y7_2 - st.Y7_1)) =
+                                0 →
+                              m2 * st.Y7_3 -
+                                    (m2 * m1 * st.D1_2 ^ 3 * (st.Y7_3 - st.Y7_2) + m2 * m3 * st.D2_3 ^ 3 * (st.Y7_3 - st.Y7_4) +
+                                      m2 * m5 * st.D2_5 ^ 3 * (st.Y7_3 - st.Y7_1)) =
+                                  0 →
+                                m3 * st.Y7_4 -
+                                      (m3 * m1 * st.D1_3 ^ 3 * (st.Y7_4 - st.Y7_2) + m3 * m2 * st.D2_3 ^ 3 * (st.Y7_4 - st.Y7_3) +
+                                        m3 * m5 * st.D3_5 ^ 3 * (st.Y7_4 - st.Y7_1)) =
+                                    0 →
+                                  m1 * st.X8_1 + m2 * st.X8_2 + m3 * st.X8_3 = 0 →
+                                    m0 * st.Y8_1 + m4 * st.Y8_2 = 0 →
+                                      ¬st.D0_4 = 0 →
+                                        ¬st.D0_5 = 0 →
+                                          ¬st.D4_5 = 0 →
+                                            ¬st.D0_1 = 0 →
+                                              ¬st.D0_2 = 0 →
+                                                ¬st.D0_3 = 0 →
+                                                  ¬st.D1_4 = 0 →
+                                                    ¬st.D2_4 = 0 →
+                                                      ¬st.D3_4 = 0 →
+                                                        ¬st.D1_2 = 0 →
+                                                          ¬st.D1_3 = 0 →
+                                                            ¬st.D1_5 = 0 →
+                                                              ¬st.D2_3 = 0 →
+                                                                ¬st.D2_5 = 0 →
+                                                                  ¬st.D3_5 = 0 →
+                                                                    ¬st.X7_2 - st.X7_3 = 0 →
+                                                                      ¬st.X7_2 - st.X7_1 = 0 →
+                                                                        ¬st.X7_3 - st.X7_1 = 0 →
+                                                                          ¬st.Y8_1 - st.Y8_2 = 0 →
+                                                                            Smale6AllMasses.Cell147FiberClosure.Cell147All28LeadPred m0 m1 m2 m3 m4 m5 st
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat0 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st;
+  have cof_e := (st.Y7_1 - st.Y7_2) * (st.Y7_1 - st.Y7_3) * m5 * m3 * st.D3_5 ^ 3 * (st.Y7_1 - st.Y7_4);
+  have s7c := Smale6AllMasses.Cell147FiberClosure.cell147S7c m0 m4 m5 st;
+  have x71c := Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st;
+  detM ^ 2 *
+    (4 * den ^ 2 * m3 ^ 2 * st.X8_1 ^ 2 * (2 * s7c + m5 * x71c * (m1 * st.D1_5 ^ 3 + m2 * st.D2_5 ^ 3 + m3 * st.D3_5 ^ 3)) + 4 * den * m3 * st.X8_1 ^ 2 * cof_e * s7c)
+## Cell147B2Split_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat0._proof_1 : (3 + 1).AtLeastTwo
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat1 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st;
+  have cof_e := (st.Y7_2 - st.Y7_1) * (st.Y7_2 - st.Y7_3) * m1 * m3 * st.D1_3 ^ 3 * (st.Y7_2 - st.Y7_4);
+  detM ^ 2 *
+    (-4 * den ^ 2 * m3 ^ 2 * st.X8_1 ^ 2 * m1 * m5 * st.D1_5 ^ 3 * Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st +
+      4 * den * m3 * st.X8_1 ^ 2 * cof_e * Smale6AllMasses.Cell147FiberClosure.cell147S7c m0 m4 m5 st)
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat2 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st;
+  have cof_e := (st.Y7_3 - st.Y7_1) * (st.Y7_3 - st.Y7_2) * m2 * m3 * st.D2_3 ^ 3 * (st.Y7_3 - st.Y7_4);
+  detM ^ 2 *
+    (-4 * den ^ 2 * m3 ^ 2 * st.X8_1 ^ 2 * m2 * m5 * st.D2_5 ^ 3 * Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st +
+      4 * den * m3 * st.X8_1 ^ 2 * cof_e * Smale6AllMasses.Cell147FiberClosure.cell147S7c m0 m4 m5 st)
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat3 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st;
+  have rd_a5 := (st.X8_1 - st.X8_2) * (st.X8_1 - st.X8_3);
+  have cof_e := 3 * (st.X8_1 * (st.X8_1 - st.X8_2)) * m1 * m3 * st.D1_3 ^ 3 * (st.Y7_2 - st.Y7_4);
+  detM ^ 2 *
+    (4 * den * m3 ^ 2 * st.X8_1 ^ 2 * rd_a5 * m1 * m5 * (-3 * st.D1_5 ^ 3 * Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st * (st.Y7_2 - st.Y7_1)) +
+      4 * den * m3 * st.X8_1 ^ 2 * cof_e * Smale6AllMasses.Cell147FiberClosure.cell147S7c m0 m4 m5 st)
+## Cell147B2Split_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat3._proof_1 : (2 + 1).AtLeastTwo
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat4 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have rd_a5 := (st.X8_2 - st.X8_1) * (st.X8_2 - st.X8_3);
+  have cof_e := 3 * (st.X8_2 * (st.X8_2 - st.X8_1)) * m2 * m3 * st.D2_3 ^ 3 * (st.Y7_3 - st.Y7_4);
+  detM ^ 2 *
+    (4 * den * m3 ^ 2 * st.X8_1 ^ 2 * rd_a5 * m2 * m5 * (-3 * st.D2_5 ^ 3 * Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st * (st.Y7_3 - st.Y7_1)) +
+      4 * den * m3 * st.X8_1 ^ 2 * cof_e * Smale6AllMasses.Cell147FiberClosure.cell147S7c m0 m4 m5 st)
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat0 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 st ↦
+  have u := Smale6AllMasses.Cell147FiberClosure.cell147U1hat m1 m2 m3 m5 st;
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_1 - st.Y7_3) * (st.Y7_1 - st.Y7_4)) m5 m1 st.D1_5 (-st.X8_1) (st.Y7_1 - st.Y7_2) 0 (u 1 - u 2) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_1 - st.Y7_4) * (st.Y7_1 - st.Y7_2)) m5 m2 st.D2_5 (-st.X8_2) (st.Y7_1 - st.Y7_3) (-(m3 * u 0)) (u 1 - u 3) +
+    Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_1 - st.Y7_2) * (st.Y7_1 - st.Y7_3)) m5 m3 st.D3_5 (-st.X8_3) (st.Y7_1 - st.Y7_4) (m2 * u 0) (u 1 - u 4)
+## Cell147B2Split_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat0._proof_1 : NeZero (4 + 1)
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat1 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 st ↦
+  have u := Smale6AllMasses.Cell147FiberClosure.cell147U1hat m1 m2 m3 m5 st;
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_2 - st.Y7_4) * (st.Y7_2 - st.Y7_1)) m1 m2 st.D1_2 (st.X8_1 - st.X8_2) (st.Y7_2 - st.Y7_3) (-(m3 * u 0))
+        (u 2 - u 3) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_2 - st.Y7_1) * (st.Y7_2 - st.Y7_3)) m1 m3 st.D1_3 (st.X8_1 - st.X8_3) (st.Y7_2 - st.Y7_4) (m2 * u 0)
+        (u 2 - u 4) +
+    Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_2 - st.Y7_3) * (st.Y7_2 - st.Y7_4)) m1 m5 st.D1_5 st.X8_1 (st.Y7_2 - st.Y7_1) 0 (u 2 - u 1)
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat2 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 st ↦
+  have u := Smale6AllMasses.Cell147FiberClosure.cell147U1hat m1 m2 m3 m5 st;
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_3 - st.Y7_4) * (st.Y7_3 - st.Y7_1)) m2 m1 st.D1_2 (st.X8_2 - st.X8_1) (st.Y7_3 - st.Y7_2) (m3 * u 0)
+        (u 3 - u 2) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_3 - st.Y7_1) * (st.Y7_3 - st.Y7_2)) m2 m3 st.D2_3 (st.X8_2 - st.X8_3) (st.Y7_3 - st.Y7_4) ((m3 + m2) * u 0)
+        (u 3 - u 4) +
+    Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_3 - st.Y7_2) * (st.Y7_3 - st.Y7_4)) m2 m5 st.D2_5 st.X8_2 (st.Y7_3 - st.Y7_1) (m3 * u 0) (u 3 - u 1)
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat3 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 st ↦
+  have u := Smale6AllMasses.Cell147FiberClosure.cell147U1hat m1 m2 m3 m5 st;
+  have rd_a5 := (st.X8_1 - st.X8_2) * (st.X8_1 - st.X8_3);
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y ((st.X8_1 - st.X8_3) * st.X8_1) m1 m2 st.D1_2 (st.X8_1 - st.X8_2) (st.Y7_2 - st.Y7_3) (-(m3 * u 0)) (u 2 - u 3) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y (st.X8_1 * (st.X8_1 - st.X8_2)) m1 m3 st.D1_3 (st.X8_1 - st.X8_3) (st.Y7_2 - st.Y7_4) (m2 * u 0) (u 2 - u 4) +
+    Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y rd_a5 m1 m5 st.D1_5 st.X8_1 (st.Y7_2 - st.Y7_1) 0 (u 2 - u 1)
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat4 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 st ↦
+  have u := Smale6AllMasses.Cell147FiberClosure.cell147U1hat m1 m2 m3 m5 st;
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have rd_a5 := (st.X8_2 - st.X8_1) * (st.X8_2 - st.X8_3);
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y ((st.X8_2 - st.X8_3) * st.X8_2) m2 m1 st.D1_2 (st.X8_2 - st.X8_1) (st.Y7_3 - st.Y7_2) (m3 * u 0) (u 3 - u 2) +
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y (st.X8_2 * (st.X8_2 - st.X8_1)) m2 m3 st.D2_3 (st.X8_2 - st.X8_3) (st.Y7_3 - st.Y7_4) ((m3 + m2) * u 0)
+          (u 3 - u 4) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y rd_a5 m2 m5 st.D2_5 st.X8_2 (st.Y7_3 - st.Y7_1) (m3 * u 0) (u 3 - u 1) +
+    detM * (-12 * den * rd_a5 * m3 * st.X8_1 * m2 * (st.Y8_1 * (st.D0_2 ^ 3 - st.D2_4 ^ 3)) * (m3 * u 0))
+## Cell147B2Split_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat4._proof_1 : (11 + 1).AtLeastTwo
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147U1hat : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → Fin 5 → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 st ↦
+  have M5 := Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st;
+  have b3 := 2 * m3 * st.X8_1 * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st * m1 * st.Y8_1 * (st.D0_1 ^ 3 - st.D1_4 ^ 3);
+  have b4 := 2 * m3 * st.X8_1 * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st * m2 * st.Y8_1 * (st.D0_2 ^ 3 - st.D2_4 ^ 3);
+  fun k ↦
+  match ↑k with
+  | 0 => -(Smale6AllMasses.Cell147BlockK.cof0_3 M5 * b3 + Smale6AllMasses.Cell147BlockK.cof0_4 M5 * b4)
+  | 1 => -(Smale6AllMasses.Cell147BlockK.cof1_3 M5 * b3 + Smale6AllMasses.Cell147BlockK.cof1_4 M5 * b4)
+  | 2 => -(Smale6AllMasses.Cell147BlockK.cof2_3 M5 * b3 + Smale6AllMasses.Cell147BlockK.cof2_4 M5 * b4)
+  | 3 => -(Smale6AllMasses.Cell147BlockK.cof3_3 M5 * b3 + Smale6AllMasses.Cell147BlockK.cof3_4 M5 * b4)
+  | x => -(Smale6AllMasses.Cell147BlockK.cof4_3 M5 * b3 + Smale6AllMasses.Cell147BlockK.cof4_4 M5 * b4)
+## Cell147B2Split_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147U1hat._proof_1 : (1 + 1).AtLeastTwo
+## Cell147B2Split_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147U1hat.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → (Unit → motive 1) → (Unit → motive 2) → (Unit → motive 3) → ((x : ℕ) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 h_5 ↦
+  dite (x = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦ dite (x = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ dite (x = 3) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦ h_5 x
+## Cell147BlockKCramer5AllCols_v2 | def | Smale6AllMasses.Cell147BlockK.cof1_3 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ Smale6AllMasses.Cell147BlockK.det4 M.a00 M.a02 M.a03 M.a04 M.a10 M.a12 M.a13 M.a14 M.a20 M.a22 M.a23 M.a24 M.a40 M.a42 M.a43 M.a44
+## Cell147BlockKCramer5AllCols_v2 | def | Smale6AllMasses.Cell147BlockK.cof1_4 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ -Smale6AllMasses.Cell147BlockK.det4 M.a00 M.a02 M.a03 M.a04 M.a10 M.a12 M.a13 M.a14 M.a20 M.a22 M.a23 M.a24 M.a30 M.a32 M.a33 M.a34
+## Cell147BlockKCramer5AllCols_v2 | def | Smale6AllMasses.Cell147BlockK.cof2_3 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ -Smale6AllMasses.Cell147BlockK.det4 M.a00 M.a01 M.a03 M.a04 M.a10 M.a11 M.a13 M.a14 M.a20 M.a21 M.a23 M.a24 M.a40 M.a41 M.a43 M.a44
+## Cell147BlockKCramer5AllCols_v2 | def | Smale6AllMasses.Cell147BlockK.cof2_4 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ Smale6AllMasses.Cell147BlockK.det4 M.a00 M.a01 M.a03 M.a04 M.a10 M.a11 M.a13 M.a14 M.a20 M.a21 M.a23 M.a24 M.a30 M.a31 M.a33 M.a34
+## Cell147BlockKCramer5AllCols_v2 | def | Smale6AllMasses.Cell147BlockK.cof3_3 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ Smale6AllMasses.Cell147BlockK.det4 M.a00 M.a01 M.a02 M.a04 M.a10 M.a11 M.a12 M.a14 M.a20 M.a21 M.a22 M.a24 M.a40 M.a41 M.a42 M.a44
+## Cell147BlockKCramer5AllCols_v2 | def | Smale6AllMasses.Cell147BlockK.cof3_4 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ -Smale6AllMasses.Cell147BlockK.det4 M.a00 M.a01 M.a02 M.a04 M.a10 M.a11 M.a12 M.a14 M.a20 M.a21 M.a22 M.a24 M.a30 M.a31 M.a32 M.a34
+## Cell147BlockKCramer5AllCols_v2 | def | Smale6AllMasses.Cell147BlockK.cof4_3 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ -Smale6AllMasses.Cell147BlockK.det4 M.a00 M.a01 M.a02 M.a03 M.a10 M.a11 M.a12 M.a13 M.a20 M.a21 M.a22 M.a23 M.a40 M.a41 M.a42 M.a43
+## Cell147BlockKCramer5AllCols_v2 | def | Smale6AllMasses.Cell147BlockK.cof4_4 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ Smale6AllMasses.Cell147BlockK.det4 M.a00 M.a01 M.a02 M.a03 M.a10 M.a11 M.a12 M.a13 M.a20 M.a21 M.a22 M.a23 M.a30 M.a31 M.a32 M.a33
+## Cell147BlockKCramer5_v2 | inductive | Smale6AllMasses.Cell147BlockK.Mat5 : Type u_1 → Type u_1
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a00 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.1
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a01 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.2
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a02 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.3
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a03 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.4
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a04 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.5
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a10 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.6
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a11 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.7
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a12 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.8
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a13 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.9
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a14 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.10
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a20 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.11
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a21 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.12
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a22 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.13
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a23 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.14
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a24 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.15
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a30 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.16
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a31 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.17
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a32 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.18
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a33 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.19
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a34 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.20
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a40 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.21
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a41 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.22
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a42 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.23
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a43 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.24
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.Mat5.a44 : {K : Type u_1} → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun K self ↦ self.25
+## Cell147BlockKCramer5_v2 | constructor | Smale6AllMasses.Cell147BlockK.Mat5.mk : {K : Type u_1} → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → Smale6AllMasses.Cell147BlockK.Mat5 K
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.cof0_0 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ Smale6AllMasses.Cell147BlockK.det4 M.a11 M.a12 M.a13 M.a14 M.a21 M.a22 M.a23 M.a24 M.a31 M.a32 M.a33 M.a34 M.a41 M.a42 M.a43 M.a44
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.cof0_1 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ -Smale6AllMasses.Cell147BlockK.det4 M.a01 M.a02 M.a03 M.a04 M.a21 M.a22 M.a23 M.a24 M.a31 M.a32 M.a33 M.a34 M.a41 M.a42 M.a43 M.a44
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.cof0_2 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ Smale6AllMasses.Cell147BlockK.det4 M.a01 M.a02 M.a03 M.a04 M.a11 M.a12 M.a13 M.a14 M.a31 M.a32 M.a33 M.a34 M.a41 M.a42 M.a43 M.a44
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.cof0_3 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ -Smale6AllMasses.Cell147BlockK.det4 M.a01 M.a02 M.a03 M.a04 M.a11 M.a12 M.a13 M.a14 M.a21 M.a22 M.a23 M.a24 M.a41 M.a42 M.a43 M.a44
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.cof0_4 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦ Smale6AllMasses.Cell147BlockK.det4 M.a01 M.a02 M.a03 M.a04 M.a11 M.a12 M.a13 M.a14 M.a21 M.a22 M.a23 M.a24 M.a31 M.a32 M.a33 M.a34
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.det4 : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] x00 x01 x02 x03 x10 x11 x12 x13 x20 x21 x22 x23 x30 x31 x32 x33 ↦
+  x00 * (x11 * (x22 * x33 - x23 * x32) - x12 * (x21 * x33 - x23 * x31) + x13 * (x21 * x32 - x22 * x31)) -
+        x01 * (x10 * (x22 * x33 - x23 * x32) - x12 * (x20 * x33 - x23 * x30) + x13 * (x20 * x32 - x22 * x30)) +
+      x02 * (x10 * (x21 * x33 - x23 * x31) - x11 * (x20 * x33 - x23 * x30) + x13 * (x20 * x31 - x21 * x30)) -
+    x03 * (x10 * (x21 * x32 - x22 * x31) - x11 * (x20 * x32 - x22 * x30) + x12 * (x20 * x31 - x21 * x30))
+## Cell147BlockKCramer5_v2 | def | Smale6AllMasses.Cell147BlockK.det5 : {K : Type u_1} → [CommRing K] → Smale6AllMasses.Cell147BlockK.Mat5 K → K
+   := fun {K} [CommRing K] M ↦
+  M.a00 * Smale6AllMasses.Cell147BlockK.cof0_0 M + M.a10 * Smale6AllMasses.Cell147BlockK.cof0_1 M + M.a20 * Smale6AllMasses.Cell147BlockK.cof0_2 M +
+      M.a30 * Smale6AllMasses.Cell147BlockK.cof0_3 M +
+    M.a40 * Smale6AllMasses.Cell147BlockK.cof0_4 M
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.bkEX : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] rd ma mb dab dxa dya ddx ddy ↦ rd * (ma * mb * dab ^ 3) * (dya * ddx + 3 * dxa * ddy)
+## Cell147BlockKIntraEdgeHelper_v2 | theorem | Smale6AllMasses.Cell147BlockK.bkEX._proof_1 : (2 + 1).AtLeastTwo
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.bkEY : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] rd ma mb dab dxa dya ddx ddy ↦ rd * (ma * mb * dab ^ 3) * (3 * dya * ddx + dxa * ddy)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2Mat : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → Smale6AllMasses.Cell147BlockK.Mat5 K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  { a00 := Smale6AllMasses.Cell147BlockK.jk2_00 m1 m2 m3 m5 s, a01 := Smale6AllMasses.Cell147BlockK.jk2_01 m1 m2 m3 m5 s,
+    a02 := Smale6AllMasses.Cell147BlockK.jk2_02 m1 m2 m3 m5 s, a03 := Smale6AllMasses.Cell147BlockK.jk2_03 m1 m2 m3 m5 s,
+    a04 := Smale6AllMasses.Cell147BlockK.jk2_04 m1 m2 m3 m5 s, a10 := Smale6AllMasses.Cell147BlockK.jk2_10 m1 m2 m3 m5 s,
+    a11 := Smale6AllMasses.Cell147BlockK.jk2_11 m1 m2 m3 m5 s, a12 := Smale6AllMasses.Cell147BlockK.jk2_12 m1 m2 m3 m5 s,
+    a13 := Smale6AllMasses.Cell147BlockK.jk2_13 m1 m2 m3 m5 s, a14 := Smale6AllMasses.Cell147BlockK.jk2_14 m1 m2 m3 m5 s,
+    a20 := Smale6AllMasses.Cell147BlockK.jk2_20 m1 m2 m3 m5 s, a21 := Smale6AllMasses.Cell147BlockK.jk2_21 m1 m2 m3 m5 s,
+    a22 := Smale6AllMasses.Cell147BlockK.jk2_22 m1 m2 m3 m5 s, a23 := Smale6AllMasses.Cell147BlockK.jk2_23 m1 m2 m3 m5 s,
+    a24 := Smale6AllMasses.Cell147BlockK.jk2_24 m1 m2 m3 m5 s, a30 := Smale6AllMasses.Cell147BlockK.jk2_30 m1 m2 m3 m5 s,
+    a31 := Smale6AllMasses.Cell147BlockK.jk2_31 m1 m2 m3 m5 s, a32 := Smale6AllMasses.Cell147BlockK.jk2_32 m1 m2 m3 m5 s,
+    a33 := Smale6AllMasses.Cell147BlockK.jk2_33 m1 m2 m3 m5 s, a34 := Smale6AllMasses.Cell147BlockK.jk2_34 m1 m2 m3 m5 s,
+    a40 := Smale6AllMasses.Cell147BlockK.jk2_40 m1 m2 m3 m5 s, a41 := Smale6AllMasses.Cell147BlockK.jk2_41 m1 m2 m3 m5 s,
+    a42 := Smale6AllMasses.Cell147BlockK.jk2_42 m1 m2 m3 m5 s, a43 := Smale6AllMasses.Cell147BlockK.jk2_43 m1 m2 m3 m5 s,
+    a44 := Smale6AllMasses.Cell147BlockK.jk2_44 m1 m2 m3 m5 s }
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_00 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_3) * (s.Y7_1 - s.Y7_4)) m5 m1 s.D1_5 (0 - s.X8_1) (s.Y7_1 - s.Y7_2) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_4) * (s.Y7_1 - s.Y7_2)) m5 m2 s.D2_5 (0 - s.X8_2) (s.Y7_1 - s.Y7_3) (0 - m3) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_2) * (s.Y7_1 - s.Y7_3)) m5 m3 s.D3_5 (0 - s.X8_3) (s.Y7_1 - s.Y7_4) (0 - -m2) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_01 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_3) * (s.Y7_1 - s.Y7_4)) m5 m1 s.D1_5 (0 - s.X8_1) (s.Y7_1 - s.Y7_2) (0 - 0) (1 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_4) * (s.Y7_1 - s.Y7_2)) m5 m2 s.D2_5 (0 - s.X8_2) (s.Y7_1 - s.Y7_3) (0 - 0) (1 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_2) * (s.Y7_1 - s.Y7_3)) m5 m3 s.D3_5 (0 - s.X8_3) (s.Y7_1 - s.Y7_4) (0 - 0) (1 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_02 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_3) * (s.Y7_1 - s.Y7_4)) m5 m1 s.D1_5 (0 - s.X8_1) (s.Y7_1 - s.Y7_2) (0 - 0) (0 - 1) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_4) * (s.Y7_1 - s.Y7_2)) m5 m2 s.D2_5 (0 - s.X8_2) (s.Y7_1 - s.Y7_3) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_2) * (s.Y7_1 - s.Y7_3)) m5 m3 s.D3_5 (0 - s.X8_3) (s.Y7_1 - s.Y7_4) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_03 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_3) * (s.Y7_1 - s.Y7_4)) m5 m1 s.D1_5 (0 - s.X8_1) (s.Y7_1 - s.Y7_2) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_4) * (s.Y7_1 - s.Y7_2)) m5 m2 s.D2_5 (0 - s.X8_2) (s.Y7_1 - s.Y7_3) (0 - 0) (0 - 1) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_2) * (s.Y7_1 - s.Y7_3)) m5 m3 s.D3_5 (0 - s.X8_3) (s.Y7_1 - s.Y7_4) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_04 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_3) * (s.Y7_1 - s.Y7_4)) m5 m1 s.D1_5 (0 - s.X8_1) (s.Y7_1 - s.Y7_2) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_4) * (s.Y7_1 - s.Y7_2)) m5 m2 s.D2_5 (0 - s.X8_2) (s.Y7_1 - s.Y7_3) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_1 - s.Y7_2) * (s.Y7_1 - s.Y7_3)) m5 m3 s.D3_5 (0 - s.X8_3) (s.Y7_1 - s.Y7_4) (0 - 0) (0 - 1)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_10 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_4) * (s.Y7_2 - s.Y7_1)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - m3) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_1) * (s.Y7_2 - s.Y7_3)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - -m2) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_3) * (s.Y7_2 - s.Y7_4)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_11 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_4) * (s.Y7_2 - s.Y7_1)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_1) * (s.Y7_2 - s.Y7_3)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_3) * (s.Y7_2 - s.Y7_4)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (0 - 1)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_12 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_4) * (s.Y7_2 - s.Y7_1)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - 0) (1 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_1) * (s.Y7_2 - s.Y7_3)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - 0) (1 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_3) * (s.Y7_2 - s.Y7_4)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (1 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_13 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_4) * (s.Y7_2 - s.Y7_1)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - 0) (0 - 1) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_1) * (s.Y7_2 - s.Y7_3)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_3) * (s.Y7_2 - s.Y7_4)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_14 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_4) * (s.Y7_2 - s.Y7_1)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_1) * (s.Y7_2 - s.Y7_3)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - 0) (0 - 1) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_2 - s.Y7_3) * (s.Y7_2 - s.Y7_4)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_20 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  2 * ((s.Y7_3 - s.Y7_2) * (s.Y7_3 - s.Y7_4) * (s.Y7_3 - s.Y7_1)) * m2 * m3 +
+        Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_4) * (s.Y7_3 - s.Y7_1)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (m3 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_1) * (s.Y7_3 - s.Y7_2)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (m3 - -m2) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_2) * (s.Y7_3 - s.Y7_4)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (m3 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | theorem | Smale6AllMasses.Cell147BlockK.jk2_20._proof_1 : (1 + 1).AtLeastTwo
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_21 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_4) * (s.Y7_3 - s.Y7_1)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_1) * (s.Y7_3 - s.Y7_2)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_2) * (s.Y7_3 - s.Y7_4)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (0 - 0) (0 - 1)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_22 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_4) * (s.Y7_3 - s.Y7_1)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (0 - 0) (0 - 1) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_1) * (s.Y7_3 - s.Y7_2)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_2) * (s.Y7_3 - s.Y7_4)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_23 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_4) * (s.Y7_3 - s.Y7_1)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (0 - 0) (1 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_1) * (s.Y7_3 - s.Y7_2)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (0 - 0) (1 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_2) * (s.Y7_3 - s.Y7_4)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (0 - 0) (1 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_24 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_4) * (s.Y7_3 - s.Y7_1)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_1) * (s.Y7_3 - s.Y7_2)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (0 - 0) (0 - 1) +
+    Smale6AllMasses.Cell147BlockK.bkEX ((s.Y7_3 - s.Y7_2) * (s.Y7_3 - s.Y7_4)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_30 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_3) * (s.X8_1 - 0)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - m3) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - 0) * (s.X8_1 - s.X8_2)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - -m2) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_2) * (s.X8_1 - s.X8_3)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_31 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_3) * (s.X8_1 - 0)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - 0) * (s.X8_1 - s.X8_2)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_2) * (s.X8_1 - s.X8_3)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (0 - 1)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_32 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  2 * ((s.X8_1 - s.X8_2) * (s.X8_1 - s.X8_3) * (s.X8_1 - 0)) * m1 +
+        Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_3) * (s.X8_1 - 0)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - 0) (1 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - 0) * (s.X8_1 - s.X8_2)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - 0) (1 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_2) * (s.X8_1 - s.X8_3)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (1 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_33 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_3) * (s.X8_1 - 0)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - 0) (0 - 1) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - 0) * (s.X8_1 - s.X8_2)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_2) * (s.X8_1 - s.X8_3)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_34 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_3) * (s.X8_1 - 0)) m1 m2 s.D1_2 (s.X8_1 - s.X8_2) (s.Y7_2 - s.Y7_3) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - 0) * (s.X8_1 - s.X8_2)) m1 m3 s.D1_3 (s.X8_1 - s.X8_3) (s.Y7_2 - s.Y7_4) (0 - 0) (0 - 1) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_1 - s.X8_2) * (s.X8_1 - s.X8_3)) m1 m5 s.D1_5 (s.X8_1 - 0) (s.Y7_2 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_40 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_3) * (s.X8_2 - 0)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (m3 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - 0) * (s.X8_2 - s.X8_1)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (m3 - -m2) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_1) * (s.X8_2 - s.X8_3)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (m3 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_41 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_3) * (s.X8_2 - 0)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - 0) * (s.X8_2 - s.X8_1)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_1) * (s.X8_2 - s.X8_3)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (0 - 0) (0 - 1)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_42 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_3) * (s.X8_2 - 0)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (0 - 0) (0 - 1) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - 0) * (s.X8_2 - s.X8_1)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (0 - 0) (0 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_1) * (s.X8_2 - s.X8_3)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_43 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  2 * ((s.X8_2 - s.X8_1) * (s.X8_2 - s.X8_3) * (s.X8_2 - 0)) * m2 +
+        Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_3) * (s.X8_2 - 0)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (0 - 0) (1 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - 0) * (s.X8_2 - s.X8_1)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (0 - 0) (1 - 0) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_1) * (s.X8_2 - s.X8_3)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (0 - 0) (1 - 0)
+## Cell147BlockKIntraEdgeHelper_v2 | def | Smale6AllMasses.Cell147BlockK.jk2_44 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 s ↦
+  Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_3) * (s.X8_2 - 0)) m2 m1 s.D1_2 (s.X8_2 - s.X8_1) (s.Y7_3 - s.Y7_2) (0 - 0) (0 - 0) +
+      Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - 0) * (s.X8_2 - s.X8_1)) m2 m3 s.D2_3 (s.X8_2 - s.X8_3) (s.Y7_3 - s.Y7_4) (0 - 0) (0 - 1) +
+    Smale6AllMasses.Cell147BlockK.bkEY ((s.X8_2 - s.X8_1) * (s.X8_2 - s.X8_3)) m2 m5 s.D2_5 (s.X8_2 - 0) (s.Y7_3 - s.Y7_1) (0 - 0) (0 - 0)
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 : {K : Type u_1} → [CommRing K] → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] st ↦ (st.Y7_1 - st.Y7_2) * (st.Y7_1 - st.Y7_3) * (st.Y7_1 - st.Y7_4)
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 : {K : Type u_1} → [CommRing K] → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] st ↦ (st.Y7_2 - st.Y7_3) * (st.Y7_2 - st.Y7_4) * (st.Y7_2 - st.Y7_1)
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 : {K : Type u_1} → [CommRing K] → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] st ↦ (st.Y7_3 - st.Y7_2) * (st.Y7_3 - st.Y7_4) * (st.Y7_3 - st.Y7_1)
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 : {K : Type u_1} → [CommRing K] → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] st ↦ (st.X8_1 - st.X8_2) * (st.X8_1 - st.X8_3) * st.X8_1
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 : {K : Type u_1} → [CommRing K] → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] st ↦ (st.X8_2 - st.X8_1) * (st.X8_2 - st.X8_3) * st.X8_2
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] rd ma mb d0 dx0 dy0 ddx_u ddy_u ↦ rd ^ 2 * ma * mb * (-3 * dy0 * d0 ^ 5 * (ddx_u * dy0 + dx0 * ddy_u) ^ 2 - 12 * d0 ^ 3 * dx0 * ddy_u ^ 2)
+## Cell147BlockKSecondOrderHelpers_v2 | theorem | Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X._proof_1 : (11 + 1).AtLeastTwo
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] rd ma mb d0 dx0 dy0 ddx_u ddy_u ↦ rd ^ 2 * ma * mb * (-3 * dx0 * d0 ^ 5 * (ddx_u * dy0 + dx0 * ddy_u) ^ 2 - 12 * d0 ^ 3 * dy0 * ddx_u ^ 2)
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom0 : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] m0 m1 m2 m3 m4 m5 st sc_d u0 u1 u2 u3 u4 ↦
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st;
+  have S7 := m0 * st.X7_2 + m4 * st.X7_3 + m5 * st.X7_1;
+  have lead5 :=
+    2 * m5 * (st.X7_1 - m0 * st.D0_5 ^ 3 * (st.X7_1 - st.X7_2) - m4 * st.D4_5 ^ 3 * (st.X7_1 - st.X7_3)) +
+      m5 * st.X7_1 * (m1 * st.D1_5 ^ 3 + m2 * st.D2_5 ^ 3 + m3 * st.D3_5 ^ 3);
+  have cof_e := (st.Y7_1 - st.Y7_2) * (st.Y7_1 - st.Y7_3) * m5 * m3 * st.D3_5 ^ 3 * (st.Y7_1 - st.Y7_4);
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_1 - st.Y7_3) * (st.Y7_1 - st.Y7_4)) m5 m1 st.D1_5 (-st.X8_1) (st.Y7_1 - st.Y7_2) 0 (u1 - u2) +
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_1 - st.Y7_4) * (st.Y7_1 - st.Y7_2)) m5 m2 st.D2_5 (-st.X8_2) (st.Y7_1 - st.Y7_3) (-(m3 * u0)) (u1 - u3) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_1 - st.Y7_2) * (st.Y7_1 - st.Y7_3)) m5 m3 st.D3_5 (-st.X8_3) (st.Y7_1 - st.Y7_4) (m2 * u0) (u1 - u4) +
+    sc_d ^ 2 * (4 * den ^ 2 * m3 ^ 2 * st.X8_1 ^ 2 * lead5 + 4 * den * m3 * st.X8_1 ^ 2 * cof_e * S7)
+## Cell147BlockKSecondOrderHelpers_v2 | theorem | Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom0._proof_1 : (3 + 1).AtLeastTwo
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom1 : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] m0 m1 m2 m3 m4 m5 st sc_d u0 u1 u2 u3 u4 ↦
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st;
+  have S7 := m0 * st.X7_2 + m4 * st.X7_3 + m5 * st.X7_1;
+  have cof_e := (st.Y7_2 - st.Y7_1) * (st.Y7_2 - st.Y7_3) * m1 * m3 * st.D1_3 ^ 3 * (st.Y7_2 - st.Y7_4);
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_2 - st.Y7_4) * (st.Y7_2 - st.Y7_1)) m1 m2 st.D1_2 (st.X8_1 - st.X8_2) (st.Y7_2 - st.Y7_3) (-(m3 * u0))
+          (u2 - u3) +
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_2 - st.Y7_1) * (st.Y7_2 - st.Y7_3)) m1 m3 st.D1_3 (st.X8_1 - st.X8_3) (st.Y7_2 - st.Y7_4) (m2 * u0)
+          (u2 - u4) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_2 - st.Y7_3) * (st.Y7_2 - st.Y7_4)) m1 m5 st.D1_5 st.X8_1 (st.Y7_2 - st.Y7_1) 0 (u2 - u1) +
+    sc_d ^ 2 * (-4 * den ^ 2 * m3 ^ 2 * st.X8_1 ^ 2 * m1 * m5 * st.D1_5 ^ 3 * st.X7_1 + 4 * den * m3 * st.X8_1 ^ 2 * cof_e * S7)
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom2 : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] m0 m1 m2 m3 m4 m5 st sc_d u0 u1 u2 u3 u4 ↦
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st;
+  have S7 := m0 * st.X7_2 + m4 * st.X7_3 + m5 * st.X7_1;
+  have cof_e := (st.Y7_3 - st.Y7_1) * (st.Y7_3 - st.Y7_2) * m2 * m3 * st.D2_3 ^ 3 * (st.Y7_3 - st.Y7_4);
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_3 - st.Y7_4) * (st.Y7_3 - st.Y7_1)) m2 m1 st.D1_2 (st.X8_2 - st.X8_1) (st.Y7_3 - st.Y7_2) (m3 * u0) (u3 - u2) +
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_3 - st.Y7_1) * (st.Y7_3 - st.Y7_2)) m2 m3 st.D2_3 (st.X8_2 - st.X8_3) (st.Y7_3 - st.Y7_4) ((m3 + m2) * u0)
+          (u3 - u4) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2X ((st.Y7_3 - st.Y7_2) * (st.Y7_3 - st.Y7_4)) m2 m5 st.D2_5 st.X8_2 (st.Y7_3 - st.Y7_1) (m3 * u0) (u3 - u1) +
+    sc_d ^ 2 * (-4 * den ^ 2 * m3 ^ 2 * st.X8_1 ^ 2 * m2 * m5 * st.D2_5 ^ 3 * st.X7_1 + 4 * den * m3 * st.X8_1 ^ 2 * cof_e * S7)
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom3 : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] m0 m1 m2 m3 m4 m5 st sc_d u0 u1 u2 u3 u4 ↦
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st;
+  have rd_a5 := (st.X8_1 - st.X8_2) * (st.X8_1 - st.X8_3);
+  have S7 := m0 * st.X7_2 + m4 * st.X7_3 + m5 * st.X7_1;
+  have cof_e := 3 * (st.X8_1 * (st.X8_1 - st.X8_2)) * m1 * m3 * st.D1_3 ^ 3 * (st.Y7_2 - st.Y7_4);
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y ((st.X8_1 - st.X8_3) * st.X8_1) m1 m2 st.D1_2 (st.X8_1 - st.X8_2) (st.Y7_2 - st.Y7_3) (-(m3 * u0)) (u2 - u3) +
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y (st.X8_1 * (st.X8_1 - st.X8_2)) m1 m3 st.D1_3 (st.X8_1 - st.X8_3) (st.Y7_2 - st.Y7_4) (m2 * u0) (u2 - u4) +
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y rd_a5 m1 m5 st.D1_5 st.X8_1 (st.Y7_2 - st.Y7_1) 0 (u2 - u1) +
+    sc_d ^ 2 * (4 * den * m3 ^ 2 * st.X8_1 ^ 2 * rd_a5 * m1 * m5 * (-3 * st.D1_5 ^ 3 * st.X7_1 * (st.Y7_2 - st.Y7_1)) + 4 * den * m3 * st.X8_1 ^ 2 * cof_e * S7)
+## Cell147BlockKSecondOrderHelpers_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom4 : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K → K → K → K → K → K → K
+   := fun {K} [CommRing K] m0 m1 m2 m3 m4 m5 st sc_d u0 u1 u2 u3 u4 ↦
+  have den := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have rd_a5 := (st.X8_2 - st.X8_1) * (st.X8_2 - st.X8_3);
+  have S7 := m0 * st.X7_2 + m4 * st.X7_3 + m5 * st.X7_1;
+  have cof_e := 3 * (st.X8_2 * (st.X8_2 - st.X8_1)) * m2 * m3 * st.D2_3 ^ 3 * (st.Y7_3 - st.Y7_4);
+  Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y ((st.X8_2 - st.X8_3) * st.X8_2) m2 m1 st.D1_2 (st.X8_2 - st.X8_1) (st.Y7_3 - st.Y7_2) (m3 * u0) (u3 - u2) +
+          Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y (st.X8_2 * (st.X8_2 - st.X8_1)) m2 m3 st.D2_3 (st.X8_2 - st.X8_3) (st.Y7_3 - st.Y7_4) ((m3 + m2) * u0)
+            (u3 - u4) +
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkQ2Y rd_a5 m2 m5 st.D2_5 st.X8_2 (st.Y7_3 - st.Y7_1) (m3 * u0) (u3 - u1) +
+      sc_d * (-12 * den * rd_a5 * m3 * st.X8_1 * m2 * (m0 * st.Y8_1 * st.D0_2 ^ 3 + m4 * st.Y8_2 * st.D2_4 ^ 3) * (m3 * u0)) +
+    sc_d ^ 2 * (4 * den * m3 ^ 2 * st.X8_1 ^ 2 * rd_a5 * m2 * m5 * (-3 * st.D2_5 ^ 3 * st.X7_1 * (st.Y7_3 - st.Y7_1)) + 4 * den * m3 * st.X8_1 ^ 2 * cof_e * S7)
+## Cell147BlockKSecondOrderHelpers_v2 | theorem | Smale6AllMasses.Cell147BlockKSecondOrder.intra_edge_X_rem4._proof_1 : (2 + 1).AtLeastTwo
+## Cell147BlockKSecondOrderHelpers_v2 | theorem | Smale6AllMasses.Cell147BlockKSecondOrder.intra_edge_X_rem4._proof_3 : (1 + 1).AtLeastTwo
+## Cell147Branch5CplxMonoSliceAExactLocks_v1 | def | Smale6AllMasses.Cell147Branch5.Cell147ConjSymIso12Cplx : Smale6Cell147V2.Cell147State ℂ → Prop
+   := fun st ↦
+  ∃ lam mu,
+    ¬lam = 0 ∧
+      mu ^ 3 = 1 ∧
+        lam * st.X8_2 = (starRingEnd ℂ) (lam * st.X8_1) ∧
+          (lam * st.X8_3).im = 0 ∧
+            mu / lam * st.Y7_3 = (starRingEnd ℂ) (mu / lam * st.Y7_2) ∧
+              (mu / lam * st.Y7_1).im = 0 ∧
+                (mu / lam * st.Y7_4).im = 0 ∧
+                  mu * st.D2_5 = (starRingEnd ℂ) (mu * st.D1_5) ∧ mu * st.D2_3 = (starRingEnd ℂ) (mu * st.D1_3) ∧ (mu * st.D3_5).im = 0 ∧ (mu * st.D1_2).im = 0
+## Cell147Branch5GaugeScalingAndRegime2Rigidity_v1 | def | Smale6AllMasses.Cell147Branch5.cell147StateScaleXY : {K : Type u_1} → [Mul K] → K → K → Smale6Cell147V2.Cell147State K → Smale6Cell147V2.Cell147State K
+   := fun {K} [Mul K] l u st ↦
+  { D0_1 := st.D0_1, D0_2 := st.D0_2, D0_3 := st.D0_3, D0_4 := st.D0_4, D0_5 := st.D0_5, D1_2 := st.D1_2, D1_3 := st.D1_3, D1_4 := st.D1_4, D1_5 := st.D1_5,
+    D2_3 := st.D2_3, D2_4 := st.D2_4, D2_5 := st.D2_5, D3_4 := st.D3_4, D3_5 := st.D3_5, D4_5 := st.D4_5, E := st.E, X7_1 := l * st.X7_1, X7_2 := l * st.X7_2,
+    X7_3 := l * st.X7_3, X8_1 := l * st.X8_1, X8_2 := l * st.X8_2, X8_3 := l * st.X8_3, Y7_1 := u * st.Y7_1, Y7_2 := u * st.Y7_2, Y7_3 := u * st.Y7_3,
+    Y7_4 := u * st.Y7_4, Y8_1 := u * st.Y8_1, Y8_2 := u * st.Y8_2 }
+## Cell147Branch5Regime2EndToEndReduction_v1 | def | Smale6AllMasses.Cell147Branch5.cell147StateSwap12 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → Smale6Cell147V2.Cell147State K
+   := fun {K} st ↦
+  { D0_1 := st.D0_2, D0_2 := st.D0_1, D0_3 := st.D0_3, D0_4 := st.D0_4, D0_5 := st.D0_5, D1_2 := st.D1_2, D1_3 := st.D2_3, D1_4 := st.D2_4, D1_5 := st.D2_5,
+    D2_3 := st.D1_3, D2_4 := st.D1_4, D2_5 := st.D1_5, D3_4 := st.D3_4, D3_5 := st.D3_5, D4_5 := st.D4_5, E := st.E, X7_1 := st.X7_1, X7_2 := st.X7_2, X7_3 := st.X7_3,
+    X8_1 := st.X8_2, X8_2 := st.X8_1, X8_3 := st.X8_3, Y7_1 := st.Y7_1, Y7_2 := st.Y7_3, Y7_3 := st.Y7_2, Y7_4 := st.Y7_4, Y8_1 := st.Y8_1, Y8_2 := st.Y8_2 }
+## Cell147Branch5Regime2EndToEndReduction_v1 | def | Smale6AllMasses.Cell147Branch5.cell147StateSwap23 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → Smale6Cell147V2.Cell147State K
+   := fun {K} st ↦
+  { D0_1 := st.D0_1, D0_2 := st.D0_3, D0_3 := st.D0_2, D0_4 := st.D0_4, D0_5 := st.D0_5, D1_2 := st.D1_3, D1_3 := st.D1_2, D1_4 := st.D1_4, D1_5 := st.D1_5,
+    D2_3 := st.D2_3, D2_4 := st.D3_4, D2_5 := st.D3_5, D3_4 := st.D2_4, D3_5 := st.D2_5, D4_5 := st.D4_5, E := st.E, X7_1 := st.X7_1, X7_2 := st.X7_2, X7_3 := st.X7_3,
+    X8_1 := st.X8_1, X8_2 := st.X8_3, X8_3 := st.X8_2, Y7_1 := st.Y7_1, Y7_2 := st.Y7_2, Y7_3 := st.Y7_4, Y7_4 := st.Y7_3, Y8_1 := st.Y8_1, Y8_2 := st.Y8_2 }
+## Cell147Cluster045AndOmega2EA_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147BomOfState : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  have alpha := st.D0_5 / st.D0_4;
+  have M5 := Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st;
+  have Ycom := m1 * st.Y7_2 + m2 * st.Y7_3 + m3 * st.Y7_4 + m5 * st.Y7_1;
+  st.X8_3 * Smale6AllMasses.Cell147BlockK.det5 M5 * (1 - rK ^ 2 * zeta) * ((1 + rK) * (1 + rK * zeta) * m5 * st.Y7_1 * alpha - rK * Ycom)
+## Cell147Cluster045AndOmega2EA_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147KcOfState : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  have M5 := Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st;
+  st.Y8_1 ^ 3 * (1 + rK) * (1 + rK * zeta) * m1 * st.X8_1 * m2 ^ 2 * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st * Smale6AllMasses.Cell147BlockK.cof0_4 M5 *
+    (st.D0_1 ^ 3 - st.D1_4 ^ 3 - (st.D0_2 ^ 3 - st.D2_4 ^ 3)) ^ 2
+## Cell147Cof04LaplacianKernel_v1 | def | Smale6AllMasses.Cell147FiberClosure.cof04Ker0 : {K : Type u_1} → [CommRing K] → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 st ↦ m1 * m3 * st.D1_3 ^ 5 * (st.X8_1 - st.X8_3) ^ 2 * (m2 * st.X8_2) - m2 * m3 * st.D2_3 ^ 5 * (st.X8_2 - st.X8_3) ^ 2 * (m1 * st.X8_1)
+## Cell147Cof04LaplacianKernel_v1 | def | Smale6AllMasses.Cell147FiberClosure.cof04Ker1 : {K : Type u_1} → [CommRing K] → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m2 m3 m5 st ↦ -(m5 * m3 * st.D3_5 ^ 5 * st.X8_3 ^ 2) * (m2 * st.X8_2)
+## Cell147Cof04LaplacianKernel_v1 | def | Smale6AllMasses.Cell147FiberClosure.cof04Ker2 : {K : Type u_1} → [CommRing K] → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m3 m5 st ↦ m5 * m3 * st.D3_5 ^ 5 * st.X8_3 ^ 2 * (m1 * st.X8_1)
+## Cell147Cof04LaplacianKernel_v1 | def | Smale6AllMasses.Cell147FiberClosure.cof04Lk1 : {K : Type u_1} → [CommRing K] → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m3 m5 st ↦
+  have q15 := st.D1_5 ^ 5 * st.X8_1 ^ 2;
+  have q35 := st.D3_5 ^ 5 * st.X8_3 ^ 2;
+  have q12 := st.D1_2 ^ 5 * (st.X8_1 - st.X8_2) ^ 2;
+  have q13 := st.D1_3 ^ 5 * (st.X8_1 - st.X8_3) ^ 2;
+  have q23 := st.D2_3 ^ 5 * (st.X8_2 - st.X8_3) ^ 2;
+  m1 * st.X8_1 * q15 * q23 - m1 * st.X8_2 * q15 * q13 - m5 * st.X8_2 * q15 * q35 - m3 * st.X8_2 * q13 * q35 + m3 * st.X8_3 * q12 * q35
+## Cell147Cof04R26RealXRealYForcesRealDMaster_v1 | def | Smale6AllMasses.Cell147FiberClosure.RealXRealY : Smale6Cell147V2.Cell147State ℂ → Prop
+   := fun st ↦
+  (st.X8_2 / st.X8_1).im = 0 ∧
+    (st.X8_3 / st.X8_1).im = 0 ∧ (st.X8_1 * (st.Y7_2 - st.Y7_1)).im = 0 ∧ (st.X8_1 * (st.Y7_3 - st.Y7_1)).im = 0 ∧ (st.X8_1 * (st.Y7_4 - st.Y7_1)).im = 0
+## Cell147Cof04Row4Col0Equiv_v1 | def | Smale6AllMasses.Cell147FiberClosure.cof04Kv : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 st ↦
+  Smale6AllMasses.Cell147FiberClosure.cof04Ker0 m1 m2 m3 st * Smale6AllMasses.Cell147FiberClosure.jk2Col0Strip0 m5 st +
+      Smale6AllMasses.Cell147FiberClosure.cof04Ker1 m2 m3 m5 st * Smale6AllMasses.Cell147FiberClosure.jk2Col0Strip1 m1 st +
+    Smale6AllMasses.Cell147FiberClosure.cof04Ker2 m1 m3 m5 st * Smale6AllMasses.Cell147FiberClosure.jk2Col0Strip2 m1 m2 m3 m5 st
+## Cell147CurveEndShift_v1 | inductive | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [IsScalarTower R K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → R → R → R → R → R → R → Type (max u_3 u_4)
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.a : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → ℤ
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.2
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.b : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → ℤ
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.3
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.c : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → ℤ
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.4
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.d : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → ℤ
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.5
+## Cell147CurveEndShift_v1 | constructor | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.mk : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} →
+                              (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) →
+                                (a b c d : ℤ) →
+                                  (q1 : ℕ) →
+                                    a < b →
+                                      c < d →
+                                        2 * a = -(a + 3 * d) →
+                                          2 * b = -(b + 3 * c) →
+                                            b - a = 2 * (↑q1 + 1) →
+                                              (uz uw : Fin 6 → O_p) →
+                                                (up : Fin 6 → Fin 6 → O_p) →
+                                                  O_p →
+                                                    (∀ (i j : Fin 6), up i j = up j i) →
+                                                      (∀ (i : Fin 6), pt.z i = (if ↑i = 0 ∨ ↑i = 4 ∨ ↑i = 5 then P.inj P.pi_u ^ b else P.inj P.pi_u ^ a) * P.inj (uz i)) →
+                                                        (∀ (i : Fin 6),
+                                                            pt.w i = (if ↑i = 1 ∨ ↑i = 2 ∨ ↑i = 3 ∨ ↑i = 5 then P.inj P.pi_u ^ d else P.inj P.pi_u ^ c) * P.inj (uw i)) →
+                                                          (∀ (i j : Fin 6),
+                                                              pt.p i j =
+                                                                (if Smale6AllMasses.Cell147PsubDeduction.cell147IsBridge i j = Bool.true then P.inj P.pi_u ^ (q1 + 1)
+                                                                  else 1) *
+                                                                  P.inj (up i j)) →
+                                                            Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.pt : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} →
+                              Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 →
+                                Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.1
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.q1 : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → ℕ
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.6
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.uE : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → O_p
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.15
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.up : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → O_p
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.14
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.uw : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → Fin 6 → O_p
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.13
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd.uz : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p} →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → Fin 6 → O_p
+   := fun R K O_p K_p [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P m0 m1 m2 m3 m4
+    m5 self ↦
+  self.12
+## Cell147CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra R K] →
+                  [inst_5 : Algebra K O_p] →
+                    [inst_6 : Algebra K K_p] →
+                      [inst_7 : Algebra R K_p] →
+                        [inst_8 : IsScalarTower R K K_p] →
+                          (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) →
+                            {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd P m0 m1 m2 m3 m4 m5 → Smale6Cell147V2.Cell147State K
+   := fun {R} {K} {O_p} {K_p} [CommRing R] [Field K] [CommRing O_p] [Field K_p] [Algebra R K] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] [IsScalarTower R K K_p] P
+    {m0 m1 m2 m3 m4 m5} Eend ↦
+  { D0_1 := P.ev0 (Eend.up 0 1), D0_2 := P.ev0 (Eend.up 0 2), D0_3 := P.ev0 (Eend.up 0 3), D0_4 := P.ev0 (Eend.up 0 4), D0_5 := P.ev0 (Eend.up 0 5),
+    D1_2 := P.ev0 (Eend.up 1 2), D1_3 := P.ev0 (Eend.up 1 3), D1_4 := P.ev0 (Eend.up 1 4), D1_5 := P.ev0 (Eend.up 1 5), D2_3 := P.ev0 (Eend.up 2 3),
+    D2_4 := P.ev0 (Eend.up 2 4), D2_5 := P.ev0 (Eend.up 2 5), D3_4 := P.ev0 (Eend.up 3 4), D3_5 := P.ev0 (Eend.up 3 5), D4_5 := P.ev0 (Eend.up 4 5), E := P.ev0 Eend.uE,
+    X7_1 := P.ev0 (Eend.uz 5), X7_2 := P.ev0 (Eend.uz 0), X7_3 := P.ev0 (Eend.uz 4), X8_1 := P.ev0 (Eend.uz 1), X8_2 := P.ev0 (Eend.uz 2), X8_3 := P.ev0 (Eend.uz 3),
+    Y7_1 := P.ev0 (Eend.uw 5), Y7_2 := P.ev0 (Eend.uw 1), Y7_3 := P.ev0 (Eend.uw 2), Y7_4 := P.ev0 (Eend.uw 3), Y8_1 := P.ev0 (Eend.uw 0), Y8_2 := P.ev0 (Eend.uw 4) }
+## Cell147CurveEndShift_v1 | theorem | Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End._proof_1 : NeZero (5 + 1)
+## Cell147EndConjH147c_v2 | def | H147C.Conj.conjEnd : {m0 m1 m2 m3 m4 m5 : ℝ} →
+  Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5 →
+    Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5
+   := fun {m0 m1 m2 m3 m4 m5} Eend ↦
+  { pt := H147C.Conj.conjPt Eend.pt, a := Eend.a, b := Eend.b, c := Eend.c, d := Eend.d, q1 := Eend.q1, hab := ⋯, hcd := ⋯, haminA := ⋯, haminB := ⋯, hgap_even := ⋯,
+    uz := fun k ↦ H147C.Conj.conjP (Eend.uz k), uw := fun k ↦ H147C.Conj.conjP (Eend.uw k), up := fun k l ↦ H147C.Conj.conjP (Eend.up k l),
+    uE := H147C.Conj.conjP Eend.uE, hup_sym := ⋯, hz_ord := ⋯, hw_ord := ⋯, hp_ord := ⋯ }
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_1 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  Eend.a < Eend.b
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_2 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  Eend.c < Eend.d
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_3 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  2 * Eend.a = -(Eend.a + 3 * Eend.d)
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_4 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  2 * Eend.b = -(Eend.b + 3 * Eend.c)
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_5 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  Eend.b - Eend.a = 2 * (↑Eend.q1 + 1)
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_6 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5)
+  (k l : Fin 6), H147C.Conj.conjP (Eend.up k l) = H147C.Conj.conjP (Eend.up l k)
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_7 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5)
+  (k : Fin 6),
+  (H147C.Conj.conjPt Eend.pt).z k =
+    (if ↑k = 0 ∨ ↑k = 4 ∨ ↑k = 5 then Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ Eend.b
+      else Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ Eend.a) *
+      Smale6AllMasses.Open34Closures.laurentPlace.inj (H147C.Conj.conjP (Eend.uz k))
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_8 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5)
+  (k : Fin 6),
+  (H147C.Conj.conjPt Eend.pt).w k =
+    (if ↑k = 1 ∨ ↑k = 2 ∨ ↑k = 3 ∨ ↑k = 5 then Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ Eend.d
+      else Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ Eend.c) *
+      Smale6AllMasses.Open34Closures.laurentPlace.inj (H147C.Conj.conjP (Eend.uw k))
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjEnd._proof_9 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5)
+  (k l : Fin 6),
+  (H147C.Conj.conjPt Eend.pt).p k l =
+    (if Smale6AllMasses.Cell147PsubDeduction.cell147IsBridge k l = Bool.true then
+        Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ (Eend.q1 + 1)
+      else 1) *
+      Smale6AllMasses.Open34Closures.laurentPlace.inj (H147C.Conj.conjP (Eend.up k l))
+## Cell147EndConjH147c_v2 | def | H147C.Conj.conjL : LaurentSeries ℂ →+* LaurentSeries ℂ
+   := { toFun := fun x ↦ HahnSeries.map x (starRingEnd ℂ), map_one' := H147C.Conj.conjL._proof_2, map_mul' := H147C.Conj.conjL._proof_4, map_zero' := H147C.Conj.conjL._proof_5,
+  map_add' := H147C.Conj.conjL._proof_6 }
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjL._proof_1 : ZeroHomClass (ℂ →+* ℂ) ℂ ℂ
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjL._proof_2 : HahnSeries.map 1 (starRingEnd ℂ) = 1
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjL._proof_3 : ZeroHomClass (ℂ →ₙ+* ℂ) ℂ ℂ
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjL._proof_4 : ∀ (x y : LaurentSeries ℂ),
+  (x * y).map (starRingEnd ℂ).toNonUnitalRingHom = HahnSeries.map x (starRingEnd ℂ).toNonUnitalRingHom * HahnSeries.map y (starRingEnd ℂ).toNonUnitalRingHom
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjL._proof_5 : HahnSeries.map 0 (starRingEnd ℂ) = 0
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjL._proof_6 : ∀ (x y : LaurentSeries ℂ), HahnSeries.map (x + y) (starRingEnd ℂ) = HahnSeries.map x (starRingEnd ℂ) + HahnSeries.map y (starRingEnd ℂ)
+## Cell147EndConjH147c_v2 | def | H147C.Conj.conjP : PowerSeries ℂ →+* PowerSeries ℂ
+   := PowerSeries.map (starRingEnd ℂ)
+## Cell147EndConjH147c_v2 | def | H147C.Conj.conjPt : {m0 m1 m2 m3 m4 m5 : ℝ} →
+  Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5
+   := fun {m0 m1 m2 m3 m4 m5} pt ↦
+  { z := fun k ↦ H147C.Conj.conjL (pt.z k), w := fun k ↦ H147C.Conj.conjL (pt.w k), p := fun k l ↦ H147C.Conj.conjL (pt.p k l), E_val := H147C.Conj.conjL pt.E_val,
+    hp_sym := ⋯, hfz := ⋯, hfw := ⋯, hdist := ⋯, hU_pot := ⋯ }
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjPt._proof_1 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (k l : Fin 6),
+  H147C.Conj.conjL (pt.p k l) = H147C.Conj.conjL (pt.p l k)
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjPt._proof_2 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i : Fin 6),
+  Smale6AllMasses.Cell147PsubDeduction.acForce6
+      (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m0) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m1)
+        ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m2) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m3) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m4)
+        ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m5))
+      (fun k ↦ H147C.Conj.conjL (pt.z k)) (fun k l ↦ H147C.Conj.conjL (pt.p k l)) i =
+    0
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjPt._proof_3 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i : Fin 6),
+  Smale6AllMasses.Cell147PsubDeduction.acForce6
+      (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m0) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m1)
+        ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m2) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m3) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m4)
+        ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m5))
+      (fun k ↦ H147C.Conj.conjL (pt.w k)) (fun k l ↦ H147C.Conj.conjL (pt.p k l)) i =
+    0
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjPt._proof_4 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (k l : Fin 6),
+  ¬k = l → H147C.Conj.conjL (pt.p k l) ^ 2 * (H147C.Conj.conjL (pt.z k) - H147C.Conj.conjL (pt.z l)) * (H147C.Conj.conjL (pt.w k) - H147C.Conj.conjL (pt.w l)) - 1 = 0
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjPt._proof_5 : NeZero (5 + 1)
+## Cell147EndConjH147c_v2 | theorem | H147C.Conj.conjPt._proof_6 : (type of 60322 nodes, not printed)
+## Cell147EndNondegAndLocalRing_v1 | inductive | Smale6AllMasses.GermBridge.Cell147EndLeadingFiberPred : {K : Type u_1} → [CommRing K] → Smale6Cell147V2.Cell147State K → Prop
+## Cell147EndNondegAndLocalRing_v1 | constructor | Smale6AllMasses.GermBridge.Cell147EndLeadingFiberPred.mk : ∀ {K : Type u_1} [inst : CommRing K] {st : Smale6Cell147V2.Cell147State K},
+  st.D0_1 ^ 2 * st.X8_1 * st.Y8_1 + 1 = 0 →
+    st.D0_2 ^ 2 * st.X8_2 * st.Y8_1 + 1 = 0 →
+      st.D0_3 ^ 2 * st.X8_3 * st.Y8_1 + 1 = 0 →
+        st.D1_4 ^ 2 * st.X8_1 * st.Y8_2 + 1 = 0 →
+          st.D2_4 ^ 2 * st.X8_2 * st.Y8_2 + 1 = 0 →
+            st.D3_4 ^ 2 * st.X8_3 * st.Y8_2 + 1 = 0 →
+              st.D1_2 ^ 2 * (st.X8_1 - st.X8_2) * (st.Y7_2 - st.Y7_3) - 1 = 0 →
+                st.D1_3 ^ 2 * (st.X8_1 - st.X8_3) * (st.Y7_2 - st.Y7_4) - 1 = 0 →
+                  st.D1_5 ^ 2 * st.X8_1 * (st.Y7_2 - st.Y7_1) - 1 = 0 →
+                    st.D2_3 ^ 2 * (st.X8_2 - st.X8_3) * (st.Y7_3 - st.Y7_4) - 1 = 0 →
+                      st.D2_5 ^ 2 * st.X8_2 * (st.Y7_3 - st.Y7_1) - 1 = 0 →
+                        st.D3_5 ^ 2 * st.X8_3 * (st.Y7_4 - st.Y7_1) - 1 = 0 →
+                          ¬st.X8_1 = 0 →
+                            ¬st.X8_2 = 0 →
+                              ¬st.X8_3 = 0 →
+                                ¬st.Y8_1 = 0 →
+                                  ¬st.Y8_2 = 0 →
+                                    ¬Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st *
+                                                Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st *
+                                              Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st *
+                                            Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st =
+                                          0 →
+                                      Smale6AllMasses.GermBridge.Cell147EndLeadingFiberPred st
+## Cell147EndRotZ3H147c_v2 | def | H147C.RotZ3.rotEnd : {m0 m1 m2 m3 m4 m5 : ℝ} →
+  (c : ℂ) →
+    c ^ 3 = 1 →
+      Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5 →
+        Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5
+   := fun {m0 m1 m2 m3 m4 m5} c hc Eend ↦
+  { pt := H147C.RotZ3.rotPt c hc Eend.pt, a := Eend.a, b := Eend.b, c := Eend.c, d := Eend.d, q1 := Eend.q1, hab := ⋯, hcd := ⋯, haminA := ⋯, haminB := ⋯, hgap_even := ⋯,
+    uz := fun k ↦ Eend.uz k, uw := fun k ↦ (Algebra.algebraMap ℂ (PowerSeries ℂ)) c * Eend.uw k, up := fun k l ↦ (Algebra.algebraMap ℂ (PowerSeries ℂ)) c * Eend.up k l,
+    uE := (Algebra.algebraMap ℂ (PowerSeries ℂ)) c * Eend.uE, hup_sym := ⋯, hz_ord := ⋯, hw_ord := ⋯, hp_ord := ⋯ }
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_1 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  Eend.a < Eend.b
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_2 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  Eend.c < Eend.d
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_3 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  2 * Eend.a = -(Eend.a + 3 * Eend.d)
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_4 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  2 * Eend.b = -(Eend.b + 3 * Eend.c)
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_5 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5),
+  Eend.b - Eend.a = 2 * (↑Eend.q1 + 1)
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_6 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (c : ℂ) (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5)
+  (k l : Fin 6), (Algebra.algebraMap ℂ (PowerSeries ℂ)) c * Eend.up k l = (Algebra.algebraMap ℂ (PowerSeries ℂ)) c * Eend.up l k
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_7 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5)
+  (k : Fin 6),
+  Eend.pt.z k =
+    (if ↑k = 0 ∨ ↑k = 4 ∨ ↑k = 5 then Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ Eend.b
+      else Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ Eend.a) *
+      Smale6AllMasses.Open34Closures.laurentPlace.inj (Eend.uz k)
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_8 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (c : ℂ) (hc : c ^ 3 = 1)
+  (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5) (k : Fin 6),
+  (H147C.RotZ3.rotPt c hc Eend.pt).w k =
+    (if ↑k = 1 ∨ ↑k = 2 ∨ ↑k = 3 ∨ ↑k = 5 then Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ Eend.d
+      else Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ Eend.c) *
+      Smale6AllMasses.Open34Closures.laurentPlace.inj ((Algebra.algebraMap ℂ (PowerSeries ℂ)) c * Eend.uw k)
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotEnd._proof_9 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (c : ℂ) (hc : c ^ 3 = 1)
+  (Eend : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5) (k l : Fin 6),
+  (H147C.RotZ3.rotPt c hc Eend.pt).p k l =
+    (if Smale6AllMasses.Cell147PsubDeduction.cell147IsBridge k l = Bool.true then
+        Smale6AllMasses.Open34Closures.laurentPlace.inj Smale6AllMasses.Open34Closures.laurentPlace.pi_u ^ (Eend.q1 + 1)
+      else 1) *
+      Smale6AllMasses.Open34Closures.laurentPlace.inj ((Algebra.algebraMap ℂ (PowerSeries ℂ)) c * Eend.up k l)
+## Cell147EndRotZ3H147c_v2 | def | H147C.RotZ3.rotPt : {m0 m1 m2 m3 m4 m5 : ℝ} →
+  (c : ℂ) →
+    c ^ 3 = 1 →
+      Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5
+   := fun {m0 m1 m2 m3 m4 m5} c hc pt ↦
+  { z := fun k ↦ pt.z k, w := fun k ↦ (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.w k, p := fun k l ↦ (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.p k l,
+    E_val := (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.E_val, hp_sym := ⋯, hfz := ⋯, hfw := ⋯, hdist := ⋯, hU_pot := ⋯ }
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotPt._proof_1 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (c : ℂ) (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (k l : Fin 6),
+  (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.p k l = (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.p l k
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotPt._proof_2 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (c : ℂ),
+  c ^ 3 = 1 →
+    ∀ (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i : Fin 6),
+      Smale6AllMasses.Cell147PsubDeduction.acForce6
+          (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m0) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m1)
+            ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m2) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m3) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m4)
+            ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m5))
+          (fun k ↦ pt.z k) (fun k l ↦ (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.p k l) i =
+        0
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotPt._proof_3 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (c : ℂ),
+  c ^ 3 = 1 →
+    ∀ (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i : Fin 6),
+      Smale6AllMasses.Cell147PsubDeduction.acForce6
+          (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m0) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m1)
+            ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m2) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m3) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m4)
+            ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m5))
+          (fun k ↦ (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.w k) (fun k l ↦ (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.p k l) i =
+        0
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotPt._proof_4 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (c : ℂ),
+  c ^ 3 = 1 →
+    ∀ (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (k l : Fin 6),
+      ¬k = l →
+        ((Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.p k l) ^ 2 * (pt.z k - pt.z l) *
+              ((Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.w k - (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c * pt.w l) -
+            1 =
+          0
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotPt._proof_5 : NeZero (5 + 1)
+## Cell147EndRotZ3H147c_v2 | theorem | H147C.RotZ3.rotPt._proof_6 : (type of 62244 nodes, not printed)
+## Cell147Jk2Col0TopFactor_v1 | def | Smale6AllMasses.Cell147FiberClosure.jk2Col0Strip0 : {K : Type u_1} → [CommRing K] → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m5 st ↦ m5 * (st.D3_5 ^ 3 - st.D2_5 ^ 3)
+## Cell147Jk2Col0TopFactor_v1 | def | Smale6AllMasses.Cell147FiberClosure.jk2Col0Strip1 : {K : Type u_1} → [CommRing K] → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 st ↦ m1 * (st.D1_3 ^ 3 - st.D1_2 ^ 3)
+## Cell147Jk2Col0TopFactor_v1 | def | Smale6AllMasses.Cell147FiberClosure.jk2Col0Strip2 : {K : Type u_1} → [CommRing K] → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m1 m2 m3 m5 st ↦ 2 + m1 * st.D1_2 ^ 3 + (m2 + m3) * st.D2_3 ^ 3 + m5 * st.D2_5 ^ 3
+## Cell147Jk2Col0TopFactor_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.jk2Col0Strip2._proof_1 : (1 + 1).AtLeastTwo
+## Cell147Omega3Coeffs5_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147C00 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have rK := m4 / m0;
+  have denC := Smale6AllMasses.Cell147FiberClosure.cell147DenC m0 m4 st;
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have P_den :=
+    Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st *
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st *
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have Ycom := m5 * st.Y7_1 + m1 * st.Y7_2 + m2 * st.Y7_3 + m3 * st.Y7_4;
+  have U_rig := -st.Y8_1 * (m1 * st.X8_1 * st.D0_1 ^ 3 + m2 * st.X8_2 * st.D0_2 ^ 3 + m3 * st.X8_3 * st.D0_3 ^ 3);
+  denC *
+    (4 * P_den * m3 ^ 2 * st.X8_1 ^ 2 * detM ^ 3 *
+        (st.X8_1 * st.Y8_1 * (4 * rK * Ycom * (m1 * st.X8_1 * st.D1_4 ^ 3 + m2 * st.X8_2 * st.D2_4 ^ 3 + m3 * st.X8_3 * st.D3_4 ^ 3))) -
+      8 * rK * (4 * P_den * m3 ^ 2 * st.X8_1 ^ 3 * detM ^ 3 * Ycom * U_rig))
+## Cell147Omega3Coeffs5_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147C00._proof_1 : (3 + 1).AtLeastTwo
+## Cell147Omega3Coeffs5_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147C00._proof_2 : (7 + 1).AtLeastTwo
+## Cell147Omega3Coeffs5_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147C10 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have rK := m4 / m0;
+  have denC := Smale6AllMasses.Cell147FiberClosure.cell147DenC m0 m4 st;
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have P_den :=
+    Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st *
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st *
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have U_rig := -st.Y8_1 * (m1 * st.X8_1 * st.D0_1 ^ 3 + m2 * st.X8_2 * st.D0_2 ^ 3 + m3 * st.X8_3 * st.D0_3 ^ 3);
+  have pA_y :=
+    st.X8_1 * st.Y8_1 *
+      (4 * rK * m1 * st.D0_1 ^ 3 * (-2 * st.X8_1 * st.Y7_1 + 3 * st.X8_1 * st.Y7_2) + 4 * rK ^ 2 * m1 * st.D1_4 ^ 3 * (-2 * st.X8_1 * st.Y7_1 + 3 * st.X8_1 * st.Y7_2) +
+              4 * rK * m2 * st.D0_2 ^ 3 * (-2 * st.X8_2 * st.Y7_1 + 3 * st.X8_2 * st.Y7_3) +
+            4 * rK ^ 2 * m2 * st.D2_4 ^ 3 * (-2 * st.X8_2 * st.Y7_1 + 3 * st.X8_2 * st.Y7_3) +
+          4 * rK * m3 * st.D0_3 ^ 3 * (-2 * st.X8_3 * st.Y7_1 + 3 * st.X8_3 * st.Y7_4) +
+        4 * rK ^ 2 * m3 * st.D3_4 ^ 3 * (-2 * st.X8_3 * st.Y7_1 + 3 * st.X8_3 * st.Y7_4));
+  denC * (4 * P_den * m3 ^ 2 * st.X8_1 ^ 2 * detM ^ 3 * pA_y - 8 * rK * (4 * P_den * m3 ^ 2 * st.X8_1 ^ 3 * detM ^ 3 * ((1 + rK) * st.Y7_1) * U_rig))
+## Cell147Omega3Coeffs5_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147C10._proof_1 : (1 + 1).AtLeastTwo
+## Cell147Omega3Coeffs5_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147C10._proof_2 : (2 + 1).AtLeastTwo
+## Cell147Omega3Coeffs5_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147C11 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have rK := m4 / m0;
+  have detM := Smale6AllMasses.Cell147BlockK.det5 (Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st);
+  have P_den :=
+    Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st * Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st *
+        Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st *
+      Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have x72_0 := Smale6AllMasses.Cell147FiberClosure.cell147X72c0 m0 m4 m5 st;
+  have x73_0 := Smale6AllMasses.Cell147FiberClosure.cell147X73c0 m0 m4 m5 st;
+  have pA_0 :=
+    st.X8_1 * st.Y8_1 *
+      (4 * rK * m1 * st.D0_1 ^ 3 * (3 * x72_0 * st.Y8_1) + 4 * rK * m1 * st.D1_4 ^ 3 * (-st.Y8_1 * (3 * x73_0)) + 4 * rK * m2 * st.D0_2 ^ 3 * (3 * x72_0 * st.Y8_1) +
+            4 * rK * m2 * st.D2_4 ^ 3 * (-st.Y8_1 * (3 * x73_0)) +
+          4 * rK * m3 * st.D0_3 ^ 3 * (3 * x72_0 * st.Y8_1) +
+        4 * rK * m3 * st.D3_4 ^ 3 * (-st.Y8_1 * (3 * x73_0)));
+  4 * P_den * m3 ^ 2 * st.X8_1 ^ 2 * detM ^ 3 * pA_0
+## Cell147Omega3Coeffs5_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147C21 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have rK := m4 / m0;
+  have M5 := Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st;
+  have detM := Smale6AllMasses.Cell147BlockK.det5 M5;
+  have d0 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st;
+  have d1 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st;
+  have d2 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st;
+  have d3 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st;
+  have d4 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have P_den := d0 * d1 * d2 * d3 * d4;
+  have Q0 := d1 * d2 * d3 * d4;
+  have Q1 := d0 * d2 * d3 * d4;
+  have Q2 := d0 * d1 * d3 * d4;
+  have Q3 := d0 * d1 * d2 * d4;
+  have Q4 := d0 * d1 * d2 * d3;
+  have W2 := st.D0_2 ^ 3 - st.D2_4 ^ 3;
+  have W3 := st.D0_3 ^ 3 - st.D3_4 ^ 3;
+  have u := Smale6AllMasses.Cell147FiberClosure.cell147U1hat m1 m2 m3 m5 st;
+  have x71c := Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st;
+  have s7c := Smale6AllMasses.Cell147FiberClosure.cell147S7c m0 m4 m5 st;
+  have x72_1 := Smale6AllMasses.Cell147FiberClosure.cell147X72c1 m0 m4 st;
+  have x73_1 := Smale6AllMasses.Cell147FiberClosure.cell147X73c1 m0 m4 st;
+  have pA_1 :=
+    st.X8_1 * st.Y8_1 *
+      (4 * rK * m1 * st.D0_1 ^ 3 * (-2 * x71c * st.Y8_1 + 3 * x72_1 * st.Y8_1) + 4 * rK * m1 * st.D1_4 ^ 3 * (-st.Y8_1 * (-2 * x71c + 3 * x73_1)) +
+              4 * rK * m2 * st.D0_2 ^ 3 * (-2 * x71c * st.Y8_1 + 3 * x72_1 * st.Y8_1) +
+            4 * rK * m2 * st.D2_4 ^ 3 * (-st.Y8_1 * (-2 * x71c + 3 * x73_1)) +
+          4 * rK * m3 * st.D0_3 ^ 3 * (-2 * x71c * st.Y8_1 + 3 * x72_1 * st.Y8_1) +
+        4 * rK * m3 * st.D3_4 ^ 3 * (-st.Y8_1 * (-2 * x71c + 3 * x73_1)));
+  have U2L :=
+    -(Smale6AllMasses.Cell147BlockK.cof0_0 M5 * Q0 * Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat0 m0 m1 m2 m3 m4 m5 st +
+              Smale6AllMasses.Cell147BlockK.cof0_1 M5 * Q1 * Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat1 m0 m1 m2 m3 m4 m5 st +
+            Smale6AllMasses.Cell147BlockK.cof0_2 M5 * Q2 * Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat2 m0 m1 m2 m3 m4 m5 st +
+          Smale6AllMasses.Cell147BlockK.cof0_3 M5 * Q3 * Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat3 m0 m1 m2 m3 m4 m5 st +
+        Smale6AllMasses.Cell147BlockK.cof0_4 M5 * Q4 * Smale6AllMasses.Cell147FiberClosure.cell147B2Lhat4 m0 m1 m2 m3 m4 m5 st);
+  4 * P_den * m3 ^ 2 * st.X8_1 ^ 2 * detM ^ 3 * pA_1 + -4 * rK * m3 * st.X8_1 * st.Y8_1 ^ 2 * m2 * (W2 - W3) * U2L +
+      4 * P_den * m3 ^ 2 * st.X8_1 ^ 2 * detM ^ 3 * (4 * rK * st.X8_1 * st.Y8_1 ^ 2 * W3 * s7c) +
+    -8 * rK * (4 * P_den * m3 * st.X8_1 ^ 2 * detM ^ 2 * st.Y8_1 * (s7c * u 1 + x71c * (m1 * u 2 + m2 * u 3 + m3 * u 4)))
+## Cell147Omega3Coeffs5_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147C30 : {K : Type u_1} → [Field K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m1 m2 m3 m4 m5 st ↦
+  have rK := m4 / m0;
+  have denC := Smale6AllMasses.Cell147FiberClosure.cell147DenC m0 m4 st;
+  have M5 := Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st;
+  have detM := Smale6AllMasses.Cell147BlockK.det5 M5;
+  have d0 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st;
+  have d1 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st;
+  have d2 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st;
+  have d3 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st;
+  have d4 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have P_den := d0 * d1 * d2 * d3 * d4;
+  have Q0 := d1 * d2 * d3 * d4;
+  have Q1 := d0 * d2 * d3 * d4;
+  have Q2 := d0 * d1 * d3 * d4;
+  have Q3 := d0 * d1 * d2 * d4;
+  have Q4 := d0 * d1 * d2 * d3;
+  have W2 := st.D0_2 ^ 3 - st.D2_4 ^ 3;
+  have W3 := st.D0_3 ^ 3 - st.D3_4 ^ 3;
+  have u0 := Smale6AllMasses.Cell147FiberClosure.cell147U1hat m1 m2 m3 m5 st 0;
+  have U2Q :=
+    -(Smale6AllMasses.Cell147BlockK.cof0_0 M5 * Q0 * Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat0 m1 m2 m3 m5 st +
+              Smale6AllMasses.Cell147BlockK.cof0_1 M5 * Q1 * Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat1 m1 m2 m3 m5 st +
+            Smale6AllMasses.Cell147BlockK.cof0_2 M5 * Q2 * Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat2 m1 m2 m3 m5 st +
+          Smale6AllMasses.Cell147BlockK.cof0_3 M5 * Q3 * Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat3 m1 m2 m3 m5 st +
+        Smale6AllMasses.Cell147BlockK.cof0_4 M5 * Q4 * Smale6AllMasses.Cell147FiberClosure.cell147B2Qhat4 m1 m2 m3 m5 st);
+  denC *
+    (4 * P_den * st.X8_1 * st.Y8_1 ^ 3 * detM *
+        (-3 * m2 * (rK * st.D0_2 ^ 5 + st.D2_4 ^ 5) * m3 ^ 2 * u0 ^ 2 + -3 * m3 * (rK * st.D0_3 ^ 5 + st.D3_4 ^ 5) * m2 ^ 2 * u0 ^ 2) +
+      -4 * rK * m3 * st.X8_1 * st.Y8_1 ^ 2 * m2 * (W2 - W3) * U2Q)
+## Cell147Omega3Coeffs5_v1 | theorem | Smale6AllMasses.Cell147FiberClosure.cell147C30._proof_1 : NeZero (4 + 1)
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.acForce6 : {L : Type u_1} → [CommRing L] → (Fin 6 → L) → (Fin 6 → L) → (Fin 6 → Fin 6 → L) → Fin 6 → L
+   := fun {L} [CommRing L] m U D i ↦
+  m i * U i -
+    ((((((if ↑i = 0 then 0 else m i * m 0 * D i 0 ^ 3 * (U i - U 0)) + if ↑i = 1 then 0 else m i * m 1 * D i 1 ^ 3 * (U i - U 1)) +
+            if ↑i = 2 then 0 else m i * m 2 * D i 2 ^ 3 * (U i - U 2)) +
+          if ↑i = 3 then 0 else m i * m 3 * D i 3 ^ 3 * (U i - U 3)) +
+        if ↑i = 4 then 0 else m i * m 4 * D i 4 ^ 3 * (U i - U 4)) +
+      if ↑i = 5 then 0 else m i * m 5 * D i 5 ^ 3 * (U i - U 5))
+## Cell147PsubArbitraryTailDeduction_v1 | theorem | Smale6AllMasses.Cell147PsubDeduction.acForce6._proof_1 : NeZero (5 + 1)
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.cell147IsBridge : Fin 6 → Fin 6 → Bool
+   := fun i j ↦
+  match ↑i, ↑j with
+  | 0, 1 => Bool.true
+  | 1, 0 => Bool.true
+  | 0, 2 => Bool.true
+  | 2, 0 => Bool.true
+  | 0, 3 => Bool.true
+  | 3, 0 => Bool.true
+  | 1, 4 => Bool.true
+  | 4, 1 => Bool.true
+  | 2, 4 => Bool.true
+  | 4, 2 => Bool.true
+  | 3, 4 => Bool.true
+  | 4, 3 => Bool.true
+  | x, x_1 => Bool.false
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.cell147IsBridge.match_1 : (motive : ℕ → ℕ → Sort u_1) →
+  (x x_1 : ℕ) →
+    (Unit → motive 0 1) →
+      (Unit → motive 1 0) →
+        (Unit → motive 0 2) →
+          (Unit → motive 2 0) →
+            (Unit → motive 0 3) →
+              (Unit → motive 3 0) →
+                (Unit → motive 1 4) →
+                  (Unit → motive 4 1) →
+                    (Unit → motive 2 4) → (Unit → motive 4 2) → (Unit → motive 3 4) → (Unit → motive 4 3) → ((x x_2 : ℕ) → motive x x_2) → motive x x_1
+   := fun motive x x_1 h_1 h_2 h_3 h_4 h_5 h_6 h_7 h_8 h_9 h_10 h_11 h_12 h_13 ↦
+  dite (x = 0)
+    (Eq.ndrec_symm
+      (dite (x_1 = 1) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦ dite (x_1 = 2) (Eq.ndrec_symm (h_3 ())) fun h_2 ↦ dite (x_1 = 3) (Eq.ndrec_symm (h_5 ())) fun h_3 ↦ h_13 0 x_1))
+    fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (dite (x_1 = 0) (Eq.ndrec_symm (h_2 ())) fun h_1 ↦ dite (x_1 = 4) (Eq.ndrec_symm (h_7 ())) fun h_2 ↦ h_13 1 x_1)) fun h_2 ↦
+      dite (x = 2) (Eq.ndrec_symm (dite (x_1 = 0) (Eq.ndrec_symm (h_4 ())) fun h_1 ↦ dite (x_1 = 4) (Eq.ndrec_symm (h_9 ())) fun h_2 ↦ h_13 2 x_1)) fun h_3 ↦
+        dite (x = 3) (Eq.ndrec_symm (dite (x_1 = 0) (Eq.ndrec_symm (h_6 ())) fun h_1 ↦ dite (x_1 = 4) (Eq.ndrec_symm (h_11 ())) fun h_2 ↦ h_13 3 x_1)) fun h_4 ↦
+          dite (x = 4)
+            (Eq.ndrec_symm
+              (dite (x_1 = 1) (Eq.ndrec_symm (h_8 ())) fun h_1 ↦
+                dite (x_1 = 2) (Eq.ndrec_symm (h_10 ())) fun h_2 ↦ dite (x_1 = 3) (Eq.ndrec_symm (h_12 ())) fun h_3 ↦ h_13 4 x_1))
+            fun h_5 ↦ h_13 x x_1
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6 : {A : Type u_1} → A → A → A → A → A → A → Fin 6 → A
+   := fun {A} a0 a1 a2 a3 a4 a5 i ↦
+  match ↑i with
+  | 0 => a0
+  | 1 => a1
+  | 2 => a2
+  | 3 => a3
+  | 4 => a4
+  | x => a5
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → (Unit → motive 1) → (Unit → motive 2) → (Unit → motive 3) → (Unit → motive 4) → ((x : ℕ) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 h_5 h_6 ↦
+  dite (x = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦
+      dite (x = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ dite (x = 3) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦ dite (x = 4) (Eq.ndrec_symm (h_5 ())) fun h_5 ↦ h_6 x
+## Cell147TailFreeOmega3G2_v2 | def | Smale6AllMasses.Cell147BlockKSecondOrder.cell147TailFreeOmega3G2 : {K : Type u_1} → [CommRing K] → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [CommRing K] m0 m1 m2 m3 m4 m5 st ↦
+  have M5 := Smale6AllMasses.Cell147BlockK.jk2Mat m1 m2 m3 m5 st;
+  have detM := Smale6AllMasses.Cell147BlockK.det5 M5;
+  have d0 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen0 st;
+  have d1 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen1 st;
+  have d2 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen2 st;
+  have d3 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen3 st;
+  have d4 := Smale6AllMasses.Cell147BlockKSecondOrder.bkDen4 st;
+  have P_den := d0 * d1 * d2 * d3 * d4;
+  have Q0 := d1 * d2 * d3 * d4;
+  have Q1 := d0 * d2 * d3 * d4;
+  have Q2 := d0 * d1 * d3 * d4;
+  have Q3 := d0 * d1 * d2 * d4;
+  have Q4 := d0 * d1 * d2 * d3;
+  have W1 := st.D0_1 ^ 3 - st.D1_4 ^ 3;
+  have W2 := st.D0_2 ^ 3 - st.D2_4 ^ 3;
+  have W3 := st.D0_3 ^ 3 - st.D3_4 ^ 3;
+  have b1_3 := 2 * m3 * st.X8_1 * d3 * m0 * m1 * st.Y8_1 * W1;
+  have b1_4 := 2 * m3 * st.X8_1 * d4 * m0 * m2 * st.Y8_1 * W2;
+  have U1_0 := -(Smale6AllMasses.Cell147BlockK.cof0_3 M5 * b1_3 + Smale6AllMasses.Cell147BlockK.cof0_4 M5 * b1_4);
+  have U1_1 := -(Smale6AllMasses.Cell147BlockK.cof1_3 M5 * b1_3 + Smale6AllMasses.Cell147BlockK.cof1_4 M5 * b1_4);
+  have U1_2 := -(Smale6AllMasses.Cell147BlockK.cof2_3 M5 * b1_3 + Smale6AllMasses.Cell147BlockK.cof2_4 M5 * b1_4);
+  have U1_3 := -(Smale6AllMasses.Cell147BlockK.cof3_3 M5 * b1_3 + Smale6AllMasses.Cell147BlockK.cof3_4 M5 * b1_4);
+  have U1_4 := -(Smale6AllMasses.Cell147BlockK.cof4_3 M5 * b1_3 + Smale6AllMasses.Cell147BlockK.cof4_4 M5 * b1_4);
+  have B2s0 := Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom0 m0 m1 m2 m3 m4 m5 st detM U1_0 U1_1 U1_2 U1_3 U1_4;
+  have B2s1 := Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom1 m0 m1 m2 m3 m4 m5 st detM U1_0 U1_1 U1_2 U1_3 U1_4;
+  have B2s2 := Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom2 m0 m1 m2 m3 m4 m5 st detM U1_0 U1_1 U1_2 U1_3 U1_4;
+  have B2s3 := Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom3 m0 m1 m2 m3 m4 m5 st detM U1_0 U1_1 U1_2 U1_3 U1_4;
+  have B2s4 := Smale6AllMasses.Cell147BlockKSecondOrder.cell147B2Hom4 m0 m1 m2 m3 m4 m5 st detM U1_0 U1_1 U1_2 U1_3 U1_4;
+  have U2_0_sc :=
+    -(Smale6AllMasses.Cell147BlockK.cof0_0 M5 * Q0 * B2s0 + Smale6AllMasses.Cell147BlockK.cof0_1 M5 * Q1 * B2s1 + Smale6AllMasses.Cell147BlockK.cof0_2 M5 * Q2 * B2s2 +
+          Smale6AllMasses.Cell147BlockK.cof0_3 M5 * Q3 * B2s3 +
+        Smale6AllMasses.Cell147BlockK.cof0_4 M5 * Q4 * B2s4);
+  have Ycom_K := m5 * st.Y7_1 + m1 * st.Y7_2 + m2 * st.Y7_3 + m3 * st.Y7_4;
+  have S7 := m0 * st.X7_2 + m4 * st.X7_3 + m5 * st.X7_1;
+  have U_rig := -st.Y8_1 * (m1 * st.X8_1 * st.D0_1 ^ 3 + m2 * st.X8_2 * st.D0_2 ^ 3 + m3 * st.X8_3 * st.D0_3 ^ 3);
+  have pA :=
+    st.X8_1 * st.Y8_1 *
+      (4 * m4 * m0 * m1 * st.D0_1 ^ 3 * (-2 * st.X7_1 * st.Y8_1 + 3 * st.X7_2 * st.Y8_1 - 2 * st.X8_1 * st.Y7_1 + 3 * st.X8_1 * st.Y7_2) +
+                4 * m4 * m1 * st.D1_4 ^ 3 * (-m0 * st.Y8_1 * (-2 * st.X7_1 + 3 * st.X7_3) + m4 * (-2 * st.X8_1 * st.Y7_1 + 3 * st.X8_1 * st.Y7_2)) +
+              4 * m4 * m0 * m2 * st.D0_2 ^ 3 * (-2 * st.X7_1 * st.Y8_1 + 3 * st.X7_2 * st.Y8_1 - 2 * st.X8_2 * st.Y7_1 + 3 * st.X8_2 * st.Y7_3) +
+            4 * m4 * m2 * st.D2_4 ^ 3 * (-m0 * st.Y8_1 * (-2 * st.X7_1 + 3 * st.X7_3) + m4 * (-2 * st.X8_2 * st.Y7_1 + 3 * st.X8_2 * st.Y7_3)) +
+          4 * m4 * m0 * m3 * st.D0_3 ^ 3 * (-2 * st.X7_1 * st.Y8_1 + 3 * st.X7_2 * st.Y8_1 - 2 * st.X8_3 * st.Y7_1 + 3 * st.X8_3 * st.Y7_4) +
+        4 * m4 * m3 * st.D3_4 ^ 3 * (-m0 * st.Y8_1 * (-2 * st.X7_1 + 3 * st.X7_3) + m4 * (-2 * st.X8_3 * st.Y7_1 + 3 * st.X8_3 * st.Y7_4)));
+  have pB_sc :=
+    4 * P_den * st.X8_1 * st.Y8_1 ^ 3 * detM *
+      (-3 * m0 * m2 * (m4 * st.D0_2 ^ 5 + m0 * st.D2_4 ^ 5) * m3 ^ 2 * U1_0 ^ 2 + -3 * m0 * m3 * (m4 * st.D0_3 ^ 5 + m0 * st.D3_4 ^ 5) * m2 ^ 2 * U1_0 ^ 2);
+  have pC_sc :=
+    -4 * m0 * m4 * m3 * st.X8_1 * st.Y8_1 ^ 2 * m2 * (W2 - W3) * U2_0_sc +
+      4 * P_den * m3 ^ 2 * st.X8_1 ^ 2 * detM ^ 3 *
+        (4 * m0 * m4 * st.X8_1 * st.Y8_1 ^ 2 * W3 * S7 +
+          st.X8_1 * st.Y8_1 * (4 * m4 * Ycom_K * (m1 * st.X8_1 * st.D1_4 ^ 3 + m2 * st.X8_2 * st.D2_4 ^ 3 + m3 * st.X8_3 * st.D3_4 ^ 3)));
+  have pD_sc :=
+    -8 * m4 *
+      (4 * P_den * m3 * st.X8_1 ^ 2 * detM ^ 2 * st.Y8_1 * ((m0 * st.X7_2 + m4 * st.X7_3 + m5 * st.X7_1) * U1_1 + st.X7_1 * (m1 * U1_2 + m2 * U1_3 + m3 * U1_4)) +
+        4 * P_den * m3 ^ 2 * st.X8_1 ^ 3 * detM ^ 3 * ((m0 + m4) * st.Y7_1 + Ycom_K) * U_rig);
+  4 * P_den * m3 ^ 2 * st.X8_1 ^ 2 * detM ^ 3 * pA + pB_sc + pC_sc + pD_sc
+## Cell147TailFreeOmega3G2_v2 | theorem | Smale6AllMasses.Cell147BlockKSecondOrder.cell147TailFreeOmega3G2._proof_1 : (1 + 1).AtLeastTwo
+## Cell147TailFreeOmega3G2_v2 | theorem | Smale6AllMasses.Cell147BlockKSecondOrder.cell147TailFreeOmega3G2._proof_2 : (3 + 1).AtLeastTwo
+## Cell147TailFreeOmega3G2_v2 | theorem | Smale6AllMasses.Cell147BlockKSecondOrder.cell147TailFreeOmega3G2._proof_3 : (2 + 1).AtLeastTwo
+## Cell147TailFreeOmega3G2_v2 | theorem | Smale6AllMasses.Cell147BlockKSecondOrder.cell147TailFreeOmega3G2._proof_4 : (7 + 1).AtLeastTwo
+## Cell147X7LinearCoords_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147DenC : {K : Type u_1} → [Field K] → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m4 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  have alpha := st.D0_5 / st.D0_4;
+  st.Y8_1 * (1 + rK) * (1 + rK * zeta) * alpha ^ 2
+## Cell147X7LinearCoords_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147S7c : {K : Type u_1} → [Field K] → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m4 m5 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  have alpha := st.D0_5 / st.D0_4;
+  m5 * (1 + rK) * (1 + rK * zeta) * (1 - rK ^ 2 * zeta) * alpha ^ 3 + m5 * Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st
+## Cell147X7LinearCoords_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147X71c : {K : Type u_1} → [Field K] → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m4 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  have alpha := st.D0_5 / st.D0_4;
+  rK * (rK ^ 2 * zeta - 1) * alpha ^ 2
+## Cell147X7LinearCoords_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147X72c0 : {K : Type u_1} → [Field K] → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m4 m5 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  have alpha := st.D0_5 / st.D0_4;
+  (1 + rK) * (1 + rK * zeta) * m5 * alpha ^ 3
+## Cell147X7LinearCoords_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147X72c1 : {K : Type u_1} → [Field K] → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m4 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st + (1 + rK) ^ 2 * (1 + rK * zeta)
+## Cell147X7LinearCoords_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147X73c0 : {K : Type u_1} → [Field K] → K → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m4 m5 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  have alpha := st.D0_5 / st.D0_4;
+  -1 * rK * zeta * (1 + rK) * (1 + rK * zeta) * m5 * alpha ^ 3
+## Cell147X7LinearCoords_v1 | def | Smale6AllMasses.Cell147FiberClosure.cell147X73c1 : {K : Type u_1} → [Field K] → K → K → Smale6Cell147V2.Cell147State K → K
+   := fun {K} [Field K] m0 m4 st ↦
+  have rK := m4 / m0;
+  have zeta := st.D4_5 / st.D0_5;
+  Smale6AllMasses.Cell147FiberClosure.cell147X71c m0 m4 st - rK * zeta * (1 + rK) ^ 2 * (1 + rK * zeta)
+## H147RedH_l6e8_v1 | def | L8.H147.CaseIpDataAt : (m0 m1 m2 m3 m4 m5 : ℝ) → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledCell147CurveEnd Smale6AllMasses.Open34Closures.laurentPlace m0 m1 m2 m3 m4 m5 → Prop
+   := fun m0 m1 m2 m3 m4 m5 Eend ↦
+  have st := Smale6AllMasses.CurveEndToSeriesBridge.stOfCell147End Smale6AllMasses.Open34Closures.laurentPlace Eend;
+  have M5 := Smale6AllMasses.Cell147BlockK.jk2Mat (↑m1) (↑m2) (↑m3) (↑m5) st;
+  have rK := ↑m4 / ↑m0;
+  have zeta := st.D4_5 / st.D0_5;
+  have alpha := st.D0_5 / st.D0_4;
+  have Ycom := ↑m1 * st.Y7_2 + ↑m2 * st.Y7_3 + ↑m3 * st.Y7_4 + ↑m5 * st.Y7_1;
+  have Kc := Smale6AllMasses.Cell147FiberClosure.cell147KcOfState (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) st;
+  have Bom := Smale6AllMasses.Cell147FiberClosure.cell147BomOfState (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) st;
+  have C00 := Smale6AllMasses.Cell147FiberClosure.cell147C00 (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) st;
+  have C10 := Smale6AllMasses.Cell147FiberClosure.cell147C10 (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) st;
+  have C11 := Smale6AllMasses.Cell147FiberClosure.cell147C11 (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) st;
+  have C21 := Smale6AllMasses.Cell147FiberClosure.cell147C21 (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) st;
+  have C30 := Smale6AllMasses.Cell147FiberClosure.cell147C30 (↑m0) (↑m1) (↑m2) (↑m3) (↑m4) (↑m5) st;
+  Smale6AllMasses.Cell147BlockK.cof0_4 M5 = 0 ∧
+    Bom = 0 ∧
+      Kc = 0 ∧
+        ¬st.D2_5 ^ 3 = st.D1_5 ^ 3 ∧
+          ¬st.D3_5 ^ 3 = st.D1_5 ^ 3 ∧
+            ¬st.D2_5 ^ 3 = st.D3_5 ^ 3 ∧
+              ¬(st.D1_2 ^ 3 = st.D1_3 ^ 3 ∧ st.D1_3 ^ 3 = st.D2_3 ^ 3) ∧
+                Smale6AllMasses.Cell147FiberClosure.cof04Lk1 (↑m1) (↑m3) (↑m5) st = 0 ∧
+                  ¬Smale6AllMasses.Cell147FiberClosure.cof04Kv (↑m1) (↑m2) (↑m3) (↑m5) st = 0 ∧
+                    C00 + C10 * ↑m0 + C30 * ↑m0 ^ 3 + (C11 * ↑m0 + C21 * ↑m0 ^ 2) * st.D0_4 = 0 ∧
+                      (m0 = m4 ∧ st.D4_5 = st.D0_5 ∨ (1 + rK) * (1 + rK * zeta) * ↑m5 * st.Y7_1 * alpha - rK * Ycom = 0)
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentIsScalarTowerRC : IsScalarTower ℝ ℂ (LaurentSeries ℂ)
+## HahnLaurentDVRBridge_v1 | def | Smale6AllMasses.Open34Closures.laurentPlace : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ (PowerSeries ℂ) (LaurentSeries ℂ)
+   := { inj := HahnSeries.ofPowerSeries ℤ ℂ, hinj_alg := Smale6AllMasses.Open34Closures.laurentPlace._proof_1, hinj_mono := ⋯, ev0 := PowerSeries.constantCoeff, hev_c := ⋯,
+  pi_u := PowerSeries.X, hev_pi := Smale6AllMasses.Open34Closures.laurentPlace._proof_2, hpi_ne_zero := Smale6AllMasses.Open34Closures.laurentPlace._proof_3,
+  taylor_step := Smale6AllMasses.Open34Closures.laurentPlace._proof_4 }
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_1 : ∀ (c : ℂ), (HahnSeries.ofPowerSeries ℤ ℂ) ((Algebra.algebraMap ℂ (PowerSeries ℂ)) c) = (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_2 : PowerSeries.constantCoeff PowerSeries.X = 0
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_3 : (HahnSeries.ofPowerSeries ℤ ℂ) PowerSeries.X = 0 → False
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_4 : ∀ (u : PowerSeries ℂ), ∃ t, u = (Algebra.algebraMap ℂ (PowerSeries ℂ)) (PowerSeries.constantCoeff u) + PowerSeries.X * t
+## Smale6Cell147V2.Cell147CoreStateAndElim | inductive | Smale6Cell147V2.Cell147State : Type u_1 → Type u_1
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D0_1 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.1
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D0_2 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.2
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D0_3 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.3
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D0_4 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.4
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D0_5 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.5
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D1_2 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.6
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D1_3 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.7
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D1_4 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.8
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D1_5 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.9
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D2_3 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.10
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D2_4 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.11
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D2_5 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.12
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D3_4 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.13
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D3_5 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.14
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.D4_5 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.15
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.E : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.16
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.X7_1 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.17
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.X7_2 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.18
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.X7_3 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.19
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.X8_1 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.20
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.X8_2 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.21
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.X8_3 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.22
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.Y7_1 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.23
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.Y7_2 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.24
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.Y7_3 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.25
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.Y7_4 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.26
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.Y8_1 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.27
+## Smale6Cell147V2.Cell147CoreStateAndElim | def | Smale6Cell147V2.Cell147State.Y8_2 : {K : Type u_1} → Smale6Cell147V2.Cell147State K → K
+   := fun K self ↦ self.28
+## Smale6Cell147V2.Cell147CoreStateAndElim | constructor | Smale6Cell147V2.Cell147State.mk : {K : Type u_1} → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → K → Smale6Cell147V2.Cell147State K
+
+NAMES FROM LEAN AND MATHLIB: [Int.instAddCommGroup, Int.instAddCommMonoid, Unit.unit, NegZeroClass.toNeg, NormedCommRing.toSeminormedCommRing, NonAssocSemiring.toAddCommMonoidWithOne, MulOne.toOne, False, Int.instIsStrictOrderedRing, Real.instLE, Real, CommRing, HahnSeries.instSemiring, instHDiv, RingHom.mk, NonUnitalCommRing.toNonUnitalNonAssocCommRing, RCLike.toNormedAlgebra, HMul.hMul, HahnSeries.instNonAssocSemiring, Complex.commRing, Algebra.algebraMap, Real.instZero, AddGroupWithOne.toAddGroup, CommSemiring.toSemiring, Int.instLinearOrder, IsScalarTower, Complex.im, Real.instDivInvMonoid, OneHom.mk, AddMonoid.toAddZeroClass, Complex.instNormedField, AddGroupWithOne.toAddMonoidWithOne, Zero.ofOfNat0, HSub.hSub, MonoidWithZeroHom.funLike, DivInvMonoid.toZPow, Complex.instZero, Real.instLT, IsUnit, Algebra, NonUnitalNonAssocSemiring.toMulZeroClass, Mul, SeminormedRing.toRing, RingHom, Algebra.toSMul, Complex.instDivInvMonoid, NormedField.toField, Exists, Field.toDivisionRing, Complex.instMul, ZeroHomClass, HahnSeries.powerSeriesAlgebra, MvPowerSeries.instMul, AddZeroClass.toAddZero, DivisionRing.toDivInvMonoid, Real.semiring, Algebra.id, Fin.instOfNat, HahnSeries.instZero, Distrib.toAdd, HDiv.hDiv, NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring, instDecidableEqBool, Int.instNegInt, MvPowerSeries.instAlgebra, IsStrictOrderedRing.toIsOrderedCancelAddMonoid, MonoidHom.mk, AddMonoidWithOne.toNatCast, Complex.normSq, DivisionRing.toRing, SubtractionMonoid.toSubNegZeroMonoid, PowerSeries.constantCoeff_C, NonAssocSemiring.toMulZeroOneClass, instOfNatNat, Complex.instRCLike, Int, AddCommMonoidWithOne.toAddMonoidWithOne, PowerSeries.X, SubtractionMonoid.toSubNegMonoid, LE.le, PowerSeries.constantCoeff, Complex.instNonUnitalCommRing, Real.commRing, SubNegZeroMonoid.toNegZeroClass, MvPowerSeries.instCommRing, Fin.val, SubtractionCommMonoid.toSubtractionMonoid, Complex.ofReal, NonUnitalRingHom.instFunLike, Nat.cast, Field.toSemifield, Field.toCommRing, NPow.toPow, Complex.addCommGroup, dite, MulZeroOneClass.toMulOneClass, instDistribOfSemiring, Int.instMul, Real.instAdd, instMulZeroOneClassOfSemiring, Real.instOne, MvPowerSeries.instSemiring, SubNegMonoid.toSub, NonUnitalNonAssocSemiring.toAddCommMonoid, Int.instLTInt, AddMonoidWithOne.toOne, Real.instMonoid, Bool.true, AddZero.toZero, PowerSeries.map, instHAdd, MulOneClass.toMulOne, And, Unit, CommRing.toCommSemiring, MonoidWithZeroHom, RingHom.instFunLike, instHSub, AddGroup.toSubNegMonoid, HPow.hPow, instOfNat, Distrib.toMul, HAdd.hAdd, Nat.instNeZeroSucc, Complex.instCommSemiring, NonAssocSemiring.toNonUnitalNonAssocSemiring, Ring.toAddCommGroup, Nat, Real.instMul, NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing, LT.lt, Eq.ndrec_symm, Complex.instStarRing, HahnSeries.map, Semiring.toMonoid, DivInvMonoid.toDiv, SeminormedCommRing.toSeminormedRing, Bool, Int.instAdd, HahnSeries.instField, One.toOfNat1, instAddNat, AddZero.toAdd, Zero.toOfNat0, Int.instSub, HahnSeries.instOne, AddCommMonoid.toAddMonoid, Real.normedField, ZPow.toPow, instDecidableEqNat, Semifield.toCommSemiring, Or, instNatCastInt, Complex.instSub, LaurentSeries, instHPow, Function.Injective, AddMonoidWithOne.toAddMonoid, PowerSeries, NormedField.toNormedCommRing, MulZeroOneClass.toMulZeroClass, Complex.instAdd, NonUnitalRingHom, HahnSeries.ofPowerSeries_injective, CommRing.toRing, Complex, AddCommGroup.toDivisionAddCommMonoid, NeZero, starRingEnd, OfNat.ofNat, Bool.false, Fin, RingHom.toNonUnitalRingHom, Semiring.toNonAssocSemiring, HahnSeries, Ring.toSemiring, Eq, Field, DFunLike.coe, instDecidableOr, Semiring.toAddCommMonoid, Ring.toAddGroupWithOne, instOfNatAtLeastTwo, Not, Complex.instOne, Monoid.toNPow, Complex.instNeg, HahnSeries.instMul, Neg.neg, NormedAlgebra.toAlgebra, Complex.instField, MulZeroClass.toZero, Nat.AtLeastTwo, Int.instSemiring, Real.instCommSemiring, HahnSeries.ofPowerSeries, Int.instPartialOrder, instMulZeroClassOfSemiring, Complex.instSemiring, instHMul, ite, HahnSeries.instAddCommGroup, Int.instIsOrderedAddMonoid]
+MODULES THAT HOLD THESE DEFINITIONS: [Cell147CurveEndShift_v1, Cell147PsubArbitraryTailDeduction_v1, H147RedH_l6e8_v1, Cell147EndNondegAndLocalRing_v1, Cell147All28LeadDefs_v1, Cell147EndConjH147c_v2, Cell147BlockKCramer5AllCols_v2, Cell147Branch5CplxMonoSliceAExactLocks_v1, CaseIpB2OffDiagBridge_v3, CaseIpB2CanonicalMixedRed_v1, Cell147BlockKCramer5_v2, Cell147BlockKIntraEdgeHelper_v2, Cell147Branch5Regime2EndToEndReduction_v1, Cell147Omega3Coeffs5_v1, Cell147EndRotZ3H147c_v2, CaseIpConjL3H147c_v1, Cell147Cof04Row4Col0Equiv_v1, CaseIpS4ResidueSplit_v1, Cell147X7LinearCoords_v1, HahnLaurentDVRBridge_v1, ACCurveDVRPlaceBridge_v1, CaseIpLift5H147c_v2, Cell147B2Split_v1, Cell147Branch5GaugeScalingAndRegime2Rigidity_v1, Cell147Jk2Col0TopFactor_v1, Cell147TailFreeOmega3G2_v2, Smale6Cell147V2.Cell147CoreStateAndElim, Cell147Cof04LaplacianKernel_v1, Cell147BlockKSecondOrderHelpers_v2, CC6End147Energy_l6e8_v4, Cell147Cluster045AndOmega2EA_v1, Cell147Cof04R26RealXRealYForcesRealDMaster_v1]

@@ -1,0 +1,24 @@
+class	diagram	cell	name_in_the_files	tree_z	tree_w	tree_z_in_the_bodies_of_the_paper	tree_w_in_the_bodies_of_the_paper	where_it_is_treated	in_words
+25	47	0	c25_N109_0	02 345	05 23 14O	-	-	field c25_certPhi4ClOrbM5	-
+25	47	22	c25_N152_0	01 345	05 14 23O	-	-	field c25_certPhi4ClOrbM5	-
+25	47	57	c25_N34_0	012 345	05 14 23	-	-	theorems N6Fam.fam_c25_57_.. in the closing text	-
+25	47	63	c25_N48_0	12 345	14 23 05O	-	-	field c25_certPhi4ClOrbM5	-
+127	88	0	c127_N24_0	05O	2O 1234O	56O	2O 1234O	cell 1 with the bodies renamed	Y_2 = 0 at leading order
+127	88	1	c127_N28_0	05O	1O 1234O	56O	1O 1234O	inputs 33 and 35 and the kites	Y_1 = 0 at leading order
+127	88	6	c127_N10_0	05O	1234O	56O	1234O	inputs 22, 22b, 23 and 32 to 39	every Y_k different from 0 at leading order
+127	88	7	c127_N12_0	05O	4O 1234O	56O	4O 1234O	cell 1 with the bodies renamed	Y_4 = 0 at leading order
+127	88	8	c127_N16_0	05O	3O 1234O	56O	3O 1234O	cell 1 with the bodies renamed	Y_3 = 0 at leading order
+143	66	13	c143_N154_2	045O	1235 1235O	456O	1234 1234O	field c143_IC0SFree; input 20	-
+143	66	15	c143_N154_4	4O 045O	1235 1235O	6O 456O	1234 1234O	field c143_IC0SFree; input 20	-
+143	66	17	c143_N159_0	0O 045O	1235 1235O	5O 456O	1234 1234O	field c143_IC0SFree; input 20	-
+143	66	19	c143_N157_0	5O 045O	1235 1235O	4O 456O	1234 1234O	fields c143_IC0SFree, c143_SJSNRC, c143_P25SNRC	-
+146	29	40	c146_N50_0	045 045O	1235O	456 456O	1234O	inputs 24 to 27 and 30	every Y_k different from 0 at leading order; in the z-equations of the bodies 5 and 6 position and forces have the same size
+146	29	41	c146_N50_1	045 045O	1235O	456 456O	1234O	inputs 4, 5 and 6	every Y_k different from 0 at leading order; in the z-equations of the bodies 5 and 6 the forces are larger than the position and cancel at leading order
+146	29	48	c146_N56_0	045 045O	3O 1235O	456 456O	3O 1234O	inputs 24 to 27 and 31	Y_3 = 0 at leading order; in the z-equations of the bodies 5 and 6 position and forces have the same size
+146	29	49	c146_N56_1	045 045O	3O 1235O	456 456O	3O 1234O	inputs 4 and 5; the proof of input 6 and covers of the real solutions	Y_3 = 0 at leading order; in the z-equations of the bodies 5 and 6 the forces are larger than the position and cancel at leading order
+146	29	56	c146_N63_0	045 045O	2O 1235O	456 456O	2O 1234O	cell 48 with the bodies renamed	Y_2 = 0 at leading order; in the z-equations of the bodies 5 and 6 position and forces have the same size
+146	29	57	c146_N63_1	045 045O	2O 1235O	456 456O	2O 1234O	cell 49 with the bodies renamed	Y_2 = 0 at leading order; in the z-equations of the bodies 5 and 6 the forces are larger than the position and cancel at leading order
+146	29	64	c146_N104_0	045 045O	5O 1235O	456 456O	4O 1234O	parts of the proofs of the inputs 30 and 31	Y_4 = 0 at leading order; in the z-equations of the bodies 5 and 6 position and forces have the same size
+146	29	65	c146_N104_1	045 045O	5O 1235O	456 456O	4O 1234O	the proof of input 6 and covers of the real solutions	Y_4 = 0 at leading order; in the z-equations of the bodies 5 and 6 the forces are larger than the position and cancel at leading order
+146	29	72	c146_N96_0	045 045O	1O 1235O	456 456O	1O 1234O	cell 48 with the bodies renamed	Y_1 = 0 at leading order; in the z-equations of the bodies 5 and 6 position and forces have the same size
+146	29	73	c146_N96_1	045 045O	1O 1235O	456 456O	1O 1234O	cell 49 with the bodies renamed	Y_1 = 0 at leading order; in the z-equations of the bodies 5 and 6 the forces are larger than the position and cancel at leading order

@@ -1,0 +1,2 @@
+X1CertU_.*	418	program	CaseIpB2SliceFinalTop_v14	-	puts the closed boxes of one unit together, two halves at a time: at no point of the box of the unit that meets the conditions of the chart does its system have a solution (theorem nok)
+list:names/closing-files.txt	1454	program	the files T39WNoKU_.. and others that draw the conclusion for a root box	-	puts closed boxes together, two halves at a time, to the units of a root box (theorems u0, u1, ..) and, in the files that end in _top, to the root box itself

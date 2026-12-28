@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-by-taylor-forms-one-light-body`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/lines.tsv.zst	5441272	193eb38f849bf9dc7751236c86492899edfee51add87be63449c35066f2da913	tables.10309.tar
+data/sums.tsv.zst	538657	a8afdfbc119d9b0b4edea0723b1144cb42c2984aeb26f18edf94558bc7d4fcf6	tables.10309.tar
+samples/U0LN/L/H12s02_0000.lean	1801989	f1134857f64f524d1464a3a5e540ff7476b325f55f6eb6e8d93c41dccde5c970	tables.10309.tar
+samples/U0LN/L/L51s01_0000.lean	862605	716da148c65169bc04688ec49bb1a06b3115cd1eb1f7e2fb6e9bf23ee5a99a86	tables.10309.tar

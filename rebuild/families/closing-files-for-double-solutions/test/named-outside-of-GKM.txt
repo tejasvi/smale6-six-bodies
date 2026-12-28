@@ -1,0 +1,21 @@
+WHICH CONSTANTS OF THE FAMILY GKM DO FILES OUTSIDE OF IT NAME?
+
+GKM has 898,593 files. A file outside of the family imports 135,101 of them (the closing files); the other 763,492 (the inner files) are imported by files of GKM alone. A box is a closing file with the files of GKM below it.
+
+READ, by one program, out of the compiled files of the proof
+  3,412 files     all files outside of GKM above it, at any depth: every constant that a statement or a proof names
+  763,492 files   all inner files: the names of all constants they declare
+  135,101 files   all closing files: the constants named outside, their kinds, and what their statements name
+  No file was left out.
+
+ANSWER
+  1. 2,095 of the 3,412 files name something of GKM, 203,662 different constants in all. Every one is a theorem with the name  <closing file>.c<number>  ; each of the 135,101 closing files has at least one.
+  2. NO CONSTANT OF AN INNER FILE IS NAMED OUTSIDE.
+  3. The statement of each of the 203,662 theorems names five definitions of the family and no more:  <theorem>_X, _rI, _rR, _h, _pc  (the numbers of the tube and of its box). So a closing file made anew is as good as ours when these theorems and these five definitions are the same.
+     201,373 of the theorems have their five definitions in the closing file itself.
+     2,289 have them in an inner file (2,268 files; the name is that of the closing file with one letter more, for instance J1d beside J1). A sum over the closing file alone does not see their values: there the file with the definitions has to be the same as well.
+  4. Names that Lean writes into the file in which it first needs them (equations of a library function and the like): the inner files declare none outside of the family's own names, and the files above name none.
+
+TABLES
+  named-outside-of-GKM.tsv                 closing file, and its theorems that are named outside
+  definitions-in-an-inner-file-GKM.tsv     the 2,289 theorems, and the file that holds their five definitions

@@ -1,0 +1,18 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-in-the-strips`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates/SLC9.C.SF0.xz	407584	edafa10b27ed5b511e47758ad13215db54c53cdeaf7b5e7f4812df200e6124cd	tables.10206.tar
+data/certificates/SLC9.C.SF1.xz	418408	a6f32fedf7201505b346fba72bb0371c2d0af85eb2beb885baeb76669bc4ce7b	tables.10206.tar
+data/certificates/SLC9.C.SF2.xz	397604	0e47ebc9956fdb8b836c6c5a5845ab7f1ac1af7f73e04b5c762226fbf268fbfc	tables.10206.tar
+data/certificates/SLCN.C.F0.xz	8048208	44194bd70fcfd8ababe3d9fe5d50c830a6344c8da32f2c7fde486f9d3b7a16c2	tables.10206.tar
+data/certificates/SLCN.C.G0.xz	1357540	0b983edbb9492e8c7de81d95062635067ba1432542c9b483eef0346adfe9bb69	tables.10206.tar
+data/certificates/SLCN.C.G1.xz	719808	40a633b6fab92be4b906d2ee0d2d6d6735d643046776e0a5f34de2cc142a618a	tables.10206.tar
+data/certificates/SLCN.C.N1.xz	398696	18b96f0c54b4033beae7a87bd886d03b209dd39b56176d45bf960ddd7df73842	tables.10206.tar
+data/certificates/SLCN.C.N2.xz	898036	aa147071882bb1e1bbe9facd58a0b47f6448eee0561270c27766307092177b40	tables.10206.tar
+data/certificates/TJZL1H.B00.xz	5367000	bd857f672ca5195fd7bf0efb2a95f4e12c414bac2d3af0e701a1edde12816c69	tables.10206.tar
+data/certificates/TJZL1H.B01.xz	5219280	3511169f03dd11e04a8c72e5228a412165846886027e566feb5101db53952e10	tables.10206.tar
+data/certificates/TJZL1H.B02.xz	4579088	63087fb2a38c24ac67c0ce539b11705b9dcd67fa42790836c96f71441df7609a	tables.10206.tar
+data/certificates/TJZL1H.B03.xz	6434220	aec67873aee783e8da366b87ff85cd41f0b3462491de3653abb8930010cfea44	tables.10206.tar
+data/certificates/TJZL1H.B04.xz	5148004	40d374dd4c8a2adde406024b7e8b14f4ca3a53cfb588ef5ad91baa6fe6b592e7	tables.10206.tar
+data/certificates/TJZL1H.B05.xz	3353584	b7035aa74b86392810111a06fb4efceaf00031bae96df87ffb2a71fa952b7f1d	tables.10206.tar
+data/new_sums.tsv	444320	37e8c4b5c3485b57d14ada218bc60e3eb5523b19701a1d600d87c71ff3a17da7	tables.10206.tar
+data/short.xz	433556	7775d4289f9117ca3a63833dd162545ef31679d3a930a53520babbdb359d9858	tables.10206.tar

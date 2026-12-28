@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/census-of-four-quadratic-equations-along-curves`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates.tsv	1849280	badab0c092b78712bed3157aa1e54ad41a9fa4cafe57280e99ec53ae2ba7cf92	tables.9702.tar
+data/small_texts.zst	1645737	a92d0d99125f81a58b36f84bba22de710d25ad3cf43fbc1ecc9ad387b1daa15b	tables.9702.tar

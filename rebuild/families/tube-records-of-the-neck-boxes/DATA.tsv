@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tube-records-of-the-neck-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/N3BRecs/N3B_s17o128_r0_002/s17o128_r0_b43158.lean	2296910	4697208c102263cc435a1bff870968fbd9d99d7c1d2cc685b42c0ff6746ea34d	tables.10309.tar
+samples/N3BRecs/N3_s11o128_r1_000/s11o128_r1_b00071.lean	2459086	bd3a15b2bc50a3de347b91b9568e8e896bf234985869fe8448154c3a3039430a	tables.10309.tar

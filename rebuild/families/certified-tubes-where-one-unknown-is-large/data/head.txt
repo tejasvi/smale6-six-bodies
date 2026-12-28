@@ -1,0 +1,1 @@
+/-! @N (e3ChartFold1, py/e3cf_emit_v3.py): data of one E3 fold tube certificate. HELD (N19 lineage). -/

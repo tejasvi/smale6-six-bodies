@@ -1,0 +1,1 @@
+list:names/L6CheckF_with_tables.txt	4080	program	L6CheckF.Final	-DElab.async=false	the kernel runs a search through linear conditions and computes checkCellsAt on the cells that it finds, or the next level of its tree; the answer is the one stated; the search discards a list of conditions only with a certificate out of the tables that this file reads

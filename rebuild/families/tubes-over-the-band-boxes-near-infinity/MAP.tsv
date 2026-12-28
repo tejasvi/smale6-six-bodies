@@ -1,0 +1,4 @@
+C143CF\.B[0-9]+\.MixF\..*\.L	287	program	the files P of the same box and the box in Mix (input 20)	-	the packed tubes over one slab of a band box near infinity, as a list of natural numbers
+C143CF\.B[0-9]+\.MixF\..*\.P[0-9]+	13764	program	the box in Mix (input 20)	-	the kernel tests of single tubes: over the whole slab and the whole disc a tube holds exactly one solution of the six equations (head, rows and columns of a contraction test in whole numbers)
+C143CF\.B[0-9]+\.Mix\..*	13109	program	the files Kill of the same box (input 20)	-	a band box with its tubes: each tube passes its test and the rim of its disc is covered by other discs, wherever m3 lies in the box (mixQ for all tubes)
+C143CF\.B[0-9]+\.Kill\..*	40189	program	input 20	-	from the tubes of a band box: a nondegenerate zero of the six equations that comes from a tube meets the exclusion KillPred (KillP), directly or by way of further tubes; with the facts that the join needs (FactsS)

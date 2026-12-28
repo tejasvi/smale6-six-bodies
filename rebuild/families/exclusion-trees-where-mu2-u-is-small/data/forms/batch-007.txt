@@ -1,0 +1,7 @@
+/- {{name}}: from the checks of {{count}} modules to the statement about the box of each of their trees. -/
+import NSOU0OEpR8L3Tree_v1
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+{{parts}}

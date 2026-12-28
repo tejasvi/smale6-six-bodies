@@ -1,0 +1,4 @@
+HdGC_[A-Za-z0-9]+_DP[0-9]+	1294	texts	HPAM2FaceAMClosedV1	-DElab.async=false ?	data of one child box, in parts: the certificates of its small boxes (leaves) and their entries, as definitions
+HdGC_[A-Za-z0-9]+_D	530	texts	HPAM2FaceAMClosedV1	-DElab.async=false ?	the parts of the data put together: the list of leaves and its length
+HdGC_[A-Za-z0-9]+_K[0-9]+	18153	texts	HPAM2FaceAMClosedV1	-DElab.async=false ?	for some leaves: the tests of their certificates, evaluated by the kernel, and what follows: every tube of the leaf is valid over the leaf's box (valid<i> : ValidTubeOnBox), neighbours fit together
+HdGC_[A-Za-z0-9]+_G	530	texts	HPAM2FaceAMClosedV1	-DElab.async=false ?	the child box: its leaves cover it (cov), and the glued tube is valid over the whole box (extras_valid)

@@ -1,0 +1,3 @@
+SFPD\.TPL[0-9A-Z]+_[AB]_p[0-9]+	895	texts	RCSA1.Slice.FillLV16 in input 3	-DElab.async=false	parts of one side of a tube at a corner of the slice: each part of the box is excluded for every outer mass from 0 on (theorems pA<k>, pB<k>, predicate RLF1.LeafCloseDXrG 0), by tests in integer arithmetic
+SFPD\.TPL[0-9A-Z]+_[AB]_base	6	texts	RCSA1.Slice.FillLV16 in input 3	-DElab.async=false	the three half widths of the box of the tube are positive (hT)
+SFPD\.TPL[0-9A-Z]+_[AB]	6	texts	RCSA1.Slice.FillLV16 in input 3	-DElab.async=false	the whole side of the tube for every outer mass, put together from its parts by halving the box (firstA, firstB)

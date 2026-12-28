@@ -1,0 +1,32 @@
+[
+ {
+  "all": "treeRootAllH",
+  "check": "Smale6AllMasses.CaseIpB2.NSWV.SQhR0F.ChkHi",
+  "head": "/- Joint module @MODULE@ (chart sq0hih): per KD cert module root_<M> : KillQ0Hi <M>.R\n   (leaves from the kcheck range chunks by NSVPackK.okRange_get), per unit uroot_<uid> : KillQ0Hi U_<uid> (@UNITS@ units). -/\nimport NSVSelSQhR0FHHi_v1\nimport NSO2WPackGlue_v3\nimport NSVPackK_v1\nimport KDecide_v3\nimport NSO2PackDefs_v1\nimport NSO2PackDefs_v2",
+  "kill": "KillQ0Hi",
+  "namespace": "Smale6AllMasses.CaseIpB2.NSVSQh.Sel0FHHi",
+  "open": "open Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2W\nopen Smale6AllMasses.CaseIpB2.NSVSQh.Sel0FHHi",
+  "options": "set_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n",
+  "prefix": 4
+ },
+ {
+  "all": "treeRootAllH",
+  "check": "Smale6AllMasses.CaseIpB2.NSWV.SQhR0F.ChkHi",
+  "head": "/- Joint module @MODULE@ (chart sq0hih): per KD cert module root_<M> : KillQ0Hi <M>.R\n   (leaves from the kcheck range chunks by NSVPackK.okRange_get), per unit uroot_<uid> : KillQ0Hi U_<uid> (@UNITS@ units). -/\nimport NSVSelSQhR0FHHi_v1\nimport NSO2WPackGlue_v3\nimport NSVPackK_v1\nimport KDecide_v3\nimport NSO2PackDefs_v1\nimport NSO2PackDefs_v2",
+  "kill": "KillQ0Hi",
+  "namespace": "Smale6AllMasses.CaseIpB2.NSVSQh.Sel0FHHi",
+  "open": "open Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2W\nopen Smale6AllMasses.CaseIpB2.NSVSQh.Sel0FHHi",
+  "options": "set_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n",
+  "prefix": 4
+ },
+ {
+  "all": "treeRootAll",
+  "check": "Smale6AllMasses.CaseIpB2.NSWV.SQhSel.ChkHi",
+  "head": "/- Joint module @MODULE@ (chart sq0hisel): per KD cert module root_<M> : Smale6AllMasses.CaseIpB2.NSVSQh.Sel0FHHi.KillQ0Hi <M>.R\n   (leaves from the kcheck range chunks by NSVPackK.okRange_get), per unit uroot_<uid> : Smale6AllMasses.CaseIpB2.NSVSQh.Sel0FHHi.KillQ0Hi U_<uid> (@UNITS@ units). -/\nimport NSVSelSQhSelHi_v1\nimport NSO2WPackGlue_v3\nimport NSVPackK_v1\nimport KDecide_v3\nimport NSO2PackDefs_v1",
+  "kill": "Smale6AllMasses.CaseIpB2.NSVSQh.Sel0FHHi.KillQ0Hi",
+  "namespace": "Smale6AllMasses.CaseIpB2.NSVSQh.SelSHi",
+  "open": "open Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2W\nopen Smale6AllMasses.CaseIpB2.NSVSQh.SelSHi",
+  "options": "set_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n",
+  "prefix": 4
+ }
+]

@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-next-to-two-equal-masses`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/b-TV2-00.start.zst	723717	ab8059f78097ceb006de6f5fb33f89c7b015ef32d0702d23cde0925f91f8a83f	tables.10309.tar
+data/c-TC3-00.radii.zst	420523	d68562601140d47c04574dcaf180087caac5826355731da8d30ad71c473f8e61	tables.10309.tar
+data/c-TC3-00.start.zst	1030280	267be3ef7c1596b704e6a70852162ea8b1f62a66c6f9ed36ef4ca5696e299ad2	tables.10309.tar
+data/fit.txt.zst	463197	b6ba201e9450ee6ea7c8f5547dade42bf2ab9f258ab11bf728faa8fe9f0e8e9e	tables.10309.tar
+data/t00.text.zst	319949	6ea10426d8f0c7a9f3c47e9519dba4f92b48ffa4fc58251894e561bdd7ef3c92	tables.10309.tar

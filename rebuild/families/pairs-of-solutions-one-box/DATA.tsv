@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pairs-of-solutions-one-box`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv.zst	18833543	d50bfeb57871a4a42e59a2269b3fcb6c0fb6a923c499671eddbc15e205be1c78	tables.10104.tar
+data/neutral_head_sums.tsv.zst	3152188	e55a2f12228bb4a4de7cb4509d64f27ebfdcde6de90a0b6d81a6154f3bcb3077	tables.10104.tar
+samples/N3BW/WcP288Oa04Oa07whhuh.lean	319387	94c885e69fb3e53253426d56d426525cdb7d9189486e4d01c4781c4e12d6f13d	tables.10104.tar
+texts/SUMS.tsv	332975	c420e5e53f69aa865bfd1f7fec7b82e85c03fa08958fb3efb7b286ccd8edd3f7	tables.10104.tar
+texts/texts.tar.zst	37791011	6299c314b6e04551186833c50362dc8ff9a87dde2ba86658e656121183c6c266	tables.10104.tar

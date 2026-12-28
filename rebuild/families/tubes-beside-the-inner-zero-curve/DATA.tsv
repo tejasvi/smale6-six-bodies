@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-beside-the-inner-zero-curve`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv.zst	60680000	8627602c75fabe101b0d7cfbb74b1c2309d639eec1a4d125ccf22f4790159b21	tables.10104.tar
+data/small.tsv.zst	1953928	b13bd563ca8df64dac3e4ee66e80363c972f274c86738ed36988db1449d14b49	tables.10104.tar
+samples/RCSQ/Box/NZ5/QE30x69n0.lean	653688	6810e647cbc68a29cefed269647dbeaab5051c07389ed97f31956459df067e4a	tables.10104.tar

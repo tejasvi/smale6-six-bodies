@@ -1,0 +1,2 @@
+EQTJ\..*	25501	program	D3ASM1.LastThmR23	--threads=1 -DElab.async=false	for one class of solutions near one surface of masses: certified solutions at exact masses, the solutions that a tube holds over such a mass, and trees of mass boxes that join all tubes of the class into one family over the whole range
+EQTP\..*	2779	program	D3ASM1.LastThmR23	--threads=1 -DElab.async=false	one tube whose left-out equation carries an extra factor: the number of its zeros with multiplicity, and the factor itself, so that the zero of the factor is told apart from the true solutions

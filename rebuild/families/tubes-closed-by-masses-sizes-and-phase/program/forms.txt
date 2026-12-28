@@ -1,0 +1,75 @@
+The frame of the texts, one for each edition of the program that wrote them first. The first line of a form: its name, the type of a tree and the name of the test, then the same two with a window.
+== slant2|APH.TrP|R3SL.chkPB1|R3SL.TrPW|R3SL.chkPWB1
+import R3SL.TreeP2
+
+set_option autoImplicit false
+set_option linter.all false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+
+/-! written by r3a3Lean2's slptext_v3.py: input 3, core, curve I, slanted and bent boxes, set @S: records that die by masses, sizes and phase (anyTwin1's rules; check R3SL.chkPB1, with windows of the cell in front R3SL.chkPWB1) -/
+
+namespace @M
+
+open EKPS EBLeaf.Fine
+open APH (Rp Rq)
+
+@@
+
+end @M
+
+@A
+== slant1|APH.TrP|R3SL.chkPB1
+import R3SL.TreeP1
+
+set_option autoImplicit false
+set_option linter.all false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+
+/-! written by r3a3Lean2's slptext_v1.py: input 3, core, curve I, slanted and bent boxes, set @S: records that die by masses, sizes and phase (anyTwin1's rules, check R3SL.chkPB1) -/
+
+namespace @M
+
+open EKPS EBLeaf.Fine
+open APH (Rp Rq)
+
+@@
+
+end @M
+
+@A
+== upright2|TrP|chkP
+import APH.TreeV2
+
+set_option autoImplicit false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+
+/-! written by anyTwin1 phase/py/qwrite_v2.py (input 3, curve I): records of the pole chart that die by masses, sizes and phase, both lifts (meaning: APH.chkP_sound) -/
+
+namespace @M
+open APH EKPS EBLeaf.Fine
+
+@@
+
+end @M
+
+@A
+== upright1|TrQ|chkQ
+import APH.SoundV1
+
+set_option autoImplicit false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+
+/-! written by anyTwin1 phase/py/qwrite_v1.py (input 3, curve I): records of the pole chart that die by masses, sizes and phase, both lifts (meaning: APH.chkQ_sound) -/
+
+namespace @M
+open APH EKPS EBLeaf.Fine
+
+@@
+
+end @M
+
+@A

@@ -1,0 +1,30 @@
+# First stages, tubes and joins of region C, as texts
+
+This folder names 7,696 Lean modules that go out as texts, because the texts are short: about 1.1 GB plain, 0.3 GB packed for all of them. `texts.list` holds the names, one a line, sorted. 1,593 of them, the modules `DHTUBE`, are also written by a program, in the folder `tight-enclosures-over-finer-grids`; where the release counts every module once, these count there. This folder belongs to the folder `records-of-region-c-and-small-e-leaves-as-texts`, which holds the records themselves. The page of that folder explains the words *end*, *gauge point*, *killed*, *Mono*, *record*, *root block*, `rK`, `zetap`, `CellK`, `LeafCloseM` and `LeafCloseHM`, which are used here in the same sense.
+
+## How the families hang together
+
+The records are certified boxes of region C, a part of the plane of the mass ratios m2/m1 and m3/m1. They stand in lists; `L00507` in a name is the number of the line.
+
+* `DHTUBE` (1,593 files for 1,575 records) gives the tight tubes. `tight_00`, ..: for parameters in a rectangle of the record, every zero of the chart's equations that lies in the box of the record lies in the narrow tube of the file, which is made of Taylor models in the two parameters. 1,569 records have one file with one rectangle, six have four files with four rectangles each. The cells of `DHCLWR` and `DHCLWM` and 1,149 of the 4,089 cell files of `DHCLBR` start from these tubes; the other cells of `DHCLBR` start from the box of the record.
+* `DHCHF.L<n>` is the first stage of a record of `DHCLBR` (chart `CLbr_k0`), once for every `s`, where `rK = s^2`. The rectangle of the parameters is cut into leaves, and on every leaf the first program, with at most two Newton steps on the equations of the block, is accepted (`fs : RecFSP ..`). `DHCHZ.L<n>` in the other folder builds on it. Eight of the 4,071 files only name their record; its first stage is in `DHCIF`.
+* `DHCBX`, `DHCIF` and `DHCIZ` belong to these eight records, which lie beside isolated solutions. `DHCBX` holds a first stage that is cut finer: every gauge point of an end in the record lies in one of the listed boxes, with its values in the listed enclosures (`S1FreeT`). `DHCIF` holds the first stage in the form of `DHCHF`. `DHCIZ` works at `zetap = 1`: `killE1` and `killE3` on two slabs of `s`, `killS` for `rK` from 0 to 1/20. The slab between the two is closed in `HF1DX`, and `DHCHZ` joins the three.
+* `DHCLAI.L<n>` (chart `CLaI_k12`, 502 records): `C0`, `C1`, .. are the cells, each with a `CellK` for every `zetap`. `Rec` proves that the cells cover the rectangle, and `leaf`: `LeafCloseM` and `LeafCloseHM`, for every `T`, for the root blocks of the record, on the premise `hEq` that the ends with equal cubes are closed. One record, `L00033`, is stated only for `zetap` other than 1 (`kill_ne`); `DHCLAIF.L00033` holds it whole, with finer cells.
+* `DHCKF` (212 records) is the first stage for single records of the charts `I0_..` and `II0m_..`, with one Newton step on every leaf (`RecFS`). `DHCGF` is the same with at most two steps (`RecFSK`) for 100 records, 53 of which stand in `DHCKF` too, and `DHCGZ` proves for these 100 records at `zetap = 1`: `killE` for `rK` from 1/20 to 1 and `killS` for `rK` from 0 to 1/20. The list and the line of the record stand in the name.
+* `DHCLWRS` (18 files), `DHCLAIS` (14) and `DHCLAIT` (2) join the records of whole lists, tile by tile. For each list there are `LeafCloseM (10^4)` and `LeafCloseHM (10^4)`: for the blocks of the list, for their complex conjugates, and for the cell of the tile that has this list. In `DHCLWRS` all three speak of the sign partners, and the five files `T09` to `T13` also show for some lists that their blocks have no real mass ratio m5/m1 (`DeadSet`). The premise `hEq` is proved there and does not appear any more. In two files of `DHCLAIS`, `c7_24_90` and `c7_25_90`, the statements for one list rest on a premise `Z33` about the record 33; `DHCLAIT` proves the statements for these two lists without it.
+* `DHOMOG.Cells` and `DHOMOG.EnCells`: for each of twelve cells the kernel evaluates the block kill check (`rayOK1`, `rayOK2`) and the energy check (`enOK1`, `enOK2`) on every residue record of the cell, 280 records together, and both accept all of them. What follows is in `DHOMOG.DResV1` and `DHOMOG.DResSmV1`, which stand in the library.
+* `DHFL.<Name>` (three files) and `DHRG.A` are written by hand. `UpV1` multiplies a packed number by a whole number exactly; `RhoN1` and `RhoN3` prove tests on small boxes that read the input after a change of scale by the mass. `DHRG.A` carries a statement about the roots with small |e| to a larger disc, when the ring between the two discs is covered; its premise is again that the ends with equal cubes are closed.
+
+## The texts
+
+Every text is held against the published list of SHA-256 sums of the Lean texts for the shorter closing text: 7,696 of 7,696 equal. The heads of the texts name the programs and makers that wrote them first; these short names have no other meaning. They stay because Lean keeps such a head inside the compiled file.
+
+50 further files of the packages `DHOMOG`, `DHFL`, `DHRG` and `DHTT` stand in the library and are not named here.
+
+What Lean reads while it compiles such a file: only its imports. No data file is read, no program is started. Lean 4.35.0, Mathlib at commit 56a005855ea1.
+
+How our files were compiled: `lean -R ROOT -o OUT FILE` with one thread (`LEAN_NUM_THREADS=1` in the environment) and no further option; where the map has a question mark the options are not known for certain.
+
+## What changed after this page was written
+
+Other folders of this package give some of the files that this page counts, so they were taken out of `MAP.tsv` here: of 7,696 files 6,103 stay. Where this page, or a list of names beside it, gives a larger number, `MAP.tsv` counts. A line of `MAP.tsv` that begins with `list:` has its names in the list that it names. `rebuild.py` knows for every file which folder gives it.

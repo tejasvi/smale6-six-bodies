@@ -1,0 +1,1 @@
+{"name": "W3", "rows": "rows_W3_v2.py", "imports": ["B3L.ChartW3V1", "B3L.CseW3P", "UEF.UnionV1"], "opens": "B3L", "mk": "B3L.mkW3", "H": [[29, 3, [1, 0, 0]], [512, 1, [0, -1, 1]], [111, 125, [-3, 1, 0]]], "facts": "B3L.CseW3.facts", "prog": "B3L.CseW3", "w": [[-2, 0, 0], [-6, -6, -3], [-26, -26, -3]], "d": 1, "kill": "none"}

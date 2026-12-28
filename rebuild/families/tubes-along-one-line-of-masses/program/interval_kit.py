@@ -1,0 +1,270 @@
+"""Interval kit in integers at the scale 2^80 (affine forms in one parameter): the same arithmetic, in the same order, as the checker in Lean, so that a
+record that passes here passes there. Expressions are tuples ('cst', re, im) | ('var', i) | ('add', a, b) | ('sub', a, b) | ('mul', a, b) | ('neg', a) | ('conj', a)."""
+SC = 2 ** 80
+
+
+def fl(a, b):
+    return a // b
+
+
+def ce(a, b):
+    return -((-a) // b)
+
+
+def shift(e, N):
+    t = e[0]
+    if t == 'cst':
+        return e
+    if t == 'var':
+        return ('var', e[1] + N)
+    if t in ('neg', 'conj'):
+        return (t, shift(e[1], N))
+    return (t, shift(e[1], N), shift(e[2], N))
+
+
+def vb(e, N):
+    t = e[0]
+    if t == 'cst':
+        return True
+    if t == 'var':
+        return e[1] < N
+    if t in ('neg', 'conj'):
+        return vb(e[1], N)
+    return vb(e[1], N) and vb(e[2], N)
+
+
+def holo(e):
+    t = e[0]
+    if t in ('cst', 'var'):
+        return True
+    if t == 'conj':
+        return False
+    if t == 'neg':
+        return holo(e[1])
+    return holo(e[1]) and holo(e[2])
+
+
+def occ(j, e):
+    t = e[0]
+    if t == 'cst':
+        return False
+    if t == 'var':
+        return e[1] == j
+    if t in ('neg', 'conj'):
+        return occ(j, e[1])
+    return occ(j, e[1]) or occ(j, e[2])
+
+
+def slope3(e, j, N):
+    """slope of an expression in the unknown j, only where j occurs"""
+    t = e[0]
+    if t == 'cst':
+        return ('cst', 0, 0)
+    if t == 'var':
+        return ('cst', SC, 0) if e[1] == j else ('cst', 0, 0)
+    if t in ('add', 'sub'):
+        if occ(j, e[1]) or occ(j, e[2]):
+            return (t, slope3(e[1], j, N), slope3(e[2], j, N))
+        return ('cst', 0, 0)
+    if t == 'mul':
+        a, b = e[1], e[2]
+        oa, ob = occ(j, a), occ(j, b)
+        if oa:
+            if ob:
+                return ('add', ('mul', slope3(a, j, N), b), ('mul', shift(a, N), slope3(b, j, N)))
+            return ('mul', slope3(a, j, N), b)
+        if ob:
+            return ('mul', shift(a, N), slope3(b, j, N))
+        return ('cst', 0, 0)
+    if t == 'neg':
+        return ('neg', slope3(e[1], j, N)) if occ(j, e[1]) else ('cst', 0, 0)
+    if t == 'conj':
+        return ('cst', 0, 0)
+    raise ValueError(t)
+
+
+def linmag(l, h):
+    s = 0
+    for t in range(len(h)):
+        s += abs(l[t]) * h[t]
+    return s
+
+
+def arad(a, h):
+    return ce(linmag(a[1], h), SC) + a[2]
+
+
+def aadd(a, b):
+    return (a[0] + b[0], [x + y for x, y in zip(a[1], b[1])], a[2] + b[2])
+
+
+def aneg(a):
+    return (-a[0], [-x for x in a[1]], a[2])
+
+
+def asub(a, b):
+    return aadd(a, aneg(b))
+
+
+def hsum(h):
+    return sum(ce(ht, SC) + 1 for ht in h)
+
+
+def amul(a, b, h, hs):
+    c0 = fl(a[0] * b[0], SC)
+    ct = [fl(a[0] * bt + b[0] * at, SC) for at, bt in zip(a[1], b[1])]
+    e = ce(abs(a[0]) * b[2] + abs(b[0]) * a[2] + arad(a, h) * arad(b, h), SC) + 1 + hs
+    return (c0, ct, e)
+
+
+def amag(a, h):
+    return abs(a[0]) + arad(a, h)
+
+
+def aconst(x, k):
+    return (x, [0] * k, 0)
+
+
+def cadd(z, w):
+    return (aadd(z[0], w[0]), aadd(z[1], w[1]))
+
+
+def csub(z, w):
+    return (asub(z[0], w[0]), asub(z[1], w[1]))
+
+
+def cmul(z, w, h, hs):
+    return (asub(amul(z[0], w[0], h, hs), amul(z[1], w[1], h, hs)),
+            aadd(amul(z[0], w[1], h, hs), amul(z[1], w[0], h, hs)))
+
+
+def caeval(e, env, h, k, hs, memo):
+    key = id(e)
+    if key in memo:
+        return memo[key][1]
+    t = e[0]
+    if t == 'cst':
+        r = (aconst(e[1], k), aconst(e[2], k))
+    elif t == 'var':
+        r = env(e[1])
+    elif t == 'add':
+        r = cadd(caeval(e[1], env, h, k, hs, memo), caeval(e[2], env, h, k, hs, memo))
+    elif t == 'sub':
+        r = csub(caeval(e[1], env, h, k, hs, memo), caeval(e[2], env, h, k, hs, memo))
+    elif t == 'mul':
+        r = cmul(caeval(e[1], env, h, k, hs, memo), caeval(e[2], env, h, k, hs, memo), h, hs)
+    elif t == 'neg':
+        z = caeval(e[1], env, h, k, hs, memo)
+        r = (aneg(z[0]), aneg(z[1]))
+    elif t == 'conj':
+        z = caeval(e[1], env, h, k, hs, memo)
+        r = (z[0], aneg(z[1]))
+    else:
+        raise ValueError(t)
+    memo[key] = (e, r)   # keep e alive so id(e) stays unique
+    return r
+
+
+def parts(D, slopes=None):
+    """(YF amag list, Mm amag matrix) (integers at the scale SC). slopes: optional precomputed slope CEs."""
+    k, n = D['k'], D['n']
+    N = k + n
+    F, pc, h, cR, cI, V, rR, rI, Y = D['F'], D['pc'], D['h'], D['cR'], D['cI'], D['V'], D['rR'], D['rI'], D['Y']
+    hs = hsum(h)
+    zero = aconst(0, k)
+
+    def par(t):
+        lin = [SC if s == t else 0 for s in range(k)]
+        return ((pc[t], lin, 0), zero)
+
+    def unk(j, withr):
+        return ((cR[j], list(V[j][:k]), rR[j] if withr else 0), (cI[j], list(V[n + j][:k]), rI[j] if withr else 0))
+
+    def envC(t):
+        if t < k:
+            return par(t)
+        if t < k + n:
+            return unk(t - k, False)
+        return (zero, zero)
+
+    def envX(t):
+        if t < k:
+            return par(t)
+        if t < k + n:
+            return unk(t - k, True)
+        return (zero, zero)
+
+    def envS(t):
+        return envX(t) if t < N else envX(t - N)
+
+    memoC = {}
+    Rc = [caeval(F[i], envC, h, k, hs, memoC) for i in range(n)]
+    if slopes is None:
+        slopes = [[slope3(F[i], k + j, N) for j in range(n)] for i in range(n)]
+    memoS = {}
+    Sc = [[caeval(slopes[i][j], envS, h, k, hs, memoS) for j in range(n)] for i in range(n)]
+
+    def frv(a):
+        return Rc[a][0] if a < n else Rc[a - n][1]
+
+    def srv(a, b):
+        if a < n:
+            return Sc[a][b][0] if b < n else aneg(Sc[a][b - n][1])
+        return Sc[a - n][b][1] if b < n else Sc[a - n][b - n][0]
+    m2 = 2 * n
+    S = [[srv(c, b) for b in range(m2)] for c in range(m2)]
+    Fr = [frv(c) for c in range(m2)]
+    YFm, Mmm = [], []
+    for a in range(m2):
+        acc = (0, [0] * k, 0)
+        for c in range(m2):
+            acc = aadd(acc, amul(aconst(Y[a][c], k), Fr[c], h, hs))
+        YFm.append(amag(acc, h))
+        row = []
+        for b in range(m2):
+            s = (0, [0] * k, 0)
+            for c in range(m2):
+                s = aadd(s, amul(aconst(Y[a][c], k), S[c][b], h, hs))
+            m_ = asub(aconst(SC if a == b else 0, k), s)
+            row.append(amag(m_, h))
+        Mmm.append(row)
+    return YFm, Mmm
+
+
+def rad_list(D):
+    return list(D['rR']) + list(D['rI'])
+
+
+def kcheckA(D, slopes=None):
+    k, n = D['k'], D['n']
+    N = k + n
+    m2 = 2 * n
+    YFm, Mmm = parts(D, slopes)
+    r = rad_list(D)
+    rows = []
+    ok = True
+    worst = 0.0
+    for a in range(m2):
+        lhs = YFm[a] * SC + sum(Mmm[a][b] * r[b] for b in range(m2))
+        rhs = r[a] * SC
+        rows.append((lhs, rhs))
+        if not lhs < rhs:
+            ok = False
+        worst = max(worst, (lhs / rhs) if (rhs > 0 and lhs < rhs * 10 ** 300) else float('inf'))
+    ok = ok and all(x > 0 for x in D['rR']) and all(x > 0 for x in D['rI'])
+    ok = ok and all(vb(D['F'][i], N) and holo(D['F'][i]) for i in range(n))
+    ok = ok and all(x >= 0 for x in D['h'])
+    return ok, worst, rows
+
+
+def ce_lean(e, names=None):
+    if names is not None and id(e) in names:
+        return names[id(e)]
+    t = e[0]
+    if t == 'cst':
+        return '(.cst (%d) (%d))' % (e[1], e[2])
+    if t == 'var':
+        return '(.var %d)' % e[1]
+    if t in ('neg', 'conj'):
+        return '(.%s %s)' % (t, ce_lean(e[1], names))
+    return '(.%s %s %s)' % (t, ce_lean(e[1], names), ce_lean(e[2], names))

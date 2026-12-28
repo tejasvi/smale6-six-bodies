@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/poles-and-neck-small-parts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+names/farpolewncn_texts.txt	982781	8dffabae50b14c257dcf5be3a36f4ee88bed742ea2b2f0afaa32b8d0b4018843	tables.10309.tar

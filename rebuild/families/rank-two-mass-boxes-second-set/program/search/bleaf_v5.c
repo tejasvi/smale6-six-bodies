@@ -1,0 +1,4 @@
+#include "bleaf_v3b.c"
+#include "rleaf_v1.c"
+int rf64(int cl, int ch, const unsigned __int128 *lo, const unsigned __int128 *hi, int *kd, double *mg, int *ax, unsigned long long *w, int *nb) { unsigned __int128 a[7], b[7]; for (int i = 0; i < 7; i++) { a[i] = lo[i] << 32; b[i] = hi[i] << 32; } static __thread big C_[RF_CW]; int r = rf_try(cl, ch, a, b, kd, mg, ax, C_); if (r) { static __thread u64 q[RF_NW]; rf_fromlimbs(C_, q); *nb = bw_len(q); for (int i = 0; i < RF_NW; i++) w[i] = q[i]; } return r; }
+int newton2(int cl, const double *m, double *z) { int s[6]; for (int k = 0; k < 6; k++) s[k] = k == 0 ? 1 : 1 - 2 * ((cl >> (5 - k)) & 1); cd o[2]; if (!newton(m, s, C(z[0], z[1]), C(z[2], z[3]), o)) return 0; z[0] = o[0].re; z[1] = o[0].im; z[2] = o[1].re; z[3] = o[1].im; cd f[2]; if (!eqs(m, s, o[0], o[1], f)) return 0; return cabs_(f[0]) + cabs_(f[1]) < 1e-6 * (1 + cabs_(o[0]) + cabs_(o[1])); }

@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-of-whole-boxes-beside-the-line-e-0`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells-00.xz	10341116	85687b679ce2a57f1dff431ada34c9495bb47896e85573a9f9bdd4297bf36ec6	tables.6801.tar
+data/cells-01.xz	417092184	9f083b364ac9ca97ca3fcd268be7b68f5686f07ca78e4e6afce37b1bee30cd37	tables.6801.tar
+data/matrices_a_8_3.txt.xz	846700	58b0ff407d085894e8764a7c22afe2264c05a0279fde2908fcfa380132eb5cc1	tables.6801.tar
+data/matrices_b_8_3.txt.xz	850244	5cb59b1f9467df7c503b7f8633b61adc50a94ca6f6b61c53c369c4175176980b	tables.6801.tar
+data/matrices_c_6_4.txt.xz	303016	b3bc9b9280c0cf135fa9d95965c3b11d3b47e127836083a36f4415829c4ea05b	tables.6801.tar
+data/matrices_c_8_3.txt.xz	831184	52e2402a9be569834c70f7423aa4ebd6fc00b4aaa3ce343f763c1c9ff4e910b6	tables.6801.tar
+samples/PKS/LzKbN0289.lean	499764	2a78d8a9efaf1003627b45e4e57033c06a193be96717c5aa21ccfded0a1f7fe2	tables.6801.tar
+samples/PKS/LzN4N0582.lean	532015	b8ce2e1de73b97dc60cb7605462c1c28cdf6f822a797a592311efcc6b01206b0	tables.6801.tar

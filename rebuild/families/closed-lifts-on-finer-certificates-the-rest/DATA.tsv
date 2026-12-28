@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/closed-lifts-on-finer-certificates-the-rest`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+blocks_cl_1.tar	807055360	a9852f7cae651798e03d9db9607b2f91fb00369a15feaa2f07097d00f3a03b1f	closed-lifts-on-finer-certificates-the-rest.blocks_cl_1.tar
+data/cl0070.xz	2847168	4c9412ba3a54a95349441b49826f5a5fe15dcf7e33b1f9e5e6f2f3d1ba787a2c	tables.10309.tar
+data/cl0083.xz	1382528	d4defbfbbc496acdab4961b76e7f8ad24eae393959b0def1c9398cdcc43a7721	tables.10309.tar
+data/cl0098.xz	3849712	ce4d81bb044d7cf228e868406628ebf74e31a52da237f782919844e9346f852c	tables.10309.tar
+data/cl0160.xz	4446552	01cb3deccb027aa5a2dfcf9ee432ff78430db22a2d806d0298e479904a7f59c8	tables.10309.tar
+data/index.tsv.xz	497484	595b920eb0612ee752b4dda0f4adb7b641e01bcfe395f945ad96e5e860f4e038	tables.10309.tar
+samples/P1SZH2/L004K03.lean	1033140	c954e1f3ab5f0f9b1e300032803cf503860b7593d33bfb7e7e4315f555c469de	tables.10309.tar
+samples/PHZL01/L003K05.lean	1033398	d61a645ad0a2c1aaf4736c6b4eebcf96017605a10fb7f121f03a3566ff9c4491	tables.10309.tar
+samples/SMKF99731/G007P01.lean	1432639	fbafff47adb3d4b33c79603a6686c874119e6f80b828dc001e30002f1859e3f9	tables.10309.tar

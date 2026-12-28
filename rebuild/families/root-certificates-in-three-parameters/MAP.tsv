@@ -1,0 +1,4 @@
+FLW494\.KS\..*	1342981	program	E1FR.F2.PT, FLW494.IT, FPK, HDP1.KD	-DElab.async=false ?	one to six certificates for one root: at every point of a small box of the three parameters the six rows have a zero in the stated rectangles (theorems c0_ok, c1_ok, ..: the check returns true)
+FLW494\.K\..*	220525	program	E1FR.F2.PT, FLW494.IT, FPK	-DElab.async=false ?	one to three certificates for two roots together, which may meet inside the box
+FLW494\.KX\..*	72905	program	E1FR.F2.PT, FLW494.IT	-DElab.async=false ?	certificates for one root at which e, 1 / e or d35 passes through 0 inside the box, in unknowns that stay regular there
+FLW494\.KT\..*	145	program	FLW494.IT	-DElab.async=false ?	a certificate for three roots together, which may meet inside the box

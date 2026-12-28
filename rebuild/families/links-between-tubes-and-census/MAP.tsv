@@ -1,0 +1,3 @@
+EKSL\.Ev\.(?!TsLibR0V1$).+	114803	program	RCSA1.Slice.FillLV16 in input 3, by way of R0CEN.*, SFCRU.*, SFCR.* and others	-DElab.async=false ?	for each tube of one module: rectangles for its six functions in plain numbers, the tube and its box as objects of the count, and that some denominators are not zero there
+TCL\..+	4621	program	RCSA1.Slice.FillLV16 in input 3, by way of C1MS.*, C1LT.*, C1XS.*	-DElab.async=false ?	the same for tubes beside a collapse of two bodies
+EKSL\.(?!Ev\.(?!TsLibR0V1$)).+	1332	texts	RCSA1.Slice.FillLV16 in input 3	-DElab.async=false ?	links of another kind of tube (EvQ), coordinates, and lemmas for the links

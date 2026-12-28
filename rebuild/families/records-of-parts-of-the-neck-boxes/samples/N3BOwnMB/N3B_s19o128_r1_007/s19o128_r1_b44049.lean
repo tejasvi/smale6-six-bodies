@@ -1,0 +1,15 @@
+-- parts of 2608ef0a9b1efb49ef6a273435f39f7e3dfeb69d54b9efe03f9da397eac673b9
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q0
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q1
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q2
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q3
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q4
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q5
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q6
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q7
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q8
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q9
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q10
+import N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049.q11
+
+/-! N3BOwnMB.N3B_s19o128_r1_007.s19o128_r1_b44049: 72 blocks in 12 parts (npsHoles1 split_ns_v1.py) -/

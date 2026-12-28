@@ -1,0 +1,785 @@
+{
+"dv": [
+{
+"name": "v48",
+"op": "pMul",
+"args": [
+"x.a3_2",
+"x.M"
+]
+},
+{
+"name": "v45",
+"op": "pMulI",
+"args": [
+"x.apu3"
+]
+},
+{
+"name": "v104",
+"op": "pMul",
+"args": [
+"x.a1",
+"x.u3"
+]
+},
+{
+"name": "v198",
+"op": "pPow3",
+"args": [
+"x.dX12_u"
+]
+},
+{
+"name": "v111",
+"op": "pMul",
+"args": [
+"x.a1",
+"x.u2"
+]
+},
+{
+"name": "v119",
+"op": "pSq",
+"args": [
+"x.a1"
+]
+},
+{
+"name": "v120",
+"op": "pMul",
+"args": [
+"v119",
+"x.u2"
+]
+},
+{
+"name": "v121",
+"op": "pMul",
+"args": [
+"v120",
+"x.dX12_u"
+]
+},
+{
+"name": "v70",
+"op": "pSubT",
+"args": [
+"x.M",
+"x.a1"
+]
+},
+{
+"name": "v77",
+"op": "pMul",
+"args": [
+"x.u2",
+"v48"
+]
+},
+{
+"name": "v81",
+"op": "pMul",
+"args": [
+"x.u2",
+"v48"
+]
+},
+{
+"name": "v206",
+"op": "pPow3",
+"args": [
+"x.dX13_a"
+]
+},
+{
+"name": "v148",
+"op": "pMul",
+"args": [
+"x.a1",
+"x.u2"
+]
+},
+{
+"name": "v153",
+"op": "pMul",
+"args": [
+"x.u",
+"x.dX13_a"
+]
+},
+{
+"name": "v87",
+"op": "pMul",
+"args": [
+"x.dX12_u",
+"x.apu2"
+]
+},
+{
+"name": "v90",
+"op": "pMul",
+"args": [
+"x.dX13_a",
+"x.u2"
+]
+},
+{
+"name": "v174",
+"op": "pMul",
+"args": [
+"x.a1",
+"x.dX12_u"
+]
+},
+{
+"name": "v175",
+"op": "pMul",
+"args": [
+"x.u2",
+"x.apu"
+]
+},
+{
+"name": "v186",
+"op": "pMul",
+"args": [
+"x.u3",
+"x.apu"
+]
+},
+{
+"name": "v218",
+"op": "pMul",
+"args": [
+"x.a1",
+"x.u2"
+]
+},
+{
+"name": "v224",
+"op": "pSq",
+"args": [
+"x.a1"
+]
+},
+{
+"name": "v225",
+"op": "pMul",
+"args": [
+"v224",
+"x.u2"
+]
+},
+{
+"name": "v226",
+"op": "pMul",
+"args": [
+"v225",
+"x.dX12_u"
+]
+},
+{
+"name": "v232",
+"op": "pMul",
+"args": [
+"x.u",
+"x.dX13_a"
+]
+},
+{
+"name": "v251",
+"op": "pPow3",
+"args": [
+"x.dX12_u"
+]
+}
+],
+"dv_fields": [
+"v48",
+"v45",
+"v104",
+"v198",
+"v111",
+"v121",
+"v70",
+"v77",
+"v81",
+"v206",
+"v148",
+"v153",
+"v87",
+"v90",
+"v174",
+"v175",
+"v186",
+"v218",
+"v226",
+"v232",
+"v251"
+],
+"pp": [
+{
+"name": "v30",
+"op": "pSq",
+"args": [
+"P"
+]
+},
+{
+"name": "v31",
+"op": "pMul",
+"args": [
+"v30",
+"P"
+]
+},
+{
+"name": "v32",
+"op": "pMul",
+"args": [
+"x.u",
+"v31"
+]
+},
+{
+"name": "v33",
+"op": "pAddT",
+"args": [
+"x.a1",
+"v32"
+]
+},
+{
+"name": "v34",
+"op": "pMul",
+"args": [
+"v33",
+"x.apui"
+]
+},
+{
+"name": "v35",
+"op": "pMulI",
+"args": [
+"v34"
+]
+},
+{
+"name": "v36",
+"op": "pNeg",
+"args": [
+"v35"
+]
+},
+{
+"name": "v94",
+"op": "pMul",
+"args": [
+"x.u",
+"v31"
+]
+},
+{
+"name": "v42",
+"op": "pMul",
+"args": [
+"x.u3",
+"P"
+]
+},
+{
+"name": "v43",
+"op": "pAddT",
+"args": [
+"x.a1",
+"v42"
+]
+},
+{
+"name": "v44",
+"op": "pMul",
+"args": [
+"x.a3_2",
+"v43"
+]
+},
+{
+"name": "v99",
+"op": "pMul",
+"args": [
+"x.u",
+"P"
+]
+},
+{
+"name": "v57",
+"op": "pMul",
+"args": [
+"x.a3",
+"v30"
+]
+},
+{
+"name": "v105",
+"op": "pMul",
+"args": [
+"d.d104",
+"v31"
+]
+},
+{
+"name": "v39",
+"op": "pSubT",
+"args": [
+"v30",
+"pOne"
+]
+},
+{
+"name": "v200",
+"op": "pPow5",
+"args": [
+"v39"
+]
+},
+{
+"name": "v112",
+"op": "pMul",
+"args": [
+"d.d111",
+"v30"
+]
+},
+{
+"name": "v113",
+"op": "pAddT",
+"args": [
+"v112",
+"pOne"
+]
+},
+{
+"name": "v122",
+"op": "pMul",
+"args": [
+"d.d121",
+"v30"
+]
+},
+{
+"name": "v123",
+"op": "pMul",
+"args": [
+"v122",
+"v39"
+]
+},
+{
+"name": "v124",
+"op": "pMulI",
+"args": [
+"v123"
+]
+},
+{
+"name": "v71",
+"op": "pMul",
+"args": [
+"d.d70",
+"v30"
+]
+},
+{
+"name": "v72",
+"op": "pSubT",
+"args": [
+"v71",
+"pOne"
+]
+},
+{
+"name": "v73",
+"op": "pMul",
+"args": [
+"x.a3_2",
+"v72"
+]
+},
+{
+"name": "v78",
+"op": "pMul",
+"args": [
+"d.d77",
+"v39"
+]
+},
+{
+"name": "v131",
+"op": "pMul",
+"args": [
+"v39",
+"x.a1"
+]
+},
+{
+"name": "v132",
+"op": "pMul",
+"args": [
+"v131",
+"x.u3"
+]
+},
+{
+"name": "v133",
+"op": "pMul",
+"args": [
+"v31",
+"v30"
+]
+},
+{
+"name": "v134",
+"op": "pMul",
+"args": [
+"v132",
+"v133"
+]
+},
+{
+"name": "v135",
+"op": "pMulI",
+"args": [
+"v134"
+]
+},
+{
+"name": "v80",
+"op": "pMul",
+"args": [
+"x.dX12_u",
+"v73"
+]
+},
+{
+"name": "v82",
+"op": "pMul",
+"args": [
+"d.d81",
+"v39"
+]
+},
+{
+"name": "v83",
+"op": "pSubT",
+"args": [
+"v80",
+"v82"
+]
+},
+{
+"name": "v136",
+"op": "pMul",
+"args": [
+"v135",
+"v83"
+]
+},
+{
+"name": "v138",
+"op": "pMul",
+"args": [
+"v39",
+"x.a3_3"
+]
+},
+{
+"name": "v139",
+"op": "pMul",
+"args": [
+"v138",
+"x.a1"
+]
+},
+{
+"name": "v140",
+"op": "pMul",
+"args": [
+"v139",
+"x.u2"
+]
+},
+{
+"name": "v141",
+"op": "pMul",
+"args": [
+"v140",
+"x.apu"
+]
+},
+{
+"name": "v142",
+"op": "pMul",
+"args": [
+"v141",
+"x.dX12_u"
+]
+},
+{
+"name": "v143",
+"op": "pSq",
+"args": [
+"v30"
+]
+},
+{
+"name": "v144",
+"op": "pMul",
+"args": [
+"v142",
+"v143"
+]
+},
+{
+"name": "v149",
+"op": "pMul",
+"args": [
+"d.d148",
+"v30"
+]
+},
+{
+"name": "v150",
+"op": "pAddT",
+"args": [
+"v149",
+"pOne"
+]
+},
+{
+"name": "v154",
+"op": "pMul",
+"args": [
+"d.d153",
+"P"
+]
+},
+{
+"name": "v155",
+"op": "pMul",
+"args": [
+"v154",
+"v39"
+]
+},
+{
+"name": "v156",
+"op": "pMulI",
+"args": [
+"v155"
+]
+},
+{
+"name": "v157",
+"op": "pNeg",
+"args": [
+"v156"
+]
+},
+{
+"name": "v162",
+"op": "pMul",
+"args": [
+"x.u3",
+"P"
+]
+},
+{
+"name": "v169",
+"op": "pMul",
+"args": [
+"v157",
+"v30"
+]
+},
+{
+"name": "v170",
+"op": "pMul",
+"args": [
+"v169",
+"v83"
+]
+},
+{
+"name": "v181",
+"op": "pMul",
+"args": [
+"x.u2",
+"v157"
+]
+},
+{
+"name": "v187",
+"op": "pMul",
+"args": [
+"d.d186",
+"v39"
+]
+},
+{
+"name": "v188",
+"op": "pMul",
+"args": [
+"v187",
+"x.dX13_a"
+]
+},
+{
+"name": "v189",
+"op": "pMul",
+"args": [
+"v188",
+"x.dX12_u"
+]
+},
+{
+"name": "v190",
+"op": "pMul",
+"args": [
+"v189",
+"x.a3_3"
+]
+},
+{
+"name": "v191",
+"op": "pMul",
+"args": [
+"v190",
+"v31"
+]
+},
+{
+"name": "v246",
+"op": "pMul",
+"args": [
+"P",
+"x.u"
+]
+},
+{
+"name": "v217",
+"op": "pMul",
+"args": [
+"v36",
+"x.dX12_u"
+]
+},
+{
+"name": "v219",
+"op": "pMul",
+"args": [
+"d.d218",
+"v30"
+]
+},
+{
+"name": "v220",
+"op": "pAddT",
+"args": [
+"v219",
+"pOne"
+]
+},
+{
+"name": "v221",
+"op": "pMul",
+"args": [
+"v217",
+"v220"
+]
+},
+{
+"name": "v222",
+"op": "pMul",
+"args": [
+"v221",
+"x.apu"
+]
+},
+{
+"name": "v227",
+"op": "pMul",
+"args": [
+"d.d226",
+"v30"
+]
+},
+{
+"name": "v228",
+"op": "pMul",
+"args": [
+"v227",
+"v39"
+]
+},
+{
+"name": "v229",
+"op": "pMulI",
+"args": [
+"v228"
+]
+},
+{
+"name": "v233",
+"op": "pMul",
+"args": [
+"d.d232",
+"v31"
+]
+},
+{
+"name": "v234",
+"op": "pMul",
+"args": [
+"v233",
+"v39"
+]
+},
+{
+"name": "v253",
+"op": "pPow5",
+"args": [
+"v39"
+]
+}
+],
+"pp_fields": [
+"P",
+"v30",
+"v36",
+"v94",
+"v44",
+"v99",
+"v57",
+"v105",
+"v39",
+"v200",
+"v113",
+"v124",
+"v73",
+"v78",
+"v136",
+"v144",
+"v150",
+"v157",
+"v162",
+"v170",
+"v181",
+"v191",
+"v246",
+"v222",
+"v229",
+"v234",
+"v253"
+]
+}

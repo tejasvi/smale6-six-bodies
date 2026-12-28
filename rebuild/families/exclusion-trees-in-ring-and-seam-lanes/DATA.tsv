@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/exclusion-trees-in-ring-and-seam-lanes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/discs.xz	879748	0528d64108684747abc1ae0471f63db509e822e0df1a390e9fdcf2de65565a05	tables.10206.tar
+data/sums.tsv.xz	11246808	d8a3c6d564b94b828ce4d6adbffcef0adbc8411435bf05c1fa9411a2efb5612a	tables.10206.tar
+data/trees.xz	27638576	ba31a186179db9846fba5dce67c3b02871cd536c206c102c1d13a5a200cff2b6	tables.10206.tar

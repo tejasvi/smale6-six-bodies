@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-over-boxes-and-at-single-points`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/frames.tar.zst	6177924	a8fbc00f1810a977eb785edcf3c5d82e85f57498d0af84b2b7d9c4f4c6f9ac56	tables.11004.tar
+data/trees.tsv.zst	27111514	dcb3b28b2bf0573292de16d8aecc64f484948d44d5d9d6474f75f445634c40d4	tables.11004.tar

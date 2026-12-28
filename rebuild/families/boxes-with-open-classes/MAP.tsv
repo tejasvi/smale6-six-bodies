@@ -1,0 +1,8 @@
+PMSLAB\.\w+?RecV1	197	program	RCCOV1L.NPBPM.AllV5	-j 1 -DElab.async=false	the numbers of a box: centre, half width, records and matrices
+PMSLAB\.\w+?(?:Li|Ch)[0-9]+V1	3113	program	RCCOV1L.NPBPM.AllV5	-j 1 -DElab.async=false (Li: warning stored ?)	the usual facts of a record, once table, box and layout are known to be good
+PMSLAB\.\w+?Sep[0-9]+V1	2364	program	RCCOV1L.NPBPM.AllV5	-j 1 -DElab.async=false	some records of a box: for each the kernel computes that its tube lies apart from every later one (sepRB)
+PMSLAB\.\w+?Ro[0-9]+V1	656	program	RCCOV1L.NPBPM.AllV5	-j 1 -DElab.async=false (warning stored ?)	the fact ZN of one record of the box
+PMSLAB\.\w+?Bx[0-9]+V1	133	program	RCCOV1L.NPBPM.AllV5	-j 1 -DElab.async=false	the parts of a box; the kernel computes the test treeB on them and it answers yes
+PMSLAB\.\w+?Fr[0-9]+_[0-9]+V1	2433	program	RCCOV1L.NPBPM.AllV5	-j 1 -DElab.async=false (warning stored ?)	the fact KillM or KillMX of some records on one part of the box
+PMSLAB\.\w+?Mi[0-9]+V1	455	program	RCCOV1L.NPBPM.AllV5	-j 1 -DElab.async=false	the fact KillMQ of one record on the box
+PMSLAB\.\w+?FV1	197	program	RCCOV1L.NPBPM.AllV5	-j 1 -DElab.async=false	one finished piece of a covering (type PieceC, see WORDS.md): over a box of the parameters no point of the chart has its pair (u2, u3) in the stated region

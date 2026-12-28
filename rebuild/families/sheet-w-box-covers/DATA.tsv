@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/sheet-w-box-covers`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/runs.tsv	1019562	306ec410e2d6a2b793381cde192aeac3a211fb60af3e750eeee1e2ac7657720b	tables.8501.tar
+data/texts/Shard_B4_q0d_t0300_s17_z08_w08_v03_u28_p00.lean	5224696	79136b27104cd175b766078b1754882da6db4960aadf6b8503d6463708eeb180	tables.8501.tar
+program/oracle_c/CaseIpB2SheetWLocalCerts_v1.c	554992	3ecc54543e84b7a2cc529339065267d547ce5db12f37b68a98d1626693afa3bf	tables.8501.tar
+program/oracle_c/CaseIpB2SheetWLocalJet_v1.c	1469811	17e361659489bb44d17b562a4222a3752953d6baebf32641b4fd918934fa61c1	tables.8501.tar
+program/oracle_c/SheetWOracle_v7.c	460005	5e32734bbc45b3fe7476f48baf1eddf3149bc1ebad2d42dd8941125142ce8f01	tables.8501.tar
+samples/Shard_B2_t0000_000.lean	405054	b7e17e6cdfdab5c5205ef6af60cb928cbd6f5544db599bb7df08d5361b7deb78	tables.8501.tar
+samples/Shard_B7C_r13s_t0301_s12_z02_w09_000.lean	2373124	c43aca9c24a0a1e5745b84a810c014f1aa6b5e971ab71589cf68088c926ba22a	tables.8501.tar

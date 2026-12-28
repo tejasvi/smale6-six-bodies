@@ -1,0 +1,188 @@
+-- pS (poleHull1-3): short program for one given sign choice, slots 9 .. 193, inputs 0 .. 8 = the nine census values rho2 rho3 s a2 e d35 r12 r13 r23; c = lift sign times 2^80; SCi = 2^80
+def pS (c : Int) : List Step :=
+  [
+   .ce (.mul (.mul (.var 2) (.var 2)) (.var 2)),  -- 9 t
+   .ce (.mul (.cst 0 SCi) (.var 9)),  -- 10 k
+   .ce (.sub (.cst SCi 0) (.var 10)),  -- 11 omk
+   .rcp 11,  -- 12 r1
+   .rcp 1,  -- 13 r2
+   .ce (.mul (.neg (.add (.mul (.add (.cst SCi 0) (.var 10)) (.var 12)) (.mul (.var 0) (.var 3)))) (.var 13)),  -- 14 a3
+   .ce (.mul (.var 3) (.var 3)),  -- 15 a22
+   .ce (.mul (.var 14) (.var 14)),  -- 16 a32
+   .ce (.mul (.var 4) (.var 4)),  -- 17 e2
+   .ce (.mul (.var 5) (.var 5)),  -- 18 f2
+   .ce (.mul (.var 17) (.var 4)),  -- 19 e3
+   .ce (.mul (.var 18) (.var 5)),  -- 20 f3
+   .rcp 15,  -- 21 x2
+   .rcp 16,  -- 22 x3
+   .rcp 17,  -- 23 ie2
+   .rcp 18,  -- 24 if2
+   .ce (.mul (.var 15) (.var 23)),  -- 25 y2
+   .ce (.mul (.var 16) (.var 24)),  -- 26 y3
+   .ce (.mul (.cst (c) 0) (.mul (.var 4) (.var 6))),  -- 27 d12
+   .ce (.mul (.cst (c) 0) (.mul (.var 5) (.var 7))),  -- 28 d13
+   .ce (.mul (.cst (c) 0) (.mul (.var 4) (.mul (.var 5) (.var 8)))),  -- 29 d23
+   .ce (.mul (.mul (.mul (.var 6) (.var 6)) (.var 6)) (.sub (.var 15) (.cst SCi 0))),  -- 30 z2
+   .ce (.mul (.mul (.mul (.var 7) (.var 7)) (.var 7)) (.sub (.var 16) (.cst SCi 0))),  -- 31 z3
+   .ce (.mul (.mul (.mul (.var 8) (.var 8)) (.var 8)) (.sub (.var 16) (.var 15))),  -- 32 z4
+   .ce (.mul (.cst (c) 0) (.add (.sub (.mul (.var 19) (.var 30)) (.mul (.var 20) (.var 31))) (.mul (.mul (.var 19) (.var 20)) (.var 32)))),  -- 33 n5
+   .ce (.sub (.var 19) (.var 20)),  -- 34 n1
+   .ce (.mul (.cst (c) 0) (.mul (.mul (.var 19) (.var 20)) (.add (.sub (.var 30) (.var 31)) (.var 32)))),  -- 35 GG
+   .rcp 35,  -- 36 iG
+   .ce (.sub (.add (.add (.mul (.mul (.mul (.var 0) (.var 34)) (.mul (.mul (.var 27) (.var 27)) (.var 27))) (.sub (.cst SCi 0) (.var 25))) (.mul (.mul (.mul (.var 1) (.var 34)) (.mul (.mul (.var 28) (.var 28)) (.var 28))) (.sub (.cst SCi 0) (.var 26)))) (.var 33)) (.var 35)),  -- 37 yh
+   .ce (.mul (.var 34) (.var 36)),  -- 38 m1
+   .ce (.mul (.var 33) (.var 36)),  -- 39 m5
+   .ce (.mul (.var 37) (.var 36)),  -- 40 Y1
+   .ce (.mul (.var 0) (.var 38)),  -- 41 m2
+   .ce (.mul (.var 1) (.var 38)),  -- 42 m3
+   .ce (.sub (.cst SCi 0) (.var 25)),  -- 43 u2
+   .ce (.sub (.cst SCi 0) (.var 26)),  -- 44 u3
+   .ce (.sub (.var 25) (.var 26)),  -- 45 yy
+   .ce (.sub (.cst SCi 0) (.var 21)),  -- 46 w2
+   .ce (.sub (.cst SCi 0) (.var 22)),  -- 47 w3
+   .ce (.sub (.var 21) (.var 22)),  -- 48 xx
+   .ce (.mul (.var 27) (.var 27)),  -- 49 s12
+   .ce (.mul (.var 28) (.var 28)),  -- 50 s13
+   .ce (.mul (.var 29) (.var 29)),  -- 51 s23
+   .ce (.mul (.var 49) (.var 27)),  -- 52 g12
+   .ce (.mul (.var 50) (.var 28)),  -- 53 g13
+   .ce (.mul (.var 51) (.var 29)),  -- 54 g23
+   .ce (.mul (.mul (.var 43) (.var 43)) (.var 49)),  -- 55 i12
+   .ce (.mul (.mul (.var 44) (.var 44)) (.var 50)),  -- 56 i13
+   .ce (.mul (.mul (.var 45) (.var 45)) (.var 51)),  -- 57 i23
+   .ce (.mul (.mul (.var 25) (.var 25)) (.var 17)),  -- 58 i25
+   .ce (.mul (.mul (.var 46) (.var 46)) (.var 49)),  -- 59 r12
+   .ce (.mul (.mul (.var 47) (.var 47)) (.var 50)),  -- 60 r13
+   .ce (.mul (.mul (.var 48) (.var 48)) (.var 51)),  -- 61 r23
+   .ce (.mul (.mul (.var 21) (.var 21)) (.var 17)),  -- 62 r25
+   .ce (.mul (.mul (.var 22) (.var 22)) (.var 18)),  -- 63 r35
+   .ce (.mul (.var 52) (.var 55)),  -- 64 J12
+   .ce (.mul (.var 53) (.var 56)),  -- 65 J13
+   .ce (.mul (.var 54) (.var 57)),  -- 66 J23
+   .ce (.mul (.var 19) (.var 58)),  -- 67 J25
+   .ce (.mul (.var 0) (.var 21)),  -- 68 X2
+   .ce (.mul (.var 43) (.var 44)),  -- 69 up
+   .ce (.mul (.var 0) (.mul (.var 25) (.var 26))),  -- 70 ry
+   .ce (.mul (.var 70) (.sub (.var 19) (.var 20))),  -- 71 ra0
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 68) (.mul (.var 19) (.var 26)))),  -- 72 ra3
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 22) (.mul (.var 20) (.var 25)))),  -- 73 ra4
+   .ce (.mul (.var 41) (.mul (.var 69) (.sub (.var 53) (.var 52)))),  -- 74 rb0
+   .ce (.mul (.cst (3 * SCi) 0) (.var 69)),  -- 75 rb1
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.mul (.var 41) (.var 52)) (.mul (.var 46) (.var 44)))),  -- 76 rb3
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.mul (.var 38) (.var 53)) (.mul (.var 47) (.var 43)))),  -- 77 rb4
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 0) (.var 45))),  -- 78 rh0
+   .ce (.mul (.cst (3 * SCi) 0) (.add (.mul (.var 68) (.var 43)) (.mul (.mul (.var 1) (.var 22)) (.var 44)))),  -- 79 rh1
+   .ce (.mul (.cst (3 * SCi) 0) (.var 68)),  -- 80 rh3
+   .ce (.mul (.cst (3 * SCi) 0) (.var 22)),  -- 81 rh4
+   .ce (.mul (.cst (3 * SCi) 0) (.add (.sub (.add (.mul (.add (.var 38) (.var 41)) (.var 64)) (.mul (.add (.var 41) (.var 42)) (.var 66))) (.mul (.var 41) (.var 65))) (.mul (.var 39) (.var 67)))),  -- 82 rk0
+   .ce (.mul (.cst (3 * SCi) 0) (.var 43)),  -- 83 rk1
+   .ce (.add (.cst (2 * SCi) 0) (.add (.add (.mul (.add (.var 38) (.var 41)) (.var 52)) (.mul (.var 42) (.var 54))) (.mul (.var 39) (.var 19)))),  -- 84 rk3
+   .ce (.mul (.var 38) (.sub (.var 53) (.var 54))),  -- 85 rk4
+   .ce (.sub (.mul (.var 74) (.neg (.var 79))) (.mul (.var 75) (.var 78))),  -- 86 A01
+   .ce (.add (.mul (.var 74) (.var 80)) (.mul (.var 76) (.var 78))),  -- 87 A03
+   .ce (.add (.mul (.var 74) (.var 81)) (.mul (.var 77) (.var 78))),  -- 88 A04
+   .ce (.sub (.mul (.var 75) (.var 80)) (.mul (.var 76) (.var 79))),  -- 89 A13
+   .ce (.sub (.mul (.var 75) (.var 81)) (.mul (.var 77) (.var 79))),  -- 90 A14
+   .ce (.sub (.mul (.var 77) (.var 80)) (.mul (.var 76) (.var 81))),  -- 91 A34
+   .ce (.sub (.mul (.var 73) (.var 89)) (.mul (.var 72) (.var 90))),  -- 92 K0q
+   .ce (.sub (.sub (.mul (.var 72) (.var 88)) (.mul (.var 71) (.var 91))) (.mul (.var 73) (.var 87))),  -- 93 K1q
+   .ce (.add (.mul (.var 71) (.var 90)) (.mul (.var 73) (.var 86))),  -- 94 K3q
+   .ce (.sub (.neg (.mul (.var 71) (.var 89))) (.mul (.var 72) (.var 86))),  -- 95 K4
+   .ce (.mul (.var 1) (.add (.add (.sub (.mul (.var 82) (.var 92)) (.mul (.var 83) (.var 93))) (.mul (.var 84) (.var 94))) (.mul (.var 85) (.var 95)))),  -- 96 D
+   .rcp 96,  -- 97 iD
+   .ce (.mul (.var 92) (.var 97)),  -- 98 kq
+   .ce (.mul (.var 1) (.var 98)),  -- 99 kap
+   .ce (.mul (.var 1) (.mul (.var 93) (.var 97))),  -- 100 q1
+   .ce (.mul (.var 1) (.mul (.var 94) (.var 97))),  -- 101 q3
+   .ce (.mul (.var 95) (.var 97)),  -- 102 q4
+   .ce (.sub (.mul (.var 80) (.var 83)) (.mul (.var 79) (.var 84))),  -- 103 N13
+   .ce (.sub (.mul (.var 81) (.var 83)) (.mul (.var 79) (.var 85))),  -- 104 N14
+   .ce (.sub (.mul (.var 80) (.var 85)) (.mul (.var 81) (.var 84))),  -- 105 N34
+   .ce (.sub (.mul (.var 75) (.var 84)) (.mul (.var 76) (.var 83))),  -- 106 Q13
+   .ce (.sub (.mul (.var 75) (.var 85)) (.mul (.var 77) (.var 83))),  -- 107 Q14
+   .ce (.mul (.var 1) (.var 97)),  -- 108 vi
+   .ce (.mul (.sub (.add (.mul (.var 75) (.var 105)) (.mul (.var 76) (.var 104))) (.mul (.var 77) (.var 103))) (.var 108)),  -- 109 c0
+   .ce (.mul (.sub (.mul (.var 73) (.var 103)) (.mul (.var 72) (.var 104))) (.var 108)),  -- 110 c1
+   .ce (.mul (.sub (.mul (.var 72) (.var 107)) (.mul (.var 73) (.var 106))) (.var 108)),  -- 111 c2
+   .ce (.mul (.var 41) (.var 39)),  -- 112 m25
+   .ce (.mul (.var 0) (.var 98)),  -- 113 wq
+   .ce (.add (.sub (.add (.mul (.var 109) (.mul (.var 70) (.add (.cst (2 * SCi) 0) (.mul (.var 39) (.var 20))))) (.mul (.var 110) (.mul (.var 112) (.mul (.var 69) (.var 53))))) (.mul (.var 111) (.mul (.mul (.var 0) (.var 39)) (.add (.var 40) (.mul (.cst (3 * SCi) 0) (.var 26)))))) (.mul (.var 99) (.mul (.cst (3 * SCi) 0) (.mul (.var 112) (.sub (.var 66) (.var 65)))))),  -- 114 LS
+   .ce (.add (.sub (.sub (.mul (.var 109) (.mul (.var 70) (.add (.add (.var 38) (.mul (.var 41) (.var 19))) (.mul (.var 42) (.var 20))))) (.mul (.var 110) (.mul (.var 112) (.var 69)))) (.mul (.var 111) (.mul (.mul (.var 0) (.var 39)) (.add (.add (.var 38) (.mul (.var 41) (.mul (.var 19) (.var 25)))) (.mul (.var 42) (.mul (.var 20) (.var 26))))))) (.mul (.var 99) (.mul (.cst (3 * SCi) 0) (.mul (.var 112) (.sub (.cst SCi 0) (.var 67)))))),  -- 115 LX
+   .ce (.sub (.sub (.add (.mul (.cst (3 * SCi) 0) (.mul (.var 41) (.mul (.sub (.var 65) (.var 64)) (.var 99)))) (.mul (.add (.var 40) (.cst SCi 0)) (.var 100))) (.mul (.var 41) (.mul (.var 52) (.var 101)))) (.mul (.var 42) (.mul (.var 53) (.var 102)))),  -- 116 mu
+   .ce (.add (.add (.var 38) (.var 41)) (.var 42)),  -- 117 Ms
+   .ce (.sub (.var 101) (.mul (.var 43) (.var 100))),  -- 118 b12
+   .ce (.sub (.var 102) (.mul (.var 44) (.var 100))),  -- 119 b13
+   .ce (.add (.sub (.var 101) (.var 102)) (.mul (.var 45) (.var 100))),  -- 120 b23
+   .ce (.add (.var 101) (.mul (.var 25) (.var 100))),  -- 121 b25
+   .ce (.add (.var 102) (.mul (.var 26) (.var 100))),  -- 122 b35
+   .ce (.add (.var 116) (.mul (.cst (2 * SCi) 0) (.var 100))),  -- 123 eta
+   .ce (.sub (.mul (.var 117) (.var 116)) (.mul (.cst (2 * SCi) 0) (.add (.mul (.var 41) (.var 118)) (.mul (.var 42) (.var 119))))),  -- 124 etm
+   .ce (.add (.var 99) (.var 113)),  -- 125 w32
+   .ce (.add (.var 99) (.mul (.var 59) (.var 118))),  -- 126 t12
+   .ce (.sub (.var 113) (.mul (.var 60) (.var 119))),  -- 127 t13
+   .ce (.add (.var 125) (.mul (.var 61) (.var 120))),  -- 128 t23
+   .ce (.add (.var 99) (.mul (.var 62) (.var 121))),  -- 129 t25
+   .ce (.sub (.var 113) (.mul (.var 63) (.var 122))),  -- 130 t35
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 52) (.mul (.var 49) (.add (.mul (.var 43) (.mul (.var 126) (.var 126))) (.mul (.cst (4 * SCi) 0) (.mul (.var 46) (.mul (.var 59) (.mul (.var 118) (.var 118))))))))),  -- 131 z12
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 53) (.mul (.var 50) (.add (.mul (.var 44) (.mul (.var 127) (.var 127))) (.mul (.cst (4 * SCi) 0) (.mul (.var 47) (.mul (.var 60) (.mul (.var 119) (.var 119))))))))),  -- 132 z13
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 54) (.mul (.var 51) (.add (.mul (.var 45) (.mul (.var 128) (.var 128))) (.mul (.cst (4 * SCi) 0) (.mul (.var 48) (.mul (.var 61) (.mul (.var 120) (.var 120))))))))),  -- 133 z23
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 19) (.mul (.var 17) (.add (.mul (.var 25) (.mul (.var 129) (.var 129))) (.mul (.cst (4 * SCi) 0) (.mul (.var 21) (.mul (.var 62) (.mul (.var 121) (.var 121))))))))),  -- 134 z25
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 20) (.mul (.var 18) (.add (.mul (.var 26) (.mul (.var 130) (.var 130))) (.mul (.cst (4 * SCi) 0) (.mul (.var 22) (.mul (.var 63) (.mul (.var 122) (.var 122))))))))),  -- 135 z35
+   .ce (.add (.mul (.var 99) (.var 55)) (.var 118)),  -- 136 p12
+   .ce (.sub (.mul (.var 113) (.var 56)) (.var 119)),  -- 137 p13
+   .ce (.add (.mul (.var 125) (.var 57)) (.var 120)),  -- 138 p23
+   .ce (.add (.mul (.var 99) (.var 58)) (.var 121)),  -- 139 p25
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 52) (.mul (.var 49) (.add (.mul (.var 46) (.mul (.var 136) (.var 136))) (.mul (.cst (4 * SCi) 0) (.mul (.var 43) (.mul (.var 55) (.mul (.var 99) (.var 99))))))))),  -- 140 y12
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 53) (.mul (.var 50) (.add (.mul (.var 47) (.mul (.var 137) (.var 137))) (.mul (.cst (4 * SCi) 0) (.mul (.var 44) (.mul (.var 56) (.mul (.var 113) (.var 113))))))))),  -- 141 y13
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 54) (.mul (.var 51) (.add (.mul (.var 48) (.mul (.var 138) (.var 138))) (.mul (.cst (4 * SCi) 0) (.mul (.var 45) (.mul (.var 57) (.mul (.var 125) (.var 125))))))))),  -- 142 y23
+   .ce (.mul (.cst (3 * SCi) 0) (.mul (.var 19) (.mul (.var 17) (.add (.mul (.var 21) (.mul (.var 139) (.var 139))) (.mul (.cst (4 * SCi) 0) (.mul (.var 25) (.mul (.var 58) (.mul (.var 99) (.var 99))))))))),  -- 143 y25
+   .ce (.mul (.var 100) (.var 100)),  -- 144 qq
+   .ce (.add (.add (.mul (.var 41) (.var 131)) (.mul (.var 42) (.var 132))) (.mul (.cst (15 * SCi) 0) (.mul (.var 39) (.var 144)))),  -- 145 B1
+   .ce (.sub (.sub (.mul (.var 38) (.var 131)) (.mul (.var 42) (.var 133))) (.mul (.var 39) (.var 134))),  -- 146 B2
+   .ce (.add (.sub (.sub (.mul (.var 38) (.var 140)) (.mul (.var 42) (.var 142))) (.mul (.var 39) (.var 143))) (.add (.add (.mul (.var 41) (.var 140)) (.mul (.var 42) (.var 141))) (.mul (.cst (3 * SCi) 0) (.mul (.var 39) (.var 144))))),  -- 147 B43
+   .ce (.add (.add (.add (.mul (.var 39) (.var 40)) (.mul (.var 38) (.add (.var 40) (.cst SCi 0)))) (.mul (.var 41) (.add (.var 40) (.var 25)))) (.mul (.var 42) (.add (.var 40) (.var 26)))),  -- 148 Yc
+   .ce (.mul (.var 15) (.var 3)),  -- 149 A2
+   .ce (.mul (.var 16) (.var 14)),  -- 150 A3
+   .ce (.mul (.var 98) (.var 39)),  -- 151 km
+   .ce (.mul (.var 0) (.mul (.var 151) (.var 16))),  -- 152 lam1
+   .ce (.mul (.var 38) (.var 152)),  -- 153 lam
+   .ce (.mul (.var 0) (.var 3)),  -- 154 n2
+   .ce (.mul (.var 1) (.var 14)),  -- 155 n3
+   .ce (.mul (.var 0) (.var 149)),  -- 156 h2
+   .ce (.mul (.var 1) (.var 150)),  -- 157 h3
+   .ce (.mul (.var 39) (.var 152)),  -- 158 m5l
+   .ce (.mul (.var 153) (.add (.add (.cst SCi 0) (.var 0)) (.var 1))),  -- 159 Msl
+   .ce (.mul (.var 114) (.var 152)),  -- 160 LSl
+   .ce (.mul (.var 115) (.var 152)),  -- 161 LXl
+   .ce (.mul (.var 158) (.var 123)),  -- 162 etl
+   .ce (.mul (.var 124) (.var 152)),  -- 163 eml
+   .ce (.mul (.var 1) (.var 151)),  -- 164 k5
+   .ce (.mul (.var 0) (.mul (.mul (.var 164) (.var 164)) (.mul (.var 149) (.var 15)))),  -- 165 k2n
+   .ce (.mul (.var 0) (.mul (.mul (.var 0) (.var 151)) (.mul (.var 164) (.mul (.var 150) (.var 16))))),  -- 166 k3n
+   .ce (.mul (.var 0) (.mul (.mul (.var 164) (.var 164)) (.var 15))),  -- 167 knn
+   .ce (.add (.add (.mul (.cst (15 * SCi) 0) (.var 144)) (.mul (.var 0) (.var 134))) (.mul (.var 1) (.var 135))),  -- 168 b0n
+   .ce (.add (.sub (.sub (.mul (.var 109) (.mul (.var 70) (.var 168))) (.mul (.var 110) (.mul (.var 0) (.mul (.var 69) (.var 145))))) (.mul (.var 111) (.mul (.var 0) (.sub (.add (.mul (.var 26) (.mul (.var 39) (.var 168))) (.mul (.var 44) (.var 145))) (.mul (.var 45) (.mul (.var 0) (.var 146))))))) (.mul (.var 99) (.mul (.var 0) (.var 147)))),  -- 169 th1
+   .ce (.mul (.var 169) (.mul (.var 39) (.var 39))),  -- 170 THn
+   .ce (.mul (.var 2) (.var 2)),  -- 171 rs
+   .ce (.add (.cst SCi 0) (.var 10)),  -- 172 opk
+   .ce (.mul (.var 11) (.var 149)),  -- 173 W2s
+   .ce (.sub (.var 173) (.var 172)),  -- 174 w21s
+   .ce (.mul (.var 174) (.var 174)),  -- 175 qs
+   .ce (.mul (.var 11) (.sub (.var 149) (.var 150))),  -- 176 w23s
+   .ce (.mul (.var 11) (.var 150)),  -- 177 W3s
+   .ce (.add (.var 156) (.var 157)),  -- 178 Hs
+   .ce (.add (.mul (.var 154) (.var 25)) (.mul (.var 155) (.var 26))),  -- 179 zs
+   .ce (.mul (.var 175) (.var 153)),  -- 180 ql
+   .ce (.mul (.var 171) (.var 10)),  -- 181 rk
+   .ce (.sub (.mul (.cst (3 * SCi) 0) (.mul (.var 11) (.add (.sub (.cst SCi 0) (.var 181)) (.mul (.var 179) (.add (.cst SCi 0) (.var 181)))))) (.mul (.cst (6 * SCi) 0) (.mul (.var 10) (.mul (.add (.cst SCi 0) (.var 171)) (.var 40))))),  -- 182 Pam
+   .ce (.add (.add (.mul (.cst (3 * SCi) 0) (.mul (.var 11) (.mul (.add (.var 165) (.var 166)) (.var 175)))) (.mul (.var 176) (.mul (.var 170) (.var 175)))) (.mul (.cst (6 * SCi) 0) (.mul (.var 176) (.mul (.var 173) (.mul (.var 174) (.var 167)))))),  -- 183 tops
+   .ce (.sub (.add (.mul (.add (.var 177) (.mul (.cst (2 * SCi) 0) (.var 172))) (.var 158)) (.mul (.var 176) (.var 160))) (.mul (.cst (2 * SCi) 0) (.mul (.var 174) (.var 162)))),  -- 184 Th1
+   .ce (.add (.sub (.add (.add (.mul (.var 153) (.add (.add (.cst SCi 0) (.var 178)) (.mul (.var 10) (.sub (.cst SCi 0) (.var 178))))) (.mul (.var 177) (.var 158))) (.mul (.var 176) (.add (.var 160) (.var 161)))) (.mul (.cst (2 * SCi) 0) (.mul (.var 174) (.add (.var 162) (.var 163))))) (.mul (.cst (2 * SCi) 0) (.mul (.var 172) (.add (.var 158) (.var 159))))),  -- 185 Th0
+   .ce (.mul (.var 39) (.var 40)),  -- 186 Am
+   .ce (.mul (.var 39) (.var 182)),  -- 187 Pm
+   .ce (.mul (.var 180) (.mul (.var 39) (.var 39))),  -- 188 qlm
+   .ce (.mul (.var 188) (.add (.cst SCi 0) (.var 178))),  -- 189 S0m
+   .ce (.neg (.mul (.var 10) (.mul (.var 188) (.sub (.cst SCi 0) (.var 178))))),  -- 190 S1m
+   .ce (.mul (.var 39) (.sub (.mul (.var 186) (.var 183)) (.mul (.var 175) (.mul (.var 39) (.var 184))))),  -- 191 G1m
+   .ce (.mul (.var 39) (.sub (.mul (.var 148) (.var 183)) (.mul (.var 175) (.mul (.var 39) (.var 185))))),  -- 192 G0m
+   .ce (.mul (.var 39) (.mul (.var 180) (.mul (.var 180) (.var 180))))]  -- 193 Tm

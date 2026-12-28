@@ -1,0 +1,112 @@
+{
+ "format": "NPBOX_GEN_LIB_v1",
+ "generator": "gen_npbox_v2c",
+ "generator_sha16": "ec9539ef50402839",
+ "host_root": "BOXLIB",
+ "table": "F3",
+ "disc0_rule": "drop-end (npbox_disc0.transform)",
+ "modules": [
+  {
+   "module": "arcpilot_disc_v4",
+   "path": "d3np_adisc/arcpilot_disc_v4.py",
+   "sha16": "fbc24c31be622f78"
+  },
+  {
+   "module": "arcpilot_lib",
+   "path": "d3np_adisc/arcpilot_lib.py",
+   "sha16": "598b2d7056d54878"
+  },
+  {
+   "module": "gen_f3_leaf_v1",
+   "path": "d3lean/d3bulk/kq/gen_f3_leaf_v1.py",
+   "sha16": "87532cb51163b660"
+  },
+  {
+   "module": "gen_f3_leaf_v2",
+   "path": "d3lean/d3bulk/kq/gen_f3_leaf_v2.py",
+   "sha16": "3235d612c7211ce0"
+  },
+  {
+   "module": "gen_f3_v4probe_v1",
+   "path": "d3lean/d3bulk/kq/gen_f3_v4probe_v1.py",
+   "sha16": "ce12382bc5ae92d7"
+  },
+  {
+   "module": "gen_npbox_v1",
+   "path": "d3lean/d3bulk/kq/gen_npbox_v1.py",
+   "sha16": "058689f84a6db4b6"
+  },
+  {
+   "module": "gen_npbox_v2c",
+   "path": "d3lean/d3bulk/kq/gen_npbox_v2c.py",
+   "sha16": "a190487fa51f9bc8"
+  },
+  {
+   "module": "prodrec_verify_v1",
+   "path": "d3np_adisc/prodrec_verify_v1.py",
+   "sha16": "8c411612595efa4d"
+  },
+  {
+   "module": "ptm_adisc_v1",
+   "path": "d3np_end/adisc/ptm_adisc_v1.py",
+   "sha16": "9f416240d5babfb1"
+  },
+  {
+   "module": "ptm_diff_v1",
+   "path": "d3lean/ptm/ptm_diff_v1.py",
+   "sha16": "b4243f2ff053130f"
+  },
+  {
+   "module": "ptm_dsl_v1",
+   "path": "d3lean/ptm/ptm_dsl_v1.py",
+   "sha16": "df19779af9aeec49"
+  },
+  {
+   "module": "ptm_emit_v1",
+   "path": "d3lean/ptm/ptm_emit_v1.py",
+   "sha16": "408097be78cce87d"
+  },
+  {
+   "module": "ptm_kill_v1",
+   "path": "d3lean/ptm/ptm_kill_v1.py",
+   "sha16": "3d6b9317e98c0151"
+  },
+  {
+   "module": "ptm_killcx_v1",
+   "path": "d3lean/ptm/kill/ptm_killcx_v1.py",
+   "sha16": "5591731aa7e8a606"
+  },
+  {
+   "module": "ptm_pack_v1",
+   "path": "neckLean/leafpack_v1/ptm_pack_v1.py",
+   "sha16": "e4fe29f0ed630614"
+  },
+  {
+   "module": "ptm_pp_gen_v1",
+   "path": "d3lean/ptm/ptm_pp_gen_v1.py",
+   "sha16": "3dc7d9c43e86ea47"
+  },
+  {
+   "module": "ptm_pp_gen_v2",
+   "path": "d3lean/ptm/ptm_pp_gen_v2.py",
+   "sha16": "f11cd6e342d5fee8"
+  },
+  {
+   "module": "ptm_ref_v1",
+   "path": "d3lean/ptm/ptm_ref_v1.py",
+   "sha16": "9aed0960ab1d821c"
+  }
+ ],
+ "base": {
+  "PTMF3Leaf_ChartH_v1.lean": "707a9b2eb91d6e6e",
+  "PTMF3Leaf_Chart12_v1.lean": "17cd058b90121ebe",
+  "PTMF3Leaf_Chart13_v1.lean": "ee2aef79e3fdda8a",
+  "PTMF3Leaf_Chart23_v1.lean": "5945971d39c9ae13",
+  "PTMF3Leaf_Chart1213_v1.lean": "8e1541059bd89e08",
+  "PTMF3Leaf_Chart1223_v1.lean": "80acb83bb7efcdb9",
+  "PTMF3Leaf_Chart1323_v1.lean": "f56c0704eaf3d10e",
+  "PTMF3Leaf_Chart121323_v1.lean": "83be2c2fe6d92912",
+  "PTMF3Leaf_Pack6_v2.lean": "22c6d533aaaed7a1",
+  "PTMF3Leaf_Pack8_v2.lean": "22c1f642b7531d5f"
+ }
+}

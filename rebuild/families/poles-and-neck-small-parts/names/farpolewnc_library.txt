@@ -1,0 +1,3 @@
+FarPoleW1C.CapLA
+FarPoleW1C.OffC
+FarPoleW1C.PieceC

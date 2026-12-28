@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/exclusion-trees-in-cone-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/codes.xz	4964100	b904c8294e7cb56555216f0f7ddf88e39ae009cce8fcfb2ae1f75eefdc377dfa	tables.10206.tar
+data/sums.tsv.xz	27356324	56214ebf329e5b88ec0e6a801856e53f9ececdea6a9890e7239d854435591e03	tables.10206.tar

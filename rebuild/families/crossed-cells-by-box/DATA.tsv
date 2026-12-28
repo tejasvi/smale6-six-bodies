@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/crossed-cells-by-box`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/start/bulk/in/gen_NR_MM_B2U_v1.json	310076	308d19213e5c2abc32b8d04d2595fa445251d166a385f91825c936ee8f30882c	tables.10309.tar
+data/start/bulk/in/gen_NR_MM_K.json	866029	f66460d317dd3d3d5637084d5bac3704bc0cc6faeb0048014b130f99c6edd6bf	tables.10309.tar
+data/start/bulk/trees/INV23LX_PNa_v1.json	759207	44bb01f2ae946acb3aca71854bcdba98c549de090ac9b1fc2537f8f4a74855cd	tables.10309.tar
+samples/MACX1/X23_B0697xw1q0w0t1w0N2/P0.lean	648942	a31640fe5726a01e012fe58e44af4756474f3d2de14675798706c3fff9f427b2	tables.10309.tar

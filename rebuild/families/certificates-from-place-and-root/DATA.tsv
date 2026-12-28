@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-from-place-and-root`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/joins.jsonl.zst	3787389	e3d3006ab2a0c1d75624f764910b031d558dacea4cb642aa34c1f026ab77471f	tables.10309.tar
+data/records-1-of-6.zip	1348917940	30a5eeafdc95ce264346470697699197b907cba5732517135d08a8ff7b60a32f	certificates-from-place-and-root.records-1-of-6.zip
+data/records-2-of-6.zip	1432446225	181c8e154b72a27414429a0a583d1f453b8e31254b0f5c220a050a1f0ed7e77f	certificates-from-place-and-root.records-2-of-6.zip
+data/records-3-of-6.zip	1447840178	90e829f7ad558dd7662078fab69be1b5a4c3ce8a5098413969392d37ca62c00f	certificates-from-place-and-root.records-3-of-6.zip
+data/records-4-of-6.zip	1396643123	78ca008b9b9813bedd6b487c0d1602bc545c3adb72997fe5351324b2626c7b1e	certificates-from-place-and-root.records-4-of-6.zip
+data/records-5-of-6.zip	1378864622	960024db3fa1d369b4174f63c829685dcc26c43943dc25d4c8cf061eb293992e	certificates-from-place-and-root.records-5-of-6.zip
+data/records-6-of-6.zip	448081500	2ca1aeb839980b0b890238f1520dcf9c050b45b710897a6be4dbfbfc21dfe67e	certificates-from-place-and-root.records-6-of-6.zip

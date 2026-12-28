@@ -1,0 +1,8 @@
+/- {{name}}: literals of the four numbers, module {{k}} of {{modules}}.
+   {{head}} -/
+set_option autoImplicit false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}
+
+{{lines}}
+end Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}

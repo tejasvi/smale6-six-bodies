@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tiles-at-the-ends-and-beside-the-walls`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/entries/00.zst	693566	fa82f8542b11bc8b87f8a251ca146bd6015d8c039a32e19d5ab96716b5635a7b	tables.10309.tar
+data/entries/01.zst	681309	7d7c633d6be277796fdaad305cc43cef03639a9f86c8c882f7d99d7ff677eff1	tables.10309.tar
+data/entries/02.zst	694231	3afb143748ec7f893944f0be5b717f2fad1907a9443979d86b9b0d89e9925413	tables.10309.tar
+data/entries/03.zst	325909	e88e208d17d0909d93ecebb337903d393b913ea6a4171739d7928df2b002914b	tables.10309.tar
+data/entries/04.zst	343111	78f6e8533cb4b7cc2910fe728c2fb9a2d5ea825339f42bde53f5e40b2e08035a	tables.10309.tar
+data/entries/05.zst	364810	a4475533a2163a83c1c7e107d637715120de95a965ee30ff39a493e2c48cea20	tables.10309.tar
+data/entries/06.zst	410381	3c25556aedd457e1dde55ff3c5ae27c5d382782619f8db30b8a0614abbb6d50a	tables.10309.tar
+data/entries/07.zst	361735	fe14b7689b1acb0cfe7f142d4fade9afed687181500e4096b6ca20296d235713	tables.10309.tar
+data/entries/08.zst	469244	990c9eee6920263d54143ae0e55f66c01b9921dbd49314809a6338480d08a2e8	tables.10309.tar

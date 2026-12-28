@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cell-40-box-files-printed-from-forms`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv.xz	4025204	9636b822b224deb19a317ec5a62eb42cfcbed64b9845acba7aae015d243cb993	tables.9604.tar
+data/table.tsv.xz	3040756	075906f5351575496581f29fde6b62baadb3766cdf07d806e7704b66468578e2	tables.9604.tar

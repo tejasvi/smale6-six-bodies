@@ -1,0 +1,8 @@
+EqMass.K12DataV1
+EqMass.K12DdmV1
+EqMass.K12V1
+EqMass.K3DataV1
+EqMass.K3FinV1
+EqMass.K3RowsV1
+EqMass.K3V1
+EqMass.Q1ChainKit6V1

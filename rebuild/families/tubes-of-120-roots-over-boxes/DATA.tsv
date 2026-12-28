@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-of-120-roots-over-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/equations.json	865662	090d649fc44d4505ef784d69ddfb5515305428716e9cf9124cbc8202abf15661	tables.10206.tar
+data/equations_inverted.json	1401715	42ed6c984d94680a72d43ae0b88187bfa98ce7dc7b6978d29419b9d48f3b98eb	tables.10206.tar
+data/new_sums.tsv	392521	4869cdedb213f93d15898f9019bcb35579d29d467206c50718ca4d51bef270be	tables.10206.tar
+data/owners.tar.zst	19843134	25a15f73d4825c53172260971c7d2b81f62b811d0d3c0913a9e629f3d7df68d2	tables.10206.tar
+data/pieces.tsv	1264892	2b46cf63bfa51d350c24a34d18164a6917484bd54a89f86376e1cf8f4cc73365	tables.10206.tar
+data/starts.json	2317252	a027e42a3793693923b8145ce50208457f2f3ed1852e7fe9720080600fa955d4	tables.10206.tar
+samples/NPAL1/PR4N1H150/P044/R2.lean	664956	6ee4a8cd64c4144e5b06263c681794f13ec766058f1d41997c713b7e0bbdf480	tables.10206.tar

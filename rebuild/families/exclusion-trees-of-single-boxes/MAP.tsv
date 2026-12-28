@@ -1,0 +1,11 @@
+# names	files	way	used by	options	what such a file says
+list:names/trees-far.xz	24229	program	input 1, by way of NSTopFinalFar_v3	-DElab.async=false ?	one tree of cuts of a box, stored in six long whole numbers, and the kernel checks of its portions: okRangeG okAt a n = true (423 files CON3W.K<n>G<m> without checks)
+list:names/trees-base.xz	31180	program	input 1, by way of NSTopFinalBasePi_v1	-DElab.async=false ?	one tree of cuts of a box, stored in six long whole numbers, and the kernel checks of its portions: okRangeG okAt a n = true
+list:names/trees-zoom.xz	3601	program	input 1, by way of NSTopFinalZoom_v8	-DElab.async=false ?	one to fourteen trees of cuts, stored in long whole numbers, and the kernel checks of their portions and first boxes: okRangeG okAt a n = true, okRangeG okRoot a n = true
+list:names/trees-blow-up.xz	1607	program	input 1, by way of X12H2T2Final_v1	-DElab.async=false ?	one to seven trees of cuts, stored in long whole numbers, and the kernel checks of their portions and first boxes
+list:names/joined-far.xz	22373	program	input 1, by way of NSTopFinalFar_v3	-DElab.async=false ?	no point outside the region has s, t, psi (mu2 = s^-6, 1 + mu2 u = t^6 e^(i psi) / 2, in P3MS.. t^3) and a number Y that stands for Q/P or P in the box of the tree: KillOKW0b
+list:names/joined-base.xz	715	program	input 1, by way of NSTopFinalBasePi_v1	-DElab.async=false ?	for up to fifty of these boxes: no point of the G25 piece outside the region has s (mu2 = s^-6), 1/u and Q/P in the box: KillOKG25
+list:names/joined-zoom.xz	3603	program	input 1, by way of NSTopFinalZoom_v8	-DElab.async=false ?	no point outside the region, of the domain Dom and with |w| <= W0 and |1/P| <= 1, has s (mu2 = s^-6), w = 1 + mu2 u and 1/P in one of these boxes: KillOKGZ
+list:names/joined-blow-up.xz	1607	program	input 1, by way of X12H2T2Final_v1	-DElab.async=false ?	no point outside the region has its blow-up coordinates (XCAt) and Q/P in one of these boxes: KillOKXW XCAt (FibQH 0)
+list:names/tops-far.xz	1061	program	input 1, by way of NSTopFinalFar_v3	-DElab.async=false ?	the same for a larger box, from the statements about the boxes into which a small tree cuts it (stored text)
+list:names/tops-blow-up.xz	1	program	input 1, by way of X12H2T2Final_v1	-DElab.async=false ?	the same for a larger box, from the statements about its parts (stored text)

@@ -1,0 +1,82 @@
+[
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  5,
+  4,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2 Smale6AllMasses.ConeM5H1\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  5,
+  4,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2 Smale6AllMasses.ConeM5H1\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  4,
+  3,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2 Smale6AllMasses.ConeM4H1\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  4,
+  3,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  4,
+  3,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  5,
+  3,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2 Smale6AllMasses.ConeM5H1\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  5,
+  3,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  4,
+  4,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2 Smale6AllMasses.ConeM5H1\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  4,
+  4,
+  "1",
+  "1"
+ ],
+ [
+  "import \u0001\nset_option autoImplicit false\nset_option Elab.async false\nset_option maxRecDepth 2048\nnamespace Smale6AllMasses.ApexConeTM2MV2.\u0003\nopen Smale6AllMasses.ApexConeTM1 Smale6AllMasses.ApexConeTM1M Smale6AllMasses.ApexConeTM2M Smale6AllMasses.ApexConeTM2MV2\n\n",
+  "\nend Smale6AllMasses.ApexConeTM2MV2.\u0003\n",
+  6,
+  4,
+  "1",
+  "1"
+ ]
+]

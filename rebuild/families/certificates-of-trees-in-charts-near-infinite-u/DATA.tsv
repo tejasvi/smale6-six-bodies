@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-of-trees-in-charts-near-infinite-u`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates-001.xz	1293400	9beda66a5bd589bbaeb32d1696d631975b7579186012b27d84cfd40f675dc72c	tables.11004.tar
+data/certificates-002.xz	1431876	b98bd6aad58555273e3c984a568cba1dec0267abc23b5935df7e56fc15dddf7d	tables.11004.tar
+data/new_sums.tsv.xz	925876	e073520ab03114687ec2191fe6e7864b66a7b105cba1846b379fb0a49739ac44	tables.11004.tar
+data/single_texts.xz	554196	546999d066c64644ca1a89ce744c468811baf9bced0f5e47d109ce1d98fbc385	tables.11004.tar

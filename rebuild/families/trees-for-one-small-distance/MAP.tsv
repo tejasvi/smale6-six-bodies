@@ -1,0 +1,3 @@
+TY2NG\.N[A-Z]b[0-9x]+B[mp]T[mp]D[mp]S[0-9]+C	156354	texts	HREST.ClosedAllV1 (input 3)	-DElab.async=false ?	constants, conditions and box of one tree (up to six views of it), and theorem root: at every point of the box the conditions hold; the tree is computed in the kernel
+TY2NG\.N[A-Z]b[0-9x]+B[mp]T[mp]M	25995	texts	HREST.ClosedAllV1 (input 3)	-DElab.async=false ?	theorem item: the trees of all sheets of one item put together
+TY2NG\.(?!N[A-Z]b[0-9x]+B[mp]T[mp](D[mp]S[0-9]+C|M)$).*	871	texts	HREST.ClosedAllV1 (input 3)	-DElab.async=false ?	the calculation, its meaning, the checker of the trees, and the files that put the items together

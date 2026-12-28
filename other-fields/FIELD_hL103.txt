@@ -1,0 +1,167 @@
+FIELD hL103 OF ResidualFamilies
+definitions L8.Final.LockClosed, Smale6AllMasses.Open34Closures.R31.c3Pat103
+module J13.L8Final_l6e8_v1
+diagrams 7 and 11 of Chang and Chen: the equations of type (C) of the paper have no solution
+
+KIND of the first, printed by Lean out of the compiled file; its value stands below among the definitions:
+  Smale6AllMasses.Open34Closures.Pattern6 → Prop
+
+OWN DEFINITIONS THAT IT USES: 22; NAMES FROM LEAN AND MATHLIB: 138
+
+## AKGermValuationsAndTrees_v1 | def | Smale6AllMasses.GermBridge.massPos6 : {R : Type u_1} → [Field R] → [LinearOrder R] → R → R → R → R → R → R → Prop
+   := fun {R} [Field R] [LinearOrder R] m0 m1 m2 m3 m4 m5 ↦ 0 < m0 ∧ 0 < m1 ∧ 0 < m2 ∧ 0 < m3 ∧ 0 < m4 ∧ 0 < m5
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6 : {A : Type u_1} → A → A → A → A → A → A → Fin 6 → A
+   := fun {A} a0 a1 a2 a3 a4 a5 i ↦
+  match ↑i with
+  | 0 => a0
+  | 1 => a1
+  | 2 => a2
+  | 3 => a3
+  | 4 => a4
+  | x => a5
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → (Unit → motive 1) → (Unit → motive 2) → (Unit → motive 3) → (Unit → motive 4) → ((x : ℕ) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 h_5 h_6 ↦
+  dite (x = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦
+      dite (x = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ dite (x = 3) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦ dite (x = 4) (Eq.ndrec_symm (h_5 ())) fun h_5 ↦ h_6 x
+## CellO34T2R31C3Split23_v1 | def | Smale6AllMasses.Open34Closures.R31.c3Pat103 : Smale6AllMasses.Open34Closures.Pattern6
+   := Smale6AllMasses.Open34Closures.mkPat15 1 1 1 2 2 3 3 2 2 3 2 2 2 2 1 1 1 1 0 0 (-1) (-1) 0 0 (-1) 0 0 0 0 1
+## CellO34T2R33C3All111Master_v1 | def | Smale6AllMasses.Open34Closures.R33.IsHahnQStrictlyPosEnd : {q : ℕ} → {hq : 0 < q} → {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.Open34Closures.HahnQGerm6 q hq m0 m1 m2 m3 m4 m5 → Prop
+   := fun {q} {hq} {m0 m1 m2 m3 m4 m5} G ↦ 0 < ∑ i, ∑ j, if i = j then 0 else -(G.p i j).order
+## Class3TopBallPatDef_v1 | def | Smale6AllMasses.Open34Closures.mkPat15 : ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → ℤ → Smale6AllMasses.Open34Closures.Pattern6
+   := fun c01 c02 c03 c04 c05 c12 c13 c14 c15 c23 c24 c25 c34 c35 c45 s01 s02 s03 s04 s05 s12 s13 s14 s15 s23 s24 s25 s34 s35 s45 ↦
+  {
+    cls := fun i j ↦
+      have a := if ↑i < ↑j then ↑i else ↑j;
+      have b := if ↑i < ↑j then ↑j else ↑i;
+      if (i == j) = Bool.true then 0
+      else
+        match a, b with
+        | 0, 1 => c01
+        | 0, 2 => c02
+        | 0, 3 => c03
+        | 0, 4 => c04
+        | 0, 5 => c05
+        | 1, 2 => c12
+        | 1, 3 => c13
+        | 1, 4 => c14
+        | 1, 5 => c15
+        | 2, 3 => c23
+        | 2, 4 => c24
+        | 2, 5 => c25
+        | 3, 4 => c34
+        | 3, 5 => c35
+        | x, x_1 => c45,
+    sgn := fun i j ↦
+      have a := if ↑i < ↑j then ↑i else ↑j;
+      have b := if ↑i < ↑j then ↑j else ↑i;
+      if (i == j) = Bool.true then 0
+      else
+        match a, b with
+        | 0, 1 => s01
+        | 0, 2 => s02
+        | 0, 3 => s03
+        | 0, 4 => s04
+        | 0, 5 => s05
+        | 1, 2 => s12
+        | 1, 3 => s13
+        | 1, 4 => s14
+        | 1, 5 => s15
+        | 2, 3 => s23
+        | 2, 4 => s24
+        | 2, 5 => s25
+        | 3, 4 => s34
+        | 3, 5 => s35
+        | x, x_1 => s45 }
+## Class3TopBallPatDef_v1 | def | Smale6AllMasses.Open34Closures.mkPat15.match_1 : (motive : ℕ → ℕ → Sort u_1) →
+  (a b : ℕ) →
+    (Unit → motive 0 1) →
+      (Unit → motive 0 2) →
+        (Unit → motive 0 3) →
+          (Unit → motive 0 4) →
+            (Unit → motive 0 5) →
+              (Unit → motive 1 2) →
+                (Unit → motive 1 3) →
+                  (Unit → motive 1 4) →
+                    (Unit → motive 1 5) →
+                      (Unit → motive 2 3) →
+                        (Unit → motive 2 4) → (Unit → motive 2 5) → (Unit → motive 3 4) → (Unit → motive 3 5) → ((x x_1 : ℕ) → motive x x_1) → motive a b
+   := fun motive a b h_1 h_2 h_3 h_4 h_5 h_6 h_7 h_8 h_9 h_10 h_11 h_12 h_13 h_14 h_15 ↦
+  dite (a = 0)
+    (Eq.ndrec_symm
+      (dite (b = 1) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+        dite (b = 2) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦
+          dite (b = 3) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ dite (b = 4) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦ dite (b = 5) (Eq.ndrec_symm (h_5 ())) fun h_5 ↦ h_15 0 b))
+    fun h_1 ↦
+    dite (a = 1)
+      (Eq.ndrec_symm
+        (dite (b = 2) (Eq.ndrec_symm (h_6 ())) fun h_1 ↦
+          dite (b = 3) (Eq.ndrec_symm (h_7 ())) fun h_2 ↦ dite (b = 4) (Eq.ndrec_symm (h_8 ())) fun h_3 ↦ dite (b = 5) (Eq.ndrec_symm (h_9 ())) fun h_4 ↦ h_15 1 b))
+      fun h_2 ↦
+      dite (a = 2)
+        (Eq.ndrec_symm
+          (dite (b = 3) (Eq.ndrec_symm (h_10 ())) fun h_1 ↦ dite (b = 4) (Eq.ndrec_symm (h_11 ())) fun h_2 ↦ dite (b = 5) (Eq.ndrec_symm (h_12 ())) fun h_3 ↦ h_15 2 b))
+        fun h_3 ↦
+        dite (a = 3) (Eq.ndrec_symm (dite (b = 4) (Eq.ndrec_symm (h_13 ())) fun h_1 ↦ dite (b = 5) (Eq.ndrec_symm (h_14 ())) fun h_2 ↦ h_15 3 b)) fun h_4 ↦ h_15 a b
+## HahnGermDirectClosures_v1 | inductive | Smale6AllMasses.Open34Closures.HahnQGerm6 : (q : ℕ) → 0 < q → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → Type
+## HahnGermDirectClosures_v1 | constructor | Smale6AllMasses.Open34Closures.HahnQGerm6.mk : {q : ℕ} →
+  {hq : 0 < q} →
+    {m0 m1 m2 m3 m4 m5 : ℝ} →
+      (z w : Fin 6 → HahnSeries ℚ ℂ) →
+        (p : Fin 6 → Fin 6 → HahnSeries ℚ ℂ) →
+          (E : ℂ) →
+            ¬E = 0 →
+              (zL wL : Fin 6 → LaurentSeries ℂ) →
+                (pL : Fin 6 → Fin 6 → LaurentSeries ℂ) →
+                  (∀ (i : Fin 6), z i = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (zL i)) →
+                    (∀ (i : Fin 6), w i = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (wL i)) →
+                      (∀ (i j : Fin 6), p i j = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (pL i j)) →
+                        (∀ (i j : Fin 6), p i j = p j i) →
+                          (∀ (i : Fin 6),
+                              z i =
+                                ∑ j ∈ Finset.univ.erase i, HahnSeries.C ↑(Smale6AllMasses.Cell147PsubDeduction.vec6 m0 m1 m2 m3 m4 m5 j) * (p i j ^ 3 * (z i - z j))) →
+                            (∀ (i : Fin 6),
+                                w i =
+                                  ∑ j ∈ Finset.univ.erase i, HahnSeries.C ↑(Smale6AllMasses.Cell147PsubDeduction.vec6 m0 m1 m2 m3 m4 m5 j) * (p i j ^ 3 * (w i - w j))) →
+                              (∀ (i j : Fin 6), ¬i = j → p i j ^ 2 * (z i - z j) * (w i - w j) = 1) →
+                                ∑ i,
+                                      ∑ j ∈ Finset.univ.erase i,
+                                        HahnSeries.C
+                                            ↑(Smale6AllMasses.Cell147PsubDeduction.vec6 m0 m1 m2 m3 m4 m5 i *
+                                                Smale6AllMasses.Cell147PsubDeduction.vec6 m0 m1 m2 m3 m4 m5 j) *
+                                          p i j =
+                                    HahnSeries.C (2 * E) →
+                                  Smale6AllMasses.Open34Closures.HahnQGerm6 q hq m0 m1 m2 m3 m4 m5
+## HahnGermDirectClosures_v1 | def | Smale6AllMasses.Open34Closures.HahnQGerm6.p : {q : ℕ} → {hq : 0 < q} → {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.Open34Closures.HahnQGerm6 q hq m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → HahnSeries ℚ ℂ
+   := fun q hq m0 m1 m2 m3 m4 m5 self ↦ self.3
+## HahnLaurentDVRBridge_v1 | def | Smale6AllMasses.Open34Closures.hahnEmbQ : (q : ℕ) → 0 < q → LaurentSeries ℂ →+* HahnSeries ℚ ℂ
+   := fun q hq ↦ HahnSeries.embDomainRingHom (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) ⋯ ⋯
+## HahnLaurentDVRBridge_v1 | def | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ : ℕ → ℤ →+ ℚ
+   := fun q ↦ { toFun := fun k ↦ ↑k / ↑q, map_zero' := ⋯, map_add' := ⋯ }
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ._proof_1 : ∀ (q : ℕ), ↑0 / ↑q = 0
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ._proof_2 : ∀ (q : ℕ) (a b : ℤ), ↑(a + b) / ↑q = ↑a / ↑q + ↑b / ↑q
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ_injective : ∀ (q : ℕ), 0 < q → Function.Injective ⇑(Smale6AllMasses.Open34Closures.scaleZtoQ✝ q)
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ_le_iff : ∀ (q : ℕ), 0 < q → ∀ (a b : ℤ), (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) a ≤ (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) b ↔ a ≤ b
+## J13.L8Final_l6e8_v1 | def | L8.Final.LockClosed : Smale6AllMasses.Open34Closures.Pattern6 → Prop
+   := fun P ↦
+  ∀ {q : ℕ} (hq : 0 < q) {m0 m1 m2 m3 m4 m5 : ℝ},
+    Smale6AllMasses.GermBridge.massPos6 m0 m1 m2 m3 m4 m5 →
+      ∀ (G : Smale6AllMasses.Open34Closures.HahnQGerm6 q hq m0 m1 m2 m3 m4 m5) (sig : Equiv.Perm (Fin 6)),
+        Smale6AllMasses.Open34Closures.MatchesPattern6Rat (fun i j ↦ (G.p i j).order) sig P → Smale6AllMasses.Open34Closures.R33.IsHahnQStrictlyPosEnd G
+## TopBallPatternDecider_v1 | def | Smale6AllMasses.Open34Closures.MatchesPattern6Rat : (Fin 6 → Fin 6 → ℚ) → Equiv.Perm (Fin 6) → Smale6AllMasses.Open34Closures.Pattern6 → Prop
+   := fun v sig pat ↦
+  (∀ (i j i' j' : Fin 6), ¬i = j → ¬i' = j' → (pat.cls i j = pat.cls i' j' ↔ v (sig i) (sig j) = v (sig i') (sig j'))) ∧
+    (∀ (i j : Fin 6),
+        ¬i = j →
+          (pat.sgn i j = 1 → 0 < v (sig i) (sig j)) ∧
+            (pat.sgn i j = 0 → v (sig i) (sig j) = 0) ∧ (pat.sgn i j = -1 → v (sig i) (sig j) < 0) ∧ (pat.sgn i j = 1 ∨ pat.sgn i j = 0 ∨ pat.sgn i j = -1)) ∧
+      ∃ i j, ¬i = j ∧ pat.sgn i j = 1
+## TopBallPatternDecider_v1 | inductive | Smale6AllMasses.Open34Closures.Pattern6 : Type
+## TopBallPatternDecider_v1 | def | Smale6AllMasses.Open34Closures.Pattern6.cls : Smale6AllMasses.Open34Closures.Pattern6 → Fin 6 → Fin 6 → ℕ
+   := fun self ↦ self.1
+## TopBallPatternDecider_v1 | constructor | Smale6AllMasses.Open34Closures.Pattern6.mk : (Fin 6 → Fin 6 → ℕ) → (Fin 6 → Fin 6 → ℤ) → Smale6AllMasses.Open34Closures.Pattern6
+## TopBallPatternDecider_v1 | def | Smale6AllMasses.Open34Closures.Pattern6.sgn : Smale6AllMasses.Open34Closures.Pattern6 → Fin 6 → Fin 6 → ℤ
+   := fun self ↦ self.2
+
+NAMES FROM LEAN AND MATHLIB: [Rat.addCommMonoid, Rat.instOfNat, Int.cast, Int.instAddCommMonoid, HahnSeries.order, Unit.unit, Int.instIsStrictOrderedRing, Real, HahnSeries.instSemiring, Preorder.toLT, instHDiv, NonUnitalCommRing.toNonUnitalNonAssocCommRing, Equiv.instEquivLike, HMul.hMul, HahnSeries.instNonAssocSemiring, Finset.univ, AddGroupWithOne.toAddGroup, CommSemiring.toSemiring, HahnSeries.instSub, LinearOrder, AddMonoid.toAddZeroClass, Rat, PartialOrder.toPreorder, instDecidableEqFin, Nat.instAtLeastTwoHAddOfNat, HSub.hSub, Complex.instZero, Rat.addMonoid, NonUnitalNonAssocSemiring.toMulZeroClass, RingHom, Exists, Complex.instMul, SemilatticeInf.toPartialOrder, AddZeroClass.toAddZero, AddMonoidHom.mk, Complex.addGroupWithOne, DistribLattice.toLattice, Rat.instIntCast, HahnSeries.instAddCommMonoid, HDiv.hDiv, NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring, instDecidableEqBool, Std.LinearPreorderPackage.toPreorderPackage, HahnSeries.embDomainRingHom, Int.instNegInt, IsStrictOrderedRing.toIsOrderedCancelAddMonoid, instOfNatNat, Int, Int.instAddMonoid, LE.le, Complex.instNatCast, Complex.instNonUnitalCommRing, Rat.instLE, ZeroHom.mk, Fin.val, Complex.ofReal, Nat.cast, Field.toSemifield, NPow.toPow, dite, Fin.fintype, Std.LinearOrderPackage.toLinearPreorderPackage, Bool.true, AddZero.toZero, instHAdd, And, BEq.beq, Unit, Iff, RingHom.instFunLike, instHSub, HPow.hPow, instOfNat, HAdd.hAdd, Nat.instNeZeroSucc, Equiv.Perm, NonAssocSemiring.toNonUnitalNonAssocSemiring, Nat, Real.instMul, NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing, LT.lt, Eq.ndrec_symm, Semiring.toMonoid, Rat.instIsStrictOrderedRing, Fin.instLinearOrderPackage, Rat.instPartialOrder, Bool, Nat.decLt, One.toOfNat1, AddZero.toAdd, Zero.toOfNat0, Rat.instLT, HahnSeries.instOne, instDecidableEqNat, Semifield.toCommSemiring, Or, LaurentSeries, instHPow, Function.Injective, instLTNat, Complex, AddMonoidHom, AddMonoidHom.instFunLike, OfNat.ofNat, Finset.erase, Fin, HahnSeries.C, Real.instField, Semiring.toNonAssocSemiring, HahnSeries, Eq, Field, DFunLike.coe, Rat.semiring, instOfNatAtLeastTwo, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, Finset.sum, Std.PreorderPackage.toBEq, Rat.instDiv, instDistribLatticeOfLinearOrder, HahnSeries.instMul, Neg.neg, Int.instLEInt, Real.linearOrder, Rat.instNatCast, MulZeroClass.toZero, Rat.instNeg, Lattice.toSemilatticeInf, EquivLike.toFunLike, Int.instSemiring, Int.instPartialOrder, instMulZeroClassOfSemiring, Complex.instSemiring, instHMul, ite]
+MODULES THAT HOLD THESE DEFINITIONS: [Cell147PsubArbitraryTailDeduction_v1, TopBallPatternDecider_v1, Class3TopBallPatDef_v1, HahnGermDirectClosures_v1, HahnLaurentDVRBridge_v1, AKGermValuationsAndTrees_v1, J13.L8Final_l6e8_v1, CellO34T2R31C3Split23_v1, CellO34T2R33C3All111Master_v1]

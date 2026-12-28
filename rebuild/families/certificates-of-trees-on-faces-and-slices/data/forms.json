@@ -1,0 +1,2030 @@
+[
+ {
+  "before": "import NSO2XWd1CXCoct5k1xChkB_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd1CXCoct5k1x.ChkB\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd1CXCoct5k2xChkB_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd1CXCoct5k2x.ChkB\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt0N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt0N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt0P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt0P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt1N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt1N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt1P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt1P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt2N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt2N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt2P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt2P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt3N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt3N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt3P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt3P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt4N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt4N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt4P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt4P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt5N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt5N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt5P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt5P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt6N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt6N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt6P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt6P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt7N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt7N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEEt7P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEEt7P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEWt0N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEWt0N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEWt0P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEWt0P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEWt1N.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtN.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEWt1N.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1E.SDbEWt1P.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1E.SDbEWt1P.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1N.SDNNNa2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNNNa2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNNNa2.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNNNa2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNNNb1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNNNb1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNNNb1.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNNNb1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNNNb2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNNNb2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNNNb2.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNNNb2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNNPa1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNNPa1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNNPa1.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNNPa1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNNPa2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNNPa2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNNPa2.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNNPa2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNNPb1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNNPb1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNNPb1.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNNPb1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNNPb2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNNPb2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNNPb2.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNNPb2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNQWChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNQW.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNQW.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNQW.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNVMChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNVM.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNVM.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNVM.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNVPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNVP.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNVP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNVP.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNWMChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNWM.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNWM.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNWM.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1N.SDNWPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1N.SDNWP.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1N.SDNWP.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1N.SDNWP.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1NC.SDNCLIKChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1NC.SDNCLIK.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1NC.SDNCLIK.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1NC.SDNCLIK.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1NC.SDNCLOChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1NC.SDNCLO.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1NC.SDNCLO.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1NC.SDNCLO.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1NC.SDNCLQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1NC.SDNCLQ.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1NC.SDNCLQ.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1NC.SDNCLQ.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1NC.SDNCLYKChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1NC.SDNCLYK.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1NC.SDNCLYK.Chk\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1NC.SDNCLYK.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 5
+ },
+ {
+  "before": "import GBIN1R.SDACN1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDACN1.TrS7\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDACN1.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDACN1.TrS7\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDACN2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDACN2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDACN2.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDACN2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDACP1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDACP1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDACP1.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDACP1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDACP2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDACP2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDACP2.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDACP2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAN11ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAN11.TrR\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAN11.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAN11.TrR\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANIm0ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANIm0.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANIm0.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANIm0.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANIm1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANIm1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANIm1.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANIm1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANIm2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANIm2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANIm2.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANIm2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANIp0ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANIp0.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANIp0.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANIp0.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANIp1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANIp1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANIp1.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANIp1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANIp2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANIp2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANIp2.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANIp2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANKChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANK.TrG1\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANK.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANK.TrG1\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANKChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANK.TrG2\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANK.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANK.TrG2\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANKChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANK.TrG3\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANK.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANK.TrG3\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANKChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANK.TrH1\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANK.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANK.TrH1\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANKChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANK.TrH2\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANK.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANK.TrH2\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANKChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANK.TrH3\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANK.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANK.TrH3\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANOm0ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANOm0.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANOm0.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANOm0.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANOm1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANOm1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANOm1.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANOm1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANOm2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANOm2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANOm2.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANOm2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANOp0ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANOp0.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANOp0.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANOp0.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANOp1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANOp1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANOp1.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANOp1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANOp2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANOp2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANOp2.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANOp2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANQ.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANQ.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANQ.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAN.TrL\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAN.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAN.TrL\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANYmChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANYm.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANYm.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANYm.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDANYpChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDANYp.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDANYp.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDANYp.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAPI0ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAPI0.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAPI0.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAPI0.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAPI1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAPI1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAPI1.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAPI1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAPI2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAPI2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAPI2.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAPI2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAPO0ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAPO0.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAPO0.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAPO0.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAPO1ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAPO1.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAPO1.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAPO1.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAPO2ChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAPO2.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAPO2.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAPO2.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAPQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAPQ.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAPQ.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAPQ.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1R.SDAPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\n\nnamespace GBIN1R.SDAP.Tr\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1R.SDAP.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1R.SDAP.Tr\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0c2NBChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0c2N.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0c2N.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0c2N.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0c2NCChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0c2N.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0c2N.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0c2N.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0c2NEChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0c2N.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0c2N.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0c2N.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0c2PBChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0c2P.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0c2P.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0c2P.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0c2PCChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0c2P.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0c2P.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0c2P.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0c2PEChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0c2P.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0c2P.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0c2P.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0cNBChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0cN.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0cN.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0cN.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0cNCChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0cN.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0cN.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0cN.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0cNEChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0cN.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0cN.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0cN.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0cPBChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0cP.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0cP.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0cP.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0cPCChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0cP.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0cP.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0cP.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDQ0cPEChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDQ0cP.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDQ0cP.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDQ0cP.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN0EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN0.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN0.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN0.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN1EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN1.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN1.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN1.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcN2EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcN2.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcN2.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcN2.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP0EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP0.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP0.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP0.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP1EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP1.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP1.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP1.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbcP2EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbcP2.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbcP2.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbcP2.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinN0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinN0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinN0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinN0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinN0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinN0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinN0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinN0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinN1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinN1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinN1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinN1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinN1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinN1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinN1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinN1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinN2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinN2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinN2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinN2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinN2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinN2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinN2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinN2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinP0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinP0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinP0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinP0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinP0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinP0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinP0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinP0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinP1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinP1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinP1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinP1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinP1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinP1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinP1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinP1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinP2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinP2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinP2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinP2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinP2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinP2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinP2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinP2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN0EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN0.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN0.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN0.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN1EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN1.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN1.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN1.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbN2EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbN2.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbN2.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbN2.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP0EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP0.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP0.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP0.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP1EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP1.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP1.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP1.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSbinbP2EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSbinbP2.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSbinbP2.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSbinbP2.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutN0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutN0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutN0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutN0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutN0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutN0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutN0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutN0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutN1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutN1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutN1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutN1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutN1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutN1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutN1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutN1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutN2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutN2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutN2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutN2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutN2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutN2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutN2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutN2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutP0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutP0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutP0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutP0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutP0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutP0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutP0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutP0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutP1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutP1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutP1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutP1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutP1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutP1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutP1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutP1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutP2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutP2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutP2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutP2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSboutP2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSboutP2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSboutP2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSboutP2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinN0ARQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinN0AR.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinN0AR.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinN0AR.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinN0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinN0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinN0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinN0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinN1AQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinN1A.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinN1A.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinN1A.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinN1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinN1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinN1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinN1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinN2AQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinN2A.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinN2A.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinN2A.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinN2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinN2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinN2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinN2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinP0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinP0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinP0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinP0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinP0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinP0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinP0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinP0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinP1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinP1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinP1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinP1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinP1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinP1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinP1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinP1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinP2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinP2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinP2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinP2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinP2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinP2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinP2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinP2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN0ARQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN0AR.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN0AR.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN0AR.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN0EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN0.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN0.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN0.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN1AQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN1A.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN1A.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN1A.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN1EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN1.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN1.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN1.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN2AQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN2A.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN2A.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN2A.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbN2EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbN2.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbN2.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbN2.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP0EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP0.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP0.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP0.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP1EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP1.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP1.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP1.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSinbP2EChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSinbP2.TrE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSinbP2.ChkE\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSinbP2.TrE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutN0ARQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutN0AR.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutN0AR.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutN0AR.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutN0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutN0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutN0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutN0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutN1AQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutN1A.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutN1A.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutN1A.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutN1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutN1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutN1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutN1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutN2AQChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutN2A.TrQ\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutN2A.ChkQ\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutN2A.TrQ\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutN2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutN2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutN2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutN2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutP0BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutP0.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutP0.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutP0.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutP0CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutP0.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutP0.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutP0.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutP1BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutP1.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutP1.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutP1.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutP1CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutP1.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutP1.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutP1.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutP2BChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutP2.TrB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutP2.ChkB\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutP2.TrB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBIN1S.SDSoutP2CChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBIN1S.SDSoutP2.TrC\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBIN1S.SDSoutP2.ChkC\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheck bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBIN1S.SDSoutP2.TrC\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDAvNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDAvN.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDAvN.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDAvN.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDAvPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDAvP.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDAvP.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDAvP.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDEtN.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtN.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDEtN.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDEtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDEtP.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDEtP.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDEtP.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK1NChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK1N.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK1N.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK1N.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK1NChkBEV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK1N.TrSkBE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK1N.ChkBE\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK1N.TrSkBE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK1NChkLBRV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK1N.TrSkLBR\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK1N.ChkLB GBINL.SDK1N.ChkLBR\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheckR bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK1N.TrSkLBR\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK1PChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK1P.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK1P.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK1P.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK1PChkBEV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK1P.TrSkBE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK1P.ChkBE\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK1P.TrSkBE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK1PChkLBV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK1P.TrSkLB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK1P.ChkLB\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK1P.TrSkLB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK2NChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK2N.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK2N.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK2N.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK2NChkBEV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK2N.TrSkBE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK2N.ChkBE\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK2N.TrSkBE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK2NChkLBV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK2N.TrSkLB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK2N.ChkLB\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK2N.TrSkLB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK2PChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK2P.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK2P.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK2P.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK2PChkBEV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK2P.TrSkBE\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK2P.ChkBE\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK2P.TrSkBE\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDK2PChkLBV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDK2P.TrSkLB\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDK2P.ChkLB\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDK2P.TrSkLB\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtNChkLV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDWtN.TrLSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtN.ChkL\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDWtN.TrLSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtNChkSV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDWtN.TrS\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtN.ChkS\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheckS bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDWtN.TrS\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDWtN.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtN.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDWtN.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtPChkLV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDWtP.TrLSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtP.ChkL\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDWtP.TrLSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtPChkSV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDWtP.TrS\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtP.ChkS\n\n",
+  "piece": "def bxc\u0001 : Box := \u27e8\u0002\u27e9\ndef trc\u0001 : NSTree := \u0003\ndef exc\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkc\u0001 : treeCheckS bxc\u0001 \u0004 trc\u0001 = (true, exc\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDWtP.TrS\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWtPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDWtP.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWtP.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDWtP.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWvNChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDWvN.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWvN.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDWvN.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import GBINL.SDWvPChkV1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace GBINL.SDWvP.TrSk\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree GBINL.SDWvP.Chk\n\n",
+  "piece": "def bxk\u0001 : Box := \u27e8\u0002\u27e9\ndef trk\u0001 : NSTree := \u0003\ndef exk\u0001 : List (Prod Box Nat) := [\u0005]\ntheorem chkk\u0001 : treeCheck bxk\u0001 \u0004 trk\u0001 = (true, exk\u0001) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "",
+  "after": "end GBINL.SDWvP.TrSk\n",
+  "item": "(\u27e8\u0006\u27e9, \u0004)",
+  "lines": 4
+ },
+ {
+  "before": "import NSO2W0FQ1ORChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSWV.W0FQ1OR.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FQ2ORChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSWV.W0FQ2OR.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0YCT0XChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSWV.W0YCT0X.Chk5\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FCT0Chk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSWV.PCT0.Chk5\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0YQ0ORChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSWV.W0YQ0OR.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0YQ0S8YChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSWV.W0YQ0S8Y.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0YQ0S8Chk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSWV.W0YQ0S8.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2X12H2CTXAChk_v4\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12H2CT.X12H2CTXA.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2X12H2CTXBChk_v4\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12H2CT.X12H2CTXB.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2X12H2CTXCiChk_v4\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12H2CT.X12H2CTXCi.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2X12H2CTXCoChk_v4\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12H2CT.X12H2CTXCo.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2X12H2CTXWaChk_v4\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12H2CT.X12H2CTXWa.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2X12H2CTXWbChk_v4\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12H2CT.X12H2CTXWb.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWk5XAs5xChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWk5XAs5x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWk5XBb5xChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWk5XBb5x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWk5XBs5xChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWk5XBs5x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWk5XCis5xChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWk5XCis5x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWk5XCos5xChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWk5XCos5x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWk5XWs5xChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWk5XWs5x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ }
+]

@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/solutions-beside-the-fourth-curve`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tsv	326345	5b3bc016597971a3893728c98cb530bbd6ebb55ef9c690a528c9e8ed75dd3252	tables.10309.tar
+data/hulls.tsv	524653	3039d595465dfd4f2172e343e3049ca25550dfc20a435ee9ec77a39e9d7de75a	tables.10309.tar
+data/ordinary.tsv	2137412	5a1f59bb1bc62cc17d1d380f0c73bef2e730ada50a69a8ebd667db9b5c6e3c4e	tables.10309.tar
+data/special.tsv	1225180	e0c6dd4df20a8db556798f78dc1ba4d0bd41b266a36889612fbcdc23711c00f4	tables.10309.tar

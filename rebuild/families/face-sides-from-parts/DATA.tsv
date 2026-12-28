@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/face-sides-from-parts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/digits/PC_10.txt.xz	2265088	2a8068e12622a6b7249a3d5edb664921347d6391798682b77a635c2b94acdd67	tables.10309.tar
+data/digits/PC_8.txt.xz	728544	af37ce356af3ec4d35bab0d1c3462332225f991c4601c4d3098678ecd54fb40d	tables.10309.tar
+data/digits/PY_10_6.txt.xz	487216	6c96cb7f2316532f30a16e7d3501cfbb82bb544f9b79033c34babcc06d823b43	tables.10309.tar
+data/digits/PY_10_7.txt.xz	788452	a4b0fe85f149ea00217958859ee770821330b1bcec12c55422b52c6c16e200c0	tables.10309.tar
+data/sides.tsv	1565410	92a5ca14a70bf9b49ab97d917c994ec95377c30747375d4af7df04a9742fb86f	tables.10309.tar
+samples/PJF/MS/C0F131T0040A.lean	498962	ff3455ef23178c52adf95075b8a38294052c39da6eb6d8380e906af702942cd0	tables.10309.tar

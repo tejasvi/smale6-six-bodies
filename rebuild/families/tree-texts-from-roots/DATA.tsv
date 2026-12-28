@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tree-texts-from-roots`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/single.tsv.zst	4953530	cea9871625bdb6e63060eaa579fff382536989c473d6a843ea5d97d0d94b0d38	tables.8004.tar
+data/skeletons.tar.zst	150758931	9356cb0a0fbb0dcc28e011f83a35861ac50526822f6ab01968b0e7c73e28bc00	tables.8004.tar
+data/trees.tsv.zst	439768974	9428c3bdd373b84cc28a07efce4d77e8874bf881dd679eee6edccb539a1fa07d	tables.8004.tar
+data/whole.tsv.zst	250916330	92fe8e060845488d23d1476ed82b3a43ed8d8eac7d68f8c71368d8cbb8d44290	tables.8004.tar
+samples/C143S1b/LKMQ136084.lean	697637	56565a53f231724e38d7a1025764791f7486b15e413305e3454b21890eadfc59	tables.8004.tar

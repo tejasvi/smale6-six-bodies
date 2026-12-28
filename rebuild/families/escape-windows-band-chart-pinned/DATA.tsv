@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/escape-windows-band-chart-pinned`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/first/RBCLLO.R1.L00145.K16C7.RM.ST.json.zst	486284	6a93cb31ac495fe5107db76c18a3596aeae4ae02f1ea873fb396f64ea1c52440	tables.10309.tar
+data/first/RBCLLO.R1.L00145.K16C7.V1.ST.json.zst	358732	9a19fd383327565299b881e2841f0b8d6910e386664358b1c7f4c36791464f35	tables.10309.tar
+data/first/RBCLLO.R1.L00145.K7B.OH.ST.json.zst	310295	8828901fb7117d28e0a03424a5f7a58ef331dbcd1270e5cab7037ee127bdf6d0	tables.10309.tar
+data/first/RBCLLO.R1.L00145.K7B.OL.ST.json.zst	344652	6c2d98507fa3fa4ac45065299cfb5638d8eba9320f239e82b8f950b7d0227a8d	tables.10309.tar
+data/first/RBCLLO.R1.L00146.K16C7.RM.ST.json.zst	463738	0eb70a064176674d8f80701f4eabcd73a35ddb37834effa3dc3b919bb7b9b68b	tables.10309.tar
+data/first/RBCLLO.R1.L00146.K16C7.V1.ST.json.zst	522308	b0c01ffc40693f89e8d54ec6e6da4ca895d92b98da9ea2a6e7311b61536d10ed	tables.10309.tar
+data/first/RBCLLO.R1.L00146.K7B.OH.ST.json.zst	303700	eda6f3291462228218f7d4b2e300afdb1cf58817d29f6eb76d37e46f194061b2	tables.10309.tar
+data/first/RBCLLO.R1.L00146.K7B.OL.ST.json.zst	335323	cc62929d24715a2a7390b799a8cf6b4f8d81d98ba3d0baa9e8b5bf2546cf0574	tables.10309.tar
+samples/RBCLEBP/W/PB00200/U4V8/EB/Data.lean	408129	f90df0c27b41fce155fc85bdb95f9c976d88c423c2629cacfcb04be4834e68df	tables.10309.tar
+samples/RBCLEBP/W/PB00200/U4V8/S1.lean	538515	672e65c12f3f10e474d3764f7bfe8f5e53a4efd441893338ca238d6505475775	tables.10309.tar

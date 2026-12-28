@@ -1,0 +1,14 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/repaired-cells-wall-cells-and-lower-far-roots`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/NPAMC1.xz	13653356	46193e29a20a04937b6627c34dc029d5bc9c9aab0aa41382595824cdd285bf9e	tables.6703.tar
+data/NPAMC1L.xz	17533932	7857d09c00aae520c1682584505f581c999356b447855772f08ba1df0b9fb0a6	tables.6703.tar
+data/NPAMC1P.xz	1042868	28ae9599661158123f7de5d5c2471d809029fba8a86c928a072134ea7bb28cb3	tables.6703.tar
+data/NPCN0P.xz	4285516	e566bb46528b9e0a6c9be7d4d3fd53cce420e1d61764d5f0bcedf8a14f7776eb	tables.6703.tar
+data/NPMPF1M3.xz	8837416	eb0c19f10eb7289028fcb0ccbc69e49e651b626812d098a035af6940deceeed1	tables.6703.tar
+data/NPRLF1.xz	9202156	85ba12488fba79b180885a2dee4a08020867993a9601a685db05b64f49eae780	tables.6703.tar
+data/NPRLF2D.xz	317088	1de420842dd052679794a82130aa249f6f5da006a8a672f43503c1164e71a7ed	tables.6703.tar
+data/NPRLF2MQ.xz	3750156	17bc607c5e768aabe84db74ca4bd1e02e2b145e176de373d31023557b8902c3f	tables.6703.tar
+samples/NPAMC1/BU/W912Q86T39N1/B0.lean	2994061	899ccbae4cda6940314ba863427e1667ac27c32dc406003f8d7c0d831433c44f	tables.6703.tar
+samples/NPAMC1L/WB_B_W900Q89T51q0N2R1.lean	543242	54f644da5a663ea9c6ea8da8c6ee81e0246d170a13ac0770094f465ea59ee4d6	tables.6703.tar
+samples/NPRLF1/MBFM/W10/P003/R0.lean	657185	4806a04f89f12a4b06a952caf1771396cb2be668a504f98b2248f827846177fb	tables.6703.tar
+samples/NPRLF2MQ/WBFm/PFeMpFmFW17801784Q84088508G1475615040s0/L0.lean	555546	63d740401cd13d6d782e31f9cb4fed1e9eb8662a281455d82071153f5287b6d6	tables.6703.tar

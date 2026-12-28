@@ -1,0 +1,13 @@
+# group	label	chart	smallest t of the start path	first radius of the last unknown, 2 to the minus	zero block of the inverse	bound of the corrector
+g1	MP	-	0.4	46	1	1e-10
+g2	PM	-	0.4	46	1	1e-10
+g3	PM	-	0.12	46	1	1e-13
+g4	PM	-	0.12	40	0	1e-13
+g5	PM	TE	0.12	46	1	1e-13
+g6	PM	TE	0.12	40	0	1e-13
+g7	PM	VpEm	0.12	40	0	1e-13
+g8	PM	VpEm	0.12	46	1	1e-13
+g9	PM	VpEp	0.12	40	0	1e-13
+g10	PM	VpEp	0.12	46	1	1e-13
+g11	PM	VpSm	0.12	46	1	1e-13
+g12	PM	VpSp	0.12	46	1	1e-13

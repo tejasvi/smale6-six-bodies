@@ -1,0 +1,84 @@
+/* matrix_steps.h: the matrix of derivatives of the six equations by the six unknowns in double precision, in the order in which an algebra system had printed the formulas:
+   sums and products from the left, powers by products (a a, a (a a), (a a) (a a)), real numbers taken as complex ones */
+static cx cx1(double v) { cx c = {v, 0}; return c; }
+static cx add(cx a, cx b) { cx c = {a.r + b.r, a.i + b.i}; return c; }
+static cx sub(cx a, cx b) { cx c = {a.r - b.r, a.i - b.i}; return c; }
+static cx mul(cx a, cx b) { cx c = {a.r * b.r - a.i * b.i, a.r * b.i + a.i * b.r}; return c; }
+static cx minus(cx a) { cx c = {-a.r, -a.i}; return c; }
+static cx power(cx a, int n) { cx b = mul(a, a); return n == 2 ? b : n == 3 ? mul(a, b) : mul(b, b); }
+static void matrix_plain(double r2, double r3, const cx *x, cx (*J)[6]) {
+  J[0][0] = add(add(add(mul(mul(mul(cx1(2.), power(x[0], 2)), cx1(r2)), add(mul(x[0], cx1(r2)), cx1(1.))), mul(mul(cx1(2.), x[0]), cx1(pow(r3, 3.)))), mul(mul(cx1(2.), x[0]), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), mul(cx1((2. * pow(r2, 2.))), add(mul(x[0], cx1(r2)), cx1(1.))));
+  J[0][1] = cx1(0.);
+  J[0][2] = cx1(0.);
+  J[0][3] = cx1(0.);
+  J[0][4] = cx1(0.);
+  J[0][5] = cx1(0.);
+  J[1][0] = sub(mul(mul(cx1(2.), x[0]), power(x[2], 3)), mul(cx1(2.), x[0]));
+  J[1][1] = mul(mul(cx1(-3.), power(x[1], 2)), cx1(r2));
+  J[1][2] = mul(mul(cx1(3.), power(x[2], 2)), add(power(x[0], 2), cx1(r2)));
+  J[1][3] = cx1(0.);
+  J[1][4] = cx1(0.);
+  J[1][5] = cx1(0.);
+  J[2][0] = sub(sub(mul(mul(mul(cx1(2.), x[0]), power(x[3], 2)), add(minus(power(x[0], 2)), power(x[1], 2))), mul(mul(mul(cx1(2.), x[0]), power(x[3], 2)), sub(power(x[0], 2), cx1(1.)))), mul(mul(cx1(2.), x[0]), power(x[1], 2)));
+  J[2][1] = add(mul(mul(cx1(-2.), power(x[0], 2)), x[1]), mul(mul(mul(cx1(2.), power(x[3], 2)), x[1]), sub(power(x[0], 2), cx1(1.))));
+  J[2][2] = cx1(0.);
+  J[2][3] = mul(mul(mul(cx1(2.), x[3]), add(minus(power(x[0], 2)), power(x[1], 2))), sub(power(x[0], 2), cx1(1.)));
+  J[2][4] = cx1(0.);
+  J[2][5] = cx1(0.);
+  J[3][0] = sub(add(mul(mul(mul(mul(cx1(-2.), power(x[4], 2)), cx1(r2)), add(cx1(-pow(r3, 2.)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), add(mul(x[0], cx1(r2)), cx1(1.))), mul(mul(mul(mul(cx1(2.), power(x[4], 2)), cx1(r2)), add(mul(x[0], cx1(r2)), cx1(1.))), sub(mul(power(x[2], 2), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)))), mul(mul(mul(mul(cx1(2.), power(x[2], 2)), cx1(r2)), cx1(pow(r3, 2.))), add(mul(x[0], cx1(r2)), cx1(1.))));
+  J[3][1] = cx1(0.);
+  J[3][2] = sub(mul(mul(mul(mul(cx1(2.), power(x[4], 2)), x[2]), cx1(pow(r3, 2.))), add(cx1(-pow(r3, 2.)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), mul(mul(mul(cx1(2.), x[2]), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)));
+  J[3][3] = cx1(0.);
+  J[3][4] = mul(mul(mul(cx1(2.), x[4]), add(cx1(-pow(r3, 2.)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), sub(mul(power(x[2], 2), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)));
+  J[3][5] = cx1(0.);
+  J[4][0] = add(add(sub(mul(mul(mul(mul(mul(mul(cx1(-2.), power(x[0], 2)), power(x[2], 2)), power(x[1], 2)), cx1(r2)), cx1(pow(r3, 2.))), add(mul(x[0], cx1(r2)), cx1(1.))), mul(mul(mul(mul(mul(cx1(2.), x[0]), power(x[2], 2)), power(x[1], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), mul(mul(power(x[5], 2), add(mul(mul(cx1(-2.), x[0]), cx1(pow(r3, 2.))), mul(cx1((2. * r2)), add(mul(x[0], cx1(r2)), cx1(1.))))), sub(mul(mul(power(x[0], 2), power(x[2], 2)), cx1(pow(r3, 2.))), mul(power(x[1], 2), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))))), mul(mul(power(x[5], 2), add(mul(minus(power(x[0], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), sub(mul(mul(mul(cx1(2.), x[0]), power(x[2], 2)), cx1(pow(r3, 2.))), mul(mul(mul(cx1(2.), power(x[1], 2)), cx1(r2)), add(mul(x[0], cx1(r2)), cx1(1.))))));
+  J[4][1] = sub(mul(mul(mul(mul(mul(cx1(-2.), power(x[0], 2)), power(x[2], 2)), x[1]), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)), mul(mul(mul(mul(cx1(2.), power(x[5], 2)), x[1]), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)), add(mul(minus(power(x[0], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))));
+  J[4][2] = sub(mul(mul(mul(mul(mul(cx1(2.), power(x[0], 2)), power(x[5], 2)), x[2]), cx1(pow(r3, 2.))), add(mul(minus(power(x[0], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), mul(mul(mul(mul(mul(cx1(2.), power(x[0], 2)), x[2]), power(x[1], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)));
+  J[4][3] = cx1(0.);
+  J[4][4] = cx1(0.);
+  J[4][5] = mul(mul(mul(cx1(2.), x[5]), add(mul(minus(power(x[0], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), sub(mul(mul(power(x[0], 2), power(x[2], 2)), cx1(pow(r3, 2.))), mul(power(x[1], 2), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))));
+  J[5][0] = sub(add(mul(mul(mul(mul(cx1(-4.), power(x[0], 3)), power(x[3], 3)), power(x[2], 2)), cx1(pow(r3, 4.))), mul(mul(mul(mul(cx1(4.), power(x[4], 3)), power(x[1], 2)), cx1(r2)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 3))), mul(power(x[5], 3), add(mul(mul(mul(cx1(-4.), power(x[0], 3)), power(x[2], 2)), cx1(pow(r3, 4.))), mul(mul(mul(cx1(4.), power(x[1], 2)), cx1(r2)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 3)))));
+  J[5][1] = sub(sub(mul(mul(mul(mul(cx1(2.), power(x[3], 3)), power(x[2], 2)), x[1]), cx1(pow(r3, 4.))), mul(mul(mul(cx1(2.), power(x[4], 3)), x[1]), sub(mul(power(x[2], 2), cx1(pow(r3, 4.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 4)))), mul(mul(mul(cx1(2.), power(x[5], 3)), x[1]), power(add(mul(x[0], cx1(r2)), cx1(1.)), 4)));
+  J[5][2] = sub(add(mul(mul(mul(mul(cx1(2.), power(x[0], 4)), power(x[5], 3)), x[2]), cx1(pow(r3, 4.))), mul(mul(mul(mul(cx1(2.), power(x[3], 3)), x[2]), cx1(pow(r3, 4.))), add(minus(power(x[0], 4)), power(x[1], 2)))), mul(mul(mul(mul(cx1(2.), power(x[4], 3)), x[2]), power(x[1], 2)), cx1(pow(r3, 4.))));
+  J[5][3] = mul(mul(mul(mul(cx1(3.), power(x[3], 2)), power(x[2], 2)), cx1(pow(r3, 4.))), add(minus(power(x[0], 4)), power(x[1], 2)));
+  J[5][4] = mul(mul(mul(cx1(-3.), power(x[4], 2)), power(x[1], 2)), sub(mul(power(x[2], 2), cx1(pow(r3, 4.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 4)));
+  J[5][5] = mul(mul(cx1(-3.), power(x[5], 2)), add(mul(mul(minus(power(x[0], 4)), power(x[2], 2)), cx1(pow(r3, 4.))), mul(power(x[1], 2), power(add(mul(x[0], cx1(r2)), cx1(1.)), 4))));
+}
+static void matrix_huge(double r2, double r3, const cx *x, cx (*J)[6]) {
+  J[0][0] = add(add(add(mul(mul(mul(cx1(2.), power(x[0], 2)), cx1(r2)), add(mul(x[0], cx1(r2)), cx1(1.))), mul(mul(cx1(2.), x[0]), cx1(pow(r3, 3.)))), mul(mul(cx1(2.), x[0]), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), mul(cx1((2. * pow(r2, 2.))), add(mul(x[0], cx1(r2)), cx1(1.))));
+  J[0][1] = cx1(0.);
+  J[0][2] = cx1(0.);
+  J[0][3] = cx1(0.);
+  J[0][4] = cx1(0.);
+  J[0][5] = cx1(0.);
+  J[1][0] = sub(mul(mul(cx1(2.), x[0]), power(x[2], 3)), mul(mul(cx1(2.), x[0]), power(x[1], 3)));
+  J[1][1] = mul(mul(cx1(-3.), power(x[0], 2)), power(x[1], 2));
+  J[1][2] = mul(mul(cx1(3.), power(x[2], 2)), add(power(x[0], 2), cx1(r2)));
+  J[1][3] = cx1(0.);
+  J[1][4] = cx1(0.);
+  J[1][5] = cx1(0.);
+  J[2][0] = sub(add(mul(mul(mul(mul(cx1(-2.), x[0]), power(x[3], 2)), power(x[1], 2)), sub(power(x[0], 2), cx1(1.))), mul(mul(mul(cx1(2.), x[0]), power(x[3], 2)), add(mul(minus(power(x[0], 2)), power(x[1], 2)), cx1(1.)))), mul(cx1(2.), x[0]));
+  J[2][1] = mul(mul(mul(mul(cx1(-2.), power(x[0], 2)), power(x[3], 2)), x[1]), sub(power(x[0], 2), cx1(1.)));
+  J[2][2] = cx1(0.);
+  J[2][3] = mul(mul(mul(cx1(2.), x[3]), sub(power(x[0], 2), cx1(1.))), add(mul(minus(power(x[0], 2)), power(x[1], 2)), cx1(1.)));
+  J[2][4] = cx1(0.);
+  J[2][5] = cx1(0.);
+  J[3][0] = sub(add(mul(mul(mul(mul(mul(cx1(-2.), power(x[4], 2)), cx1(r2)), power(x[1], 2)), add(cx1(-pow(r3, 2.)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), add(mul(x[0], cx1(r2)), cx1(1.))), mul(mul(mul(mul(cx1(2.), power(x[4], 2)), cx1(r2)), add(mul(x[0], cx1(r2)), cx1(1.))), sub(mul(cx1(pow(r3, 2.)), power(x[2], 2)), mul(power(x[1], 2), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))))), mul(mul(cx1(((2. * r2) * pow(r3, 2.))), power(x[2], 2)), add(mul(x[0], cx1(r2)), cx1(1.))));
+  J[3][1] = mul(mul(mul(mul(cx1(-2.), power(x[4], 2)), x[1]), add(cx1(-pow(r3, 2.)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2));
+  J[3][2] = sub(mul(mul(mul(mul(cx1(2.), power(x[4], 2)), cx1(pow(r3, 2.))), x[2]), add(cx1(-pow(r3, 2.)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), mul(mul(cx1((2. * pow(r3, 2.))), x[2]), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)));
+  J[3][3] = cx1(0.);
+  J[3][4] = mul(mul(mul(cx1(2.), x[4]), add(cx1(-pow(r3, 2.)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), sub(mul(cx1(pow(r3, 2.)), power(x[2], 2)), mul(power(x[1], 2), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))));
+  J[3][5] = cx1(0.);
+  J[4][0] = add(add(sub(mul(mul(mul(mul(mul(cx1(-2.), power(x[0], 2)), cx1(r2)), cx1(pow(r3, 2.))), power(x[2], 2)), add(mul(x[0], cx1(r2)), cx1(1.))), mul(mul(mul(mul(cx1(2.), x[0]), cx1(pow(r3, 2.))), power(x[2], 2)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), mul(mul(power(x[5], 2), add(mul(mul(cx1(-2.), x[0]), cx1(pow(r3, 2.))), mul(cx1((2. * r2)), add(mul(x[0], cx1(r2)), cx1(1.))))), sub(mul(mul(power(x[0], 2), cx1(pow(r3, 2.))), power(x[2], 2)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)))), mul(mul(power(x[5], 2), add(mul(minus(power(x[0], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), sub(mul(mul(mul(cx1(2.), x[0]), cx1(pow(r3, 2.))), power(x[2], 2)), mul(cx1((2. * r2)), add(mul(x[0], cx1(r2)), cx1(1.))))));
+  J[4][1] = cx1(0.);
+  J[4][2] = sub(mul(mul(mul(mul(mul(cx1(2.), power(x[0], 2)), cx1(pow(r3, 2.))), x[2]), power(x[5], 2)), add(mul(minus(power(x[0], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), mul(mul(mul(mul(cx1(2.), power(x[0], 2)), cx1(pow(r3, 2.))), x[2]), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)));
+  J[4][3] = cx1(0.);
+  J[4][4] = cx1(0.);
+  J[4][5] = mul(mul(mul(cx1(2.), x[5]), add(mul(minus(power(x[0], 2)), cx1(pow(r3, 2.))), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2))), sub(mul(mul(power(x[0], 2), cx1(pow(r3, 2.))), power(x[2], 2)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 2)));
+  J[5][0] = sub(add(mul(mul(mul(mul(mul(cx1(-4.), power(x[0], 3)), power(x[3], 3)), cx1(pow(r3, 4.))), power(x[2], 2)), power(x[1], 3)), mul(mul(mul(mul(cx1(4.), power(x[4], 3)), cx1(r2)), power(x[1], 3)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 3))), mul(power(x[5], 3), add(mul(mul(mul(cx1(-4.), power(x[0], 3)), cx1(pow(r3, 4.))), power(x[2], 2)), mul(cx1((4. * r2)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 3)))));
+  J[5][1] = sub(add(add(mul(mul(mul(mul(mul(cx1(-2.), power(x[0], 4)), power(x[3], 3)), cx1(pow(r3, 4.))), power(x[2], 2)), power(x[1], 2)), mul(mul(mul(power(x[3], 3), cx1(pow(r3, 4.))), power(x[2], 2)), add(mul(minus(power(x[0], 4)), power(x[1], 2)), cx1(1.)))), mul(mul(mul(cx1(2.), power(x[4], 3)), power(x[1], 2)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 4))), mul(power(x[4], 3), sub(mul(cx1(pow(r3, 4.)), power(x[2], 2)), mul(power(x[1], 2), power(add(mul(x[0], cx1(r2)), cx1(1.)), 4)))));
+  J[5][2] = sub(add(mul(mul(mul(mul(cx1(2.), power(x[0], 4)), cx1(pow(r3, 4.))), x[2]), power(x[5], 3)), mul(mul(mul(mul(mul(cx1(2.), power(x[3], 3)), cx1(pow(r3, 4.))), x[2]), x[1]), add(mul(minus(power(x[0], 4)), power(x[1], 2)), cx1(1.)))), mul(mul(mul(mul(cx1(2.), power(x[4], 3)), cx1(pow(r3, 4.))), x[2]), x[1]));
+  J[5][3] = mul(mul(mul(mul(mul(cx1(3.), power(x[3], 2)), cx1(pow(r3, 4.))), power(x[2], 2)), x[1]), add(mul(minus(power(x[0], 4)), power(x[1], 2)), cx1(1.)));
+  J[5][4] = mul(mul(mul(cx1(-3.), power(x[4], 2)), x[1]), sub(mul(cx1(pow(r3, 4.)), power(x[2], 2)), mul(power(x[1], 2), power(add(mul(x[0], cx1(r2)), cx1(1.)), 4))));
+  J[5][5] = mul(mul(cx1(-3.), power(x[5], 2)), add(mul(mul(minus(power(x[0], 4)), cx1(pow(r3, 4.))), power(x[2], 2)), power(add(mul(x[0], cx1(r2)), cx1(1.)), 4)));
+}

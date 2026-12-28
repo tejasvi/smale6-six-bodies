@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cover-trees-in-six-coordinates`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sums.tsv.xz	5761388	b6e90d77a7cdc13f293fee9ac6aab462109a9146c999451b7a6402cab49aff8e	tables.9604.tar
+data/trees.xz	649176	5eaf31ccb9003e922148466660f95a31a8ba81ba745daaa70bf41e5bcb42fee7	tables.9604.tar

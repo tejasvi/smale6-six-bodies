@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/kills-of-leaves-without-real-masses`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/files.tsv.xz	628208	287e20537e5805ed95d523202007abe619fa9bb06b5e2fd031fe4c1ee4d8985d	tables.9604.tar
+samples/RT0A/Sg/K/mx2b6t10/Ap_mx2c1ep1_e7de0b4d_q_p3.lean	519207	452bf82e1f099cc42a45cd712f7c2aa42dc14ccbe8842a33229107c5f03f623d	tables.9604.tar

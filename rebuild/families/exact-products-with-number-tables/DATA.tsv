@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/exact-products-with-number-tables`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/C116gX.tar.zst	145008605	4510b2e1bed950b56a201fad65355232dc902cbabd45b05e4df23c2400b58afe	tables.9702.tar
+data/S1Col.tar.zst	498092	8d60e9b9353eb9cdcbcbc2337b5a2a0eda0783c6a1c9ccd442be8309fd00afc1	tables.9702.tar
+data/SmP1.tar.zst	4815006	748c0fa40ee0cc6d12f82b3c717cf7ebc9ac33e0332060053d0eaa61c22f3de0	tables.9702.tar
+data/tables_of_each_file.tsv	589678	3e8369ad0c3743c0b7f907eb553387bd8e60d49f5f0f6475602cb5c9499f9b0a	tables.9702.tar
+data/texts.tar.zst	32843871	9116f8f63372d652ca15bd7beaece9e43da1229531e8fde9affbd531bfd50eb0	tables.9702.tar

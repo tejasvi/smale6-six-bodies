@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/parts-of-a-pole-in-smooth-numbers`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/last_digits.tsv	1044458	ca67f992c7ad2cbfb47569979c34b0cfb256a3f5ca2a5bc3932551917e058e91	tables.10309.tar
+data/parts.tsv	2442158	515c572702b621d079470013e103fd5430f11d476c80188fe85135b179fd1a66	tables.10309.tar
+data/sums.txt	2525792	8319194cf7e0008ed17365b985b47f23ac16a5c94311c7f65cf1d6416f1dea8d	tables.10309.tar
+samples/PSLN/K26/RGPK12pn21_1_c2_p0u2u2u0u2u1d0u2u1d0u.lean	528715	cd9f20d6c8ff3f9d0e1301fc3316ea9ac5bd19926c51f2d8a9587c1278e08215	tables.10309.tar

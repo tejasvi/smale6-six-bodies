@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-and-cells-at-the-corner`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/FAMILY_class1__LW1K_BDP.jsonl.gz	3765913	a0556417ad0c62525e0f28e84617689f5a422e57b98dfdf2727e770362d2a0b9	tables.10206.tar
+data/FAM_BD1.jsonl.gz	10142611	2c34925fd76423224d83eda1cf95b3cc19d3a8f39354740f708690557a8bcbe8	tables.10206.tar
+data/FAM_EXT.jsonl.gz	445277	9f1e455573b9684d0bd84292195ea8f80933fbc893064e74de023a54e3585bb9	tables.10206.tar
+data/STRIP_v2.jsonl.gz	646190	07ea78853846535eecfff0aada4c36260a2972ee47c68868096bc973e7259d23	tables.10206.tar
+data/cells/Z1323__LW1K.jsonl.gz	426821	21c0dab72972db6b346bb4f2b5aa865f263ce65988631e659a47726ea15f889a	tables.10206.tar
+data/cells/boxes_from_50000.jsonl.xz	10771512	8b28fc43894e221a32f95ddfa5c23bf6ec3217f7beb8127cb9163119e90d9246	tables.10206.tar
+data/fit.xz	2843732	810008cea47eb516cc4b854ee535ea062e66a9ce9ca0e6010cc035884ab4a991	tables.10206.tar
+samples/LWF/Cr195c0.lean	1526710	f6bd55b8bf34802fdad367748be83f315e3f57c89967e51ef7527c82db987762	tables.10206.tar

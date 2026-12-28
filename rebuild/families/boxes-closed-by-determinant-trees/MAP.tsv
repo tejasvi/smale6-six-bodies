@@ -1,0 +1,3 @@
+# names	files	way	used by	options	what such a file says
+list:names/files.txt.zst	17526	program	WSPSDet9.Row5W1V1, R5Gaps63DischargeV1, P3A1R1.Row1V8	-DElab.async=false ?	a box of four parameters passes a tree of determinant tests, evaluated by the kernel (checkDet8Tree, BoxOK), or is put together from such boxes; the 61 files R<row>_<i>_<j>_<k>_<l> state BoxKillPure for a piece of the chart
+list:names/second.txt.zst	18984	program	WSPSDet8R015.ProofR021kW1V1 and its neighbours	-DElab.async=false ?	a box of four parameters, in 3,663 files of three, passes a tree of determinant tests, evaluated by the kernel (checkDet8Tree, checkDomTree, checkColTree), or is put together from such boxes

@@ -1,0 +1,90 @@
+open Complex TTR41CX TTR41CX.T1 R147KTTR R147KTTR.NKB Smale6AllMasses.Ttr41CplxCoreAndTransfer
+open Smale6AllMasses.C41PfaffLift Smale6AllMasses.C41PfaffLiftNKB Smale6AllMasses.C41PfaffOps Smale6AllMasses.C41PfaffTreeOps Smale6AllMasses.C41PfaffTreeSoundNKB
+open Smale6AllMasses.C41PfaffSmallTOps Smale6AllMasses.C41PfaffSmallN1Ops Smale6AllMasses.C41PfaffSmallN1Slab Smale6AllMasses.SN1H
+==
+private lemma checkSmallN1Simples_app {P K Kd s3h sy : Nat} {useTV : Bool} {x0 tau1_0 : Pt} {dx dtau1 : Nat} {bc : BaseCertSN1} {a b : List SN1SimpleCert}
+    (ha : checkSmallN1Simples P K Kd useTV s3h sy x0 tau1_0 dx dtau1 bc a = true)
+    (hb : checkSmallN1Simples P K Kd useTV s3h sy x0 tau1_0 dx dtau1 bc b = true) :
+    checkSmallN1Simples P K Kd useTV s3h sy x0 tau1_0 dx dtau1 bc (a ++ b) = true := by
+  unfold checkSmallN1Simples at ha hb; unfold checkSmallN1Simples; dsimp only at ha hb; dsimp only
+  cases hbm : evalBaseSN1 P K (sn1Dev dx dtau1 sy) useTV sy x0 tau1_0 bc with
+  | none => rw [hbm] at ha; simp at ha
+  | some bm => rw [hbm] at ha hb; dsimp only at ha hb; simp [List.all_append, ha, hb]
+
+private lemma checkSmallN1ChartBs_app {P K Kd s3h sy : Nat} {useTV : Bool} {x0 tau1_0 : Pt} {dx dtau1 : Nat} {bc : BaseCertSN1} {a b : List SN1ChartBCert}
+    (ha : checkSmallN1ChartBs P K Kd useTV s3h sy x0 tau1_0 dx dtau1 bc a = true)
+    (hb : checkSmallN1ChartBs P K Kd useTV s3h sy x0 tau1_0 dx dtau1 bc b = true) :
+    checkSmallN1ChartBs P K Kd useTV s3h sy x0 tau1_0 dx dtau1 bc (a ++ b) = true := by
+  unfold checkSmallN1ChartBs at ha hb; unfold checkSmallN1ChartBs; dsimp only at ha hb; dsimp only
+  cases hbm : evalBaseSN1 P K (sn1Dev dx dtau1 sy) useTV sy x0 tau1_0 bc with
+  | none => rw [hbm] at ha; simp at ha
+  | some bm => rw [hbm] at ha hb; dsimp only at ha hb; simp [List.all_append, ha, hb]
+
+private lemma boxCovered_splitX {P : Nat} {useTV : Bool} {x0 xL xR v0 : Pt} {dx dx2 dv : Nat}
+    (hdx : (dx : Real) / 2 ^ P = 2 * ((dx2 : Real) / 2 ^ P))
+    (hxL : (Pt.val P xL).re = (Pt.val P x0).re - (dx2 : Real) / 2 ^ P)
+    (hxR : (Pt.val P xR).re = (Pt.val P x0).re + (dx2 : Real) / 2 ^ P)
+    (hL : BoxCovered P useTV true xL v0 dx2 dv true true [])
+    (hR : BoxCovered P useTV true xR v0 dx2 dv true true []) :
+    BoxCovered P useTV true x0 v0 dx dv true true [] := by
+  intro p a2 a3 xVal hpt hdeg hanc
+  have hx := hpt.2.2.2.2.2.2.2.2.2.2.2.1; rw [hdx, abs_le] at hx
+  by_cases hle : xVal <= (Pt.val P x0).re
+  . exact hL p a2 a3 xVal (And.intro hpt.1 (And.intro hpt.2.1 (And.intro hpt.2.2.1 (And.intro hpt.2.2.2.1
+      (And.intro hpt.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.1
+      (And.intro hpt.2.2.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.2.2.2.1
+      (And.intro (by rw [hxL, abs_le]; constructor <;> linarith) hpt.2.2.2.2.2.2.2.2.2.2.2.2)))))))))))) hdeg hanc
+  . exact hR p a2 a3 xVal (And.intro hpt.1 (And.intro hpt.2.1 (And.intro hpt.2.2.1 (And.intro hpt.2.2.2.1
+      (And.intro hpt.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.1
+      (And.intro hpt.2.2.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.2.2.2.1
+      (And.intro (by rw [hxR, abs_le]; constructor <;> linarith) hpt.2.2.2.2.2.2.2.2.2.2.2.2)))))))))))) hdeg hanc
+
+private lemma boxCovered_splitV {P : Nat} {useTV : Bool} {x0 v0 vL vR : Pt} {dx dv dv2 : Nat}
+    (hdv : (dv : Real) / 2 ^ P = 2 * ((dv2 : Real) / 2 ^ P))
+    (hvL : (Pt.val P vL).re = (Pt.val P v0).re - (dv2 : Real) / 2 ^ P)
+    (hvR : (Pt.val P vR).re = (Pt.val P v0).re + (dv2 : Real) / 2 ^ P)
+    (hL : BoxCovered P useTV true x0 vL dx dv2 true true [])
+    (hR : BoxCovered P useTV true x0 vR dx dv2 true true []) :
+    BoxCovered P useTV true x0 v0 dx dv true true [] := by
+  intro p a2 a3 xVal hpt hdeg hanc
+  have hy := hpt.2.2.2.2.2.2.2.2.2.2.2.2; rw [hdv, abs_le] at hy
+  by_cases hle : a2.im <= (Pt.val P v0).re
+  . exact hL p a2 a3 xVal (And.intro hpt.1 (And.intro hpt.2.1 (And.intro hpt.2.2.1 (And.intro hpt.2.2.2.1
+      (And.intro hpt.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.1
+      (And.intro hpt.2.2.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.2.2.2.1
+      (And.intro hpt.2.2.2.2.2.2.2.2.2.2.2.1 (by rw [hvL, abs_le]; constructor <;> linarith))))))))))))) hdeg hanc
+  . exact hR p a2 a3 xVal (And.intro hpt.1 (And.intro hpt.2.1 (And.intro hpt.2.2.1 (And.intro hpt.2.2.2.1
+      (And.intro hpt.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.1
+      (And.intro hpt.2.2.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.2.2.1 (And.intro hpt.2.2.2.2.2.2.2.2.2.2.1
+      (And.intro hpt.2.2.2.2.2.2.2.2.2.2.2.1 (by rw [hvR, abs_le]; constructor <;> linarith))))))))))))) hdeg hanc
+
+==
+
+theorem tile_SQUARE_j7InjNKB {p : TTRPt} (hm : TTRMass p) (hh : TTRHypNKB p)
+    {a2 a3 : Complex} (ha2_ne : Not (a2 = 0))
+    (hA2 : p.A2 = a2 ^ 2) (hA3 : p.A3 = sgv true * a3 ^ 2)
+    (ha32 : norm a3 <= norm a2) (ha21 : norm a2 <= 1) (him2 : 0 < p.A2.im)
+    (htk : a2 * a3 + ((p.m2 / p.m1 : Real) : Complex) * a3 + ((p.m3 / p.m1 : Real) : Complex) * a2 = 0)
+    (hquart : ((ttrNormCoords p).w1 + (ttrNormCoords p).w2 * a2 ^ 2) *
+      ((ttrNormCoords p).w1 * a2 + (ttrNormCoords p).w2) ^ 2 +
+      sgv true * ((ttrNormCoords p).w3 : Complex) ^ 3 * a2 ^ 2 = 0)
+    (hdx : |a2.re - (Pt.val tP CENTRE_X).re| <= (WIDTH_X : Real) / 2 ^ tP)
+    (hdy : |a2.im - (Pt.val tP CENTRE_V).re| <= (WIDTH_V : Real) / 2 ^ tP) : J7Inj p :=
+  boxCovered_root_UV cov_ROOT hm hh ha2_ne hA2 hA3 ha32 ha21 him2 htk hquart hdx hdy
+
+theorem tile_SQUARE_j7Inj {p : TTRPt} (hm : TTRMass p) (hh : TTRHypNK p)
+    {a2 a3 : Complex} (ha2_ne : Not (a2 = 0))
+    (hA2 : p.A2 = a2 ^ 2) (hA3 : p.A3 = sgv true * a3 ^ 2)
+    (ha32 : norm a3 <= norm a2) (ha21 : norm a2 <= 1) (him2 : 0 < p.A2.im)
+    (htk : a2 * a3 + ((p.m2 / p.m1 : Real) : Complex) * a3 + ((p.m3 / p.m1 : Real) : Complex) * a2 = 0)
+    (hquart : ((ttrNormCoords p).w1 + (ttrNormCoords p).w2 * a2 ^ 2) *
+      ((ttrNormCoords p).w1 * a2 + (ttrNormCoords p).w2) ^ 2 +
+      sgv true * ((ttrNormCoords p).w3 : Complex) ^ 3 * a2 ^ 2 = 0)
+    (hdx : |a2.re - (Pt.val tP CENTRE_X).re| <= (WIDTH_X : Real) / 2 ^ tP)
+    (hdy : |a2.im - (Pt.val tP CENTRE_V).re| <= (WIDTH_V : Real) / 2 ^ tP) : J7Inj p :=
+  tile_SQUARE_j7InjNKB hm (ttrHypNKB_of_ttrHypNK hh) ha2_ne hA2 hA3 ha32 ha21 him2 htk hquart hdx hdy
+
+end Smale6AllMasses.C41T_SQUARE.Final
+
+#print axioms Smale6AllMasses.C41T_SQUARE.Final.tile_SQUARE_j7InjNKB
+#print axioms Smale6AllMasses.C41T_SQUARE.Final.tile_SQUARE_j7Inj

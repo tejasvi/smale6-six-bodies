@@ -1,0 +1,16 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/more-certified-cells-on-four-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/C13ESC.CQ0.q.xz	3862836	62acf2aa03cfe5992ce3cfa76b5168cf131fa27e01d698e97840935f55a8a2dd	tables.10705.tar
+data/C13ESC.CQF.q.xz	4492300	caf8024de353e41222212688e3ef7de99b521f6a30124405204c33a661607f3f	tables.10705.tar
+data/C13ESC.CQG.q.xz	4550504	901bfc212ce14c2701551dcc50e86f7ee6a22f1ea70960872c96469b10401308	tables.10705.tar
+data/C13ESC.QZA.q.xz	1401352	fa0f45cc6a92dd324d711d747a0b3462f8ded253733ccf74bf7dfc9f581b4568	tables.10705.tar
+data/C13ESC.QZE.q.xz	3735604	95898f67e1c34bc8396e74403c00c25d1a3877d1851bfb6901112d1cb01eff12	tables.10705.tar
+data/C13ESC.QZP.q.xz	1654852	a29ea0dec58d107b20add8d8eae9808003bf5fecfc9e7e42e8dea69452e0d2ec	tables.10705.tar
+data/C13ESC.SM.q.xz	369468	65319958f64ee42457254f082bb276f4b4c30ad9925f52f16b0e40074a8a4576	tables.10705.tar
+data/EndS3sJT.E3C.E3K.M1.xz	1644488	b5b033f5d85c601d6081f50a157a6f84d02e5597f42ffe356f31aba21d2ece86	tables.10705.tar
+data/EndS3sJT.E3C.E3PM.M0.xz	4891628	7b30bb1baa53a08b5ddf4c1b1a5d6e75734b2b8b0236a32928bfdc4db30c0f9a	tables.10705.tar
+data/EndS3sJT.E3C.E3PQ.q.xz	3788260	27c2395119bba3dddbddfefa869f27fb5cc69065b857de2e4020bfac200f6333	tables.10705.tar
+data/EndS3sJT.E3C.E3R.L1.xz	403968	1ba828e717fec5feff83b7f513f5272a3a38686a4e4a73fb5323b0aa26d1a9dc	tables.10705.tar
+data/EndS3sJT.E3C.E3T.L1.xz	353036	031a81b7d6b1018ec686ed7acfde80a3794e510043838f1c3b02d9347c198af2	tables.10705.tar
+data/EndS3sJT.E3C.E3T.M1.xz	472280	f637aa01c92f3261495f416729a784c1b95ac9ade55b48c44f4fbb7303ffb5a8	tables.10705.tar
+data/new_sums.tsv	2077209	457c2b96b5c781a57f774759124285fb51e77694ab0749cb19bb5721e52c14a9	tables.10705.tar

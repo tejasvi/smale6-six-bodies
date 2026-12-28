@@ -1,0 +1,4 @@
+MSTRIP1Q\.[A-Za-z0-9]+RecV\d+	2286	texts	D3ASM1.Stage.MBV2	-DElab.async=false ?	the records of one strip piece, all numbers integers (some 30 MB a file)
+MSTRIP1Q\.[A-Za-z0-9]+Ch\d+[A-Za-z]*V\d+	65796	texts	D3ASM1.Stage.MBV2	-DElab.async=false ?	a block of records of one piece passes the contraction and sign test, decided by the kernel
+MSTRIP1Q\.[A-Za-z0-9]+Sep\d+[A-Za-z]*V\d+	27432	texts	D3ASM1.Stage.MBV2	-DElab.async=false ?	a block of records of one piece is separated from the others, decided by the kernel
+MSTRIP1Q\.(?![A-Za-z0-9]+(?:RecV\d+|Ch\d+[A-Za-z]*V\d+|Sep\d+[A-Za-z]*V\d+)$).*	2286	texts	D3ASM1.Stage.MBV2	-DElab.async=false ?	the strip piece: the blocks joined to one statement about all its records

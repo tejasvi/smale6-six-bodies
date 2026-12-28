@@ -1,0 +1,274 @@
+INPUT 6
+theorem TR1I6.Final.input_6
+module TR1I6.Final
+class 146 of the files, diagram 29 of Chang and Chen: t = 1, S and all Y_k different from 0, Y_k - Y_4 not proportional to X_k, not all of X, Y, P real: the linearized equations of Q are regular, or they have one further solution, unique up to a factor, and three numbers formed with it are not 0
+
+STATEMENT, printed by Lean out of the compiled file:
+  R147KTTR.TTRComplexToReal
+
+OWN DEFINITIONS THAT IT USES: 55; NAMES FROM LEAN AND MATHLIB: 65
+
+## L6E14.C146NarrowStmtV6 | def | L6E14.TriKill.C146J7Top : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 dz1 dz2 dz3 dw1 dw2 dw3 dw5 ↦
+  dz1 + ↑m2 * P12 ^ 3 * (1 / 2 * (dz1 - dz2) + 3 / 2 * (P12 ^ 2 * (1 - A2) ^ 2) * (dw1 - dw2)) +
+          ↑m3 * P13 ^ 3 * (1 / 2 * (dz1 - dz3) + 3 / 2 * (P13 ^ 2 * (1 - A3) ^ 2) * (dw1 - dw3)) +
+        ↑m5 * P15 ^ 3 * (1 / 2 * dz1 + 3 / 2 * (P15 ^ 2 * 1 ^ 2) * (dw1 - dw5)) =
+      0 ∧
+    dz2 + ↑m1 * P12 ^ 3 * (1 / 2 * (dz2 - dz1) + 3 / 2 * (P12 ^ 2 * (A2 - 1) ^ 2) * (dw2 - dw1)) +
+            ↑m3 * P23 ^ 3 * (1 / 2 * (dz2 - dz3) + 3 / 2 * (P23 ^ 2 * (A2 - A3) ^ 2) * (dw2 - dw3)) +
+          ↑m5 * P25 ^ 3 * (1 / 2 * dz2 + 3 / 2 * (P25 ^ 2 * A2 ^ 2) * (dw2 - dw5)) =
+        0 ∧
+      dz3 + ↑m1 * P13 ^ 3 * (1 / 2 * (dz3 - dz1) + 3 / 2 * (P13 ^ 2 * (A3 - 1) ^ 2) * (dw3 - dw1)) +
+              ↑m2 * P23 ^ 3 * (1 / 2 * (dz3 - dz2) + 3 / 2 * (P23 ^ 2 * (A3 - A2) ^ 2) * (dw3 - dw2)) +
+            ↑m5 * P35 ^ 3 * (1 / 2 * dz3 + 3 / 2 * (P35 ^ 2 * A3 ^ 2) * (dw3 - dw5)) =
+          0 ∧
+        ↑m1 * P15 ^ 3 * (1 / 2 * -dz1 + 3 / 2 * (P15 ^ 2 * 1 ^ 2) * (dw5 - dw1)) + ↑m2 * P25 ^ 3 * (1 / 2 * -dz2 + 3 / 2 * (P25 ^ 2 * A2 ^ 2) * (dw5 - dw2)) +
+              ↑m3 * P35 ^ 3 * (1 / 2 * -dz3 + 3 / 2 * (P35 ^ 2 * A3 ^ 2) * (dw5 - dw3)) =
+            0 ∧
+          dw1 + ↑m2 * P12 ^ 3 * (1 / 2 * (dw1 - dw2) + 3 / 2 * (P12 ^ 2 * (B1 - B2) ^ 2) * (dz1 - dz2)) +
+                  ↑m3 * P13 ^ 3 * (1 / 2 * (dw1 - dw3) + 3 / 2 * (P13 ^ 2 * (B1 - B3) ^ 2) * (dz1 - dz3)) +
+                ↑m5 * P15 ^ 3 * (1 / 2 * (dw1 - dw5) + 3 / 2 * (P15 ^ 2 * (B1 - B5) ^ 2) * dz1) =
+              0 ∧
+            dw2 + ↑m1 * P12 ^ 3 * (1 / 2 * (dw2 - dw1) + 3 / 2 * (P12 ^ 2 * (B2 - B1) ^ 2) * (dz2 - dz1)) +
+                    ↑m3 * P23 ^ 3 * (1 / 2 * (dw2 - dw3) + 3 / 2 * (P23 ^ 2 * (B2 - B3) ^ 2) * (dz2 - dz3)) +
+                  ↑m5 * P25 ^ 3 * (1 / 2 * (dw2 - dw5) + 3 / 2 * (P25 ^ 2 * (B2 - B5) ^ 2) * dz2) =
+                0 ∧
+              dw3 + ↑m1 * P13 ^ 3 * (1 / 2 * (dw3 - dw1) + 3 / 2 * (P13 ^ 2 * (B3 - B1) ^ 2) * (dz3 - dz1)) +
+                    ↑m2 * P23 ^ 3 * (1 / 2 * (dw3 - dw2) + 3 / 2 * (P23 ^ 2 * (B3 - B2) ^ 2) * (dz3 - dz2)) +
+                  ↑m5 * P35 ^ 3 * (1 / 2 * (dw3 - dw5) + 3 / 2 * (P35 ^ 2 * (B3 - B5) ^ 2) * dz3) =
+                0
+## L6E14.C146NarrowStmtV6 | theorem | L6E14.TriKill.C146J7Top._proof_1 : (1 + 1).AtLeastTwo
+## L6E14.C146NarrowStmtV6 | theorem | L6E14.TriKill.C146J7Top._proof_2 : (2 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | def | L6E14.TriKill.c4Hess : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 12 → ℂ) → Fin 13 → ℂ
+   := fun A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 mu1 mu2 mu3 mu5 v ↦
+  ![-2 * A2 * B1 * v 6 ^ 2 + 2 * A2 * B2 * v 6 ^ 2 - 4 * A2 * P12 * v 2 * v 6 + 4 * A2 * P12 * v 3 * v 6 - 4 * B1 * P12 * v 0 * v 6 + 2 * B1 * v 6 ^ 2 +
+                4 * B2 * P12 * v 0 * v 6 -
+              2 * B2 * v 6 ^ 2 -
+            2 * P12 ^ 2 * v 0 * v 2 +
+          2 * P12 ^ 2 * v 0 * v 3 +
+        4 * P12 * v 2 * v 6 -
+      4 * P12 * v 3 * v 6,
+    -2 * A3 * B1 * v 7 ^ 2 + 2 * A3 * B3 * v 7 ^ 2 - 4 * A3 * P13 * v 2 * v 7 + 4 * A3 * P13 * v 4 * v 7 - 4 * B1 * P13 * v 1 * v 7 + 2 * B1 * v 7 ^ 2 +
+                4 * B3 * P13 * v 1 * v 7 -
+              2 * B3 * v 7 ^ 2 -
+            2 * P13 ^ 2 * v 1 * v 2 +
+          2 * P13 ^ 2 * v 1 * v 4 +
+        4 * P13 * v 2 * v 7 -
+      4 * P13 * v 4 * v 7,
+    2 * B1 * v 8 ^ 2 - 2 * B5 * v 8 ^ 2 + 4 * P15 * v 2 * v 8 - 4 * P15 * v 5 * v 8,
+    2 * A2 * B2 * v 9 ^ 2 - 2 * A2 * B3 * v 9 ^ 2 + 4 * A2 * P23 * v 3 * v 9 - 4 * A2 * P23 * v 4 * v 9 - 2 * A3 * B2 * v 9 ^ 2 + 2 * A3 * B3 * v 9 ^ 2 -
+                        4 * A3 * P23 * v 3 * v 9 +
+                      4 * A3 * P23 * v 4 * v 9 +
+                    4 * B2 * P23 * v 0 * v 9 -
+                  4 * B2 * P23 * v 1 * v 9 -
+                4 * B3 * P23 * v 0 * v 9 +
+              4 * B3 * P23 * v 1 * v 9 +
+            2 * P23 ^ 2 * v 0 * v 3 -
+          2 * P23 ^ 2 * v 0 * v 4 -
+        2 * P23 ^ 2 * v 1 * v 3 +
+      2 * P23 ^ 2 * v 1 * v 4,
+    2 * A2 * B2 * v 10 ^ 2 - 2 * A2 * B5 * v 10 ^ 2 + 4 * A2 * P25 * v 10 * v 3 - 4 * A2 * P25 * v 10 * v 5 + 4 * B2 * P25 * v 0 * v 10 - 4 * B5 * P25 * v 0 * v 10 +
+        2 * P25 ^ 2 * v 0 * v 3 -
+      2 * P25 ^ 2 * v 0 * v 5,
+    2 * A3 * B3 * v 11 ^ 2 - 2 * A3 * B5 * v 11 ^ 2 + 4 * A3 * P35 * v 11 * v 4 - 4 * A3 * P35 * v 11 * v 5 + 4 * B3 * P35 * v 1 * v 11 - 4 * B5 * P35 * v 1 * v 11 +
+        2 * P35 ^ 2 * v 1 * v 4 -
+      2 * P35 ^ 2 * v 1 * v 5,
+    6 * A2 * P12 * mu2 * v 6 ^ 2 + 6 * A3 * P13 * mu3 * v 7 ^ 2 + 6 * P12 ^ 2 * mu2 * v 0 * v 6 - 6 * P12 * mu2 * v 6 ^ 2 + 6 * P13 ^ 2 * mu3 * v 1 * v 7 -
+        6 * P13 * mu3 * v 7 ^ 2 -
+      6 * P15 * mu5 * v 8 ^ 2,
+    -6 * A2 * P12 * mu1 * v 6 ^ 2 - 6 * A2 * P23 * mu3 * v 9 ^ 2 - 6 * A2 * P25 * mu5 * v 10 ^ 2 + 6 * A3 * P23 * mu3 * v 9 ^ 2 - 6 * P12 ^ 2 * mu1 * v 0 * v 6 +
+            6 * P12 * mu1 * v 6 ^ 2 -
+          6 * P23 ^ 2 * mu3 * v 0 * v 9 +
+        6 * P23 ^ 2 * mu3 * v 1 * v 9 -
+      6 * P25 ^ 2 * mu5 * v 0 * v 10,
+    6 * A2 * P23 * mu2 * v 9 ^ 2 - 6 * A3 * P13 * mu1 * v 7 ^ 2 - 6 * A3 * P23 * mu2 * v 9 ^ 2 - 6 * A3 * P35 * mu5 * v 11 ^ 2 - 6 * P13 ^ 2 * mu1 * v 1 * v 7 +
+            6 * P13 * mu1 * v 7 ^ 2 +
+          6 * P23 ^ 2 * mu2 * v 0 * v 9 -
+        6 * P23 ^ 2 * mu2 * v 1 * v 9 -
+      6 * P35 ^ 2 * mu5 * v 1 * v 11,
+    6 * A2 * P25 * mu2 * v 10 ^ 2 + 6 * A3 * P35 * mu3 * v 11 ^ 2 + 6 * P15 * mu1 * v 8 ^ 2 + 6 * P25 ^ 2 * mu2 * v 0 * v 10 + 6 * P35 ^ 2 * mu3 * v 1 * v 11,
+    -6 * B1 * P12 * mu2 * v 6 ^ 2 - 6 * B1 * P13 * mu3 * v 7 ^ 2 - 6 * B1 * P15 * mu5 * v 8 ^ 2 + 6 * B2 * P12 * mu2 * v 6 ^ 2 + 6 * B3 * P13 * mu3 * v 7 ^ 2 +
+                  6 * B5 * P15 * mu5 * v 8 ^ 2 -
+                6 * P12 ^ 2 * mu2 * v 2 * v 6 +
+              6 * P12 ^ 2 * mu2 * v 3 * v 6 -
+            6 * P13 ^ 2 * mu3 * v 2 * v 7 +
+          6 * P13 ^ 2 * mu3 * v 4 * v 7 -
+        6 * P15 ^ 2 * mu5 * v 2 * v 8 +
+      6 * P15 ^ 2 * mu5 * v 5 * v 8,
+    6 * B1 * P12 * mu1 * v 6 ^ 2 - 6 * B2 * P12 * mu1 * v 6 ^ 2 - 6 * B2 * P23 * mu3 * v 9 ^ 2 - 6 * B2 * P25 * mu5 * v 10 ^ 2 + 6 * B3 * P23 * mu3 * v 9 ^ 2 +
+                  6 * B5 * P25 * mu5 * v 10 ^ 2 +
+                6 * P12 ^ 2 * mu1 * v 2 * v 6 -
+              6 * P12 ^ 2 * mu1 * v 3 * v 6 -
+            6 * P23 ^ 2 * mu3 * v 3 * v 9 +
+          6 * P23 ^ 2 * mu3 * v 4 * v 9 -
+        6 * P25 ^ 2 * mu5 * v 10 * v 3 +
+      6 * P25 ^ 2 * mu5 * v 10 * v 5,
+    6 * B1 * P13 * mu1 * v 7 ^ 2 + 6 * B2 * P23 * mu2 * v 9 ^ 2 - 6 * B3 * P13 * mu1 * v 7 ^ 2 - 6 * B3 * P23 * mu2 * v 9 ^ 2 - 6 * B3 * P35 * mu5 * v 11 ^ 2 +
+                  6 * B5 * P35 * mu5 * v 11 ^ 2 +
+                6 * P13 ^ 2 * mu1 * v 2 * v 7 -
+              6 * P13 ^ 2 * mu1 * v 4 * v 7 +
+            6 * P23 ^ 2 * mu2 * v 3 * v 9 -
+          6 * P23 ^ 2 * mu2 * v 4 * v 9 -
+        6 * P35 ^ 2 * mu5 * v 11 * v 4 +
+      6 * P35 ^ 2 * mu5 * v 11 * v 5]
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.c4Hess._proof_1 : (1 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.c4Hess._proof_2 : NeZero (11 + 1)
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.c4Hess._proof_3 : (3 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.c4Hess._proof_4 : (5 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | def | L6E14.TriKill.c4TieForce : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 13 → ℂ
+   := fun P01 P02 P03 P41 P42 P43 ↦ ![0, 0, 0, 0, 0, 0, 0, 0, 0, 0, P01 ^ 3 - P41 ^ 3, P02 ^ 3 - P42 ^ 3, P03 ^ 3 - P43 ^ 3]
+## L6E14.C4LeadV2 | def | L6E14.TriKill.C4Lead : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 ↦
+  P12 ^ 2 * (1 - A2) * (B1 - B2) = 1 ∧
+    P13 ^ 2 * (1 - A3) * (B1 - B3) = 1 ∧
+      P15 ^ 2 * 1 * (B1 - B5) = 1 ∧
+        P23 ^ 2 * (A2 - A3) * (B2 - B3) = 1 ∧
+          P25 ^ 2 * A2 * (B2 - B5) = 1 ∧
+            P35 ^ 2 * A3 * (B3 - B5) = 1 ∧
+              1 = ↑m2 * P12 ^ 3 * (1 - A2) + ↑m3 * P13 ^ 3 * (1 - A3) + ↑m5 * P15 ^ 3 * 1 ∧
+                A2 = ↑m1 * P12 ^ 3 * (A2 - 1) + ↑m3 * P23 ^ 3 * (A2 - A3) + ↑m5 * P25 ^ 3 * A2 ∧
+                  A3 = ↑m1 * P13 ^ 3 * (A3 - 1) + ↑m2 * P23 ^ 3 * (A3 - A2) + ↑m5 * P35 ^ 3 * A3 ∧
+                    ↑m1 * P15 ^ 3 + ↑m2 * P25 ^ 3 * A2 + ↑m3 * P35 ^ 3 * A3 = 0 ∧
+                      B1 = ↑m2 * P12 ^ 3 * (B1 - B2) + ↑m3 * P13 ^ 3 * (B1 - B3) + ↑m5 * P15 ^ 3 * (B1 - B5) ∧
+                        B2 = ↑m1 * P12 ^ 3 * (B2 - B1) + ↑m3 * P23 ^ 3 * (B2 - B3) + ↑m5 * P25 ^ 3 * (B2 - B5) ∧
+                          B3 = ↑m1 * P13 ^ 3 * (B3 - B1) + ↑m2 * P23 ^ 3 * (B3 - B2) + ↑m5 * P35 ^ 3 * (B3 - B5)
+## L6E14.C4LiftV1 | def | L6E14.TriKill.c4Jac : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 13 → Fin 12 → ℂ
+   := fun A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 mu1 mu2 mu3 mu5 ↦
+  ![![-B1 * P12 ^ 2 + B2 * P12 ^ 2, 0, -A2 * P12 ^ 2 + P12 ^ 2, A2 * P12 ^ 2 - P12 ^ 2, 0, 0, -2 * A2 * B1 * P12 + 2 * A2 * B2 * P12 + 2 * B1 * P12 - 2 * B2 * P12, 0, 0,
+      0, 0, 0],
+    ![0, -B1 * P13 ^ 2 + B3 * P13 ^ 2, -A3 * P13 ^ 2 + P13 ^ 2, 0, A3 * P13 ^ 2 - P13 ^ 2, 0, 0, -2 * A3 * B1 * P13 + 2 * A3 * B3 * P13 + 2 * B1 * P13 - 2 * B3 * P13, 0,
+      0, 0, 0],
+    ![0, 0, P15 ^ 2, 0, 0, -P15 ^ 2, 0, 0, 2 * B1 * P15 - 2 * B5 * P15, 0, 0, 0],
+    ![B2 * P23 ^ 2 - B3 * P23 ^ 2, -B2 * P23 ^ 2 + B3 * P23 ^ 2, 0, A2 * P23 ^ 2 - A3 * P23 ^ 2, -A2 * P23 ^ 2 + A3 * P23 ^ 2, 0, 0, 0, 0,
+      2 * A2 * B2 * P23 - 2 * A2 * B3 * P23 - 2 * A3 * B2 * P23 + 2 * A3 * B3 * P23, 0, 0],
+    ![B2 * P25 ^ 2 - B5 * P25 ^ 2, 0, 0, A2 * P25 ^ 2, 0, -A2 * P25 ^ 2, 0, 0, 0, 0, 2 * A2 * B2 * P25 - 2 * A2 * B5 * P25, 0],
+    ![0, B3 * P35 ^ 2 - B5 * P35 ^ 2, 0, 0, A3 * P35 ^ 2, -A3 * P35 ^ 2, 0, 0, 0, 0, 0, 2 * A3 * B3 * P35 - 2 * A3 * B5 * P35],
+    ![P12 ^ 3 * mu2, P13 ^ 3 * mu3, 0, 0, 0, 0, 3 * A2 * P12 ^ 2 * mu2 - 3 * P12 ^ 2 * mu2, 3 * A3 * P13 ^ 2 * mu3 - 3 * P13 ^ 2 * mu3, -3 * P15 ^ 2 * mu5, 0, 0, 0],
+    ![-P12 ^ 3 * mu1 - P23 ^ 3 * mu3 - P25 ^ 3 * mu5 + 1, P23 ^ 3 * mu3, 0, 0, 0, 0, -3 * A2 * P12 ^ 2 * mu1 + 3 * P12 ^ 2 * mu1, 0, 0,
+      -3 * A2 * P23 ^ 2 * mu3 + 3 * A3 * P23 ^ 2 * mu3, -3 * A2 * P25 ^ 2 * mu5, 0],
+    ![P23 ^ 3 * mu2, -P13 ^ 3 * mu1 - P23 ^ 3 * mu2 - P35 ^ 3 * mu5 + 1, 0, 0, 0, 0, 0, -3 * A3 * P13 ^ 2 * mu1 + 3 * P13 ^ 2 * mu1, 0,
+      3 * A2 * P23 ^ 2 * mu2 - 3 * A3 * P23 ^ 2 * mu2, 0, -3 * A3 * P35 ^ 2 * mu5],
+    ![P25 ^ 3 * mu2, P35 ^ 3 * mu3, 0, 0, 0, 0, 0, 0, 3 * P15 ^ 2 * mu1, 0, 3 * A2 * P25 ^ 2 * mu2, 3 * A3 * P35 ^ 2 * mu3],
+    ![0, 0, -P12 ^ 3 * mu2 - P13 ^ 3 * mu3 - P15 ^ 3 * mu5 + 1, P12 ^ 3 * mu2, P13 ^ 3 * mu3, P15 ^ 3 * mu5, -3 * B1 * P12 ^ 2 * mu2 + 3 * B2 * P12 ^ 2 * mu2,
+      -3 * B1 * P13 ^ 2 * mu3 + 3 * B3 * P13 ^ 2 * mu3, -3 * B1 * P15 ^ 2 * mu5 + 3 * B5 * P15 ^ 2 * mu5, 0, 0, 0],
+    ![0, 0, P12 ^ 3 * mu1, -P12 ^ 3 * mu1 - P23 ^ 3 * mu3 - P25 ^ 3 * mu5 + 1, P23 ^ 3 * mu3, P25 ^ 3 * mu5, 3 * B1 * P12 ^ 2 * mu1 - 3 * B2 * P12 ^ 2 * mu1, 0, 0,
+      -3 * B2 * P23 ^ 2 * mu3 + 3 * B3 * P23 ^ 2 * mu3, -3 * B2 * P25 ^ 2 * mu5 + 3 * B5 * P25 ^ 2 * mu5, 0],
+    ![0, 0, P13 ^ 3 * mu1, P23 ^ 3 * mu2, -P13 ^ 3 * mu1 - P23 ^ 3 * mu2 - P35 ^ 3 * mu5 + 1, P35 ^ 3 * mu5, 0, 3 * B1 * P13 ^ 2 * mu1 - 3 * B3 * P13 ^ 2 * mu1, 0,
+      3 * B2 * P23 ^ 2 * mu2 - 3 * B3 * P23 ^ 2 * mu2, 0, -3 * B3 * P35 ^ 2 * mu5 + 3 * B5 * P35 ^ 2 * mu5]]
+## L6E14.C4LiftV1 | theorem | L6E14.TriKill.c4Jac._proof_1 : (1 + 1).AtLeastTwo
+## L6E14.C4LiftV1 | theorem | L6E14.TriKill.c4Jac._proof_2 : (2 + 1).AtLeastTwo
+## R147KTTR.CellV1 | def | R147KTTR.TTRComplexToReal : Prop
+   := ∀ (p : R147KTTR.TTRPt), R147KTTR.TTRMass p → R147KTTR.TTRHyp p → ¬R147KTTR.TTRReal p → R147KTTR.TTRConcl p
+## R147KTTR.CellV1 | def | R147KTTR.TTRReal : R147KTTR.TTRPt → Prop
+   := fun p ↦
+  p.A2.im = 0 ∧
+    p.A3.im = 0 ∧ p.B1.im = 0 ∧ p.B2.im = 0 ∧ p.B3.im = 0 ∧ p.B5.im = 0 ∧ p.P12.im = 0 ∧ p.P13.im = 0 ∧ p.P15.im = 0 ∧ p.P23.im = 0 ∧ p.P25.im = 0 ∧ p.P35.im = 0
+## R147KTTR.CoreV1 | def | R147KTTR.J7Inj : R147KTTR.TTRPt → Prop
+   := fun p ↦
+  ∀ (dz2 dz3 dw1 dw2 dw3 dw5 : ℂ),
+    L6E14.TriKill.C146J7Top p.m1 p.m2 p.m3 p.m5 p.A2 p.A3 p.B1 p.B2 p.B3 p.B5 p.P12 p.P13 p.P15 p.P23 p.P25 p.P35 0 dz2 dz3 dw1 dw2 dw3 dw5 →
+      dz2 = 0 ∧ dz3 = 0 ∧ dw1 = 0 ∧ dw2 = 0 ∧ dw3 = 0 ∧ dw5 = 0
+## R147KTTR.CoreV1 | def | R147KTTR.Rank5 : (Fin 13 → Fin 12 → ℂ) → ((Fin 12 → ℂ) → Fin 13 → ℂ) → (Fin 13 → ℂ) → ((Fin 12 → ℂ) → ℂ) → Prop
+   := fun J H f g ↦
+  ∃ kv ps,
+    ¬kv = 0 ∧
+      (∀ (i : Fin 13), ∑ j, J i j * kv j = 0) ∧
+        (∀ (v : Fin 12 → ℂ), (∀ (i : Fin 13), ∑ j, J i j * v j = 0) → ∃ c, v = c • kv) ∧
+          (∀ (j : Fin 12), ∑ i, ps i * J i j = 0) ∧ ¬∑ i, ps i * f i = 0 ∧ ¬∑ i, ps i * H kv i = 0 ∧ ¬g kv = 0
+## R147KTTR.CoreV1 | def | R147KTTR.TTRConcl : R147KTTR.TTRPt → Prop
+   := fun p ↦ R147KTTR.J7Inj p ∨ R147KTTR.Rank5 (R147KTTR.jacP p) (R147KTTR.hesP p) (R147KTTR.forceP p) (R147KTTR.dphiP p)
+## R147KTTR.CoreV1 | def | R147KTTR.TTRHyp : R147KTTR.TTRPt → Prop
+   := fun p ↦
+  L6E14.TriKill.C4Lead p.m1 p.m2 p.m3 p.m5 p.A2 p.A3 p.B1 p.B2 p.B3 p.B5 p.P12 p.P13 p.P15 p.P23 p.P25 p.P35 ∧
+    p.B1 * ↑p.m1 + p.B2 * ↑p.m2 + p.B3 * ↑p.m3 + 9 * p.B5 * ↑p.m5 = p.kappa ∧
+      ¬p.kappa = 0 ∧
+        ¬p.A2 = 0 ∧
+          ¬p.A3 = 0 ∧
+            ¬p.B1 = 0 ∧
+              ¬p.B2 = 0 ∧
+                ¬p.B3 = 0 ∧
+                  ¬p.B5 = 0 ∧
+                    ¬p.gam = 0 ∧
+                      p.P01 ^ 2 * p.gam = 1 ∧
+                        p.P02 ^ 2 * p.A2 * p.gam = 1 ∧
+                          p.P03 ^ 2 * p.A3 * p.gam = 1 ∧
+                            p.P41 ^ 2 * p.gam = -1 ∧
+                              p.P42 ^ 2 * p.A2 * p.gam = -1 ∧
+                                p.P43 ^ 2 * p.A3 * p.gam = -1 ∧
+                                  ↑p.m1 * (p.P01 ^ 3 - p.P41 ^ 3) + ↑p.m2 * p.A2 * (p.P02 ^ 3 - p.P42 ^ 3) + ↑p.m3 * p.A3 * (p.P03 ^ 3 - p.P43 ^ 3) = 0 ∧
+                                    ¬(p.B2 - p.B5 - p.A2 * (p.B1 - p.B5) = 0 ∧ p.B3 - p.B5 - p.A3 * (p.B1 - p.B5) = 0) ∧
+                                      ↑p.m1 * ↑p.m2 * p.P12 + ↑p.m1 * ↑p.m3 * p.P13 + ↑p.m2 * ↑p.m3 * p.P23 + ↑p.m1 * ↑p.m5 * p.P15 + ↑p.m2 * ↑p.m5 * p.P25 +
+                                          ↑p.m3 * ↑p.m5 * p.P35 =
+                                        ↑p.e
+## R147KTTR.CoreV1 | theorem | R147KTTR.TTRHyp._proof_1 : (8 + 1).AtLeastTwo
+## R147KTTR.CoreV1 | def | R147KTTR.TTRMass : R147KTTR.TTRPt → Prop
+   := fun p ↦ 0 < p.m1 ∧ 0 < p.m2 ∧ 0 < p.m3 ∧ 0 < p.m5 ∧ 0 < p.e ∧ R147KTTR.holder (4 * p.m5) p.m1 p.m2 p.m3 (4 * p.m5) p.m5 p.e
+## R147KTTR.CoreV1 | theorem | R147KTTR.TTRMass._proof_1 : (3 + 1).AtLeastTwo
+## R147KTTR.CoreV1 | inductive | R147KTTR.TTRPt : Type
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.A2 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.6
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.A3 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.7
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.B1 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.8
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.B2 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.9
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.B3 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.10
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.B5 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.11
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P01 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.18
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P02 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.19
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P03 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.20
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P12 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.12
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P13 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.13
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P15 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.14
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P23 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.15
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P25 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.16
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P35 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.17
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P41 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.21
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P42 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.22
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.P43 : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.23
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.e : R147KTTR.TTRPt → ℝ
+   := fun self ↦ self.5
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.gam : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.24
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.kappa : R147KTTR.TTRPt → ℂ
+   := fun self ↦ self.25
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.m1 : R147KTTR.TTRPt → ℝ
+   := fun self ↦ self.1
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.m2 : R147KTTR.TTRPt → ℝ
+   := fun self ↦ self.2
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.m3 : R147KTTR.TTRPt → ℝ
+   := fun self ↦ self.3
+## R147KTTR.CoreV1 | def | R147KTTR.TTRPt.m5 : R147KTTR.TTRPt → ℝ
+   := fun self ↦ self.4
+## R147KTTR.CoreV1 | constructor | R147KTTR.TTRPt.mk : ℝ → ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → R147KTTR.TTRPt
+## R147KTTR.CoreV1 | def | R147KTTR.dphiP : R147KTTR.TTRPt → (Fin 12 → ℂ) → ℂ
+   := fun p v ↦ ↑p.m2 * (p.P02 ^ 3 - p.P42 ^ 3) * v 0 + ↑p.m3 * (p.P03 ^ 3 - p.P43 ^ 3) * v 1
+## R147KTTR.CoreV1 | theorem | R147KTTR.dphiP._proof_1 : NeZero (11 + 1)
+## R147KTTR.CoreV1 | def | R147KTTR.forceP : R147KTTR.TTRPt → Fin 13 → ℂ
+   := fun p ↦ L6E14.TriKill.c4TieForce p.P01 p.P02 p.P03 p.P41 p.P42 p.P43
+## R147KTTR.CoreV1 | def | R147KTTR.hesP : R147KTTR.TTRPt → (Fin 12 → ℂ) → Fin 13 → ℂ
+   := fun p v ↦ L6E14.TriKill.c4Hess p.A2 p.A3 p.B1 p.B2 p.B3 p.B5 p.P12 p.P13 p.P15 p.P23 p.P25 p.P35 (↑p.m1) (↑p.m2) (↑p.m3) (↑p.m5) v
+## R147KTTR.CoreV1 | def | R147KTTR.holder : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → Prop
+   := fun m0 m1 m2 m3 m4 m5 e ↦
+  (m0 * m1 + m0 * m2 + m0 * m3 + m0 * m4 + m0 * m5 + m1 * m2 + m1 * m3 + m1 * m4 + m1 * m5 + m2 * m3 + m2 * m4 + m2 * m5 + m3 * m4 + m3 * m5 + m4 * m5) ^ 3 ≤
+    (m0 + m1 + m2 + m3 + m4 + m5) * e ^ 3
+## R147KTTR.CoreV1 | def | R147KTTR.jacP : R147KTTR.TTRPt → Fin 13 → Fin 12 → ℂ
+   := fun p ↦ L6E14.TriKill.c4Jac p.A2 p.A3 p.B1 p.B2 p.B3 p.B5 p.P12 p.P13 p.P15 p.P23 p.P25 p.P35 ↑p.m1 ↑p.m2 ↑p.m3 ↑p.m5
+
+NAMES FROM LEAN AND MATHLIB: [Real.instLE, Real, instHSMul, instHDiv, instSMulOfMul, HMul.hMul, Finset.univ, Real.instZero, Complex.im, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, Complex.instDivInvMonoid, Exists, Complex.instMul, Fin.instOfNat, HDiv.hDiv, Function.hasSMul, Pi.instZero, instOfNatNat, LE.le, Complex.instNatCast, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instAdd, Real.instMonoid, instHAdd, And, instHSub, HPow.hPow, HAdd.hAdd, Nat, Real.instMul, LT.lt, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, One.toOfNat1, instAddNat, Zero.toOfNat0, HSMul.hSMul, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, NeZero, OfNat.ofNat, Fin, Eq, Matrix.vecCons, instOfNatAtLeastTwo, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, Complex.instNeg, Finset.sum, Neg.neg, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Real.instNatCast]
+MODULES THAT HOLD THESE DEFINITIONS: [L6E14.C146NarrowStmtV6, L6E14.C146TieTopRV1, L6E14.C4LeadV2, R147KTTR.CoreV1, L6E14.C4LiftV1, R147KTTR.CellV1]

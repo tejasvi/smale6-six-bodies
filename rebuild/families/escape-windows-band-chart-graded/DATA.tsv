@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/escape-windows-band-chart-graded`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tsv.zst	176839	07578e6aa70433abf10eca2ca6f6de40b985b40a91e2003076198f813e8e0097	tables.10309.tar
+data/gpre12L0_neg_v2.json	275746	60ea4116769cc648eb25bccf3d04909e5be8bf3f1f5ce5ac9b6fc55aab9a12f4	tables.10309.tar
+data/records.tsv.zst	71387	0bbc9de8660faa8d0c60d31fb1aad68ef8f6d54debf3ea155983f259803eb82b	tables.10309.tar
+program/cover/window_cover.py	92732	11cfc246026fd1242dbe313032bb95d505e61da9a1eb73822611a8669e683937	tables.10309.tar
+samples/RBCLEBGW/BM00024/U8V2/E/Data.lean	2203040	fabee4c297026df194d925c8e17ca9c42bd75632a57e89c0574e4c5ba217fec2	tables.10309.tar
+samples/RBCLEBGW/GBL131I10K0N0/U8V2/S1.lean	263372	681d229e32d0507688f3fbd7474b51a62ceea2c43dbfd2108fb008e2fb583895	tables.10309.tar

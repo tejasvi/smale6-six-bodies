@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-over-tube-pieces-second-part`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tables_00.xz	498017624	befa58263559c773cb87bc70492729f2d0fe358e9430a13721bb7d7abdcc6cce	tables.3201.tar
+data/tables_01.xz	499030900	33e46236bab693fb7a2a3943ff0c98e59b2e8be21b7d937ca48b9ffa2586c3d4	tables.3201.tar
+data/tables_02.xz	498490144	97acf0d05f6c15e3eff3e23e1200a2a1b6fa3b2717a0b3bd2ebec23a513c655b	tables.3201.tar
+data/tables_03.xz	498648700	39160125fdddc0cad9e985c355f99cf4671e8f6b3096e5ccf634aa38ff34d2ff	tables.3301.tar
+data/tables_04.xz	214951216	cd4906d6058cfdcda29f222132241ab59f0fad5b597c38c07aece05d12b06349	tables.3201.tar

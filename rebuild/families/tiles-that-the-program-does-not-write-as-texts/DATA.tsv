@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tiles-that-the-program-does-not-write-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+names/MMU_S.xz	350404	275cdaec94cdfee2f78fa09d638bc8a72707f1ba2cd78f3d4253e332bee5e4c7	tables.10006.tar
+names/MMU_V.xz	491952	58566c829fd10de44afd055ff3b8f8d14a5c7a06d560be375d194e625ad48d35	tables.10006.tar

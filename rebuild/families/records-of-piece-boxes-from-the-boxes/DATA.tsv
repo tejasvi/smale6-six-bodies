@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/records-of-piece-boxes-from-the-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv.xz	669008	b4ade0715a53c017dc34e7f129b23cdce91d68d7c86c2d682c111a816614ce23	tables.10309.tar
+samples/HRA2N/G1__201/DataR1.lean	2335228	efb0ed25be7d4a384ccb6c8cfe9c52d95a997b9380f581da26ab361904b45138	tables.10309.tar

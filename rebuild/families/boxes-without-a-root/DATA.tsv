@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-without-a-root`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/fields.tsv.zst	660909	c4f15bf3a092cbca311f0c82d60c38761291d23b7fa2f8ef211fa4f04071ac05	tables.7303.tar
+samples/S0EYR/b_LOW_N3_s11o128_r2_004_s11o128_r2_b00386__o101__o111__o100__o011__o100_p0.lean	59142	5a612ebfc17c05cf4fc9ab00d5d9103c623ac0bc4cf6af648d0c6cf7b63e868a	tables.7303.tar

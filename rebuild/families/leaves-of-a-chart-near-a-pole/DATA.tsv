@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-of-a-chart-near-a-pole`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.zip	10874080	f33cdfbb80b13894b90adc16a929ce8a3582193bddab9b7143bd3813a0a0561a	tables.10309.tar

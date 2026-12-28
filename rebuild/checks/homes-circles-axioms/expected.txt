@@ -1,0 +1,12 @@
+CIRCLE	HAbove	
+CIRCLE	HCircA	
+CIRCLE	HCircB	
+DECLARES_AXIOM	HAxiom	ha
+HOME_NOT_BELOW	HNotBelow	hb	declared by HB
+NO_FILE	HNoFile	Missing.Module
+NO_HOME	HNobody	nobody.declares
+OTHER_PROOF	HProof2	two.proofs	also in HProof1
+SAME	HSame2	st	also in HSame1
+TWICE	HState2	two.statements	also in HState1
+TWICE	HTwice2	two	also in HTwice1
+USES	HSorry	sorryAx

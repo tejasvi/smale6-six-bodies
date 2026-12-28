@@ -1,0 +1,24 @@
+/- {{name}}: the statement with the box written out (Uinf pch 1, mode C3):
+   root_{{name}} instantiated with Reg := RegUinf1C3, boxK 0 = pbox by kdecide%. -/
+import {{name}}Glue
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.Regions
+open Smale6AllMasses.CaseIpB2.NSVPol
+
+def pbox : Box := {{box}}
+
+theorem boxK0_eq : boxK 0 = pbox := kdecide%
+
+theorem pilot_{{name}} : KillOKPol UinfAt FibP RegUinf1C3 pbox :=
+  boxK0_eq ▸ root_{{name}} RegUinf1C3 (fun _ h => h)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.pilot_{{name}}

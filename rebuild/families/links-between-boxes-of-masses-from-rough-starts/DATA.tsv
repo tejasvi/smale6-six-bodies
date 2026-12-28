@@ -1,0 +1,22 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/links-between-boxes-of-masses-from-rough-starts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv	462684	1b6e4bdf45b4b7e07069a04ce6c5adef28b5e8052685e02b80526aef02393ed3	tables.10309.tar
+data/rows-00.tsv.xz	2710352	adf9da682de84fd9a5e432edab711d126ccebe558a05197bbb8457227065ef01	tables.10309.tar
+data/rows-01.tsv.xz	2087460	769f47cc4ac954d010973726ef332616797c6944c923640f228d885941d40156	tables.10309.tar
+data/rows-02.tsv.xz	1368504	f96e5593729f3964644b0f2fb301bd04054522a9066e00e5da38f87860233cf8	tables.10309.tar
+data/rows-03.tsv.xz	1698940	52a6f6b25ef44353f7f7d41cc313fb581b2b612bf0c8eec8bdb9ecaf49648faa	tables.10309.tar
+data/rows-04.tsv.xz	1677780	0d7a4386e2c734427aad7810fb630598c5d54073db1f6be6f1f59089869601d9	tables.10309.tar
+data/rows-05.tsv.xz	1026368	ad9b5c4004bd1745a7769ab5a808535f2f100252857a25028b8c72a1b5993853	tables.10309.tar
+data/rows-06.tsv.xz	1293260	4c5917dbea21bbe46fae1ea8590967d8fdbbc002897706e1b4fd6b2c8521b4a3	tables.10309.tar
+data/rows-07.tsv.xz	5951512	2972c11ae1109a9441c57a0a4e3e6e37bf72f37e19aa296c5320c570b67ee246	tables.10309.tar
+data/rows-08.tsv.xz	1705120	4b3265b1273005f47355ace2b9d07e62411ab5e116e9a569b6102f00525e6929	tables.10309.tar
+data/skeletons-00.tar.xz	397532	8898980aeb2f1ea0246249bdd4c092b8508c9dac11cdb1ad0b5b6f8ba6ed7f63	tables.10309.tar
+data/skeletons-01.tar.xz	467896	20461778fc4015d058bbf33ffc73d475d6b29b805ab8313096c1f3e67c7bed76	tables.10309.tar
+data/skeletons-02.tar.xz	455868	29623257279906c45ec3222b1cb37fdcfb197716856b7c41653dcb5047eb4d8b	tables.10309.tar
+data/skeletons-03.tar.xz	488616	3b4c7a8c0bc463037059bbfc932bd2864b389da18cbf393f320444ee031e2e69	tables.10309.tar
+data/skeletons-04.tar.xz	499212	f8fcfe853384e9638425f223372ef04105bfb9e83ad9d3e82e584f607067a081	tables.10309.tar
+data/skeletons-05.tar.xz	528956	f6581517a63a0a8256b6a9815cbe7817da9c5770dc7b0173d90ad15dd122b78a	tables.10309.tar
+data/skeletons-06.tar.xz	510760	af788106f95897c984fdbb2cce51066c3e0cc1182ba5f84a077193af75ce9db0	tables.10309.tar
+data/skeletons-07.tar.xz	521856	bee41e497ddcac1f935b01a3f061ce20fa323749698e7dd42a7dcc3031e3c6fb	tables.10309.tar
+samples/C143L2/LF/E029_E028.lean	724567	a7a03429a8f9ff931e4e02d012cd980a8de4257e20d76c6f79568f71bd6d001d	tables.10309.tar
+samples/C143L2/LKdotlr_0.lean	765911	d0db86756fc53fd77e5e86129964304f82acc6814c5d8269eaac2a51a2614cde	tables.10309.tar

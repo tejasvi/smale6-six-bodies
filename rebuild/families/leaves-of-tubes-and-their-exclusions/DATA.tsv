@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-of-tubes-and-their-exclusions`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/kinds.json.xz	704848	04871a5bfd673345553d0e4788b63adee7ebcb1e532171e40b2454c90c63c9af	tables.10006.tar
+data/leaves.zip	112738634	21cfabd705244b98d8238e118de649f26a2ac12653fdd73fcaff4d20d644145e	tables.10006.tar

@@ -1,0 +1,3 @@
+MixPairCert\.pk[A-Za-z0-9]+\.K[0-9]+W[0-9]+_[0-9]+	1621109	pair-certificates	the text of each certificate that a job names	NPKH[2LR]\.nr[a-z]*[0-9]+\.([A-Za-z0-9]+)_[0-9]+.*  ->  MixPairCert\.pk\1\.K[0-9]+W[0-9]+_[0-9]+
+MixPairCert\.pk[A-Za-z0-9]+B\.DB_[0-9]+	59472	pair-certificates	the numbers of the zero pairs of these certificates	MixPairCert\.([^.]+)\.K[1-5]W[0-9]+_[0-9]+  ->  MixPairCert\.\1B\.DB_[0-9]+
+MixPairCert\.pk[A-Za-z0-9]+B\.DB_[0-9]+	59472	pair-certificates	the same for all certificates of the job, whichever of them the file imports	NPKH[2LR]\.nr[a-z]*[0-9]+\.([A-Za-z0-9]+)_[0-9]+.*  ->  MixPairCert\.pk\1B\.DB_[0-9]+

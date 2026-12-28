@@ -1,0 +1,1 @@
+{"name": "W5", "rows": "rows_W5_v1.py", "imports": ["B3L.ChartW5V1", "B3L.CseW5P", "UEF.UnionV1"], "opens": "B3L", "mk": "B3L.mkW5", "H": [[29, 3, [1, 0, 0]], [512, 1, [0, -1, 1]], [111, 125, [-3, 1, 0]]], "facts": "B3L.CseW5.facts", "prog": "B3L.CseW5", "w": [[-2, 0, 0], [-6, -6, 0], [-26, -26, -4]], "d": 1, "kill": "none"}

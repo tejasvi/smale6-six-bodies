@@ -1,0 +1,8 @@
+LBMIXW\.[A-Z0-9]+\.[PMH][0-9]+	5336	program	D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	the real part of each expression of a list is positive on boxes of the file C that the file imports (theorems side, test, pos)
+LBMIXW\.[A-Z0-9]+\.V[0-9]+	5185	program	D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	the same for one more expression (theorems side, test, pos)
+LBMIXW\.[A-Z0-9]+\.T[0-9]+	1320	program	D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	boxes of the files C and P, M or H put together as tiles of one tube set
+LBMIXW\.[A-Z0-9]+\.TV[0-9]+	1257	program	D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	the sign from the files V for the tiles of the file T with the same number
+E1H3W\.[A-Z0-9]+\.[PMH][0-9]+	2876	program	D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	the real part of each expression of a list is positive on boxes of the file C that the file imports (theorems side, test, pos)
+E1H3W\.[A-Z0-9]+\.V[0-9]+	2246	program	D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	the same for one more expression (theorems side, test, pos)
+E1H3W\.[A-Z0-9]+\.T[0-9]+	301	program	D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	boxes of the files C and P, M or H put together as tiles of one tube set
+E1H3W\.(APC\.C[12]|AWM\.C60|RWM\.C61)	4	program	D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	up to four boxes in one corner chart, nine unknowns: numbers, the interval tests cheap and big computed by the kernel, and the theorem leaf (over every point of the box exactly one zero in the tube, and the smaller tube that holds it)

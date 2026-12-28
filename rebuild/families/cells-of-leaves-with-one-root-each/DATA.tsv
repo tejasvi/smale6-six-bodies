@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-of-leaves-with-one-root-each`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.txt.xz	6641808	21cc0a14902f68aa0191d1bc9257d0137f65b02615e25f383409f77882621f75	tables.7101.tar
+data/texts.txt.xz	2460520	f857a76ff8ffa975b38b50eb25bc8b5cfa440256c2ca4a127aceeacfbd123e21	tables.7101.tar

@@ -1,0 +1,4 @@
+# names	files	way	used by	options	what such a file says
+^G2CertP_.*$	15571	program	CaseIpB2SliceFinalTop_v14	-	closes some boxes of one chart: for each box the kernel evaluates a coded tree of halvings with certificates; the boxes of a unit are joined
+^G2CertQ_.*$	14754	program	CaseIpB2SliceFinalTop_v14	-	closes some boxes of one chart: for each box the kernel evaluates a coded tree of halvings with certificates
+^GbPiSg_.*$	12921	program	CaseIpB2SliceFinalTop_v14, by way of GbPiCvBD, GbPiCvB, GbPiCvBTop	-	closes one box of one chart: a coded tree for every piece of it, and the pieces glued together

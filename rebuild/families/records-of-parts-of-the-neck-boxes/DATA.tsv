@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/records-of-parts-of-the-neck-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/parts.tsv.xz	1710064	ee4b070652d2c032d2765b1a580d7cb71357616d64ffae41242a4fea2d731413	tables.10309.tar

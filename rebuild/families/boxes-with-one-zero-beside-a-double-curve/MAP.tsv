@@ -1,0 +1,1 @@
+EPBT\.SK(0252|0259|0261)[mp]\.t[0-9]+	12575	program	EPBU, EKX1, EPBY, EPBF	--threads=1 -DElab.async=false --tstack=1048576	one box of three parameters beside a curve where two zeros meet: the kernel computes the test of a certificate that exactly one zero of the ten equations lies near the given one over the whole box, and it answers yes

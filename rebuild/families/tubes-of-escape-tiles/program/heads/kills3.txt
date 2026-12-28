@@ -1,0 +1,19 @@
+import H2E1HTileV3
+import WUD_%NAME%_im
+import WUD_%NAME%_ip
+import WUD_%NAME%_rm
+import WUD_%NAME%_rp
+
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+/-! H2EKT_%NAME% (h2e1kp1, gen_e1hk_tiles_v3, kernel V3): E1 scope kills on the %COUNT% tube tiles of column %TABLE%_%ROW%. -/
+
+namespace H2EKT_%NAME%
+open H2E1HK H2E1HTile WallTube H2E1HK3 H2E1HTile3
+
+%BODY%
+
+end H2EKT_%NAME%
+
+#print axioms H2EKT_%NAME%.col_kill

@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/escape-windows-first-chart-more-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv.zst	343238	659aa1504a72e764581ec76b184f43de5ccdbfa228b78aa8673c97a6035a6bd0	tables.10309.tar
+data/k1npq_r5f_v2.json	159291	79c75627c08d1d4a32434850e19f9691d221d1448cc9926a0d28f31adfeaecd8	tables.10309.tar
+data/new_sums.tsv.zst	387461	f12b494269e10cd8b8d6dbf18099243a2b19d410690c6fc4bb1351f9c063a94b	tables.10309.tar
+data/qtail_r5_v4.json	94379	1f6163b8b0cb7e2b3cbae1d3b6bcec9f365754c4451a95fffee4b05a047fe357	tables.10309.tar
+data/qtail_r5_v4h2.json	103881	9ced77cdcc5c9c729c2de21d10a3d7fa9766814ee90d614e330f48a545a70418	tables.10309.tar
+program/window_cover.py	96361	bd0538c87888231abfb8a409993057cfe02ecf077fb9a28a3c3baa2d0ab58652	tables.10309.tar
+program/window_stage_one.py	75645	e4bdf917beab1525f391e89d2bf8207bba9125eb20696670d06d0f2c5749d624	tables.10309.tar
+samples/CS1H1W1/W/L06513R/B12/S05L5p3hpa3/E/Hok2.lean	114082	3288167eb04cb46b72c4b264ecf94e6a2c8fc10289a1d8151182a0e678d40ae4	tables.10309.tar
+samples/CS1H1W1/W/L06513R/B12/S05L5p3hpa3/S1.lean	74565	2b5e5f010db4dfabb556367bb39203cd888d73ce41bed06a3c451d4720dbc291	tables.10309.tar

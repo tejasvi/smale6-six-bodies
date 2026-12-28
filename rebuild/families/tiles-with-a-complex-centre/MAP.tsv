@@ -1,0 +1,3 @@
+MmzT_z.*_base	5784	program	the other files of the same tile	-DElab.async=false ?	the constants of one tile (the box of the two masses, the disc of s with its complex centre), and for every class of solutions a record of discs that the other files share
+MmzT_z.*_x[0-9]+	69408	program	the closing file of the same tile	-DElab.async=false ?	a few classes of solutions on the tile: integer tests that each stays in its disc and is excluded (theorems c_..)
+MmzT_z(?!.*_(base|x[0-9]+)$).*	5784	program	closing files of the rows (MMC_cm04 and others), through MBX files	-DElab.async=false ?	a finished tile with a complex centre: no solution with these masses, T and values of the first unknown is a configuration that the theorem has to exclude (theorem closed)

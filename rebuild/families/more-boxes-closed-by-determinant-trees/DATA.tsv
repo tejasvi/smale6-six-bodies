@@ -1,0 +1,26 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/more-boxes-closed-by-determinant-trees`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tables/0000.xz	261004	64be8d26ba772629b8482cb70ba4a6094b613fe077fcbab3971792094d82fb0d	tables.7201.tar
+data/tables/0028.xz	282584	d09f681c485a9daab95cd551a63b50d663acd6cf4043d1663cc5494d60a2a45c	tables.7201.tar
+data/tables/0029.xz	428456	166b893f4ddaeadb573d8590ae3cad640456ebfc94a5cbe9d132a8a4f8bdd7f0	tables.7201.tar
+data/tables/0030.xz	702228	48c9655dda01d522a28ea4e0aeaa60dd902ded19a727b680a77e1cbcd2067988	tables.7201.tar
+data/tables/0031.xz	458816	56dc91e95c80b877d1d979c271d00e04bb4fe34de6491f64faa6e1a03629b440	tables.7201.tar
+data/tables/0032.xz	700000	650ebc29bdc1db16d5700a576011899b15bd0c7f332b4c3ea9ecfcfbc9add328	tables.7201.tar
+data/tables/0033.xz	638168	e2a3a23e6f88e7e0e005c041b932630239e89d2a87eece0b455416bb700485dc	tables.7201.tar
+data/tables/0034.xz	131972	16366f08c771deb5fa831e90fcfed92d3a39b2d00c3571100cb307c5e05fe81a	tables.7201.tar
+data/tables/0050.xz	51676	bc7c990ce2addfa60679cd1513f8c3e6ead392b0dae0d1c0ce97554c69e7eac9	tables.7201.tar
+data/tables/0109.xz	173640	7d7823111f47a8be3a8d2f0e3b3357fb35b5987350494db1cc502d8cf8f7d023	tables.7201.tar
+data/tables/0110.xz	377156	b261027f08bb5886e20cd5dbdae21ac5afea9a99dcd3e7713b20bdcd2ef9a683	tables.7201.tar
+data/tables/0111.xz	540564	702f910aeaec79c0a1bdcdc0cb74ac4e7bc3ccfe6dab6a612d34cfbaf403a8a5	tables.7201.tar
+data/tables/0112.xz	133284	4e99e1b7e9ea1fed64ca259bae8b432375165aa6a1a768f7fcde0872139e3f18	tables.7201.tar
+data/tables/0145.xz	134700	d6734573c9ea134735a5cccaaba9a3f6272a018ded21f2da0a8ab47006934a49	tables.7201.tar
+data/tables/0146.xz	308988	8a0116ff040c57fe4adf4e2e63ee61631d2c5105d8f238007c7fdfd3a775eac1	tables.7201.tar
+data/tables/0147.xz	318972	46afc40f6adaae8a321563620453278827e53af3bcc21f6f1b6ea69d2aab9490	tables.7201.tar
+data/tables/0191.xz	52264	9127a63b38a93637fc557185df0c5700ec26d274aef775abd4b04641b470705b	tables.7201.tar
+data/tables/0193.xz	76340	c977d0fe6e2de23683e101eea91e2fdd3e1acb24326433c644af096a538d1160	tables.7201.tar
+data/tables/0196.xz	84404	996c93ce8a76d419495bcc6042ba90d9128523622e2b36493a094cf1156b2bba	tables.7201.tar
+data/tables/0197.xz	59764	b9e8b7683149701f15babae916ee8266357bebe9435e853aa4b8c9d3c27747f7	tables.7201.tar
+samples/WSPSKite/DataR0KiteW2AS0038.lean	72113	e9f543fb6df525877b6a9beeeca636b5d765935e56aaf5490934f30a5b037344	tables.7201.tar
+samples/WSPSKite/DataR5Excl16W1S0002.lean	52792	c457be7bb76020c496e9fbab23d3970703f52f6e266f9ce0248046af65d86346	tables.7201.tar
+samples/WSPSKite/MidR0Kh17M0001.lean	57038	8dc64f86d1dd0d5e0f7afbb6db23c35d958b203b735c9338025083737f7f60c8	tables.7201.tar
+samples/WSPSKite/R0ApH_15_26_15_27_D9M100.lean	177678	e183d353363672c85587ac0b1a12efa025f88ae19973013a812d7fc8d60f6d5a	tables.7201.tar

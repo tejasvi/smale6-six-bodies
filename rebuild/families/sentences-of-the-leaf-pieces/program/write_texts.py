@@ -1,0 +1,112 @@
+"""write_texts.py MODULE OUT          the Lean text of MODULE below OUT (a point in the name is a folder)
+write_texts.py --many NAMES OUT       the texts of all modules named in the file NAMES (one a line); LANES=<n> processes side by side, else one a processor
+
+These files hold sentences and short proofs, no numbers of their own.  A file is a list of forms, one after the other.  A form (data/forms.xz) is a piece of text, a theorem or a line,
+with four marks in it: %1 the name of the piece, %2 the name of the piece above it, %# a whole number, %% the sign %.  For every %# the form says where the number comes from: a constant,
+or one of the numbers that the file gives with the form.  data/files/<n>.xz has one line a file: module, name of the piece (. = the module, .. = the module without its last word), then
+the forms, each as number:a:b:.., where a, b, .. are the differences to the numbers given with the same form the last time in this file.  <p:n in place of forms means: go back p forms
+and take n forms from there on."""
+import bisect, lzma, os, sys
+from multiprocessing import get_context
+
+DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data')
+_kept = {}
+
+
+def forms():
+    """[(pieces of text between the numbers, where each number comes from)]"""
+    if 'forms' not in _kept:
+        o = []
+        for l in lzma.open(os.path.join(DATA, 'forms.xz'), 'rt', encoding='utf-8', newline='\n').read().split('\0')[:-1]:
+            places, text = l.split('\n', 1)
+            o.append((text.split('%#'), [(p[0], int(p[1:])) for p in places.split()]))
+        _kept['forms'] = o
+    return _kept['forms']
+
+
+def shards():
+    if 'shards' not in _kept:
+        a = [l.split() for l in open(os.path.join(DATA, 'files.tsv')) if l[0] != '#']
+        _kept['shards'] = [x[1] for x in a], [x[0] for x in a]
+    return _kept['shards']
+
+
+def shard_of(module):
+    first, name = shards()
+    i = bisect.bisect_right(first, module) - 1
+    return name[max(i, 0)]
+
+
+def lines(shard):
+    if _kept.get('name') != shard:
+        t = lzma.open(os.path.join(DATA, 'files', shard + '.xz'), 'rt').read().split('\n')
+        _kept['name'], _kept['lines'] = shard, {l.split(' ', 1)[0]: l for l in t if l}
+    return _kept['lines']
+
+
+def unrolled(a):
+    """the list of forms with every <p:n written out"""
+    o = []
+    for x in a:
+        if x[0] == '<':
+            p, n = map(int, x[1:].split(':'))
+            o += (o[-p:] * (n // p + 1))[:n]
+        else:
+            o.append(x)
+    return o
+
+
+def text(module):
+    try:
+        a = lines(shard_of(module))[module].split(' ')
+    except KeyError:
+        raise LookupError('no such module here: ' + module) from None
+    piece = module if a[1] == '.' else module.rsplit('.', 1)[0] if a[1] == '..' else a[1]
+    above, F, last, out = piece.rsplit('.', 1)[0], forms(), {}, []
+    for x in unrolled(a[2:]):
+        k, *d = map(int, x.split(':'))
+        v = last[k] = [p + q for p, q in zip(last.get(k, [0] * len(d)), d)]
+        parts, places = F[k]
+        s = [parts[0]]
+        for (kind, n), p in zip(places, parts[1:]):
+            s.append(str(n if kind == 'c' else v[n]))
+            s.append(p)
+        out.append(''.join(s))
+    return ''.join(out).replace('%1', piece).replace('%2', above).replace('%%', '%')
+
+
+def write(job):
+    for m in job[0]:
+        t = text(m)
+        f = os.path.join(job[1], m.replace('.', '/') + '.lean')
+        os.makedirs(os.path.dirname(f), exist_ok=True)
+        part = '%s.part%d' % (f, os.getpid())
+        with open(part, 'w', encoding='utf-8', newline='\n') as o:
+            o.write(t)
+        os.replace(part, f)
+
+
+def main(a):
+    names = sorted({x.split()[0] for x in open(a[1]) if x.strip()}) if a[0] == '--many' else [a[0]]
+    by = {}
+    for m in names:
+        by.setdefault(shard_of(m), []).append(m)
+    jobs = [(v, a[-1]) for v in by.values()]
+    lanes = min(len(jobs), int(os.environ.get('LANES', '0')) or os.cpu_count() or 1)
+    forms()                     # read once, before the processes part
+    if lanes > 1:
+        with get_context('fork').Pool(lanes) as p:
+            for _ in p.imap_unordered(write, jobs):
+                pass
+    else:
+        for j in jobs:
+            write(j)
+
+
+if __name__ == '__main__':
+    if len(sys.argv) != (4 if sys.argv[1:2] == ['--many'] else 3):
+        sys.exit(__doc__)
+    try:
+        main(sys.argv[1:])
+    except LookupError as e:
+        sys.exit(str(e.args[0]))

@@ -1,0 +1,4 @@
+C7P\.T.*	10232	program	RCSA1.Slice.FillLV16	-DElab.async=false ?	one tube around a solution over a part of a box of parameters: the kernel computes the tube test on the polynomials of the file and it answers yes; for all parameters of the part exactly one solution lies in the tube
+C7P\.R.*	247	program	RCSA1.Slice.FillLV16	-DElab.async=false ?	the tubes on the parts of one box as records, for the files that read them
+C7P\.J.*	2210	program	RCSA1.Slice.FillLV16	-DElab.async=false ?	passage from the tube over the whole box to the tubes on its parts
+C7P\.L.*	1550	program	RCSA1.Slice.FillLV16	-DElab.async=false ?	closing leaves of one side of a tube: on each named part a sign or a cone test holds, computed by the kernel; so no end of a curve of solutions has its block in the part, in the sign class k and with 19 m0 <= m4, apart from the kinds that other files treat (LeafCloseDXrG)

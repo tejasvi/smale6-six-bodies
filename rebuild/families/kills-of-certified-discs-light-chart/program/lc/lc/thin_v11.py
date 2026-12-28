@@ -1,0 +1,345 @@
+"""maker11 h84/lc/thin_v11.py (= thin_v10 with strategy e for the kinds A, B: look-ahead with the best ratio of ALL rules (leafR, with the new label 1 rules) in place of the thin leaf alone, and widths where a number fails; = thin_v9 for emit_lc_v20: leaf mu = 13 or 14; = thin_v8 for emit_lc_v19: the leaf mu = 13 in place of mu = 10 in the look-ahead; 2026-12-24; = thin_v7 with growR: the old leaf for the kinds C, D2, D1 with a look at both halves before the cut (measure: the best ratio of all its rules); = thin_v6 with the Newton steps written down for the leaves mu = 8 too: v3 to v6 lost them, the kernel refused such leaves; = thin_v5 with the leaf mu = 12, Lean E1FLC.boxT4: at the labels w sizes with free constants or maker07's windows on the two-scale factors; = thin_v4 with several strategies for the choice of the axis, tried one after the other until one closes the lift (env STRAT, default acbd); = thin_v3 with a slope in the badness where a factor is not yet clear of zero; = thin_v2 with a quick look (one test) for the choice of the axis and the leaves tried in the order of their kernel cost; = thin_v1 with the constant C as Lean E1FLC.okTC counts it, exact zero of the power of q in the ways 0 .. 4, leaf data for E1FLC.boxT2, growing of trees growT): maker12's thin leaf (FE1THIN.run4: two exact scales q and S = E / F, seven ways at label 1) in the LIGHT CHART, float twin with the error rules of the Lean kit (kitm_v5, kitrun_v1).
+exec'd after the functions of emit_lc_v6.py.  Ratios to the scale straight from the light unknowns: A  X12 / E = z4 / z0, X23 / E = z6 / (z0 w);  B  X13 / F = z5 / b, X23 / F = z6 / (b w);  S from the last row divided by S^2 (FE1THIN.pE, pF)."""
+CLS = [(1, 200), (2, 140), (4, 90), (9, 47), (19, 24)]
+FTH = open(os.environ.get('TWODEF', LC + 'TwoDefV1.lean')).read()
+def ops_(nm):
+    t = FTH.split('def %s : List Op :=' % nm)[1].split('\n\n')[0]; o = []
+    for m in re.finditer(r'\.(mul|add|sub|smul|cadd|neg|inv)((?: \(?-?\d+\)?)+)', t): o.append((m.group(1),) + tuple(int(x.strip('()')) for x in m.group(2).split()))
+    return o
+PH, PE, PF = ops_('pH'), ops_('pE'), ops_('pF')
+def runops(ops, regs):
+    for op in ops:
+        k = op[0]
+        if k == 'mul': z = regs[op[1]] * regs[op[2]]
+        elif k == 'add': z = regs[op[1]] + regs[op[2]]
+        elif k == 'sub': z = regs[op[1]] - regs[op[2]]
+        elif k == 'smul': z = kscale(regs[op[4]], complex(op[1], op[2]) / op[3])
+        elif k == 'cadd': z = kone(complex(op[1], op[2]) / op[3]) + regs[op[4]]
+        elif k == 'neg': z = -regs[op[1]]
+        elif k == 'inv': z = regs[op[1]].inv()
+        regs.append(z)
+    return regs
+def tmodels(kd, C, r, box, nst):
+    """as lmodels, with the ratios to the loose scale; Y = a, g, then the numbers 2 .. 6 of FE1THIN.TwoDefV1 (letters A2 / B2)"""
+    r2, r3, S, Y, q = lmodels(kd, C, r, box, nst); Z = kms(C, r)
+    for _ in range(nst): Z = newton1(kd, Z, box)
+    pc, h = box; p = klin(pc[0], h[0], 0) + klin(pc[1], h[1], 1).mI(); p2 = p * p; K1 = kone(1.) + p2; K2 = kone(1.) - p2; W = kscale(Z[0] * K1, .5); I = W.inv()
+    if kd == 'A': iz = kscale(K1 * I, .5); y4, y6 = Z[4] * iz, (Z[6] * iz) * I; return r2, r3, S, [Y[0], Y[1], Y[2], Y[3], y4, Y[5], y6], q
+    ib = -kscale(K2 * I, .5); y5, y6 = Z[5] * ib, (Z[6] * ib) * I; return r2, r3, S, [Y[0], Y[1], Y[2], Y[3], Y[4], y5, y6], q
+class R2K:
+    def __init__(s, Q, g, S): s.q = {0: kone(1.), 1: Q, 2: g}; s.S = {0: kone(1.), 1: S}
+    def fill(s, D, n, st):
+        if n - st not in D: s.fill(D, n - st, st)
+        D[n] = D[n - st] * D[st]
+    def pw(s, a, b):
+        if a not in s.q: s.fill(s.q, a, 2)
+        if b not in s.S: s.fill(s.S, b, 1)
+        return s.q[a] * s.S[b] if a and b else s.q[a] if a else s.S[b]
+    def conv(s, x, d): return x[1] if d == (0, 0) else x[1] * s.pw(*d)
+def steps2K(R, ST, regs):
+    for op in ST:
+        k = op[0]
+        if k in ('add', 'sub', 'cadd'):
+            if k == 'cadd': x = regs[op[4]]; y = ((0, 0), kone(complex(op[1], op[2]) / op[3]))
+            else: x, y = regs[op[1]], regs[op[2]]
+            e = (min(x[0][0], y[0][0]), min(x[0][1], y[0][1])); u = R.conv(x, (x[0][0] - e[0], x[0][1] - e[1])); v = R.conv(y, (y[0][0] - e[0], y[0][1] - e[1])); z = (e, u + v if k != 'sub' else u - v)
+        elif k == 'mul': x, y = regs[op[1]], regs[op[2]]; z = ((x[0][0] + y[0][0], x[0][1] + y[0][1]), x[1] * y[1])
+        elif k == 'neg': x = regs[op[1]]; z = (x[0], -x[1])
+        elif k == 'smul': x = regs[op[4]]; z = (x[0], kscale(x[1], complex(op[1], op[2]) / op[3]))
+        elif k == 'inv': x = regs[op[1]]; z = ((-x[0][0], -x[0][1]), x[1].inv())
+        regs.append(z)
+def newS(sig, r2, r3, s, Y, Q):
+    """the model of the loose scale from the last row (FE1THIN.scS)"""
+    regs = runops(PH + [o for o in (PF if sig else PE) if o not in ()][0:], [r2, r3, s] + list(Y) + [Y[1] * Q]); return regs[-1]
+class Box2K:
+    def __init__(b, sig, r2, r3, s, Y, Q, smax):
+        b.QS = math.sqrt(Y[1].mag()) * 1.0001; b.g = Y[1]; b.smax = smax; b.S = newS(sig, r2, r3, s, Y, Q); R = R2K(Q, Y[1], b.S); s2 = s * s; is2 = s2.inv(); A2 = []
+        for z in (W3, W3.conjugate()): x = (kone(1.) + s2) * (kone(1.) + kscale(s2, z)) * is2; q, _ = root(TM(x.c), 2, np.sqrt(x.c[0])); A2.append(kroot(x, q.c))
+        z0 = (0, 0); o = kone(1.); D = [((3, 1), o), (z0, Y[3]), ((3, 1), Y[4]), (z0, Y[5]), ((2, 1), Y[6])] if not sig else [(z0, Y[2]), ((3, 1), o), (z0, Y[4]), ((3, 1), Y[5]), ((2, 1), Y[6])]
+        regs = [(z0, r2), (z0, r3), (z0, s), (z0, Y[0]), ((1, 0), o)] + D + [(z0, A2[0]), (z0, A2[1]), (z0, kone(W3)), (z0, kone(W3.conjugate())), (z0, kone(1.))]; P_ = PR['AB']
+        steps2K(R, P_['steps'][P_['n0']:], regs); F = [regs[j] for j in P_['outs']]; b.ex = [x[0] for x in F]; b.l = [klog(x[1]) for x in F] + [klog(b.S), klog(b.g)]; b.F = F; b.ok = all(b.l[:24])
+    def prod(b, L, qe=0, useg=False):
+        """exponent of q left, argument, imaginary error, log size of the constant, l1 of the real part"""
+        w = [0] * 25
+        for i, m in L: w[i] += m
+        ea = sum(m * x[0] for m, x in zip(w, b.ex)) + qe; w[23] = sum(m * x[1] for m, x in zip(w, b.ex))
+        if useg:
+            if ea % 2: return None
+            w[24] = ea // 2; ea = 0
+        c = np.zeros(N, complex); er = ei = ar = lg = 0.
+        for m, l in zip(w, b.l):
+            if m:
+                if l is None: return None
+                a, k = l; c = c + m * k.c; er += abs(m) * k.er; ei += abs(m) * k.ei; ar += m * math.atan2(a.imag, a.real); lg += m * math.log(abs(a))
+        return ea, ar, (float(np.abs(c.imag).sum()) + ei) * 1.01, lg, (float(np.abs(c.real).sum()) + er) * 1.015 + .005, c, w[23]
+    def size(b, L, qe=0):
+        p = b.prod(L, qe)
+        return 99. if p is None or p[0] < 0 or p[4] >= 7.9 else p[3] + 8 * math.log(8 / (8 - p[4])) + p[0] * math.log(b.QS)
+def phaseK(p, kap):
+    """use of the phase room as FE1THIN.phK counts it: <= 0 passes"""
+    if p is None: return 9.
+    a, r = p[1], p[2]; S, C = abs(math.sin(a)), abs(math.cos(a)); co = 1 - r * r / 2 + r ** 4 / 32 if r * r < 8 else -1.
+    return (S + C) / kap - (S * co - C * min(r, 1.)) if r < 2.8 else 9. + r
+negL_ = lambda L: [(i, -m) for i, m in L]; LW_ = ((15, 19, 21), (16, 19, 21), (17, 20, 22), (18, 20, 22)); N2_ = lambda W: negL_(Lb(W)) + LQ4 + LQ4
+SLOPE = ['max']
+PHX, VMX = float(os.environ.get('PHX', '.01')), float(os.environ.get('VMX', '.1')); TDX = 1 << 30
+def constT(r2, r3, s, a):
+    """12 (a1 + b0) / b0 bI^3 aI dI : the constant C of Lean E1FLC.okTC (sizes = l1 norms of the models, inverses as models)"""
+    b = kscale(a, -1j); c = KM(b.c.conj(), b.er, b.ei); sg = s * s * s; s2 = sg * sg + kone(1.); r22 = r2 * r2; r33 = r3 * r3 * r3; o = kone(1.); bb, cc = b * b, c * c
+    D = kscale((r22 * s2 + (sg * ((r22 * r2 + r33) - o)) * (b + c)) - (r2 * s2) * ((bb + b * c) + cc) - (r22 * sg) * (((bb * b + bb * c) + b * cc) + cc * c), 2.); A = (r2 - bb) * (o - r22 * bb) - r33 * bb
+    if CBX[2] <= 0 or CBX[1] < 0: return None
+    try: return 12. * (CBX[1] + CBX[2]) / CBX[2] * a.inv().mag() ** 3 * (A.mag() + 2 ** -60) * D.inv().mag()
+    except Bad: return None
+def test4T(b, C, s0, s1):
+    """(way, theta or delta) or None, badness"""
+    if not b.ok:
+        q_ = [min(rl_(x[1]), 1e4) for x in list(b.F) + [(0, b.S)]]; b.fail = max(range(24), key=lambda i: q_[i]); return None, 1e3 + (50 * max(q_) if SLOPE[0] == 'max' else 10 * sum(min(v, 20.) for v in q_) if SLOPE[0] == 'sum' else 0.)
+    base = max(max(b.size(Lw1(*t)) for t in LW_) + math.log(384), max(b.size(Lw2(*t)) for t in LW_) + math.log(216), b.size(Lmu)) + .05
+    if base > 0: return None, 10. + base
+    bad = 9e9; de = 1 - (s1 + 1e-9) ** 4
+    if de > 1e-7 and s0 ** 2 * 4 > 3.0001:
+        S1 = max(b.size(negL_(Lb(W))) for W in (13, 14)); S2 = max(b.size(N2_(W)) for W in (13, 14))
+        for j, a1, a2 in ((6, 4320, 13824), (7, 27 * 2 ** 34, 288)):
+            v = max(S1 + math.log(a1), S2 + math.log(a2)) - 3 * math.log(de) + VMX
+            if v <= 0 and (j == 6 or s0 ** 2 > .9301): return (j, de), 0.
+            bad = min(bad, .1 * max(v, 0.) + (0. if j == 6 or s0 ** 2 > .9301 else 1.))
+    G_ = [b.prod(Lb(W), 0, True) for W in (13, 14)]; u = max(phaseK(p, 1000) for p in G_)
+    if u <= -PHX: return (5, 1.), 0.
+    bad = min(bad, max(u, 0.))
+    if C:
+        P1 = [b.prod(Lb(W), 40) for W in (13, 14)]
+        if all(p and p[0] == 0 for p in P1):
+            V = max(max(b.size(negL_(Lb(W)), -6) for W in (13, 14)) + math.log(4320), max(b.size(N2_(W), -6) for W in (13, 14)) + math.log(13824))
+            for j, (kap, be) in enumerate(CLS):
+                u = max(phaseK(p, kap) for p in P1); th = be / 1e4 / C; v = V - 3 * math.log(th) + VMX
+                if u <= -PHX and v <= 0: return (j, th * (1 - 1e-6)), 0.
+                bad = min(bad, max(u, 0.) + .1 * max(v, 0.))
+    return None, bad
+class FKS(FK):
+    """the 23 factors with the scale put back (Lean: F.map (cE K5 XS)): logarithms with powers of q alone"""
+    def __init__(s, b):
+        aS, kS = b.l[23]; s.QS = b.QS; s.n = 23; s.ok = all(b.l[:24]); s.ex = [x[0] for x in b.ex]; s.l = []
+        if s.ok:
+            for (a, k), (_, c) in zip(b.l[:23], b.ex): s.l.append((a * aS ** c, KM(k.c + c * kS.c, k.er + abs(c) * kS.er, k.ei + abs(c) * kS.ei) if c else k))
+def way1T(b, C, s0, s1):
+    """label 1 alone: (way, theta or delta) or None, badness"""
+    m = b.size(Lmu) + .02
+    if m > 0: return None, 5. + min(m, 50.)
+    bad = 9e9; de = 1 - (s1 + 1e-9) ** 4
+    if de > 1e-7 and s0 ** 2 * 4 > 3.0001:
+        S1 = max(b.size(negL_(Lb(W))) for W in (13, 14)); S2 = max(b.size(N2_(W)) for W in (13, 14))
+        for j, a1, a2 in ((6, 4320, 13824), (7, 27 * 2 ** 34, 288)):
+            v = max(S1 + math.log(a1), S2 + math.log(a2)) - 3 * math.log(de) + VMX
+            if v <= 0 and (j == 6 or s0 ** 2 > .9301): return (j, de), 0.
+            bad = min(bad, .1 * max(v, 0.) + (0. if j == 6 or s0 ** 2 > .9301 else 1.))
+    G_ = [b.prod(Lb(W), 0, True) for W in (13, 14)]; u = max(phaseK(p, 1000) for p in G_)
+    if u <= -PHX: return (5, 1.), 0.
+    bad = min(bad, max(u, 0.))
+    if C:
+        P1 = [b.prod(Lb(W), 40) for W in (13, 14)]
+        if all(p and p[0] == 0 for p in P1):
+            V = max(max(b.size(negL_(Lb(W)), -6) for W in (13, 14)) + math.log(4320), max(b.size(N2_(W), -6) for W in (13, 14)) + math.log(13824))
+            for j, (kap, be) in enumerate(CLS):
+                u = max(phaseK(p, kap) for p in P1); th = be / 1e4 / C; v = V - 3 * math.log(th) + VMX
+                if u <= -PHX and v <= 0: return (j, th * (1 - 1e-6)), 0.
+                bad = min(bad, max(u, 0.) + .1 * max(v, 0.))
+    return None, bad
+def labW(b, F, qm):
+    """labels w: (thresholds, six lists of break points) or None, badness"""
+    fs = FKS(b); S = {j: (fs.size(Lw1(*WLAB[j])), fs.size(Lw2(*WLAB[j]))) for j in range(2, 6)}; ok = [j for j in S if choose(F.sl64, *S[j])]; ch = None; W = [[] for _ in range(6)]; bad = 0.
+    while ok:
+        ch = choose(F.sl64, max(S[j][0] for j in ok), max(S[j][1] for j in ok))
+        if ch: break
+        ok.remove(max(ok, key=lambda j: max(S[j])))
+    ql = klog(qm)
+    for j in range(2, 6):
+        if j in ok: continue
+        w, o = winlab(fs, F, ql, j, RW) if ql else (None, None)
+        if w is None or w[0] != 0 or getattr(o, 'gz', False):
+            _, c, er, ei, _, _ = fs.prod([(i, -m) for i, m in Lw2(*WLAB[j])]); _, c2, er2, ei2, _, _ = fs.prod(LG_(*WLAB[j])); bad += .2 + min(.2 * (float(np.abs(c).sum()) + er + ei) + .1 * (float(np.abs(c2).sum()) + er2 + ei2), 5.); continue
+        W[j] = [rnd(t) for t in w[1:]]
+    return (None if bad else ((ch[0] if ok else thr(F.sl64, -20.)[0]), W)), bad
+def leafT2(kd, C, r, box, lift, nst):
+    """(leaf data, badness) of the thin tests on a sub-box: mu = 11 (fixed sizes at the labels w), else mu = 12 (free sizes or windows)"""
+    sig = kd == 'B'; r2, r3, sm, Y, q = tmodels(kd, C, r, box, nst)
+    if empty(r2, r3, sm, Y[0]): return dict(QS=0, md=0, par=NOT, thr=[0, 0, 0, 1, 1], ops=(7,) * nst, mu=8, ratio=9., w=None), 0.
+    if lift < 0: Y[4], Y[5], Y[6] = -Y[4], -Y[5], -Y[6]
+    F = LeafM('B' if sig else 'A', 1, r2, r3, sm); b = Box2K(sig, r2, r3, sm, Y, q, min(F.s1, 1.))
+    if not b.ok:
+        q_ = [min(rl_(x[1]), 1e4) for x in list(b.F) + [(0, b.S)]]; return None, 1e3 + (50 * max(q_) if SLOPE[0] == 'max' else 10 * sum(min(v, 20.) for v in q_) if SLOPE[0] == 'sum' else 0.)
+    w, bad = way1T(b, constT(r2, r3, sm, Y[0]), F.s0, min(F.s1, 1.))
+    base = max(max(b.size(Lw1(*t)) for t in LW_) + math.log(384), max(b.size(Lw2(*t)) for t in LW_) + math.log(216)) + .05
+    if base > 0 and (w or bad < 1.): lw, bw = labW(b, F, q); bad += bw
+    elif base > 0: lw, bw = None, 1.; bad += 1. + min(base, 20.) * .1
+    if not w or base > 0 and not lw: return None, bad
+    j, th = w; tn = int(th * TDX * (1 - 1e-9)) if j != 5 else 1
+    if tn < 1: return None, 1.
+    p = dict(NOT)
+    if base <= 0: p.update(k3=TDX); return dict(QS=int(b.QS * S64) + 1, md=0, par=p, thr=[0, 0, 0, j, tn], ops=(7,) * nst, mu=11, ratio=1.06, w=None), 0.
+    p.update(k3=tn, k5=TDX, rp=j); return dict(QS=int(b.QS * S64) + 1, md=0, par=p, thr=list(lw[0]), ops=(7,) * nst, mu=12, ratio=1.06, w=lw[1]), 0.
+rl_ = lambda x: (float(np.abs(x.c[1:]).sum()) + x.er + x.ei) / max(abs(x.c[0]), 1e-300)
+def triesT(kd, C, r, box, l):
+    """old leaf and thin leaf with 0, then 1, then 2 Newton steps, the cheapest first: (leaf, badness)"""
+    best = 1e9
+    for nst in range(NSTMAX + 1):
+        try: o, _ = leafN(kd, C, r, box, l, nst)
+        except Exception: o = None
+        if o: return dict(o, ops=(7,) * nst), 0.
+        try: lf, bad = leafT2(kd, C, r, box, l, nst)
+        except Bad: lf, bad = None, 1e6
+        if lf: return lf, 0.
+        best = min(best, bad)
+    return None, best
+def lookT(kd, C, r, box, l, how='a'):
+    """one quick test of a half for the choice of the axis: (closed, badness).  a: one Newton step; c: without and with one step, the better; b: the full test (as thin_v2)"""
+    if how == 'b': o, bad = triesT(kd, C, r, box, l); return bool(o), bad
+    best = None
+    for nst in ((1, 0) if how == 'a' else (0, 1)):
+        try: lf, bad = leafT2(kd, C, r, box, l, nst)
+        except Bad: continue
+        if lf: return True, 0.
+        best = bad if best is None else min(best, bad)
+        if how == 'a': break
+    if best is not None: return False, best
+    try: r2, r3, sm, Y, qm = tmodels(kd, C, r, box, 0); return False, 2000. + 100 * min(rl_(sm) + rl_(Y[0]) + rl_(Y[2]) + rl_(Y[3]) + rl_(Y[1]), 1e3)
+    except Bad: return False, 1e6 + 1e3 * max(box[1])
+def axisV(kd, C, r, box, l):
+    """axis along which the number that decides varies most: the factor nearest to zero, else the worst size or phase"""
+    for nst in (1, 0):
+        try:
+            sig = kd == 'B'; r2, r3, sm, Y, q = tmodels(kd, C, r, box, nst)
+            if l < 0: Y[4], Y[5], Y[6] = -Y[4], -Y[5], -Y[6]
+            F = LeafM('B' if sig else 'A', 1, r2, r3, sm); b = Box2K(sig, r2, r3, sm, Y, q, min(F.s1, 1.))
+        except Bad: continue
+        if not b.ok: q_ = [rl_(x[1]) for x in list(b.F) + [(0, b.S)]]; i = max(range(24), key=lambda i: q_[i]); return axis_of((list(b.F) + [(0, b.S)])[i][1].c / max(abs((list(b.F) + [(0, b.S)])[i][1].c[0]), 1e-300) * 1j, C)
+        W = [(b.size(Lw1(*t)) + math.log(384), Lw1(*t)) for t in LW_] + [(b.size(Lw2(*t)) + math.log(216), Lw2(*t)) for t in LW_]; m = max(W, key=lambda a: a[0])
+        if m[0] > -.05: p = b.prod(m[1]); return axis_of(1j * p[5].real if p else None, C)
+        p = b.prod(Lb(13), 40); return axis_of(p[5] if p else None, C)
+    return None
+def growS(kd, C, r, box, l, how, mxl):
+    """tree of halvings with one strategy: at every open box the axis whose two halves are the least bad (d: the axis along which the deciding number varies most)"""
+    st = collections.Counter(); SLOPE[0] = {'a': 'max', 'b': 'none', 'c': 'sum', 'd': 'max'}[how]
+    def half(C, box, ax, sg): c2, h2 = list(box[0]), list(box[1]); h2[ax] /= 2; c2[ax] += sg * h2[ax]; return C @ HM[ax, sg].T, (c2, h2)
+    def go(C, box, t, na):
+        lf, bad = t
+        if lf: st['leaves'] += 1; st['least'] = min(st['least'] or 9., lf['ratio']); return lf
+        if st['open'] or sum(na) >= DMX or st['leaves'] >= mxl: st['open'] += 1; return None
+        ax = None
+        if how == 'd':
+            ax = axisV(kd, C, r, box, l)
+            if ax is not None and na[ax] >= KAX: ax = None
+        if ax is None:
+            best = None
+            for a in range(3):
+                if na[a] >= KAX: continue
+                T = [lookT(kd, *half(C, box, a, sg)[:1], r, half(C, box, a, sg)[1], l, 'a' if how == 'd' else how) for sg in (-1, 1)]; v = (sum(not x[0] for x in T), max(x[1] for x in T), sum(x[1] for x in T)); st['tried'] += 2
+                if best is None or v < best[0]: best = (v, a)
+            if best is None: st['open'] += 1; return None
+            ax = best[1]
+        nb = tuple(v + (j == ax) for j, v in enumerate(na)); K = [half(C, box, ax, sg) for sg in (-1, 1)]; return [ax] + [go(k[0], k[1], triesT(kd, k[0], r, k[1], l), nb) for k in K]
+    t = go(C, box, triesT(kd, C, r, box, l), (0, 0, 0)); return t, st
+def scoreE(kd, C, r, box, l):
+    """9 = closed; else the best ratio of all rules, below 0 the widths of the numbers"""
+    best = -99.
+    for nst in (0, 1):
+        try: lf, s = leafR(kd, C, r, box, l, nst)
+        except Exception: lf, s = None, -3.
+        if lf: return 9.
+        if s <= -.5:
+            try: r2, r3, sm, Y, q = lmodels(kd, C, r, box, nst); s = -.5 - min(rl_(q) + rl_(sm) + sum(rl_(y) for y in Y), 80.) / 10
+            except Exception: s = -9. - float(sum(box[1]))
+        best = max(best, s)
+        try: lt, _ = leafT2(kd, C, r, box, l, nst)
+        except Exception: lt = None
+        if lt: return 9.
+    return best
+def growE(kd, C, r, box, l, mxl):
+    st = collections.Counter(); SLOPE[0] = 'sum'
+    def half(C, box, ax, sg): c2, h2 = list(box[0]), list(box[1]); h2[ax] /= 2; c2[ax] += sg * h2[ax]; return C @ HM[ax, sg].T, (c2, h2)
+    def go(C, box, lf, na):
+        if lf: st['leaves'] += 1; st['least'] = min(st['least'] or 9., lf['ratio']); return lf
+        if st['open'] or sum(na) >= DMX or st['leaves'] >= mxl: st['open'] += 1; return None
+        best = None
+        for a in range(3):
+            if na[a] >= KAX: continue
+            T = [scoreE(kd, *half(C, box, a, sg)[:1], r, half(C, box, a, sg)[1], l) for sg in (-1, 1)]; st['tried'] += 2; v = (sum(x < 9. for x in T), -sum(min(x, 2.) for x in T), -min(T))
+            if best is None or v < best[0]: best = (v, a)
+        if best is None: st['open'] += 1; return None
+        ax = best[1]; nb = tuple(v + (j == ax) for j, v in enumerate(na)); K = [half(C, box, ax, sg) for sg in (-1, 1)]; return [ax] + [go(k[0], k[1], triesT(kd, k[0], r, k[1], l)[0], nb) for k in K]
+    t = go(C, box, triesT(kd, C, r, box, l)[0], (0, 0, 0)); return t, st
+def growT(kd, C, r, box, l):
+    """the strategies one after the other, first with few leaves, the first complete tree counts"""
+    last = None; tot = 0
+    for mxl in (min(60, MAXL), MAXL):
+        for how in os.environ.get('STRAT', 'acbd'):
+            t, st = growE(kd, C, r, box, l, mxl) if how == 'e' else growS(kd, C, r, box, l, how, mxl); tot += st['tried']
+            if not st['open']: st['how_' + how] = 1; st['tried'] = tot; return t, st
+            last = (t, st)
+        if mxl >= MAXL: break
+    last[1]['tried'] = tot; return last
+
+def leafR(kd, C, r, box, lift, nst):
+    """emit_lc's leafN with the best ratio of all rules as a measure: (leaf, score); a leaf closes at score >= RAT"""
+    k, sg = NMK[kd]
+    try: r2, r3, sm, Y, q = lmodels(kd, C, r, box, nst)
+    except Bad: return None, -1.
+    if empty(r2, r3, sm, Y[0]): return dict(QS=0, md=0, par=NOT, thr=[0, 0, 0, 1, 1], ops=(7,) * nst, mu=8, ratio=9., w=None), 9.
+    if lift < 0: Y[4], Y[5], Y[6] = -Y[4], -Y[5], -Y[6]
+    g = Y[1]; F = LeafM(k, sg, r2, r3, sm); sc = 0.
+    try: st = F.first(Y, q)
+    except Bad: return None, -.5
+    QS = int(st[0] * S64) + 1; mt = list(thr(F.sl64, -20.)[0])
+    def dat(md, par, th, mu, x, w=None): return dict(QS=QS, md=md, par=par, thr=list(th), ops=(7,) * nst, mu=mu, ratio=min(x, 9.), w=w)
+    m = F.mass(st, q * g, g)
+    if m and m[1] >= RAT: return (dat(1, NOT, mt, 0, m[1]) if m[0] == 0 else dat(0, NOT, mt, m[0], m[1])), m[1]
+    if m: sc = m[1]
+    try: b, th, x, c, W = fullw(F, st, g, q)
+    except Bad: return None, sc * .5
+    if x >= RAT: return dat(0, b, th, 0, x, W), x
+    if c is not None and x == .01: a = np.abs(c); return None, max(sc * .5, .01) / (1. + float(a[1:].sum()) / max(float(a[0]), 1e-300))
+    sc = max(sc, x)
+    if USEM:
+        try: b, th, x, c, W = fullm(F, st, g, q)
+        except Bad: x = 0.
+        if x >= RAT: return dat(0, b, th, MUY[0], x, W), x
+        sc = max(sc, x)
+    b, th, x, c = full9(F, st, g)
+    if x >= RAT: return dat(0, b, th, 9, x), x
+    return None, max(sc, x)
+def growR(kd, C, r, box, l, mxl):
+    st = collections.Counter()
+    def half(C, box, ax, sg): c2, h2 = list(box[0]), list(box[1]); h2[ax] /= 2; c2[ax] += sg * h2[ax]; return C @ HM[ax, sg].T, (c2, h2)
+    def full(C, box):
+        for nst in range(NSTMAX + 1):
+            try: lf, s = leafR(kd, C, r, box, l, nst)
+            except Exception: lf = None
+            if lf: return lf
+        return None
+    def look(C, box):
+        o = -9.
+        for nst in (0, 1):
+            try: lf, s = leafR(kd, C, r, box, l, nst)
+            except Exception: lf, s = None, -2.
+            if lf: return 9.
+            o = max(o, s)
+        return o
+    def go(C, box, lf, na):
+        if lf: st['leaves'] += 1; st['least'] = min(st['least'] or 9., lf['ratio']); return lf
+        if st['open'] or sum(na) >= DMX or st['leaves'] >= mxl: st['open'] += 1; return None
+        best = None
+        for a in range(3):
+            if na[a] >= KAX: continue
+            T = [look(*half(C, box, a, sg)) for sg in (-1, 1)]; st['tried'] += 2; v = (sum(x < 9. for x in T), -min(T), -sum(min(x, 2.) for x in T))
+            if best is None or v < best[0]: best = (v, a)
+        if best is None: st['open'] += 1; return None
+        ax = best[1]; nb = tuple(v + (j == ax) for j, v in enumerate(na)); K = [half(C, box, ax, sg) for sg in (-1, 1)]; return [ax] + [go(k[0], k[1], full(*k), nb) for k in K]
+    t = go(C, box, full(C, box), (0, 0, 0)); return t, st
+def growCD(kd, C, r, box, l):
+    """old way, then the look-ahead with few and with many leaves"""
+    if os.environ.get('SKIPL') != '1':
+        t, st = growL(kd, C, r, box, l)
+        if not st['open']: return t, st
+    for mxl in (min(60, MAXL), MAXL):
+        t, st = growR(kd, C, r, box, l, mxl)
+        if not st['open'] or mxl >= MAXL: return t, st
+    return t, st

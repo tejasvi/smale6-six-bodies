@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/slab-kills-of-one-strip`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sections.tsv.zst	843172	6a8d16e17731629ae59907458c879ecca0dc4b503160e4423208d5fe41e53047	tables.9301.tar
+data/tubes.jsonl.zst	4664008	b55ea5755bacc75e64f2d5b616e3d6bac69c27b2003f2b5b6962492612ac07a9	tables.9301.tar

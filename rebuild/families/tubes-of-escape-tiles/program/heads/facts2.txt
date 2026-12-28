@@ -1,0 +1,81 @@
+%IMPORTS%
+import WallTubeColNFv3_p1hE1f1_v1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 8000000
+
+/-! WNP_%NAME% (p1hE1f1, py/emit_colpf_n3f.py): column facts (N orientation, checked on the v3 kit, v1 names) of the fold-tube column %TABLE% row %ROW%:
+tile / face records (WUD literals) with `chkRecN` from the emitted check theorems, decided 2D-row arm checks `chkArm3`
+(side / step / end faces kind 1 OR kind 2 per segment), `colFacts : ColFactsN arms LO HI KA KB` (arms = arms3.map ArmRec3.A),
+`hrows`, `hfaces`, `hrow0v` (row-0 facts in place of the v1 `hchk`), `tiles_eq`
+(closed, bounded zero fibres, cover off `E_innerN`). -/
+
+noncomputable section
+
+namespace WNP_%NAME%
+
+open HpureE3Zone2 WallCE WallE1 WallTube WallTube2 WallTube3 WallTubeE1 WallTubeColX WallTubeColX3 WallTubeE1XK
+
+theorem andL {a b : Bool} (h : (a && b) = true) : a = true := by cases a <;> simp_all
+theorem andR {a b : Bool} (h : (a && b) = true) : b = true := by cases a <;> cases b <;> simp_all
+
+%BODY%
+
+noncomputable def arms3 : List ArmRec3 := [arm3_rp, arm3_rm, arm3_ip, arm3_im]
+
+theorem hchk3 : ∀ R ∈ arms3, chkArm3 R %BOX% = true :=
+  List.forall_mem_cons.2 ⟨chk3_rp, List.forall_mem_cons.2 ⟨chk3_rm, List.forall_mem_cons.2 ⟨chk3_ip, List.forall_mem_cons.2 ⟨chk3_im, forall_nil'⟩⟩⟩⟩
+
+theorem hrows3 : ∀ R ∈ arms3, ∀ row ∈ R.A.rows, ∀ r ∈ row, chkRecN (%LO%) (%HI%) r = true :=
+  List.forall_mem_cons.2 ⟨rp_rows_ok, List.forall_mem_cons.2 ⟨rm_rows_ok, List.forall_mem_cons.2 ⟨ip_rows_ok, List.forall_mem_cons.2 ⟨im_rows_ok, forall_nil'⟩⟩⟩⟩
+
+theorem hfaces3 : ∀ R ∈ arms3, ∀ f ∈ R.A.faces, chkRecN (%LO%) (%HI%) f = true :=
+  List.forall_mem_cons.2 ⟨rp_faces_ok, List.forall_mem_cons.2 ⟨rm_faces_ok, List.forall_mem_cons.2 ⟨ip_faces_ok, List.forall_mem_cons.2 ⟨im_faces_ok, forall_nil'⟩⟩⟩⟩
+
+/-- the column facts (N, v3 kit) of %TABLE% row %ROW% (x2 in [%KA%, %KB%], x3 D_near [%LO%, %HI%], HMIN %HMIN%; scale 2^36) -/
+
+theorem colFacts3 : ColFactsN (arms3.map ArmRec3.A) (%LO%) (%HI%) (%KA%) (%KB%) :=
+  colFactsN_of3 arms3 %BOX% (%LO%) (%HI%) (by decide) hchk3
+    (fun R hR => hrec_of_rows (hrows3 R hR)) hfaces3
+
+/-! ## v1 names (P1CLS5 E1 union kit) -/
+
+noncomputable def arms : List ArmRec := [arm_rp, arm_rm, arm_ip, arm_im]
+
+theorem arms_eq : arms3.map ArmRec3.A = arms := rfl
+
+theorem hrows : ∀ A ∈ arms, ∀ row ∈ A.rows, ∀ r ∈ row, chkRecN (%LO%) (%HI%) r = true :=
+  List.forall_mem_cons.2 ⟨rp_rows_ok, List.forall_mem_cons.2 ⟨rm_rows_ok, List.forall_mem_cons.2 ⟨ip_rows_ok, List.forall_mem_cons.2 ⟨im_rows_ok, forall_nil'⟩⟩⟩⟩
+
+theorem hfaces : ∀ A ∈ arms, ∀ f ∈ A.faces, chkRecN (%LO%) (%HI%) f = true :=
+  List.forall_mem_cons.2 ⟨rp_faces_ok, List.forall_mem_cons.2 ⟨rm_faces_ok, List.forall_mem_cons.2 ⟨ip_faces_ok, List.forall_mem_cons.2 ⟨im_faces_ok, forall_nil'⟩⟩⟩⟩
+
+/-- **the column facts** (N orientation; checked on the v3 kit) over the v1 arm list -/
+
+theorem colFacts : ColFactsN arms (%LO%) (%HI%) (%KA%) (%KB%) := colFacts3
+
+theorem r0_rp : row0Ok arm_rp = true := by decide +kernel
+
+theorem r0_rm : row0Ok arm_rm = true := by decide +kernel
+
+theorem r0_ip : row0Ok arm_ip = true := by decide +kernel
+
+theorem r0_im : row0Ok arm_im = true := by decide +kernel
+
+theorem hrow0ok : ∀ A ∈ arms, row0Ok A = true :=
+  List.forall_mem_cons.2 ⟨r0_rp, List.forall_mem_cons.2 ⟨r0_rm, List.forall_mem_cons.2 ⟨r0_ip, List.forall_mem_cons.2 ⟨r0_im, forall_nil'⟩⟩⟩⟩
+
+/-- the row-0 facts (replaces the v1 `hchk` for the union kit: `row0_valsN hchk hrec hA hj` = `hrow0v A hA j hj`) -/
+
+theorem hrow0v : ∀ A ∈ arms, ∀ j, j < A.n 0 → chkVals TE1 (A.tile 0 j).T (A.tile 0 j).V = true ∧
+    chkInZ (A.tile 0 j).T (A.tile 0 j).V = true ∧ hBOff (A.tile 0 j).T = true :=
+  fun A hA _ hj => row0_vals_of (hrows A hA) (hrow0ok A hA) hj
+
+/-- the plain tile list of the column (for the kill) -/
+theorem tiles_eq : colTiles arms = colTiles [arm_rp, arm_rm, arm_ip, arm_im] := rfl
+
+end WNP_%NAME%
+
+#print axioms WNP_%NAME%.colFacts
+#print axioms WNP_%NAME%.hrow0v

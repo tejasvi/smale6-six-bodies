@@ -1,0 +1,7 @@
+# pattern	files in the list	way	used by	options	what such a file says
+Q6J\.KD\..*	20	texts	Q6J.KX, Q6J.KP and Q6J.KT of the same side	--threads=2 ?	for one side of one tube of the sector: what it means that a box of the new coordinates is closed (Zk), and the two steps by which this follows, from the test of a piece (pieceK) and from the two halves of a box (nodeKJ)
+Q6J\.KX\..*	20	texts	Q6J.KP and Q6J.KT of the same side	--threads=2 ?	the part of the tube that lies at the corner, and the exponents of the three changes of coordinates in which it is covered (definitions only)
+Q6J\.KP\..*	424	texts	Q6J.KT of the same side	--threads=2 ?	some pieces of the trees: each piece is closed (theorems z_..), by one test in whole numbers that Lean's kernel evaluates
+Q6J\.KT\..*	20	texts	Q6J.KZ of the same side	--threads=2 ?	the pieces joined to three trees, one for each change of coordinates (theorems kP6, kR2, kR3)
+Q6J\.KZ\..*	20	texts	TJQ6 and SGL12.EdgeLeftV43 (the edge of the face)	--threads=2 ?	under the premises HLoc and HRow the corner piece of this side is closed for all end masses m0, m4 with 19 m0 <= m4, but for the ends of the kind MonoAt, which other files treat: the three trees together with a covering of the corner
+Q6J\.KitJ1	1	texts	Q6J.KP	--threads=2 ?	a copy of the test of a piece that Lean's kernel evaluates faster, with the proof that it is the same test

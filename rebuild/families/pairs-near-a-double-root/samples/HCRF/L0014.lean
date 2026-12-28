@@ -1,0 +1,166 @@
+import HCRF.L0014g00
+import HCRF.L0014g01
+import HCRF.L0014h00
+
+set_option autoImplicit false
+set_option linter.all false
+set_option exponentiation.threshold 5000
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+/-! # HCRF.L0014 (hfarCL2, input 3, hD, open pairs; gen_mixF_v1.py): the blocks of the pair certificate W0AB.T0K.R990130L65.c2 and their sign partners in `HDFIN.KW`. Standard axioms only. -/
+
+namespace HCRF.L0014
+
+section
+open C14HD (stI)
+open U0AN U0AN.G F2NG HDP1 RTKC RTHD1 HDFIN MixTMKits5 FLW494 HCLR HA1.GK HA1.GK.TM2 RT0A.P384
+open RCLOC.EdgeW (MPos)
+
+theorem nS10002_3 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.negSucc 604462909807314587353087) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1511157274518287542124543) (.ofNat 141687209933368174051328))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1416709944860892490366975) (.ofNat 177109012718944113393664))) (D := AS10002_0) rfl rfl kl iS10002_0 (pc2 := pcS10002_0) (h2 := hS10002_0) (cps2 := cpS10002_0) oS10002_0 fS10002_0 (sok_z aZS10002_1 (by decide +kernel) zZS10002_1 zS10002_2)
+theorem nS10002_6 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.ofNat 0) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1511157274518287542124543) (.ofNat 177109012718941965910016))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1416709944860892490366975) (.ofNat 212530815504517905252352))) (D := AS10002_1) rfl rfl kl iS10002_1 (pc2 := pcS10002_1) (h2 := hS10002_1) (cps2 := cpS10002_1) oS10002_1 fS10002_1 (sok_z aZS10002_4 (by decide +kernel) zZS10002_4 zS10002_5)
+theorem gS10002 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.ofNat 0) :=
+  (sok_c2 (.negSucc 604462909807314587353087) nS10002_3 nS10002_6)
+theorem nS10003_3 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.ofNat 0) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.ofNat 604462909807314587353088) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1511157274518287542124543) (.ofNat 212530815504515757768704))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1416709944860892490366975) (.ofNat 247952618290091697111040))) (D := AS10003_0) rfl rfl kl iS10003_0 (pc2 := pcS10003_0) (h2 := hS10003_0) (cps2 := cpS10003_0) oS10003_0 fS10003_0 (sok_z aZS10003_1 (by decide +kernel) zZS10003_1 zS10003_2)
+theorem gS10003 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.ofNat 0) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.ofNat 1208925819614629174706176) :=
+  (sok_c2 (.ofNat 604462909807314587353088) nS10003_3 rS10003_4)
+theorem nS10005_3 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.negSucc 302231454903657293676543) (.negSucc 604462909807314587353087) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1416709944860894637850623) (.ofNat 141687209933368174051328))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1369486280032196038230015) (.ofNat 177109012718944113393664))) (D := AS10005_0) rfl rfl kl iS10005_0 (pc2 := pcS10005_0) (h2 := hS10005_0) (cps2 := cpS10005_0) oS10005_0 fS10005_0 (sok_z aZS10005_1 (by decide +kernel) zZS10005_1 zS10005_2)
+theorem nS10005_7 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.negSucc 604462909807314587353087) (.ofNat 1208925819614629174706176) (.negSucc 302231454903657293676543) (.ofNat 0) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1416709944860894637850623) (.ofNat 177109012718941965910016))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1369486280032196038230015) (.ofNat 212530815504517905252352))) (D := AS10005_1) rfl rfl kl iS10005_1 (pc2 := pcS10005_1) (h2 := hS10005_1) (cps2 := cpS10005_1) oS10005_1 fS10005_1 (sok_z aZS10005_5 (by decide +kernel) zZS10005_5 zS10005_6)
+theorem gS10005 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.ofNat 0) (.ofNat 0) :=
+  (sok_c2 (.negSucc 604462909807314587353087) (sok_c1 (.negSucc 302231454903657293676543) nS10005_3 rS10005_4) (sok_c1 (.negSucc 302231454903657293676543) nS10005_7 rS10005_8))
+theorem nS10006_3 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.ofNat 0) (.ofNat 1208925819614629174706176) (.negSucc 302231454903657293676543) (.ofNat 604462909807314587353088) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1416709944860894637850623) (.ofNat 212530815504515757768704))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1369486280032196038230015) (.ofNat 247952618290091697111040))) (D := AS10006_0) rfl rfl kl iS10006_0 (pc2 := pcS10006_0) (h2 := hS10006_0) (cps2 := cpS10006_0) oS10006_0 fS10006_0 (sok_z aZS10006_1 (by decide +kernel) zZS10006_1 zS10006_2)
+theorem gS10006 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 0) (.ofNat 1208925819614629174706176) :=
+  (sok_c2 (.ofNat 604462909807314587353088) (sok_c1 (.negSucc 302231454903657293676543) nS10006_3 rS10006_4) rS10006_5)
+theorem gS2 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 0) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 0) :=
+  (sok_c1 (.ofNat 604462909807314587353088) rS2_1 rS2_2)
+theorem gS3 : SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 0) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 604462909807314587353088) (.ofNat 1208925819614629174706176) :=
+  (sok_c2 (.ofNat 604462909807314587353088) rS3_1 rS3_2)
+theorem nN10050_3 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.negSucc 604462909807314587353087) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1511157274518287542124543) (.ofNat 141687209933368174051328))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1416709944860892490366975) (.ofNat 177109012718944113393664))) (D := AN10050_0) rfl rfl kl iN10050_0 (pc2 := pcN10050_0) (h2 := hN10050_0) (cps2 := cpN10050_0) oN10050_0 fN10050_0 (sok_z aZN10050_1 (by decide +kernel) zZN10050_1 zN10050_2)
+theorem nN10050_6 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.ofNat 0) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1511157274518287542124543) (.ofNat 177109012718941965910016))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1416709944860892490366975) (.ofNat 212530815504517905252352))) (D := AN10050_1) rfl rfl kl iN10050_1 (pc2 := pcN10050_1) (h2 := hN10050_1) (cps2 := cpN10050_1) oN10050_1 fN10050_1 (sok_z aZN10050_4 (by decide +kernel) zZN10050_4 zN10050_5)
+theorem gN10050 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.ofNat 0) :=
+  (sok_c2 (.negSucc 604462909807314587353087) nN10050_3 nN10050_6)
+theorem nN10051_3 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.ofNat 0) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.ofNat 604462909807314587353088) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1511157274518287542124543) (.ofNat 212530815504515757768704))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1416709944860892490366975) (.ofNat 247952618290091697111040))) (D := AN10051_0) rfl rfl kl iN10051_0 (pc2 := pcN10051_0) (h2 := hN10051_0) (cps2 := cpN10051_0) oN10051_0 fN10051_0 (sok_z aZN10051_1 (by decide +kernel) zZN10051_1 zN10051_2)
+theorem gN10051 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 1208925819614629174706175) (.ofNat 0) (.ofNat 1208925819614629174706176) (.negSucc 604462909807314587353087) (.ofNat 1208925819614629174706176) :=
+  (sok_c2 (.ofNat 604462909807314587353088) nN10051_3 rN10051_4)
+theorem nN10053_3 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.negSucc 302231454903657293676543) (.negSucc 604462909807314587353087) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1416709944860894637850623) (.ofNat 141687209933368174051328))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1369486280032196038230015) (.ofNat 177109012718944113393664))) (D := AN10053_0) rfl rfl kl iN10053_0 (pc2 := pcN10053_0) (h2 := hN10053_0) (cps2 := cpN10053_0) oN10053_0 fN10053_0 (sok_z aZN10053_1 (by decide +kernel) zZN10053_1 zN10053_2)
+theorem nN10053_7 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.negSucc 604462909807314587353087) (.ofNat 1208925819614629174706176) (.negSucc 302231454903657293676543) (.ofNat 0) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1416709944860894637850623) (.ofNat 177109012718941965910016))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1369486280032196038230015) (.ofNat 212530815504517905252352))) (D := AN10053_1) rfl rfl kl iN10053_1 (pc2 := pcN10053_1) (h2 := hN10053_1) (cps2 := cpN10053_1) oN10053_1 fN10053_1 (sok_z aZN10053_5 (by decide +kernel) zZN10053_5 zN10053_6)
+theorem gN10053 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.ofNat 0) (.ofNat 0) :=
+  (sok_c2 (.negSucc 604462909807314587353087) (sok_c1 (.negSucc 302231454903657293676543) nN10053_3 rN10053_4) (sok_c1 (.negSucc 302231454903657293676543) nN10053_7 rN10053_8))
+theorem nN10054_3 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.ofNat 0) (.ofNat 1208925819614629174706176) (.negSucc 302231454903657293676543) (.ofNat 604462909807314587353088) :=
+  sok_aff (l := (b3 (.negSucc 1073741823) (.negSucc 1416709944860894637850623) (.ofNat 212530815504515757768704))) (h' := (b3 (.ofNat 4611686019501129728) (.negSucc 1369486280032196038230015) (.ofNat 247952618290091697111040))) (D := AN10054_0) rfl rfl kl iN10054_0 (pc2 := pcN10054_0) (h2 := hN10054_0) (cps2 := cpN10054_0) oN10054_0 fN10054_0 (sok_z aZN10054_1 (by decide +kernel) zZN10054_1 zN10054_2)
+theorem gN10054 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.negSucc 604462909807314587353087) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 0) (.ofNat 1208925819614629174706176) :=
+  (sok_c2 (.ofNat 604462909807314587353088) (sok_c1 (.negSucc 302231454903657293676543) nN10054_3 rN10054_4) rN10054_5)
+theorem gN11 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 0) (.negSucc 1208925819614629174706175) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 0) :=
+  (sok_c1 (.ofNat 604462909807314587353088) rN11_1 rN11_2)
+theorem gN12 : SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 0) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 604462909807314587353088) (.ofNat 1208925819614629174706176) :=
+  (sok_c2 (.ofNat 604462909807314587353088) rN12_1 rN12_2)
+
+end
+
+section
+open C14HD (stI TD NT2 i3)
+open VCHD (BRec3)
+open U0AN U0AN.G F2NG HDP1 RTKC RTHD1 HDFIN MixTMKits5 FLW494 Q2AF E1L2KT
+open RCLOC.EdgeW (MPos)
+
+noncomputable def tS4A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS4Au1
+theorem bS4A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS4 hS4 cAS4 false tS4A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS4 hS4) cAS4 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS4 hS4) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS4 hS4) loA hiA tS4A (idA false) loA hiA = true from qS4Au1b
+noncomputable def tS4B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS4Bu1
+theorem bS4B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS4 hS4 cBS4 false tS4B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS4 hS4) cBS4 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS4 hS4) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS4 hS4) loA hiA tS4B (idA false) loA hiA = true from qS4Bu1b
+theorem sS4 : HCLR.SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 604462909807314587353088) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 604462909807314587353088))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176))) l35 (c := cS4) (w := wS4) (pc2 := pcS4) (h2 := hS4) rfl bxS4 lnS4 rAS4 rBS4 bS4A bS4B
+noncomputable def tS5A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS5Au1
+theorem bS5A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS5 hS5 cAS5 false tS5A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS5 hS5) cAS5 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS5 hS5) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS5 hS5) loA hiA tS5A (idA false) loA hiA = true from qS5Au1b
+noncomputable def tS5B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS5Bu1
+theorem bS5B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS5 hS5 cBS5 false tS5B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS5 hS5) cBS5 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS5 hS5) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS5 hS5) loA hiA tS5B (idA false) loA hiA = true from qS5Bu1b
+theorem sS5 : HCLR.SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 906694364710971881029632) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 604462909807314587353088) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 906694364710971881029632) (.ofNat 0))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 604462909807314587353088))) l35 (c := cS5) (w := wS5) (pc2 := pcS5) (h2 := hS5) rfl bxS5 lnS5 rAS5 rBS5 bS5A bS5B
+noncomputable def tS6A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS6Au1
+theorem bS6A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS6 hS6 cAS6 false tS6A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS6 hS6) cAS6 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS6 hS6) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS6 hS6) loA hiA tS6A (idA false) loA hiA = true from qS6Au1b
+noncomputable def tS6B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS6Bu1
+theorem bS6B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS6 hS6 cBS6 false tS6B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS6 hS6) cBS6 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS6 hS6) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS6 hS6) loA hiA tS6B (idA false) loA hiA = true from qS6Bu1b
+theorem sS6 : HCLR.SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 302231454903657293676544) (.ofNat 1208925819614629174706176) (.ofNat 906694364710971881029632) (.ofNat 604462909807314587353088) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 302231454903657293676544))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 906694364710971881029632) (.ofNat 604462909807314587353088))) l35 (c := cS6) (w := wS6) (pc2 := pcS6) (h2 := hS6) rfl bxS6 lnS6 rAS6 rBS6 bS6A bS6B
+noncomputable def tS7A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS7Au1
+theorem bS7A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS7 hS7 cAS7 false tS7A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS7 hS7) cAS7 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS7 hS7) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS7 hS7) loA hiA tS7A (idA false) loA hiA = true from qS7Au1b
+noncomputable def tS7B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS7Bu1
+theorem bS7B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS7 hS7 cBS7 false tS7B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS7 hS7) cBS7 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS7 hS7) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS7 hS7) loA hiA tS7B (idA false) loA hiA = true from qS7Bu1b
+theorem sS7 : HCLR.SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 755578637259143234191360) (.ofNat 302231454903657293676544) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 0))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 755578637259143234191360) (.ofNat 302231454903657293676544))) l35 (c := cS7) (w := wS7) (pc2 := pcS7) (h2 := hS7) rfl bxS7 lnS7 rAS7 rBS7 bS7A bS7B
+noncomputable def tS8A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS8Au1
+theorem bS8A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS8 hS8 cAS8 false tS8A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS8 hS8) cAS8 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS8 hS8) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS8 hS8) loA hiA tS8A (idA false) loA hiA = true from qS8Au1b
+noncomputable def tS8B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qS8Bu1
+theorem bS8B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch true pcS8 hS8 cBS8 false tS8B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcS8 hS8) cBS8 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 true pcS8 hS8) (zvK (HDP1.Ch.m3k0.ch).mx1 true pcS8 hS8) loA hiA tS8B (idA false) loA hiA = true from qS8Bu1b
+theorem sS8 : HCLR.SO6 HDP1.Ch.m3k0.ch true W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 755578637259143234191360) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 906694364710971881029632) (.ofNat 151115727451828646838272) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 755578637259143234191360) (.ofNat 0))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 906694364710971881029632) (.ofNat 151115727451828646838272))) l35 (c := cS8) (w := wS8) (pc2 := pcS8) (h2 := hS8) rfl bxS8 lnS8 rAS8 rBS8 bS8A bS8B
+noncomputable def tN13A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN13Au1
+theorem bN13A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN13 hN13 cAN13 false tN13A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN13 hN13) cAN13 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN13 hN13) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN13 hN13) loA hiA tN13A (idA false) loA hiA = true from qN13Au1b
+noncomputable def tN13B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN13Bu1
+theorem bN13B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN13 hN13 cBN13 false tN13B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN13 hN13) cBN13 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN13 hN13) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN13 hN13) loA hiA tN13B (idA false) loA hiA = true from qN13Bu1b
+theorem sN13 : HCLR.SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 604462909807314587353088) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 604462909807314587353088))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176))) l35 (c := cN13) (w := wN13) (pc2 := pcN13) (h2 := hN13) rfl bxN13 lnN13 rAN13 rBN13 bN13A bN13B
+noncomputable def tN14A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN14Au1
+theorem bN14A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN14 hN14 cAN14 false tN14A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN14 hN14) cAN14 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN14 hN14) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN14 hN14) loA hiA tN14A (idA false) loA hiA = true from qN14Au1b
+noncomputable def tN14B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN14Bu1
+theorem bN14B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN14 hN14 cBN14 false tN14B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN14 hN14) cBN14 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN14 hN14) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN14 hN14) loA hiA tN14B (idA false) loA hiA = true from qN14Bu1b
+theorem sN14 : HCLR.SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 906694364710971881029632) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 604462909807314587353088) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 906694364710971881029632) (.ofNat 0))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 1208925819614629174706176) (.ofNat 604462909807314587353088))) l35 (c := cN14) (w := wN14) (pc2 := pcN14) (h2 := hN14) rfl bxN14 lnN14 rAN14 rBN14 bN14A bN14B
+noncomputable def tN15A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN15Au1
+theorem bN15A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN15 hN15 cAN15 false tN15A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN15 hN15) cAN15 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN15 hN15) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN15 hN15) loA hiA tN15A (idA false) loA hiA = true from qN15Au1b
+noncomputable def tN15B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN15Bu1
+theorem bN15B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN15 hN15 cBN15 true tN15B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN15 hN15) cBN15 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN15 hN15) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN15 hN15) loA hiA tN15B (idA true) loA hiA = true from qN15Bu1b
+theorem sN15 : HCLR.SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 302231454903657293676544) (.ofNat 1208925819614629174706176) (.ofNat 906694364710971881029632) (.ofNat 604462909807314587353088) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 302231454903657293676544))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 906694364710971881029632) (.ofNat 604462909807314587353088))) l35 (c := cN15) (w := wN15) (pc2 := pcN15) (h2 := hN15) rfl bxN15 lnN15 rAN15 rBN15 bN15A bN15B
+noncomputable def tN16A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN16Au1
+theorem bN16A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN16 hN16 cAN16 false tN16A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN16 hN16) cAN16 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN16 hN16) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN16 hN16) loA hiA tN16A (idA false) loA hiA = true from qN16Au1b
+noncomputable def tN16B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN16Bu1
+theorem bN16B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN16 hN16 cBN16 false tN16B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN16 hN16) cBN16 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN16 hN16) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN16 hN16) loA hiA tN16B (idA false) loA hiA = true from qN16Bu1b
+theorem sN16 : HCLR.SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 755578637259143234191360) (.ofNat 302231454903657293676544) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 604462909807314587353088) (.ofNat 0))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 755578637259143234191360) (.ofNat 302231454903657293676544))) l35 (c := cN16) (w := wN16) (pc2 := pcN16) (h2 := hN16) rfl bxN16 lnN16 rAN16 rBN16 bN16A bN16B
+noncomputable def tN17A : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN17Au1
+theorem bN17A : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN17 hN17 cAN17 false tN17A loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN17 hN17) cAN17 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN17 hN17) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN17 hN17) loA hiA tN17A (idA false) loA hiA = true from qN17Au1b
+noncomputable def tN17B : KP (U0AK.G1.RM AZ PFl BRec3) (Fl × Nat) := qN17Bu1
+theorem bN17B : U0AK.G1.sideM arZ pt5 ptM HDP1.Ch.m3k0.ch false pcN17 hN17 cBN17 false tN17B loA hiA = true :=
+  show kpB (rwK HDP1.Ch.m3k0.ch pcN17 hN17) cBN17 (U0AK.G1.tstM arZ pt5 ptM (HDP1.Ch.m3k0.ch).mx1 false pcN17 hN17) (zvK (HDP1.Ch.m3k0.ch).mx1 false pcN17 hN17) loA hiA tN17B (idA false) loA hiA = true from qN17Bu1b
+theorem sN17 : HCLR.SO6 HDP1.Ch.m3k0.ch false W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h p0 (WDL1.mkBoxW 0 0 0 0 0 0) ([] : List HDP1.KL2.DB) (.negSucc 1208925819614629174706175) (.ofNat 755578637259143234191360) (.ofNat 0) (.ofNat 1208925819614629174706176) (.ofNat 906694364710971881029632) (.ofNat 151115727451828646838272) :=
+  HCLR.sok_two arZ pt5 ptM K5_lok (by decide) rfl (lo := (HCLR.b3 (.negSucc 1208925819614629174706175) (.ofNat 755578637259143234191360) (.ofNat 0))) (hi := (HCLR.b3 (.ofNat 1208925819614629174706176) (.ofNat 906694364710971881029632) (.ofNat 151115727451828646838272))) l35 (c := cN17) (w := wN17) (pc2 := pcN17) (h2 := hN17) rfl bxN17 lnN17 rAN17 rBN17 bN17A bN17B
+theorem a0 : polP K10 K5 K8 W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h W0AB.T0K.R990130L65.c2_rR W0AB.T0K.R990130L65.c2_rI W0AB.T0K.R990130L65.c2_X p0 = true := by decide +kernel
+theorem kp0 (hEq : GBRest.EdgeClosed GBRest.EqCubesReg) (T : C143L1.LBox) (Rg : ℝ → ℝ → ℝ → Prop) : InKW .three (HDP1.certSet HDP1.Ch.m3k0.ch K10 K5 K8 W0AB.T0K.R990130L65.c2_pc W0AB.T0K.R990130L65.c2_h W0AB.T0K.R990130L65.c2_rR W0AB.T0K.R990130L65.c2_rI W0AB.T0K.R990130L65.c2_X T Rg) :=
+  HCLR.inKW_sok hEq HDP1.Ch.m3k0.ch K10 K5 K8 K5_lok (by decide) rfl rfl a0 (C := (WDL1.mkBoxW 0 0 0 0 0 0)) (L := ([] : List HDP1.KL2.DB)) (HCLR.sok_c1 (.ofNat 0) (HCLR.sok_c1 (.negSucc 604462909807314587353087) (HCLR.sok_c2 (.ofNat 0) gS10002 gS10003) (HCLR.sok_c2 (.ofNat 0) gS10005 gS10006)) (HCLR.sok_c2 (.ofNat 0) gS2 (HCLR.sok_c1 (.ofNat 604462909807314587353088) gS3 (HCLR.sok_c2 (.ofNat 604462909807314587353088) (HCLR.sok_c1 (.ofNat 906694364710971881029632) (HCLR.sok_c2 (.ofNat 302231454903657293676544) (HCLR.sok_c1 (.ofNat 755578637259143234191360) sS7 (HCLR.sok_c2 (.ofNat 151115727451828646838272) sS8 dS9)) sS6) sS5) sS4)))) (HCLR.sok_c1 (.ofNat 0) (HCLR.sok_c1 (.negSucc 604462909807314587353087) (HCLR.sok_c2 (.ofNat 0) gN10050 gN10051) (HCLR.sok_c2 (.ofNat 0) gN10053 gN10054)) (HCLR.sok_c2 (.ofNat 0) gN11 (HCLR.sok_c1 (.ofNat 604462909807314587353088) gN12 (HCLR.sok_c2 (.ofNat 604462909807314587353088) (HCLR.sok_c1 (.ofNat 906694364710971881029632) (HCLR.sok_c2 (.ofNat 302231454903657293676544) (HCLR.sok_c1 (.ofNat 755578637259143234191360) sN16 (HCLR.sok_c2 (.ofNat 151115727451828646838272) sN17 dN18)) sN15) sN14) sN13)))) T Rg
+
+end
+
+end HCRF.L0014
+
+#print axioms HCRF.L0014.kp0

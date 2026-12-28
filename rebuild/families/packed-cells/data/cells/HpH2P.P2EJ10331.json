@@ -1,0 +1,1 @@
+{"files": {"0": {"boxes": 1000, "flip": false, "form": 0, "settings": ["avx512"]}, "1": {"boxes": 215, "flip": false, "form": 0, "settings": ["avx512"]}, "2": {"boxes": 1000, "flip": true, "form": 0, "settings": ["avx512"]}, "3": {"boxes": 804, "flip": true, "form": 0, "settings": ["avx512"]}}, "forms": [[["RestH1Fast.PackV1"], "RestH1Fast.tileAt_ok (by decide +kernel)"]]}

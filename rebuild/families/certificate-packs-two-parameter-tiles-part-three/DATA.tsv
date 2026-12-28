@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificate-packs-two-parameter-tiles-part-three`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/numbers_p00.zst	12560050	19b3923e90eb7bda9698c355eb5898f654d1f3e3a8222062ba417a554591f82a	tables.11004.tar

@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/sentences-of-the-leaf-pieces`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/forms.xz	320264	db9ef146c68f5a985ddef7979e59dd756f99e77129136e2e3ad5eab9473e314a	tables.9604.tar

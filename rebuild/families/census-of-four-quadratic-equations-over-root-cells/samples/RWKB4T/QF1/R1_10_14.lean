@@ -1,0 +1,34 @@
+import RWKB4T.TreeF
+import RWKB4T.CensusClKA
+import RWKB4T.CensusClA
+import RWKB4T.QE1.R1_10_14.W
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+/-! RWKB4T.QF1.R1_10_14 (rwkill1 root_asm_v2): root box [1, 10, 14], FULL-census CTree assemblies (CQF = no RegY) of the classes 1w, w1, ww2. -/
+
+namespace RWKB4T.QF1.R1_10_14
+
+open RWKB4T.TT P1CN.B4
+
+theorem treeF_C1w : CTree (CQF 1 om) ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] :=
+  (CTree.leaf (fun ρ hz hpos => RWKB4T.QE1.R1_10_14.W.censusAll_C1w_L ρ hpos (RWKB4T.hrho_of_inZ ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] RWKB4T.QE1.R1_10_14.C1w.L.pc RWKB4T.QE1.R1_10_14.C1w.L.h (by decide) (by decide) ρ hz)))
+
+theorem root_FC1w : ∀ ρ : Fin 3 → ℝ, InZ ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] ρ → CQF 1 om ρ := treeF_C1w.sound
+
+theorem treeF_Cw1 : CTree (CQF om 1) ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] :=
+  (CTree.leaf (fun ρ hz hpos => RWKB4T.QE1.R1_10_14.W.censusAll_Cw1_L ρ hpos (RWKB4T.hrho_of_inZ ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] RWKB4T.QE1.R1_10_14.Cw1.L.pc RWKB4T.QE1.R1_10_14.Cw1.L.h (by decide) (by decide) ρ hz)))
+
+theorem root_FCw1 : ∀ ρ : Fin 3 → ℝ, InZ ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] ρ → CQF om 1 ρ := treeF_Cw1.sound
+
+theorem treeF_Cww2 : CTree (CQF om (om ^ 2)) ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] :=
+  (CTree.leaf (fun ρ hz hpos => RWKB4T.QE1.R1_10_14.W.censusAll_Cww2_L ρ hpos (RWKB4T.hrho_of_inZ ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] RWKB4T.QE1.R1_10_14.Cww2.L.pc RWKB4T.QE1.R1_10_14.Cww2.L.h (by decide) (by decide) ρ hz)))
+
+theorem root_FCww2 : ∀ ρ : Fin 3 → ℝ, InZ ![1199025930240, 2615094099968, 3698301546496] ![1307547049984, 2851780337664, 4033026433024] ρ → CQF om (om ^ 2) ρ := treeF_Cww2.sound
+
+end RWKB4T.QF1.R1_10_14
+
+#print axioms RWKB4T.QF1.R1_10_14.root_FC1w
+#print axioms RWKB4T.QF1.R1_10_14.root_FCw1
+#print axioms RWKB4T.QF1.R1_10_14.root_FCww2

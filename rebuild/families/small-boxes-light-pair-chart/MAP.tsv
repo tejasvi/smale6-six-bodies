@@ -1,0 +1,6 @@
+EKP3QB\.KT2aq[0-9mp]{6}n[0-9]{4}C[0-9]+	49540	program	EKP3QN.* of the same lot	--threads=1 -DElab.async=false	one small box of three mass parameters: exactly one solution of twelve equations inside stated discs, over the whole box (theorems tube, loc); in most files the polynomials of the 25 numbers that the tests use, too
+EKP3QN\.KT2aq[0-9mp]{6}n[0-9]{4}C[0-9]+	49540	program	EKP3QN.* of the same lot; EKP3QK.*	--threads=1 -DElab.async=false	theorem kill over one small box: at every zero inside its tube with masses in the region, LeafK; a tree of cubes, one kernel check on each
+EKP3QN\.KT2aq[0-9mp]{6}n[0-9]{4}C[0-9]+S[0-9]+	130492	program	EKP3QN.<the same box>	--threads=1 -DElab.async=false ?	kernel checks of some pieces of the tree of one small box
+EKP3QN\.KT2aq[0-9mp]{6}n[0-9]{4}C[0-9]+D	1703	program	EKP3QN.<the same box>	--threads=1 -DElab.async=false	older form: polynomials and tree of one small box
+EKP3QN\.KT2aq[0-9mp]{6}n[0-9]{4}Rs	3	program	EKP3QN.* of the same lot; EKP3QK.*	--threads=1 -DElab.async=false	the list of small rectangles that the files of one lot leave out
+EKP3QK\.KT2a1[0-9mp]{6}C[0-9]{4}(D|S[0-9]+)?	960	program	EKLA1.KO_*, below D3ASM1.LastThmR23, in input 33	--threads=1 -DElab.async=false	theorem kill over one box of the earlier cover (EKL7.T2a1.*), out of its own tree and the smaller boxes; its checks and data

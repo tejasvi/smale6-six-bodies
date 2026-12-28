@@ -1,0 +1,5 @@
+RCC147\.(E2p|M2|N2p|O2p|Q2p)_r[0-9]+\.Box[0-9]+	12441	program	RCC147.<leg>.Window and RCC147A.<leg>.PathC	-DElab.async=false ?	one interval of the parameter t: near a polynomial in t there is exactly one solution of the 24 real equations (box_ok)
+RCC147\.(E2p|M2|N2p|O2p|Q2p)_r[0-9]+\.Window	788	program	RCC147A.Ev.<leg>	-DElab.async=false ?	the boxes of one leg joined: a solution for every t of the leg (window)
+RCC147A\.(E2p|M2|N2p|O2p|Q2p)_r[0-9]+\.(TubeData|PathC)	1576	program	RCC147A.Items.<kind> and RCC147A.Hok.<kind>, through them RCC147A.S0 to S103	-DElab.async=false ?	the solution of one leg lies in given boxes on every slab of t (path_ok), and these boxes as numbers (TubeData)
+RCC147\.Prog\.E2wPos	1	program	all files of RCC147	-DElab.async=false ?	the 24 real equations with the parameter t, as a list of additions and multiplications
+RCC147A\.Slabs\.XSE2	1	program	all files RCC147A.<leg>.PathC and RCC147A.S0 to S103	-DElab.async=false ?	the 104 slabs of the parameter t

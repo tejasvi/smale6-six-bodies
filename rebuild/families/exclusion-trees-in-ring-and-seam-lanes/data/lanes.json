@@ -1,0 +1,2492 @@
+{
+"W0AL_a_m_o": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o\n",
+"before": "/- written by a program (lane a_m_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o\n",
+"before": "/- written by a program (lane a_m_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TGF\n\n"
+},
+"M": {
+"after": "end Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o\n",
+"before": "/- written by a program (lane a_m_o): sub-root \f split lam certificates (\u000b leaves, \u000f balls) -/\nimport @_S\nimport NSO2LamSplitOF_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o\n\nopen Smale6AllMasses.CaseIpB2.SheetS.TM2V2\nopen Smale6AllMasses.CaseIpB2.SheetS.TM2PV1\nopen Smale6AllMasses.CaseIpB2.NSTM4\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.LamSplit\n\n",
+"l": {
+"disc": "theorem ball_s\f_\u0001_\u0006 : Smale6AllMasses.CaseIpB2.NSO2.ChkO1mg3H4LF.boxCheckAllL (\u0010) (\u0011) \u0012 ((Box.mk \u0002)) = true := by decide +kernel\n",
+"first": "noncomputable def Lsq_s\f_\u0001 : List (Int × Int × Nat) := [\u000f]\ntheorem tree6_s\f_\u0001 : Smale6AllMasses.CaseIpB2.NSO2.W0A.LamQ6.lamSearch6OK (memKill Lsq_s\f_\u0001) = true := by decide +kernel\n",
+"rest": "theorem balls_s\f_\u0001 : forall x, x ∈ Lsq_s\f_\u0001 -> Smale6AllMasses.CaseIpB2.NSO2.ChkO1mg3H4LF.boxCheckAllL x.1 x.2.1 x.2.2 ((Box.mk \u0002)) = true :=\n  \u000e\ntheorem lamKill_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := by\n  intro _ _ p hnR s t psi Y hW hF hB\n  unfold RegL at hnR\n  apply hnR\n  intro hT\n  obtain ⟨_, _, _, hk6, _⟩ := hT\n  obtain ⟨hmuY, _⟩ := o_fib false p Y hF\n  rw [hmuY] at hk6\n  have hlam : norm (kappaW false p / Y) <= 1 / 6 := by\n    rw [norm_div]\n    rcases (norm_nonneg Y).eq_or_lt with h0 | hpos\n    · rw [← h0, div_zero]; norm_num\n    · rw [div_le_iff₀ hpos]; linarith\n  exact Smale6AllMasses.CaseIpB2.NSO2.LamSplitOF.split6_H4m Lsq_s\f_\u0001 ((Box.mk \u0002)) tree6_s\f_\u0001 balls_s\f_\u0001 p s t psi Y hW hF hB hlam\n\n"
+},
+"m": {
+"disc": "theorem ball_s\f_\u0001_\u0006 : Smale6AllMasses.CaseIpB2.NSO2.ChkO1mg3H2LF.boxCheckAllL (\u0010) (\u0011) \u0012 ((Box.mk \u0002)) = true := by decide +kernel\n",
+"first": "noncomputable def Lsq_s\f_\u0001 : List (Int × Int × Nat) := [\u000f]\ntheorem tree6_s\f_\u0001 : Smale6AllMasses.CaseIpB2.NSO2.W0A.LamQ6.lamSearch6OK (memKill Lsq_s\f_\u0001) = true := by decide +kernel\n",
+"rest": "theorem balls_s\f_\u0001 : forall x, x ∈ Lsq_s\f_\u0001 -> Smale6AllMasses.CaseIpB2.NSO2.ChkO1mg3H2LF.boxCheckAllL x.1 x.2.1 x.2.2 ((Box.mk \u0002)) = true :=\n  \u000e\ntheorem lamKill_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := by\n  intro _ _ p hnR s t psi Y hW hF hB\n  unfold RegL at hnR\n  apply hnR\n  intro hT\n  obtain ⟨_, _, _, hk6, _⟩ := hT\n  obtain ⟨hmuY, _⟩ := o_fib false p Y hF\n  rw [hmuY] at hk6\n  have hlam : norm (kappaW false p / Y) <= 1 / 6 := by\n    rw [norm_div]\n    rcases (norm_nonneg Y).eq_or_lt with h0 | hpos\n    · rw [← h0, div_zero]; norm_num\n    · rw [div_le_iff₀ hpos]; linarith\n  exact Smale6AllMasses.CaseIpB2.NSO2.LamSplitOF.split6_H2m Lsq_s\f_\u0001 ((Box.mk \u0002)) tree6_s\f_\u0001 balls_s\f_\u0001 p s t psi Y hW hF hB hlam\n\n"
+}
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [
+12,
+13,
+14
+],
+"discs a file": 200,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0AL_a_m_o2": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o2\n",
+"before": "/- written by a program (lane a_m_o2): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o2\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o2\n",
+"before": "/- written by a program (lane a_m_o2): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o2\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TGF2\n\n"
+},
+"M": {
+"after": "end Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o2\n",
+"before": "/- written by a program (lane a_m_o2): sub-root \f split lam certificates (\u000b leaves, \u000f balls) -/\nimport @_S\nimport NSO2LamSplitOF2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_o2\n\nopen Smale6AllMasses.CaseIpB2.SheetS.TM2V2\nopen Smale6AllMasses.CaseIpB2.SheetS.TM2PV1\nopen Smale6AllMasses.CaseIpB2.NSTM4\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.LamSplit\n\n",
+"l": {
+"disc": "theorem ball_s\f_\u0001_\u0006 : Smale6AllMasses.CaseIpB2.NSO2.ChkO1mg3H4LF2.boxCheckAllL (\u0010) (\u0011) \u0012 ((Box.mk \u0002)) = true := by decide +kernel\n",
+"first": "noncomputable def Lsq_s\f_\u0001 : List (Int × Int × Nat) := [\u000f]\ntheorem tree6_s\f_\u0001 : Smale6AllMasses.CaseIpB2.NSO2.W0A.LamQ6.lamSearch6OK (memKill Lsq_s\f_\u0001) = true := by decide +kernel\n",
+"rest": "theorem balls_s\f_\u0001 : forall x, x ∈ Lsq_s\f_\u0001 -> Smale6AllMasses.CaseIpB2.NSO2.ChkO1mg3H4LF2.boxCheckAllL x.1 x.2.1 x.2.2 ((Box.mk \u0002)) = true :=\n  \u000e\ntheorem lamKill_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := by\n  intro _ _ p hnR s t psi Y hW hF hB\n  unfold RegL at hnR\n  apply hnR\n  intro hT\n  obtain ⟨_, _, _, hk6, _⟩ := hT\n  obtain ⟨hmuY, _⟩ := o_fib false p Y hF\n  rw [hmuY] at hk6\n  have hlam : norm (kappaW false p / Y) <= 1 / 6 := by\n    rw [norm_div]\n    rcases (norm_nonneg Y).eq_or_lt with h0 | hpos\n    · rw [← h0, div_zero]; norm_num\n    · rw [div_le_iff₀ hpos]; linarith\n  exact Smale6AllMasses.CaseIpB2.NSO2.LamSplitOF2.split6_H4m Lsq_s\f_\u0001 ((Box.mk \u0002)) tree6_s\f_\u0001 balls_s\f_\u0001 p s t psi Y hW hF hB hlam\n\n"
+},
+"m": {
+"disc": "theorem ball_s\f_\u0001_\u0006 : Smale6AllMasses.CaseIpB2.NSO2.ChkO1mg3H2LF2.boxCheckAllL (\u0010) (\u0011) \u0012 ((Box.mk \u0002)) = true := by decide +kernel\n",
+"first": "noncomputable def Lsq_s\f_\u0001 : List (Int × Int × Nat) := [\u000f]\ntheorem tree6_s\f_\u0001 : Smale6AllMasses.CaseIpB2.NSO2.W0A.LamQ6.lamSearch6OK (memKill Lsq_s\f_\u0001) = true := by decide +kernel\n",
+"rest": "theorem balls_s\f_\u0001 : forall x, x ∈ Lsq_s\f_\u0001 -> Smale6AllMasses.CaseIpB2.NSO2.ChkO1mg3H2LF2.boxCheckAllL x.1 x.2.1 x.2.2 ((Box.mk \u0002)) = true :=\n  \u000e\ntheorem lamKill_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := by\n  intro _ _ p hnR s t psi Y hW hF hB\n  unfold RegL at hnR\n  apply hnR\n  intro hT\n  obtain ⟨_, _, _, hk6, _⟩ := hT\n  obtain ⟨hmuY, _⟩ := o_fib false p Y hF\n  rw [hmuY] at hk6\n  have hlam : norm (kappaW false p / Y) <= 1 / 6 := by\n    rw [norm_div]\n    rcases (norm_nonneg Y).eq_or_lt with h0 | hpos\n    · rw [← h0, div_zero]; norm_num\n    · rw [div_le_iff₀ hpos]; linarith\n  exact Smale6AllMasses.CaseIpB2.NSO2.LamSplitOF2.split6_H2m Lsq_s\f_\u0001 ((Box.mk \u0002)) tree6_s\f_\u0001 balls_s\f_\u0001 p s t psi Y hW hF hB hlam\n\n"
+}
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [
+12,
+13
+],
+"discs a file": 200,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0AL_a_m_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_z\n",
+"before": "/- written by a program (lane a_m_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_z\n",
+"before": "/- written by a program (lane a_m_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TA\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0AL_a_m_z2": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_z2\n",
+"before": "/- written by a program (lane a_m_z2): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_z2\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_z2\n",
+"before": "/- written by a program (lane a_m_z2): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_z2\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TA\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TZ2\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TZ3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TZ4\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [
+16,
+17,
+18
+],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0AL_a_m_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_zb\n",
+"before": "/- written by a program (lane a_m_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_zb\n",
+"before": "/- written by a program (lane a_m_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TA\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TB\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0AL_a_m_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_zz\n",
+"before": "/- written by a program (lane a_m_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_zz\n",
+"before": "/- written by a program (lane a_m_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_m_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TA\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0AL_a_p_o": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o\n",
+"before": "/- written by a program (lane a_p_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o\n",
+"before": "/- written by a program (lane a_p_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TGF\n\n"
+},
+"M": {
+"after": "end Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o\n",
+"before": "/- written by a program (lane a_p_o): sub-root \f split lam certificates (\u000b leaves, \u000f balls) -/\nimport @_S\nimport NSO2LamSplitOF_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o\n\nopen Smale6AllMasses.CaseIpB2.SheetS.TM2V2\nopen Smale6AllMasses.CaseIpB2.SheetS.TM2PV1\nopen Smale6AllMasses.CaseIpB2.NSTM4\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.LamSplit\n\n",
+"l": {
+"disc": "theorem ball_s\f_\u0001_\u0006 : Smale6AllMasses.CaseIpB2.NSO2.ChkO1pg3H4LF.boxCheckAllL (\u0010) (\u0011) \u0012 ((Box.mk \u0002)) = true := by decide +kernel\n",
+"first": "noncomputable def Lsq_s\f_\u0001 : List (Int × Int × Nat) := [\u000f]\ntheorem tree6_s\f_\u0001 : Smale6AllMasses.CaseIpB2.NSO2.W0A.LamQ6.lamSearch6OK (memKill Lsq_s\f_\u0001) = true := by decide +kernel\n",
+"rest": "theorem balls_s\f_\u0001 : forall x, x ∈ Lsq_s\f_\u0001 -> Smale6AllMasses.CaseIpB2.NSO2.ChkO1pg3H4LF.boxCheckAllL x.1 x.2.1 x.2.2 ((Box.mk \u0002)) = true :=\n  \u000e\ntheorem lamKill_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := by\n  intro _ _ p hnR s t psi Y hW hF hB\n  unfold RegL at hnR\n  apply hnR\n  intro hT\n  obtain ⟨_, _, _, hk6, _⟩ := hT\n  obtain ⟨hmuY, _⟩ := o_fib true p Y hF\n  rw [hmuY] at hk6\n  have hlam : norm (kappaW true p / Y) <= 1 / 6 := by\n    rw [norm_div]\n    rcases (norm_nonneg Y).eq_or_lt with h0 | hpos\n    · rw [← h0, div_zero]; norm_num\n    · rw [div_le_iff₀ hpos]; linarith\n  exact Smale6AllMasses.CaseIpB2.NSO2.LamSplitOF.split6_H4p Lsq_s\f_\u0001 ((Box.mk \u0002)) tree6_s\f_\u0001 balls_s\f_\u0001 p s t psi Y hW hF hB hlam\n\n"
+},
+"m": {
+"disc": "theorem ball_s\f_\u0001_\u0006 : Smale6AllMasses.CaseIpB2.NSO2.ChkO1pg3H2LF.boxCheckAllL (\u0010) (\u0011) \u0012 ((Box.mk \u0002)) = true := by decide +kernel\n",
+"first": "noncomputable def Lsq_s\f_\u0001 : List (Int × Int × Nat) := [\u000f]\ntheorem tree6_s\f_\u0001 : Smale6AllMasses.CaseIpB2.NSO2.W0A.LamQ6.lamSearch6OK (memKill Lsq_s\f_\u0001) = true := by decide +kernel\n",
+"rest": "theorem balls_s\f_\u0001 : forall x, x ∈ Lsq_s\f_\u0001 -> Smale6AllMasses.CaseIpB2.NSO2.ChkO1pg3H2LF.boxCheckAllL x.1 x.2.1 x.2.2 ((Box.mk \u0002)) = true :=\n  \u000e\ntheorem lamKill_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := by\n  intro _ _ p hnR s t psi Y hW hF hB\n  unfold RegL at hnR\n  apply hnR\n  intro hT\n  obtain ⟨_, _, _, hk6, _⟩ := hT\n  obtain ⟨hmuY, _⟩ := o_fib true p Y hF\n  rw [hmuY] at hk6\n  have hlam : norm (kappaW true p / Y) <= 1 / 6 := by\n    rw [norm_div]\n    rcases (norm_nonneg Y).eq_or_lt with h0 | hpos\n    · rw [← h0, div_zero]; norm_num\n    · rw [div_le_iff₀ hpos]; linarith\n  exact Smale6AllMasses.CaseIpB2.NSO2.LamSplitOF.split6_H2p Lsq_s\f_\u0001 ((Box.mk \u0002)) tree6_s\f_\u0001 balls_s\f_\u0001 p s t psi Y hW hF hB hlam\n\n"
+}
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [
+12,
+13
+],
+"discs a file": 200,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0AL_a_p_o2": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o2\n",
+"before": "/- written by a program (lane a_p_o2): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o2\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o2\n",
+"before": "/- written by a program (lane a_p_o2): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o2\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TGF2\n\n"
+},
+"M": {
+"after": "end Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o2\n",
+"before": "/- written by a program (lane a_p_o2): sub-root \f split lam certificates (\u000b leaves, \u000f balls) -/\nimport @_S\nimport NSO2LamSplitOF2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_o2\n\nopen Smale6AllMasses.CaseIpB2.SheetS.TM2V2\nopen Smale6AllMasses.CaseIpB2.SheetS.TM2PV1\nopen Smale6AllMasses.CaseIpB2.NSTM4\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.LamSplit\n\n",
+"l": {
+"disc": "theorem ball_s\f_\u0001_\u0006 : Smale6AllMasses.CaseIpB2.NSO2.ChkO1pg3H4LF2.boxCheckAllL (\u0010) (\u0011) \u0012 ((Box.mk \u0002)) = true := by decide +kernel\n",
+"first": "noncomputable def Lsq_s\f_\u0001 : List (Int × Int × Nat) := [\u000f]\ntheorem tree6_s\f_\u0001 : Smale6AllMasses.CaseIpB2.NSO2.W0A.LamQ6.lamSearch6OK (memKill Lsq_s\f_\u0001) = true := by decide +kernel\n",
+"rest": "theorem balls_s\f_\u0001 : forall x, x ∈ Lsq_s\f_\u0001 -> Smale6AllMasses.CaseIpB2.NSO2.ChkO1pg3H4LF2.boxCheckAllL x.1 x.2.1 x.2.2 ((Box.mk \u0002)) = true :=\n  \u000e\ntheorem lamKill_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := by\n  intro _ _ p hnR s t psi Y hW hF hB\n  unfold RegL at hnR\n  apply hnR\n  intro hT\n  obtain ⟨_, _, _, hk6, _⟩ := hT\n  obtain ⟨hmuY, _⟩ := o_fib true p Y hF\n  rw [hmuY] at hk6\n  have hlam : norm (kappaW true p / Y) <= 1 / 6 := by\n    rw [norm_div]\n    rcases (norm_nonneg Y).eq_or_lt with h0 | hpos\n    · rw [← h0, div_zero]; norm_num\n    · rw [div_le_iff₀ hpos]; linarith\n  exact Smale6AllMasses.CaseIpB2.NSO2.LamSplitOF2.split6_H4p Lsq_s\f_\u0001 ((Box.mk \u0002)) tree6_s\f_\u0001 balls_s\f_\u0001 p s t psi Y hW hF hB hlam\n\n"
+}
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [
+12,
+13
+],
+"discs a file": 200,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0AL_a_p_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_z\n",
+"before": "/- written by a program (lane a_p_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_z\n",
+"before": "/- written by a program (lane a_p_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TA\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0AL_a_p_z2": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_z2\n",
+"before": "/- written by a program (lane a_p_z2): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_z2\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_z2\n",
+"before": "/- written by a program (lane a_p_z2): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_z2\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TA\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TZ2P\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TZ3P\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [
+16,
+17,
+18
+],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0AL_a_p_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_zb\n",
+"before": "/- written by a program (lane a_p_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_zb\n",
+"before": "/- written by a program (lane a_p_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TA\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TB\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0AL_a_p_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_zz\n",
+"before": "/- written by a program (lane a_p_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_zz\n",
+"before": "/- written by a program (lane a_p_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0A.L_a_p_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A\nopen Smale6AllMasses.CaseIpB2.NSO2.W0A.TA\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 64,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_cr0_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_cr0_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_cr0_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_cr1_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_cr1_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_cr1_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_cr2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_cr2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_cr2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_cr3_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_cr3_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_cr3_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_o": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0TL_x_b1r_m_t10_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t10_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t10_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_t11_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t11_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t11_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_t12_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t12_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t12_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_t1_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t1_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t1_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_t1_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t1_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t1_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_t2_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t2_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t2_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_t2_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t2_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t2_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_m_t2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_m_t2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_m_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_cr0_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_cr0_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_cr0_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_cr1_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_cr1_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_cr1_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_cr2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_cr2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_cr2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_cr3_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_cr3_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_cr3_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_o": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0TL_x_b1r_p_t10_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t10_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t10_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_t11_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t11_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t11_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_t12_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t12_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t12_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_t1_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t1_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t1_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_t1_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t1_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t1_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_t2_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t2_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t2_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_t2_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t2_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t2_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b1r_p_t2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b1r_p_t2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b1r_p_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T9\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_cr0_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_cr0_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_cr0_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_cr1_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_cr1_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_cr1_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_cr2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_cr2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_cr2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_cr3_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_cr3_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_cr3_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_o": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0TL_x_b2_m_t10_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t10_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t10_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_t11_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t11_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t11_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_t12_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t12_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t12_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_t1_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t1_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t1_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_t1_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t1_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t1_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_t2_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t2_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t2_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_t2_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t2_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t2_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_m_t2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_m_t2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_m_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_cr0_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_cr0_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_cr0_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_cr1_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_cr1_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_cr1_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_cr2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_cr2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_cr2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_cr3_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_cr3_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_cr3_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_o": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0TL_x_b2_p_o:2": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 4.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_t10_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t10_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t10_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_t11_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t11_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t11_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_t12_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t12_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t12_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_t1_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t1_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t1_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_t1_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t1_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t1_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_t2_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t2_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t2_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_t2_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t2_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t2_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b2_p_t2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b2_p_t2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b2_p_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_cr0_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_cr0_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_cr0_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_cr1_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_cr1_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_cr1_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_cr2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_cr2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_cr2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_cr3_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_cr3_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_cr3_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_o": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0TL_x_b3_m_o:2": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 4.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_t10_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t10_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t10_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_t11_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t11_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t11_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_t12_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t12_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t12_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_t1_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t1_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t1_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_t1_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t1_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t1_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_t2_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t2_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t2_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_t2_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t2_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t2_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_m_t2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_m_t2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 false) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_m_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_cr0_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_cr0_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr0_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_cr0_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr0_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_cr1_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_cr1_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr1_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_cr1_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr1_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_cr2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_cr2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_cr2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_cr3_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_cr3_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr3_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_cr3_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_cr3_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_o": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 4.0,
+"warm": [
+1,
+2,
+3,
+5
+]
+},
+"W0TL_x_b3_p_o:2": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_o): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_o\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_o): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibO true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_o\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T8w\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 4.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_t10_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t10_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t10_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t10_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t10_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_t11_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t11_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t11_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t11_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t11_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_t12_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t12_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t12_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t12_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t12_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_t1_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t1_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t1_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t1_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t1_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_t1_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t1_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t1_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t1_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t1_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_t2_z": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t2_z): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_z\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t2_z): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_z\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_t2_z_zb": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t2_z_zb): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_z_zb\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t2_z_zb): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZ true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_z_zb\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T5\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 1000000000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+},
+"W0TL_x_b3_p_t2_zz": {
+"C": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t2_zz): sub-root \f certificates \u0007..\b (\u000b chunks) -/\nimport @_S\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\n",
+"line": "kdecide_theorem cert_s\f_\u0001 : chkL (Box.mk \u0002) \u0004 (unpackT \u0003) = (true, [\u0005])\n"
+},
+"G": {
+"after": "\nend Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_zz\n",
+"before": "/- (2026-12-12): GENERATED by w0t_emit_v4.py (lane x_b3_p_t2_zz): sub-root \f glue \u0006 -/\n",
+"last": "\ntheorem oks_\f : forall e, Nat.testBit 255 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) := ok_s\f_\u0001\n",
+"line": "theorem ok_s\f_\u0001 : forall e, Nat.testBit \u0004 e = true -> KillOKW0b 6 (FibZZ2 true) RegL (Box.mk \u0002) :=\n  chunkL _ _ _ _ cert_s\f_\u0001 \u000e\n",
+"open": "\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.W0T.L_x_b3_p_t2_zz\n\nopen Smale6AllMasses.CaseIpB2.NSO2\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.Iface\nopen Smale6AllMasses.CaseIpB2.NSDFormGb\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3\nopen Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.T3\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZO\nopen Smale6AllMasses.CaseIpB2.NSO2.W0T.ZZp\n\n"
+},
+"box": "(Box.mk \u0002)",
+"certificates a file": 120,
+"dear": [],
+"discs a file": 0,
+"joins a file": 5000,
+"limit": 8.0,
+"warm": [
+2,
+3,
+5,
+6
+]
+}
+}

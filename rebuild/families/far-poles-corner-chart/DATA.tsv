@@ -1,0 +1,22 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/far-poles-corner-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv	11208087	d7e7984e0195cf61feae96a9706e3c060305ec05edf7014fe96b7ff1f12ea88f	tables.10309.tar
+data/edge_v1.tsv	299926	44f309ab55ea6c7a0d279eae2596160503ddc3fd787854f407f9dc16eed2da29	tables.10309.tar
+data/orders.tsv	532755	5aaef51889a149ec8166807546afe07b95f2cacba45ebe0e3afcbfab72716e4d	tables.10309.tar
+data/texts/FarPoleP1/FB/R19_C0912_bb_11.lean	75433	458f8e11f83d7c7db1e19e228805794f886920b1ebdc94ce7b072c03d66477d5	tables.10309.tar
+data/texts/FarPoleP1/FB/R19_C1010_bbbaa_1w.lean	80031	b1bec827336e6d8b37b3d356b9ca2372387ffa7dc880cff90d74bf4ca0562967	tables.10309.tar
+data/texts/FarPoleP1/FB/R19_C1107_baaaaaa_w1.lean	79967	d5b25b0bb2edaf807b191dbb16522fb3ae6d952943ac0f65de8837e5c1719bf0	tables.10309.tar
+data/texts/FarPoleP1/FB/R20_C0914_bab_ww.lean	81328	29a43b48e2636482b92d7a053c951dcc367b491786a55af3944d1a92b4bdfed7	tables.10309.tar
+data/texts/FarPoleP1/FB/R20_C0914_bbaa_11.lean	71683	bfaa66625be4ecc6fd3c2b0eccb4620c9d1d3eb27d9a3399eefc37c2988a05e0	tables.10309.tar
+data/texts/FarPoleP1/FB/R22_C1009_bbaaabb_ww2.lean	76492	c1aa6b11c5308129bcd6deaf1d0c541e95960ae965be01244caf1a49da3ca50c	tables.10309.tar
+data/texts/FarPoleP1/FB/R22_C1106_abaaaa_ww.lean	81106	5f65c52c52bcc851c546978766392b322e4ff5baa35b1260f678da99f431f66d	tables.10309.tar
+data/texts/FarPoleP1/FB/S1_C1015_aabababb_ww.lean	81149	bd4269c55fcdd194745a7752015b878d4a1cab23ddf87d7aa8aebb96ce1b016c	tables.10309.tar
+data/texts/FarPoleP1/PO/B0a_C0422_bbbaaaabb_ww.lean	50194	af44cca980a86573671971e584023f7cf31fdddb806deaac55a64c1528fd12ed	tables.10309.tar
+data/texts/FarPoleP1/PO/B2a_C0146_aaaaabb_ww.lean	51625	716b4175a834b4224fc3ac11c39dd6e115d7ca498c39e9dc6f50d90c82ef3c70	tables.10309.tar
+data/texts/FarPoleP1/PO/B3a_C0050_baaabbb_ww.lean	51496	92210c9ee4dabe6b47340cb86079146d81f1d5a8b9aee5cacd70fa25670ff6a5	tables.10309.tar
+data/texts/FarPoleP1/PO/B3b_C0034_baabbba_ww.lean	51705	47af871bd295fd7e2c1c2df0d58b0a7ec3be955e8e4f0932c5312c3da5de3139	tables.10309.tar
+data/texts/FarPoleP1/PO/B3b_C0034_babaaba_ww.lean	51625	f1dbf637af87ecbd45934de596f7f357648a9750447f7f1edf611931976dd30f	tables.10309.tar
+data/texts/FarPoleP1/PO/B3b_C0034_bababba_ww.lean	51663	1d1bd0965a3abf65fc75add51b3a603cf1630528ccc8e316375ecfd45d8eceba	tables.10309.tar
+data/texts/FarPoleP1/PO/B3b_C0043_ababbab_ww.lean	51671	a660ce7efccb3c089cd4ebda12a81adfffa288e75867b7c0fc80edb7a80c8bb4	tables.10309.tar
+program/po_zs_trees.py	75525	09d246b6dde9944615e0f1fa461f28bbe51d02f0d8eea4d57ba14d30ea3ca536	tables.10309.tar
+samples/FarPoleP1/FB/R17_C0227_a_ww.lean	81513	7ece189c3ae9eab61f495b32489b4e42dbf79b016fa878c6b484219da686988c	tables.10309.tar

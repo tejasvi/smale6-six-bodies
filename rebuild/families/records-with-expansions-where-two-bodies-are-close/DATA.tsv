@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/records-with-expansions-where-two-bodies-are-close`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/NPTS1.xz	14695088	273d5ac5be62c5edbf55ea1a7e84f7016146f2b7d3fbf943100520fd46aa5a39	tables.10604.tar
+data/NPTS2.xz	18434000	6dcef52f779693f16c20af8f074b3502ee7882a95d33f1b666420f8e67594527	tables.10604.tar
+data/NPTS3.xz	23689380	a043e9d576bc72bbb9548d1e439665c2ba3ab7487675f5a6c9b59af19e00768b	tables.10604.tar
+data/NPTS3P.xz	45987464	254ff7d31226e63556a88ba12b1a82435aee58a34165b625112c2b75b8ba9c69	tables.10604.tar
+samples/NPTS1/EM3/L714N2/B000.lean	729739	b612ed92bc9d3ab0ae9e09243a4b1818c970a73210d62a1b1fc8087d3fcb2cda	tables.10604.tar
+samples/NPTS3P/PR7HN1W102/P2106/B4.lean	1119938	5e1530b35ae960554f5e5561602e811c2fd3f0cfdb9caeac7b6a8699d7e0242d	tables.10604.tar

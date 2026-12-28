@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/end-pieces-near-the-escape-surface-from-their-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/lines.xz	8949176	0732077060466814ff39afd413befc7c7a71cd1285e8fe508d8953bffa52d2b4	tables.11004.tar

@@ -1,0 +1,30 @@
+/- {{name}}: from the statements about its {{count}} parts to the statement about the whole box.
+   A small tree of cuts says how the parts fill the box. -/
+import NoSpecCacheV1
+import NSVGZTop_v1
+import NSVGZIface_v1
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSVGZ.Prod.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+open Smale6AllMasses.CaseIpB2.NSVGZ
+
+def gbox : Box := {{box}}
+
+def gtree : NSTree := {{tree}}
+
+theorem ok (Dom : NSDFormPoint -> Prop) (W0 : Real) (Reg : NSDFormPoint -> Prop) (H : Smale6AllMasses.CaseIpB2.NSVGZ.RL.RegHB2AR8 Dom W0 Reg) : KillOKGZ Dom W0 1 Reg gbox :=
+  Smale6AllMasses.CaseIpB2.NSVGZ.Top.top_sound_list (fun B => KillOKGZ Dom W0 1 Reg B)
+    (fun B ax hl hu => killOKGZ_split Dom W0 1 Reg B ax hl hu) gtree gbox
+{{list}}
+    (by decide +kernel)
+{{proof}}
+
+end Smale6AllMasses.CaseIpB2.NSVGZ.Prod.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSVGZ.Prod.{{name}}.ok

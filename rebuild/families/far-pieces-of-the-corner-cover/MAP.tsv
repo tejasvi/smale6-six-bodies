@@ -1,0 +1,4 @@
+NPFR\.PR[0-9A-Z]+\.P[0-9]+[A-Za-z0-9]*\.R[0-9]+	13580	program	G1NPA.TOP.UAV1	-DElab.async=false ?	up to 30 tube records of one far piece; for each the kernel computes the tube test, the shape of the tube, and that a killing quantity and a phase quantity are positive on it
+NPFR\.PR[0-9A-Z]+\.P[0-9]+[A-Za-z0-9]*\.UD	3395	program	G1NPA.TOP.UAV1	-DElab.async=false ?	the tube of one further quantity U over the parameter box of a far piece: the kernel computes the tube test and it answers yes
+NPFR\.PR[0-9A-Z]+\.P[0-9]+[A-Za-z0-9]*\.Piece	3395	program	G1NPA.TOP.UAV1	-DElab.async=false ?	the records of one far piece put together: theorem piece over a box of the three parameters w, q, t
+NPFR\.RR[0-9A-Z]+\.B[0-9]+L[0-9]+[A-Za-z0-9]*	1749	program	G1NPA.TOP.UAV1	-DElab.async=false ?	one leaf of the corner cover is led to a far piece: the point of the leaf lies in the family that the piece treats

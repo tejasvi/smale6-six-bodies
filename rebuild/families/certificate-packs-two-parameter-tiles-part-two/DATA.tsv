@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificate-packs-two-parameter-tiles-part-two`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/numbers_p00.zst	5386414	86a1a09286ebaf23384fe3976269934197e107975f3bfd061b9ccd13b1916a29	tables.11004.tar
+data/numbers_p01.zst	3897495	b549194c2c4cd1af71e325fbede711057cd665816a8ce96a65a5fe05429902e8	tables.11004.tar
+data/numbers_p02.zst	1383872	5199742f67a6b540c3879c0fb0d3d7b53585c02906edea7141f0de1649b36daf	tables.11004.tar
+data/numbers_p03.zst	3106759	56ee9e35300486d04194b2490c4e3edf9e516aaaac25241726474f343ced504e	tables.11004.tar
+data/numbers_p04.zst	2162578	85386958216b7a6b4f1607da5cf756e224c367325d6f7331d3a26f374d83421e	tables.11004.tar
+data/numbers_p05.zst	1106212	12c9eb4d895f07fb643b41b3c97dd3c724435fdcf3ef391e5883078d6bd99db8	tables.11004.tar
+data/skeleton_l00.zst	709804	fc3a78739f5e109cdbc1101a2ee32e70cd89cfd6e7ba5bb3f024c8edad9bd28a	tables.11004.tar
+data/skeleton_l01.zst	432289	3c2098f9ea97cff4863c1f572ec571a9589c24d6d93dd08205eb58153bb29214	tables.11004.tar
+samples/KCPOE1/Prod/fcc2_w2_k25.lean	318535	bc8cf8034c2957ff512f864995966a4da558ffcec6036cbb74eaa1a239d32183	tables.11004.tar

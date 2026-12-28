@@ -1,0 +1,5 @@
+PPBX\.OW\..*	5182	texts	D3ASM1.Stage.PBV1	-DElab.async=false ?	who owns the points of the pieces of one leaf: the group of records that the covering theorem asks for, with its digits and its test
+PPBX\.OC\..*	6520	texts	D3ASM1.Stage.PBV1	-DElab.async=false ?	in one leaf the records that have to be apart are apart (pairs, widened boxes)
+PPBX\.OF\..*	8475	texts	D3ASM1.Stage.PBV1	-DElab.async=false ?	the pieces of one leaf for the cover, with the certificates that exclude a solution on a face
+PPBX\.O\..*	10364	texts	D3ASM1.Stage.PBV1	-DElab.async=false ?	the records of one leaf as data, with their tests and what follows from these
+PPBX\.(?!OW\.|OC\.|OF\.|O\.).*	584	texts	D3ASM1.Stage.PBV1	-DElab.async=false ?	the kinds of faces as lists of operations, and glue between the files above

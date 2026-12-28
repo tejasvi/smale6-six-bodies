@@ -1,0 +1,14 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certified-cells-from-box-and-differences`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells-00.xz	1848952756	98e327917ac7fd22bbcd798dce1665701f8bbde463624e4f27bd3b18a4be5330	certified-cells-from-box-and-differences.cells-00.xz
+data/cells-01.xz	1882995220	59f5fa942f9d7314f4a3529f93e50913d8d97336937a490743749655f44314f3	certified-cells-from-box-and-differences.cells-01.xz
+data/cells-02.xz	1863134040	d65123dd042a6dc1ba762bf77213a31af1a19daefffa4f09653063adb24a1930	certified-cells-from-box-and-differences.cells-02.xz
+data/cells-03.xz	1887552148	b1110c19b58316dc59de479486c66b1b48b6cfa52d691a2fc3384e4f6fd8cfe4	certified-cells-from-box-and-differences.cells-03.xz
+data/cells-04.xz	1861312688	21e20a871d17277d41a69c377510424512e70f028139b213be824bf8e83d6579	certified-cells-from-box-and-differences.cells-04.xz
+data/cells-05.xz	1868464372	a721cc27c319680488325a1a4410ca17ee4654f3c438b2c76c0b8a7bbd28f700	certified-cells-from-box-and-differences.cells-05.xz
+data/cells-06.xz	1032077112	3fcae5362afcb395ff3f866b8389b15c8cc538ef71a856bf5ade73dc4dd221b3	certified-cells-from-box-and-differences.cells-06.xz
+data/cells-07.xz	325610224	a9d1dbc1f662edb1b720ce6f205225a66240dab0106a6e5a782d3d27e30283e8	tables.9301.tar
+data/new_sums.tsv.xz	3945516	1fe79ea38098329cf21619bf2d7480b3ef6a73cbc90c9ddc855195bcc2b24caf	tables.9301.tar
+samples/T9PH2/CB/BLpBaZ3MC/Ps11y.lean	408856	0d5cfb3d64a1c9cb1856e160640dd35b3df60a258d5bdde522aca4381bdd6622	tables.9301.tar
+samples/T9PH2/CB/CpRgC/Q9bpRgnP2.lean	394137	5f997b562c96568bf9e7e6e74951d5a47e07c34e4e6b6bb72cc2f1a1b182acea	tables.9301.tar
+samples/T9PH2/CB/T13ktC/T13O0597ksP0.lean	3523983	33d492313bf68b5f894ae8d7c31358012c4fc54eb337e265da71b2c9bf26eaed	tables.9301.tar

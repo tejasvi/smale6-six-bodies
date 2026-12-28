@@ -1,0 +1,6 @@
+D3ASM1\.NPGS\.(?:N|F|FT|FTb)\..*	919	texts	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14, RGK1.D3R4CertsRNXV1	-DElab.async=false ?	some hundred owners of records as one proposition (a definition)
+D3ASM1\.NPGS\.(?:NP|FP)\..*	670	texts	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14, RGK1.D3R4CertsRNXV1	-DElab.async=false ?	the proof of such a proposition from the modules of the records
+D3ASM1\.StripS\..*	70	texts	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14, RGK1.D3R4CertsRNXV1	-DElab.async=false ?	forty strip pieces as one proposition (a definition)
+D3ASM1\.StripP\..*	68	texts	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14, RGK1.D3R4CertsRNXV1	-DElab.async=false ?	the proof of such a proposition
+D3ASM1\.PPLeaf[A-Za-z0-9]*	761	texts	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14, RGK1.D3R4CertsRNXV1	-DElab.async=false ?	the route groups of one leaf of records as one object for the cover
+D3ASM1\.(?!NPGS\.(?:N|F|FT|FTb|NP|FP)\.|StripS\.|StripP\.|PPLeaf[A-Za-z0-9]*$).*	356	texts	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14, RGK1.D3R4CertsRNXV1	-DElab.async=false ?	interface, covers, lemmas and glue; the last ones are the stages of the part (names D3ASM1.Stage..)

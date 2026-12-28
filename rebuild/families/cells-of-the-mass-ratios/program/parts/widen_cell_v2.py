@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""widen_cell_v2.py CELL.pkl.gz OUT.pkl.gz NP [CMAX2=16] [CMAX3=16] [NEED.tsv ID] (NEED.tsv of the cell generator: name of a box, error of every unknown at the best point: only these boxes, every tube at least twice the error, the others follow with r = max(r, 1.05 image) until the exact test holds) ; the outer radii of the boxes with two and with THREE zeros of a cell file in a usual chart (P, Z0..Z3, S..) are made larger, by a factor 16, 8, 4 or 2,
+as far as the kernel's own exact test (pk2fast: normA, normB, test) passes with room (worst < .9); same centres, same inverse.  Why: the search certifies a box with the smallest radii that pass; small one-zero boxes have a floor from the rounding, and next to a surface T (or a fold) the quotients of their differences
+are less exact than the narrow tube, so that no contact is found (generator code 3).  Each old certificate is tested first with the rows written here: its inner radii must come out equal, else the box stays as it is.  Lean checks every certificate in full.
+Needs FWZPIN = zenv/zpin (pk2fast in it).  Prints counts and factors."""
+import sys, os, gzip, pickle, collections, tempfile
+sys.set_int_max_str_digits(0)
+import numpy as np
+PIN = os.environ['FWZPIN']; sys.path[:0] = [PIN, PIN + '/pk2fast', os.path.dirname(os.path.abspath(__file__))]
+import pk2fast_v3 as V, pk2fast_v4 as F4
+import multiprocessing as mp
+ROWS2 = '''import importlib.util, os
+_s = importlib.util.spec_from_file_location('base_w', os.path.join(os.path.dirname(os.path.abspath(__file__)), '%(base)s')); BASE = importlib.util.module_from_spec(_s); _s.loader.exec_module(BASE)
+def ad(a, b): return b if a is None else a if b is None else a + b
+def mu(a, b): return None if a is None or b is None else a * b
+def ng(a): return None if a is None else -1 * a
+class P2:
+    __slots__ = ('e', 'o', 'D')
+    def __init__(s, e, o, D): s.e, s.o, s.D = e, o, D
+    def __add__(s, t): return P2(ad(s.e, t.e), ad(s.o, t.o), s.D) if isinstance(t, P2) else P2(ad(s.e, t), s.o, s.D)
+    __radd__ = __add__
+    def __mul__(s, t):
+        if not isinstance(t, P2): return P2(mu(s.e, t), mu(s.o, t), s.D)
+        x = mu(s.o, t.o); return P2(ad(mu(s.e, t.e), None if x is None else s.D * x), ad(mu(s.e, t.o), mu(s.o, t.e)), s.D)
+    __rmul__ = __mul__
+    def __neg__(s): return P2(ng(s.e), ng(s.o), s.D)
+    def __sub__(s, t): return s + (-t) if isinstance(t, P2) else P2(ad(s.e, -1 * t), s.o, s.D)
+    def __rsub__(s, t): return (-s) + t
+NX, NP, J = 20, 3, %(J)d
+PARAMS = BASE.PARAMS
+UNKNOWNS = tuple('c%%d' %% i for i in range(10)) + tuple('v%%d' %% i for i in range(10) if i != J) + ('D',)
+def rows(y, p):
+    y = list(y); c, v, D = y[:10], y[10:10 + J] + [1.0] + y[10 + J:19], y[19]
+    R = BASE.rows([P2(a, b, D) for a, b in zip(c, v)], [P2(t, None, D) for t in p])
+    z = 0 * y[0]
+    return [z if r.e is None else r.e for r in R] + [z if r.o is None else r.o for r in R]
+'''
+def main():
+    IN, OUT = sys.argv[1:3]; NP = int(sys.argv[3]); C2 = float(sys.argv[4]) if len(sys.argv) > 4 else 16.; C3 = float(sys.argv[5]) if len(sys.argv) > 5 else 16.
+    global H, KP, FD; H = pickle.load(gzip.open(IN)); FD = tempfile.mkdtemp(prefix='widen_', dir=os.environ.get('TMPDIR') or os.getcwd()); open(FD + '/rows_base.py', 'w').write(H['rows_tree']); KP = {}
+    import e3c_triR_v3 as T3
+    T = [i for i, b in enumerate(H['boxes']) if b['rc'] == 0 and b['C'] and str(b['kind']).lower() in ('two', 'three') and None not in b['ci'] and None not in b['hi_']]
+    for k, J in sorted({(str(H['boxes'][i]['kind']).lower(), int(H['boxes'][i]['J'])) for i in T}):
+        f = '%s/rows_%s_%d.py' % (FD, k, J); open(f, 'w').write(ROWS2 % dict(base='rows_base.py', J=J) if k == 'two' else T3.ROWS3 % dict(base='rows_base.py', CH='w', J=J)); KP[k, J] = F4.Kernel(os.path.abspath(f), 8, 3, 10, 6)
+    NEED = {}
+    if len(sys.argv) > 7:
+        nd = {l.split('\t')[0]: [int(x) for x in l.rstrip('\n').split('\t')[1].split(',')] for l in open(sys.argv[6])}; ID = sys.argv[7]
+        for kd, le in (('two', 'p'), ('three', 't')):
+            L = sorted((i for i in T if str(H['boxes'][i]['kind']).lower() == kd), key=lambda i: (H['boxes'][i]['number'], [tuple(c) for c in H['boxes'][i]['cuts']])); cn = {}
+            for i in L:
+                nb = H['boxes'][i]['number']; cn[nb] = cn.get(nb, -1) + 1; nme = '%s%s%dc%d' % (ID, le, nb, cn[nb])
+                if nme in nd: NEED[i] = nd[nme]
+        T = sorted(NEED)
+    global one
+    def one(i):
+        b = H['boxes'][i]; k = str(b['kind']).lower(); C = b['C']; K = KP[k, int(b['J'])]; n6 = len(K.ts6); c, h = [int(v) for v in b['ci']], [int(v) for v in b['hi_']]; e3 = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]
+        dec = lambda s, ts: [(-(f >> 1) if f & 1 else f >> 1) for f in [(int(s) >> (96 * i_)) & ((1 << 96) - 1) for i_ in range(len(ts))]]; ec = []
+        for q in range(3): m = {(0, 0, 0): c[q], e3[q]: h[q]}; ec += [m.get(tuple(t), 0) for t in K.ts6] + [0] * n6
+        ec += [0] * (2 * n6 * K.N)
+        for l_ in range(K.N): ec += dec(C['cen_st'][l_][0][0], K.ts6) + dec(C['cen_st'][l_][0][1], K.ts6)
+        y = []; [y.extend(dec(C['Y_st'][a][j][0][0], K.tsY) + dec(C['Y_st'][a][j][0][1], K.tsY)) for a in range(K.N) for j in range(K.N)]
+        d = (V.i32([1] * 3 + [0] * K.N + [1] * K.N), V.b16(ec), V.b16(y)); A = K.normA(d); rad = [int(v) for v in C['radN']]; B = K.normB(d, rad) if A is not None else None
+        if A is None or B is None: return i, k, None, 'kernel says no', False
+        ok, w, rin = K.test(A, B, rad); same = [int(v) for v in rin] == [int(v) for v in C['rinN']]
+        if not ok or not same: return i, k, None, 'old one not equal here' if ok else 'old one does not pass here', same
+        if i in NEED:
+            for g in (2., 1.5, 1.2):
+                r2 = [max(int(v), int(np.ceil(g * e))) for v, e in zip(rad, NEED[i])]
+                for _ in range(40):
+                    B2 = K.normB(d, r2)
+                    if B2 is None: break
+                    ok2, w2, rin2 = K.test(A, B2, r2)
+                    if ok2 and w2 < .985: return i, k, (r2, [int(v) for v in rin2]), 'need %.1f' % g, same
+                    r3 = [max(v, int(np.ceil(1.05 * int(x)))) for v, x in zip(r2, rin2)]
+                    if r3 == r2 or max(x / y for x, y in zip(r3, rad)) > 1e5: break
+                    r2 = r3
+            return i, k, None, 'need too wide (%.0f times)' % max(e / v for v, e in zip(rad, NEED[i])), same
+        f = C2 if k == 'two' else C3
+        while f >= 1.5:
+            r2 = [int(np.ceil(v * f)) for v in rad]; B2 = K.normB(d, r2)
+            if B2 is not None:
+                ok2, w2, rin2 = K.test(A, B2, r2)
+                if ok2 and w2 < .9: return i, k, (r2, [int(v) for v in rin2]), f, same
+            f /= 2
+        return i, k, None, 1., same
+    with mp.get_context('fork').Pool(NP) as PO: R = PO.map(one, T, chunksize=1)
+    H2 = dict(H); H2['boxes'] = list(H['boxes']); n = collections.Counter()
+    for i, k, q, f, same in R:
+        n[k, str(f)] += 1
+        if q is None: continue
+        b = dict(H['boxes'][i]); b['C'] = dict(b['C'], radN=q[0], rinN=q[1]); H2['boxes'][i] = b
+    pickle.dump(H2, gzip.open(OUT + '.tmp', 'wb', compresslevel=1)); os.replace(OUT + '.tmp', OUT); print('WIDENED', H['tree'], 'boxes with two or three zeros', len(T), dict(('%s x%s' % k, v) for k, v in sorted(n.items())), 'inner radii equal', sum(r[4] for r in R))
+if __name__ == '__main__': main()

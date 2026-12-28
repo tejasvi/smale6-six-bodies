@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/thin-slab-cells-in-the-second-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/pieces.tsv.xz	526336	eeb393bd1f86955e584bb6c2b216be46a9b91696ac64119714b7f652da4c0f29	tables.10309.tar
+samples/RCRK1S1ZW/C/qMj0MMs000/k0L0_m1o64_m1o64_n1_0_S2.lean	324224	51f1324cf4f00ad856febab52531ed49f80405df0e8c8ac22620baecffb5ab8c	tables.10309.tar
+samples/RCRK1S1ZW/C/qMj0MMs000/k0L0_m1o64_m1o64_n1_0_Z.lean	345507	86ed5a42b8a1c8ff209a7d364b2c9d41668f591b75fa5f7631c7f70429f7c6cc	tables.10309.tar

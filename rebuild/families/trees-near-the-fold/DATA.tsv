@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-near-the-fold`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/COmp0dec.xz	1684276	7fe759b72be6e365de5080667f37b41323fd7f07989d2d38c897cbc1e499a8c7	tables.10309.tar
+data/COpp0dec.xz	2058248	ad7eee4390b5f77852aa6aa6480ffcd239d9935b844b0cda671bdd8fb61c2676	tables.10309.tar
+data/CVfull.xz	4728856	77858182faf0732d056bdb79160c8091e7b1de09cd13e1a7358813b37fcd7fea	tables.10309.tar
+data/PAsm07c6.xz	371460	4a8750851aa5d6a88e80d72435ac8f10210d3652d3ee8fc8721c683fce68756e	tables.10309.tar
+data/PAspac06.xz	885108	774c2fe79679e228249c1f6ead3b951e073ca49aa22022ad1b708cf6f60aeac9	tables.10309.tar

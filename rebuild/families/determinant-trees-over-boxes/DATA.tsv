@@ -1,0 +1,17 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/determinant-trees-over-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/WSPSR0C.zst	55131056	1fe3b94b0139857c0de389677b35f5a371989a9f0eb54370d4ff8d860974c6d1	tables.9604.tar
+data/WSPSR0Gaps.zst	485135	efc098c1a92d9f8e927bd73d75c51a1056558499d1135a0a57931fa3ff1ffd05	tables.9604.tar
+data/WSPSR0Gaps2.zst	4850088	d4aaca45981087edc2d6d2ad9ce4998bce453824267c2e78fdfe8485a0dff520	tables.9604.tar
+data/WSPSR0Gaps3.zst	632277	59c857b97927edf948cff2632938b20be53b3e68f573055438f08bae86caaa5a	tables.9604.tar
+data/WSPSR0Orbs11.zst	5568363	8002ae6529994a2d63620afde98ace8e0c0d22a2ff781a25c4de606f067eb673	tables.9604.tar
+data/WSPSR0RepKF16.zst	3643520	0c8977ed9f48036dbec2b6d9e70cf5e20ec94bef5f6d146a6df46e6f57991c01	tables.9604.tar
+data/WSPSR13C.zst	14116735	dc6aae9946c16fb3e166da141e42fb63545c30b446c95e331cdba209197a7c72	tables.9604.tar
+data/WSPSR13R0.zst	724128	73090714684908a955b3d922daec9a688947a07169cc686a1b92b85c2c0999d3	tables.9604.tar
+data/WSPSR15C.zst	1191086	aea1f2ec3e4efc59dc814d05b1a1ca7eb26e521ab9b93ce1ca7d019a5757a5e8	tables.9604.tar
+data/WSPSR1C.zst	16050217	07a3e5222ac8e3cc134a9bcc37025203758a187f47fec770f240ce75497dc164	tables.9604.tar
+data/WSPSR1P230.zst	72062867	c9d05ec571c6f095141797ba20f3d88e2b7dd0282e3a3eb06e74d8f4eb10faac	tables.9604.tar
+data/WSPSR1SB.zst	13809830	bcd5c958aa537ae5b256c31db3f5a0fa2ab8a276e233c8ad30e14ec18006f1f0	tables.9604.tar
+data/WSPSR1U15.zst	1096503	6c14539b75cbf93d9c9e5c5ac164c53114f2416c43aaf50582a892f122c4d972	tables.9604.tar
+data/WSPSR5C.zst	20561905	581a878348b50555adf18711ada2f23c50fdb52395109710a8b57c9222ae4afe	tables.9604.tar
+data/index.tsv.zst	8487156	54c071e3c6290e54de336778f669a538cc73e47e9fbb559bc75be3fe10ddc4d3	tables.9604.tar

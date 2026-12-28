@@ -1,0 +1,925 @@
+{
+"steps": [
+{
+"name": "sDY12",
+"op": "pScaleNat",
+"args": [
+"p.p39"
+]
+},
+{
+"name": "sDY12p5",
+"op": "pPow5",
+"args": [
+"sDY12"
+]
+},
+{
+"name": "v37",
+"op": "pSq",
+"args": [
+"Q"
+]
+},
+{
+"name": "v40",
+"op": "pSubT",
+"args": [
+"v37",
+"pOne"
+]
+},
+{
+"name": "v93",
+"op": "pMul",
+"args": [
+"x.a1",
+"v37"
+]
+},
+{
+"name": "v41",
+"op": "pSubT",
+"args": [
+"v37",
+"p.p30"
+]
+},
+{
+"name": "v95",
+"op": "pMul",
+"args": [
+"p.p94",
+"v41"
+]
+},
+{
+"name": "v96",
+"op": "pAddT",
+"args": [
+"v93",
+"v95"
+]
+},
+{
+"name": "v97",
+"op": "pMul",
+"args": [
+"v40",
+"v96"
+]
+},
+{
+"name": "v46",
+"op": "pMul",
+"args": [
+"d.d45",
+"Q"
+]
+},
+{
+"name": "v47",
+"op": "pAdd",
+"args": [
+"p.p44",
+"v46"
+]
+},
+{
+"name": "v52",
+"op": "pSubT",
+"args": [
+"d.d48",
+"v47"
+]
+},
+{
+"name": "v53",
+"op": "pMul",
+"args": [
+"v52",
+"v37"
+]
+},
+{
+"name": "v61",
+"op": "pMul",
+"args": [
+"x.dX13_a",
+"v53"
+]
+},
+{
+"name": "v51",
+"op": "pMul",
+"args": [
+"d.d48",
+"v40"
+]
+},
+{
+"name": "v62",
+"op": "pMul",
+"args": [
+"x.apu2",
+"v51"
+]
+},
+{
+"name": "v63",
+"op": "pSubT",
+"args": [
+"v61",
+"v62"
+]
+},
+{
+"name": "v98",
+"op": "pMul",
+"args": [
+"v97",
+"v63"
+]
+},
+{
+"name": "v100",
+"op": "pMul",
+"args": [
+"p.p99",
+"v41"
+]
+},
+{
+"name": "v101",
+"op": "pMul",
+"args": [
+"v100",
+"x.dX13_a"
+]
+},
+{
+"name": "v38",
+"op": "pMul",
+"args": [
+"p.p30",
+"v37"
+]
+},
+{
+"name": "v54",
+"op": "pMul",
+"args": [
+"x.M",
+"v38"
+]
+},
+{
+"name": "v55",
+"op": "pMul",
+"args": [
+"x.a1",
+"v38"
+]
+},
+{
+"name": "v56",
+"op": "pAdd",
+"args": [
+"v55",
+"v37"
+]
+},
+{
+"name": "v58",
+"op": "pAdd",
+"args": [
+"v56",
+"p.p57"
+]
+},
+{
+"name": "v59",
+"op": "pSubT",
+"args": [
+"v54",
+"v58"
+]
+},
+{
+"name": "v60",
+"op": "pMul",
+"args": [
+"x.a3_2",
+"v59"
+]
+},
+{
+"name": "v68",
+"op": "pMul",
+"args": [
+"v53",
+"p.p30"
+]
+},
+{
+"name": "v69",
+"op": "pSubT",
+"args": [
+"v60",
+"v68"
+]
+},
+{
+"name": "v102",
+"op": "pMul",
+"args": [
+"v101",
+"v69"
+]
+},
+{
+"name": "v103",
+"op": "pSub",
+"args": [
+"v98",
+"v102"
+]
+},
+{
+"name": "v106",
+"op": "pMul",
+"args": [
+"p.p105",
+"v40"
+]
+},
+{
+"name": "v64",
+"op": "pMul",
+"args": [
+"x.dX13_a",
+"v60"
+]
+},
+{
+"name": "v65",
+"op": "pMul",
+"args": [
+"v51",
+"p.p30"
+]
+},
+{
+"name": "v66",
+"op": "pMul",
+"args": [
+"x.apu2",
+"v65"
+]
+},
+{
+"name": "v67",
+"op": "pSubT",
+"args": [
+"v64",
+"v66"
+]
+},
+{
+"name": "v107",
+"op": "pMul",
+"args": [
+"v106",
+"v67"
+]
+},
+{
+"name": "v108",
+"op": "pSubT",
+"args": [
+"v103",
+"v107"
+]
+},
+{
+"name": "v109",
+"op": "pMulI",
+"args": [
+"v108"
+]
+},
+{
+"name": "v194",
+"op": "pMul",
+"args": [
+"x.a3",
+"v109"
+]
+},
+{
+"name": "v195",
+"op": "pMul",
+"args": [
+"v194",
+"x.u2"
+]
+},
+{
+"name": "v196",
+"op": "pMul",
+"args": [
+"v195",
+"x.apu"
+]
+},
+{
+"name": "v197",
+"op": "pSq",
+"args": [
+"v196"
+]
+},
+{
+"name": "v199",
+"op": "pMul",
+"args": [
+"v197",
+"d.d198"
+]
+},
+{
+"name": "w201",
+"op": "pMul",
+"args": [
+"v199",
+"sDY12p5"
+]
+},
+{
+"name": "w202",
+"op": "pMul",
+"args": [
+"w201",
+"v37"
+]
+},
+{
+"name": "v110",
+"op": "pMul",
+"args": [
+"Q",
+"x.dX12_u"
+]
+},
+{
+"name": "v114",
+"op": "pMul",
+"args": [
+"v110",
+"p.p113"
+]
+},
+{
+"name": "v115",
+"op": "pMul",
+"args": [
+"v114",
+"v41"
+]
+},
+{
+"name": "v116",
+"op": "pMul",
+"args": [
+"v115",
+"x.apu"
+]
+},
+{
+"name": "v117",
+"op": "pNeg",
+"args": [
+"v116"
+]
+},
+{
+"name": "v118",
+"op": "pMul",
+"args": [
+"v117",
+"v69"
+]
+},
+{
+"name": "v84",
+"op": "pSubT",
+"args": [
+"d.d48",
+"v47"
+]
+},
+{
+"name": "v85",
+"op": "pMul",
+"args": [
+"v84",
+"p.p30"
+]
+},
+{
+"name": "v86",
+"op": "pSubT",
+"args": [
+"p.p73",
+"v85"
+]
+},
+{
+"name": "v125",
+"op": "pMul",
+"args": [
+"p.p124",
+"v86"
+]
+},
+{
+"name": "v126",
+"op": "pAdd",
+"args": [
+"v118",
+"v125"
+]
+},
+{
+"name": "v127",
+"op": "pMul",
+"args": [
+"p.p39",
+"v96"
+]
+},
+{
+"name": "v128",
+"op": "pMulI",
+"args": [
+"v127"
+]
+},
+{
+"name": "v74",
+"op": "pSubT",
+"args": [
+"d.d48",
+"v47"
+]
+},
+{
+"name": "v75",
+"op": "pMul",
+"args": [
+"x.dX12_u",
+"v74"
+]
+},
+{
+"name": "v76",
+"op": "pMul",
+"args": [
+"v75",
+"p.p30"
+]
+},
+{
+"name": "v79",
+"op": "pSubT",
+"args": [
+"v76",
+"p.p78"
+]
+},
+{
+"name": "v129",
+"op": "pMul",
+"args": [
+"v128",
+"v79"
+]
+},
+{
+"name": "v130",
+"op": "pSub",
+"args": [
+"v126",
+"v129"
+]
+},
+{
+"name": "v137",
+"op": "pAdd",
+"args": [
+"v130",
+"p.p136"
+]
+},
+{
+"name": "v145",
+"op": "pMul",
+"args": [
+"p.p144",
+"Q"
+]
+},
+{
+"name": "v146",
+"op": "pAddT",
+"args": [
+"v137",
+"v145"
+]
+},
+{
+"name": "v203",
+"op": "pMul",
+"args": [
+"v146",
+"p.P"
+]
+},
+{
+"name": "v204",
+"op": "pMul",
+"args": [
+"v203",
+"x.u3"
+]
+},
+{
+"name": "v205",
+"op": "pSq",
+"args": [
+"v204"
+]
+},
+{
+"name": "v207",
+"op": "pMul",
+"args": [
+"v205",
+"d.d206"
+]
+},
+{
+"name": "sv40",
+"op": "pScaleNat",
+"args": [
+"v40"
+]
+},
+{
+"name": "w208",
+"op": "pPow5",
+"args": [
+"sv40"
+]
+},
+{
+"name": "w209",
+"op": "pMul",
+"args": [
+"v207",
+"w208"
+]
+},
+{
+"name": "v147",
+"op": "pMul",
+"args": [
+"v40",
+"x.dX12_u"
+]
+},
+{
+"name": "v151",
+"op": "pMul",
+"args": [
+"v147",
+"p.p150"
+]
+},
+{
+"name": "v152",
+"op": "pMul",
+"args": [
+"v151",
+"x.apu"
+]
+},
+{
+"name": "v158",
+"op": "pMul",
+"args": [
+"Q",
+"v152"
+]
+},
+{
+"name": "v159",
+"op": "pMul",
+"args": [
+"v158",
+"v63"
+]
+},
+{
+"name": "v160",
+"op": "pMul",
+"args": [
+"p.p157",
+"v79"
+]
+},
+{
+"name": "v161",
+"op": "pSub",
+"args": [
+"v159",
+"v160"
+]
+},
+{
+"name": "v163",
+"op": "pMul",
+"args": [
+"v152",
+"v67"
+]
+},
+{
+"name": "v164",
+"op": "pMul",
+"args": [
+"p.p39",
+"v40"
+]
+},
+{
+"name": "v165",
+"op": "pMul",
+"args": [
+"v164",
+"x.apu"
+]
+},
+{
+"name": "v88",
+"op": "pMul",
+"args": [
+"v51",
+"p.p30"
+]
+},
+{
+"name": "v89",
+"op": "pMul",
+"args": [
+"d.d87",
+"v88"
+]
+},
+{
+"name": "v49",
+"op": "pMul",
+"args": [
+"d.d48",
+"v37"
+]
+},
+{
+"name": "v50",
+"op": "pMul",
+"args": [
+"v49",
+"p.p39"
+]
+},
+{
+"name": "v91",
+"op": "pMul",
+"args": [
+"d.d90",
+"v50"
+]
+},
+{
+"name": "v92",
+"op": "pSubT",
+"args": [
+"v89",
+"v91"
+]
+},
+{
+"name": "v166",
+"op": "pMul",
+"args": [
+"v165",
+"v92"
+]
+},
+{
+"name": "v167",
+"op": "pSubT",
+"args": [
+"v163",
+"v166"
+]
+},
+{
+"name": "v168",
+"op": "pMul",
+"args": [
+"Q",
+"v167"
+]
+},
+{
+"name": "v171",
+"op": "pSubT",
+"args": [
+"v168",
+"p.p170"
+]
+},
+{
+"name": "v172",
+"op": "pMul",
+"args": [
+"p.p162",
+"v171"
+]
+},
+{
+"name": "v173",
+"op": "pSub",
+"args": [
+"v161",
+"v172"
+]
+},
+{
+"name": "v176",
+"op": "pMul",
+"args": [
+"d.d175",
+"Q"
+]
+},
+{
+"name": "v177",
+"op": "pMul",
+"args": [
+"v176",
+"p.p39"
+]
+},
+{
+"name": "v178",
+"op": "pMul",
+"args": [
+"v177",
+"v40"
+]
+},
+{
+"name": "v179",
+"op": "pMul",
+"args": [
+"v178",
+"v63"
+]
+},
+{
+"name": "v180",
+"op": "pNeg",
+"args": [
+"v179"
+]
+},
+{
+"name": "v182",
+"op": "pMul",
+"args": [
+"p.p181",
+"v86"
+]
+},
+{
+"name": "v183",
+"op": "pAddT",
+"args": [
+"v180",
+"v182"
+]
+},
+{
+"name": "v184",
+"op": "pMul",
+"args": [
+"d.d174",
+"v183"
+]
+},
+{
+"name": "v185",
+"op": "pAdd",
+"args": [
+"v173",
+"v184"
+]
+},
+{
+"name": "v192",
+"op": "pMul",
+"args": [
+"p.p191",
+"Q"
+]
+},
+{
+"name": "v193",
+"op": "pSubT",
+"args": [
+"v185",
+"v192"
+]
+},
+{
+"name": "v210",
+"op": "pSq",
+"args": [
+"v193"
+]
+},
+{
+"name": "v211",
+"op": "pMul",
+"args": [
+"v210",
+"x.dX23_ua"
+]
+},
+{
+"name": "sv41",
+"op": "pScaleNat",
+"args": [
+"v41"
+]
+},
+{
+"name": "w212",
+"op": "pPow5",
+"args": [
+"sv41"
+]
+},
+{
+"name": "w213",
+"op": "pMul",
+"args": [
+"v211",
+"w212"
+]
+},
+{
+"name": "w255",
+"op": "pSubT",
+"args": [
+"w202",
+"w209"
+]
+},
+{
+"name": "w256",
+"op": "pSubT",
+"args": [
+"w202",
+"w213"
+]
+},
+{
+"name": "w257",
+"op": "pSubT",
+"args": [
+"w209",
+"w213"
+]
+}
+],
+"kills": {
+"f13": "w255",
+"f23": "w256",
+"f1323": "w257"
+},
+"dy12f": "p39",
+"dy5f": "p200"
+}

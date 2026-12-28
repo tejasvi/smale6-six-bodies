@@ -1,0 +1,86 @@
+import MMN1B.KB.{BOX}.R{ROOT}RecV1
+import PTMCore1.LayV2
+import MinkVT1H1.WCertKeyV1
+import MinkVT1H1.WCertPV1
+import MMNEAR1.KJoinV1
+import GXN10.WCertP10V1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! # MMN1B.KW.KW.{BOX}R{ROOT} (mmNear1 tools/emit_kw_v3.py): the chart-W tubes (4) of root {ROOT} of rec_{TAG}.json as the TubesWM2 family
+of MMNEAR1.KJoin.joinPieceNKW (MinkVT1H1.WC.tubesWOfB_n3d8 + tubesWOfB_n3d8_key5), base record module MMN1B.KB.{BOX}.R{ROOT}. -/
+
+namespace MMN1B.KW.KW.{BOX}R{ROOT}
+
+open PTM PTMCore1 SPSP1.D3PTM
+
+noncomputable def RW0 : TubeC := {RW0}
+
+noncomputable def RW1 : TubeC := {RW1}
+
+noncomputable def RW2 : TubeC := {RW2}
+
+noncomputable def RW3 : TubeC := {RW3}
+
+noncomputable def RW : List TubeC := [RW0, RW1, RW2, RW3]
+
+theorem hlenW : RW.length = 4 := rfl
+
+theorem t0 : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 0 1 = true := by decide +kernel
+
+theorem t1 : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 1 1 = true := by decide +kernel
+
+theorem t2 : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 2 1 = true := by decide +kernel
+
+theorem t3 : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 3 1 = true := by decide +kernel
+
+theorem c1 : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 0 1 = true := t0
+
+theorem c2 : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 0 2 = true :=
+  @chunkBC_cat LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 1 0 1 c1 t1
+
+theorem c3 : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 0 3 = true :=
+  @chunkBC_cat LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 2 0 1 c2 t2
+
+theorem c4 : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 0 4 = true :=
+  @chunkBC_cat LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 3 0 1 c3 t3
+
+theorem hRW : chunkBC LAY_n3d10s184 MinkVT1H1.WN.KTW (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW 0 RW.length = true := by
+  rw [hlenW]
+  exact c4
+
+theorem hside : MinkVT1H1.WC.wSideB LAY_n3d10s184 (pins LAY_n3d10s184 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS) RW MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.RU = true := by decide +kernel
+
+def PRS : List (ℕ × ℕ × ℕ) := [{PAIRS}]
+
+theorem prs_ok : MinkVT1H1.WCP.pairsOKB RW.length PRS = true := by decide +kernel
+
+theorem hsep : sepB LAY_n3d10s184 (keysOfC LAY_n3d10s184 RW) PRS = true := by decide +kernel
+
+/-- **the W family of this root** -/
+noncomputable def T := GXN10.WCP.tubesWOfBP_n3d10 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.box_ok rfl RW MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.RU hRW hside PRS prs_ok hsep
+
+theorem hTK : T.K = 4 := rfl
+
+theorem hk5 : MinkVT1H1.WC.key5B LAY_n3d10s184 RW = true := by decide +kernel
+
+/-- the key-5 magnitude bound of the 4 W tubes (scale 2^60, minkVT1h1 wKey5) -/
+noncomputable def wW : ℤ := (MinkVT1H1.WC.wKey5 LAY_n3d10s184 RW : ℤ)
+
+/-- **the key-5 bound** of every W tube member -/
+theorem hW5 : ∀ P, InBoxNB sysN MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.CS MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.HS P → ∀ (j : Fin T.K) (z : ℕ → ℂ), T.memT P j z →
+    ‖z 2‖ ≤ (wW : ℝ) / 2 ^ 60 :=
+  GXN10.WCP.tubesWOfBP_n3d10_key5 MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.box_ok rfl RW MMN1B.KB.{BOX}.D3PTMT.R{ROOT}.RU hRW hside PRS prs_ok hsep hk5
+
+end MMN1B.KW.KW.{BOX}R{ROOT}
+
+#print axioms MMN1B.KW.KW.{BOX}R{ROOT}.hRW
+#print axioms MMN1B.KW.KW.{BOX}R{ROOT}.hside
+#print axioms MMN1B.KW.KW.{BOX}R{ROOT}.prs_ok
+#print axioms MMN1B.KW.KW.{BOX}R{ROOT}.hsep
+#print axioms MMN1B.KW.KW.{BOX}R{ROOT}.T
+#print axioms MMN1B.KW.KW.{BOX}R{ROOT}.hTK
+#print axioms MMN1B.KW.KW.{BOX}R{ROOT}.hk5
+#print axioms MMN1B.KW.KW.{BOX}R{ROOT}.hW5

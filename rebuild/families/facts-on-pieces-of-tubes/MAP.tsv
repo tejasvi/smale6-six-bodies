@@ -1,0 +1,16 @@
+list:names/tests-of-pieces.xz	41855	program	the file .G of the same list	-	some 25 pieces of a list: the kernel computes with whole-number intervals that the four facts hold on each of them (`PZok.. i` for the i-th piece)
+list:names/edge-tests.xz	7983	program	the file .P of the same edge	-	sixteen pieces of one list at its common edge with the next one: for each the kernel walks down a tree (`seamTreeN7R`) and finds for every part of the edge a piece of the other list that holds the solution
+list:names/checks-of-pieces.xz	6018	program	the files on top of the same list, below input 20	-	some twelve pieces of a list: the kernel checks that each of them is a certified tube around one solution (`pieceAll..`); one file a list joins them
+list:names/lists-of-pieces.xz	4	program	the files .D, .P<n>, .G of the same list, below input 20	-	a list of pieces, each packed into one long whole number; nearly all of them are cut out of the files of other folders
+list:names/lists-of-pieces-neutral-head.xz	1421	program	the files .D, .P<n>, .G of the same list, below input 20	- (stored head changed)	a list of pieces, each packed into one long whole number; nearly all of them are cut out of the files of other folders
+list:names/whole-lists.xz	1379	program	the facts for the same tube, below input 20	-	joins the tests: the four facts for every piece of the list
+list:names/choices-of-cells.xz	1375	program	the files .P<n> of the same list	-	for every piece of a list the number of the pattern of small cells with which it is tested
+list:names/facts-for-the-tubes.xz	630	program	the closings below input 20	-	the four facts for the list of pieces of a tube in the form in which the files on top read them
+list:names/facts-for-the-tubes-neutral-head.xz	86	program	the closings below input 20	- (stored head changed)	the four facts for the list of pieces of a tube in the form in which the files on top read them
+list:names/columns-of-pieces.xz	525	program	the closings below input 20	-	a short test on every piece of a list, 25 at a time (`tneOKI`), and what one column of pieces needs to cover its region
+list:names/joins-of-regions.xz	98	program	the closings below input 20	-	general theorems on common edges and on solutions near infinity, and their joins for regions of the two masses
+list:names/joins-of-regions-neutral-head.xz	44	program	the closings below input 20	- (stored head changed)	general theorems on common edges and on solutions near infinity, and their joins for regions of the two masses
+list:names/edge-lists.xz	86	program	the closings below input 20	-	the trees for all pieces at one common edge, as whole numbers
+list:names/edges-whole.xz	85	program	the closings below input 20	-	joins the tests of one common edge: every solution of the one list on the edge lies in a piece of the other list
+list:names/general.xz	40	program	the closings below input 20	-	general theorems that lead from the computed tests to the four facts
+list:names/general-neutral-head.xz	4	program	the closings below input 20	- (stored head changed)	general theorems that lead from the computed tests to the four facts

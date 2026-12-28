@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-at-two-singular-curves`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/first_boxes.tsv	539116	efc72e1fc69e6d3321b168d8f053ff8a1d357654e43a3a60eac7c6e5c9f9ff27	tables.10104.tar
+data/first_programs.json	1514498	1ff1395cd3b7cf2d8c24ed4010e5038ce0c9d36f9b1bc2794896e659e6cd2d72	tables.10104.tar
+data/first_starts.txt.xz	13661024	332083b187603d66d41259643f65790fae49dd23e8e245623546be397de14e9e	tables.10104.tar
+data/second_boxes.tsv	2090625	c2f0cf03c32621c06e84ab23162d0105b73c04921886520881b02a7dbcbba6c5	tables.10104.tar
+data/second_programs.json	2018167	c3acf123e9f42569908d2c4162204bac2451acfa952160aafe0c7521f148de1d	tables.10104.tar
+data/second_starts.txt.xz	44253636	8851f41d8f5ca168263ae770c093cac559fe6efac6636a2e8aab7c7f7fe4a434	tables.10104.tar
+data/sums.tsv	630994	0c9f96a108e3b9482393a9c856acae8c0cbeb13275dc2ff966b7bec3fac304e0	tables.10104.tar
+samples/C2R/R_C2s50Ap2p10.lean	3200336	9445f789f3bb5dea9e5c773a47ac2018f2436c8cd2e7d0017d8ca53dc7e740d6	tables.10104.tar
+samples/CSR/R_C1s30Am1p06.lean	3277890	ce4f4c14d091a7939a5a5d8b3d0d7d51dcf380358cf1a9fcea883c8cd2b8a5ec	tables.10104.tar

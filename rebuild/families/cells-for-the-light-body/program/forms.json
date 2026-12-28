@@ -1,0 +1,450 @@
+[
+ {
+  "program": "EBLab.RootMI0.prog",
+  "test": "EBLab.RootMI0.wf",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "H",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v6"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "F2FEBH.WS2.wf_progS",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "R",
+  "chart": "",
+  "record": "recP",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "G",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 1,
+  "values": "v2"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "B0SC.WfProgS.wf",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "R",
+  "chart": "",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v7"
+ },
+ {
+  "program": "KGCP.H5ND.progV",
+  "test": "KGCP.H5NDWf.wf_progV",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "G",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 1,
+  "values": "v5"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "B0SC.WfProgS.wf",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "R",
+  "chart": "",
+  "record": "recP",
+  "margin": 0,
+  "values": "v1"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "R",
+  "chart": "",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v4"
+ },
+ {
+  "program": "KGCP.H5NDS4AY.progC",
+  "test": "KGCP.H5NDS4AYWf.wf_progC",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "R",
+  "chart": "",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v4"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "F2FEBH.WS2.wf_progS",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "R",
+  "chart": "",
+  "record": "(dL recP true false)",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v2"
+ },
+ {
+  "program": "KGCP.H5ND.progV",
+  "test": "KGCP.H5NDWf.wf_progV",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "G",
+  "chart": "false",
+  "record": "(dL recP true false)",
+  "margin": 1,
+  "values": "v5"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "R",
+  "chart": "",
+  "record": "recP",
+  "margin": 0,
+  "values": "v2"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "H",
+  "chart": "true",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v4"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 1,
+  "values": "v2"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v2"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "B0SC.WfProgS.wf",
+  "kit": [
+   3,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "true",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "G",
+  "chart": "false",
+  "record": "(dL recP true false)",
+  "margin": 1,
+  "values": "v2"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "B0SC.WfProgS.wf",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "true",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2X1.progS",
+  "test": "B0SC.WfProgSx7071.wf",
+  "kit": [
+   3,
+   256,
+   1024
+  ],
+  "statement": "R",
+  "chart": "",
+  "record": "recP",
+  "margin": 0,
+  "values": "v1"
+ },
+ {
+  "program": "KGCP.H5ND.progV",
+  "test": "KGCP.H5NDWf.wf_progV",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "G",
+  "chart": "true",
+  "record": "(dL recP false false)",
+  "margin": 1,
+  "values": "v5"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "B0SC.WfProgS.wf",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP true false)",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "KGCP.H5ND.progV",
+  "test": "KGCP.H5NDWf.wf_progV",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "G",
+  "chart": "true",
+  "record": "(dL recP true false)",
+  "margin": 1,
+  "values": "v5"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "B0SC.WfProgS.wf",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "true",
+  "record": "(dL recP true false)",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   4,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP true false)",
+  "margin": 0,
+  "values": "v2"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "B0SC.WfProgS.wf",
+  "kit": [
+   3,
+   256,
+   768
+  ],
+  "statement": "Q",
+  "chart": "",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "VSH0MW.MonoIWS2.progS",
+  "test": "B0SC.WfProgS.wf",
+  "kit": [
+   3,
+   256,
+   768
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v3"
+ },
+ {
+  "program": "KGCP.H5ND.progV",
+  "test": "KGCP.H5NDWf.wf_progV",
+  "kit": [
+   3,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v2"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v4"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP true false)",
+  "margin": 0,
+  "values": "v4"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "false",
+  "record": "(dL recP true false)",
+  "margin": 0,
+  "values": "v2"
+ },
+ {
+  "program": "EBLab.TPMonoI.rootProg",
+  "test": "EBLab.TPMonoI.wf",
+  "kit": [
+   3,
+   128,
+   1024
+  ],
+  "statement": "P",
+  "chart": "true",
+  "record": "(dL recP false false)",
+  "margin": 0,
+  "values": "v2"
+ }
+]

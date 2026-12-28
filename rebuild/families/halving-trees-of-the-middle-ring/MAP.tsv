@@ -1,0 +1,7 @@
+R462H\.Z4F[BE]\.C\d+_\d+\.M\d+	3387	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	up to 40 small trees of boxes: in none of these boxes (x2 up to 15, the larger of the two free complex numbers beyond 16, outside a tube) does the problem have a solution; checked in the kernel
+R462H\.Z4F[BE]\.C\d+_\d+\.Cell	527	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	one cell of the mass plane with x3 up to 5/2 x2 holds no solution in the ring (theorem cell), from its M files and the tree above them
+R462H\.Z4FC\.C\d+_\d+\.M\d+	2140	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	the same small trees for the cells that reach above x3 = 5/2 x2
+R462H\.Z4FC\.C\d+_\d+\.Cell	1158	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	one of these cells holds no solution in the ring
+R462H\.Z4FD\.C\d+_\d+\.M\d+	62	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	the same small trees for x2 between 5/2 and 7/2, where the ring is a little wider
+R462H\.Z4FD\.C\d+_\d+\.Cell	25	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	one of these cells holds no solution in the wider ring
+R462H\.Z4FG\.Col\d+	26	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	the cells of one column together

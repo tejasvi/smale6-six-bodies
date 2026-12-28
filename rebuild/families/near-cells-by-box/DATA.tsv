@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/near-cells-by-box`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/charts/BLOW_PNa_v4.json	1090973	a580eaeaa9286e482f4b4907a63bd068b25e029c3d141125ffb12f7ccdf38d24	tables.10309.tar
+data/pinv_1331_165_128.txt.xz	686976	54115c31e971ccc1a439567260e575966451c7ec64e9fbd1c40c3e177127a505	tables.10309.tar
+data/pinv_1331_165_256.txt.xz	685232	144c3a630fb2b54f4ca3063f3b20bb216a085818e00242e2086fbe6714060ff2	tables.10309.tar
+data/start/bulk/in/gen_NR_MM_B2U_v1.json	310076	308d19213e5c2abc32b8d04d2595fa445251d166a385f91825c936ee8f30882c	tables.10309.tar
+data/start/bulk/in/gen_NR_MM_K.json	866051	2d5fbfc1956092d3e794e1bab59b86bdba8ba302e809d36f6bfc0af507a92863	tables.10309.tar
+data/start/bulk/trees/INV23LX_PNa_v1.json	759223	6cdd0369e6ddb95249771d4dcf810082a4a2aae15bdbde3c7a58b5af857b5f7a	tables.10309.tar
+samples/MACWR/A2U_W1879Q170T44N1/L14.lean	408053	37179de540607554e4b8d34cf4b7d4dfad4eb56e77be5d1e3196a3c346bc471d	tables.10309.tar

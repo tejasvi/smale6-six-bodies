@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-of-boxes-on-one-sheet`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv	5482218	b7e39d26f807d06421a31477ce946d65f2ef5623eb8f42118de63b4daf73f684	tables.10309.tar
+data/pieces.tsv	367972	4e6d04a3c9d6252ac678f158dd31acef043b6744e14af8b9c297fead66a18925	tables.10309.tar
+data/trees/ML_L1_PiMain_b1_v1_s007_q013.json.zst	504635	c9196003e873b332b3f67ad6a709ae0a63926f0eac92f644648687f01ed10e74	tables.10309.tar
+data/trees/ML_L1_PiMain_b1_v1_s011_q062.json.zst	678530	6ddb1f1366fd50287946d40f0f2ea09600434a624ad8f324ec85a9dd085e9167	tables.10309.tar
+data/trees/ML_L2_4bMain_b1_v1_s124.json.zst	1449617	d160f969668bb3a766a4cbdf27715c54e694ed494f47315c9073bade8477f7c5	tables.10309.tar
+data/trees/ML_L2_PiMain_b1_v1_s047_q011.json.zst	899934	b0b14dbc23d2ca0f81598bbeca485150df8666e86b96268ce64ceaba3a3c9ad0	tables.10309.tar
+data/trees/ML_L2_PiMain_b1_v1_s059_q043.json.zst	551710	f5efa949a66805b58a6d8aa5fdba269dc12800c857a6883995f44123fd67fe9d	tables.10309.tar
+data/trees/ML_L2_PiMain_b1_v1_s059_q059.json.zst	545614	f0fd439eeaedb2bfb346b51abe649e6ad14eb2931acbc05f2007eab40be48ce7	tables.10309.tar
+data/trees/ML_L2_PiMain_b2_v1_s007_q062.json.zst	612375	c3fb76815222a5151f7f9ef7aacc2a13266ef58c70c455fb6d1eb85951b7bc0d	tables.10309.tar

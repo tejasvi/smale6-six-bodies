@@ -1,0 +1,14 @@
+PHZF\.E0W.*S[0-9]+K[0-9]+	516	texts	the piece of the same place	-DElab.async=false ? (stored head changed)	some subtrees of the search tree of one place, each with the test that the kernel evaluates; long lists of whole numbers
+PHZF\.E0W.*S[0-9]+B	65	texts	the other files of the same place	-DElab.async=false ? (stored head changed)	the certified record of one place of a cell: its box, the polynomials and radii, and the proof that its tube holds
+PHZF\.E0W.*S[0-9]+	65	texts	the join of the same lift	-DElab.async=false ? (stored head changed)	theorem ok: one place is closed, in the form that the join asks for
+PHZF\.E0W.*AP[0-9]+	10	texts	the join of the same lift	-DElab.async=false ? (stored head changed)	theorem ok: one record of a lift A with its tests, for the points with zeta = 1
+PHZF\.E0W[A-Za-z0-9]*_[0-9]+_c[0-9]+A	3	texts	PHZE	-DElab.async=false ? (stored head changed)	theorem kill1: a lift A is closed for the points with zeta = 1, out of its records
+PHZF\.E0W[A-Za-z0-9]*_[0-9]+_c[0-9]+AJ	3	texts	the file AW of the same lift	-DElab.async=false ?	theorem halfS: a lift A is closed but for the points with s = 1 and zeta not 1, out of its places and of parts closed in the files SMKF
+PHZF\.E0W[A-Za-z0-9]*_[0-9]+_c[0-9]+AW	3	texts	the files HVRKM.CoreKill.. , then CoreTopFinalV41 of input 3	-DElab.async=false ?	theorem kill: a whole lift A, out of halfS and of the half on the face s = 1 (files P1SZF)
+PHZF\.E0W[A-Za-z0-9]*_[0-9]+_c[0-9]+BJ	8	texts	the joins of two halves P1H1BHJ	-DElab.async=false ?	theorem kill1: a lift B is closed for the points with zeta = 1, out of its places
+PHZHC\..*	29	texts	the files HVRKM.CoreKill.. , then CoreTopFinalV41 of input 3	-DElab.async=false ?	four lifts B next to the face s = 1: their pieces (endings K..), and the joins, theorem kill for the whole lift
+PHZP\..*	22	texts	PHZG and the files HVRKM.CoreKill.. , then CoreTopFinalV41 of input 3	-DElab.async=false ?	theorem kill for a whole lift that touches the face s = 1, or for one part of a lift of a huge certificate
+PHZG\..*	10	texts	the files HVRKM.CoreKill.. , then CoreTopFinalV41 of input 3	-DElab.async=false ?	theorem kill for a whole lift of a huge certificate, out of its parts
+PHZD\..*	6	texts	PHZG	-DElab.async=false ?	theorem kill for one part of a lift of a huge certificate, with the pieces at the corner
+PHZE\..*	3	texts	the files HVRKM.CoreKill.. , then CoreTopFinalV41 of input 3	-DElab.async=false ?	theorem kill: a whole lift A, out of its points with zeta = 1 (PHZF) and the others (files P1SZN)
+PHCR\.(?:CsV[123]|EbV1|PtV1)	5	texts	the other files PHCR, which stand in the library	-DElab.async=false ?	lemmas on the exact form of the relations at one point of a lift (written partly by hand)

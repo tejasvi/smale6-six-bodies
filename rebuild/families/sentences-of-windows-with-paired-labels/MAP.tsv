@@ -1,0 +1,9 @@
+# names	files	way	used by	options	what such a file says
+SCEB1\.W\..*\.E\.C[0-9]+	63780	program	RCSA1.E1OfDiagV1 (input 3)	-DElab.async=false ?	tests of the second stage on some boxes of one window, computed by the kernel
+SCEB1\.W\..*\.E\.Hok[0-9]+	45210	program	RCSA1.E1OfDiagV1 (input 3)	-DElab.async=false ?	the tests of one window put together into the hypothesis hok that the last step wants
+SCEB1\.W\..*\.WM	45210	program	RCSA1.E1OfDiagV1 (input 3)	-DElab.async=false ?	theorem kill: the window, over every base region whose points have a real positive ratio m4/m0 and the sign class MonoGP3n, satisfies RestBoxKillAll for the labels named in the file (stored text)
+SCEB1\.J[A-Z]+[0-9]*\..+	8356	program	RCSA1.E1OfDiagV1 (input 3)	-DElab.async=false ?	windows put together to lines of the two strips, for points of the sign class MonoGP3n (stored text)
+SCEB1\.(?:S2CoverV[12]|S3CoverV[234]|S3KitV1)	6	program	RCSA1.E1OfDiagV1 (input 3)	-DElab.async=false ?	general theorems for the windows of the two strips and their covers (stored text)
+DL2bLean1\.EBW\..+\.C[0-9]+	112972	program	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	window near a curve of zeros of one of the equations, the tests: one theorem for each small box and each label, computed by the kernel
+DL2bLean1\.EBW\..+\.Hok[0-9]+	7696	program	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	the same window: the single tests put together in the form that the general theorem asks for
+DL2bLean1\.EBW\..+\.(WM|KQ[0-9]+|KZ[0-9]+|K[0-9]+Q[0-9]+)	8506	program	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	the window as a whole: the root that it belongs to is excluded over the window for the labels that the head names, for points of the sign class MonoGP3n (kill; stored text)

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/thin-certificates-computed-from-their-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.tsv.xz	2186612	da60bad95272b2617584a111351fbbff872bc702d1deca5358cb2bc1b7e3453e	tables.10309.tar
+samples/RK1S9P/E6F20WP7O195.lean	386734	f8c7c61d5bf50a6c39d6f4e94d654f308227811485820c81de286d37b00e2fc9	tables.10309.tar

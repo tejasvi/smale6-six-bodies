@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-along-a-flattened-surface`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/SV7A.jsonl.xz	1831196	e327877435792f1c71ac3bec8cd10c6ff6ab78c2384e277343e03486421a01b3	tables.10309.tar
+data/SV7C.jsonl.xz	1121864	2d441d90b3563b52fa3d9115ddb46a0e67919f2570967a8a741174392ed68662	tables.10309.tar
+data/SV8A.jsonl.xz	1192580	f20ef93d14fa4d2dde2477f3847c7e41ef8736ea2556bafa4434e0f4272136d4	tables.10309.tar
+data/SV8C.jsonl.xz	2010452	9105cb06baf211e983c24f133d0f545912a8446c4964705d274aadc67cec1625	tables.10309.tar
+data/SV9A.jsonl.xz	1151916	ccaee5031d522a63ea521077eba0484a796b7fe416f3e6194c4fa45e74122444	tables.10309.tar
+data/SV9C.jsonl.xz	2042220	9dced6759c254b2f2a8c39722e7284dac1ca07372d89d2def4c1dbb03fb4091b	tables.10309.tar
+data/fit.xz	2602448	f7c3bcfde304f3371ecba60688e0139238bcd5f8f35b9358b3d65a00b80a0cba	tables.10309.tar
+samples/Gam2Sq1/SVL/SVDAL0010.lean	2948952	5b2f9a748c4b55fb14187f5a97f073794bf27047b85061e5348fab20a774df95	tables.10309.tar

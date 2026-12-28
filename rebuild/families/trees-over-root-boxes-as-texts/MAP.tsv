@@ -1,0 +1,11 @@
+# pattern	files	way	used by	options	what such a file says
+C147E\..*s[0-9]+	229941	texts	D3ASM1.LastThmR23	-DElab.async=false ?	one sub-tree of the boxes over a root box: every leaf box has a certificate that passed its check, and neighbouring boxes are joined by bridges that passed theirs
+C147E\..*T	16572	texts	D3ASM1.LastThmR23	-DElab.async=false ?	the whole tree over the root box of one zero, put together from its sub-trees: what holds on the whole box, and that the zero has there one of the properties by which later theorems exclude it (T1P, TriHK or TriHoldQ)
+C147E\..*k[0-9]+(?:p[0-9]+)?	29741	texts	D3ASM1.LastThmR23	-DElab.async=false ?	one cell or a few cells, or a part of one: a test for every pair of signs shows that the zero of the cell has one of the properties by which later theorems exclude it (four kinds of tests, or the energy)
+C147E\.(?!.*(?:s|c|b)[0-9]+$)(?!.*T$)(?!.*k[0-9]+(?:p[0-9]+)?$).*	857	texts	D3ASM1.LastThmR23	-DElab.async=false ?	what a tree needs besides: joined unions of sub-trees, kills of single cells written apart, limits of a region
+C36E\..*	543	texts	D3ASM1.LastThmR23 ?	-DElab.async=false ?	class 36 at its end: boxes of a branch and the checks that link them
+C31E\..*	251	texts	D3ASM1.LastThmR23 ?	-DElab.async=false ?	class 31 at its end: one side of a join of two zones, and the regions they cover
+C133E\..*	245	texts	D3ASM1.LastThmR23 ?	-DElab.async=false ?	class 133 in the end chart: certificates of small squares inside a record, and their covering
+C1819E\..*	25	texts	D3ASM1.LastThmR23 ?	-DElab.async=false ?	classes 18 and 19 in the end chart: the link of two neighbouring boxes
+C22E\..*	12	texts	D3ASM1.LastThmR23 ?	-DElab.async=false ?	class 22 for large values of the parameter: roots at the end, the box test, the list of the zeros
+C8E\..*	5	texts	D3ASM1.LastThmR23 ?	-DElab.async=false ?	class 8 at its end: values and derivatives on boxes

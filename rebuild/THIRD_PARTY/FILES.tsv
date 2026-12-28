@@ -1,0 +1,698 @@
+# folder	file	from where	licence	what is done	where it lies
+all-solutions-over-a-box	program/base/py/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+all-solutions-over-a-box	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+all-solutions-over-a-box	program/same_linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+all-solutions-over-a-box	program/same_linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+blocks-round-a-meeting-of-twelve-solutions	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+bounded-sets-over-cells	program/doubles.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+bounded-sets-over-cells	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-along-the-curve-where-six-solutions-run-off	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-along-the-curve-where-six-solutions-run-off	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+boxes-away-from-the-diagonal	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-away-from-the-diagonal	program/tile_doubles.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-beside-the-pole-certificates-and-pieces	program/certificate.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-beside-the-pole-certificates-and-pieces	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-beside-the-pole-certificates-and-pieces	program/numbers.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+boxes-beside-the-pole-certificates-and-pieces	program/zeros.py	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+boxes-closed-by-determinant-trees	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+boxes-closed-by-determinant-trees	program/plain_numbers.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+boxes-closed-by-determinant-trees	program/plain_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-closed-by-determinant-trees	program/plain_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+boxes-near-a-root-in-charts-with-corners	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-near-a-root-in-charts-with-corners	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+boxes-near-a-root-with-up-to-120-classes	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-near-a-root-with-up-to-120-classes	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+boxes-near-a-root-with-up-to-120-classes	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+boxes-of-the-near-part-signs-minus-plus	program/lib/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+boxes-of-the-near-part-signs-minus-plus	program/lib/small_steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-of-the-near-part-signs-minus-plus	program/small_steps.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-two-zeros	program/kit/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-two-zeros	program/kit/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-where-twelve-solutions-run-off	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-where-twelve-solutions-run-off	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+boxes-where-twelve-solutions-run-off	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+boxes-with-216-solutions	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-216-solutions	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+boxes-with-24-tubes	program/steps.py	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+boxes-with-24-tubes	program/tubes.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-24-tubes	program/tubes.c	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-a-tight-light-pair	program/boxes.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-a-tight-light-pair	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-a-tight-light-pair	program/root.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+boxes-with-a-tight-light-pair	program/root.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+boxes-with-all-sheets-as-tile-trees	program/same_digits_v2.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+boxes-with-both-zeros-of-a-fold	program/kit/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-both-zeros-of-a-fold	program/kit/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-both-zeros-of-a-fold	program/kit/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-both-zeros-of-a-fold	program/kit/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-groups-of-close-roots	program/boxes.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+boxes-with-groups-of-close-roots	program/hypot_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+boxes-with-groups-of-close-roots-in-two-charts	program/boxes.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+boxes-with-groups-of-close-roots-in-two-charts	program/hypot_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+boxes-with-one-zero-beside-a-double-curve	program/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-one-zero-beside-a-double-curve	program/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-one-zero-beside-a-double-curve	program/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-one-zero-beside-a-double-curve	program/solves.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+boxes-with-strips-and-moving-groups	program/boxes.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+boxes-with-strips-and-moving-groups	program/hypot_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+boxes-without-an-end	program/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+boxes-without-an-end	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+bundles-of-certified-tubes	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+bundles-of-certified-tubes	program/tube_texts.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+bundles-of-tubes-in-four-scaled-charts	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+bundles-of-tubes-in-four-scaled-charts	program/tube.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+case-one-tiles	program/double_steps.py	GNU C Library, e_exp_data.c, e_exp2.c, e_pow_log_data.c (first written by Arm)	LGPL-2.1-or-later	steps and tables	here
+case-one-tiles	program/double_steps.py	GNU C Library, s_sin.c, e_atan2.c, e_pow.c and tables	LGPL-2.1-or-later	steps and tables	here
+case-one-tiles	program/double_tables.txt	GNU C Library, e_exp_data.c, e_pow_log_data.c, sincostab.c, uatan.tbl	LGPL-2.1-or-later	number tables	here
+case-one-tiles	program/mpmath/	mpmath 1.3.0, whole package	BSD-3-Clause	the package itself	here
+case-one-tiles-beside-an-edge	program/leaves.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+cells-along-a-flattened-surface	program/kit/kit_fast/digits.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-along-a-flattened-surface	program/kit/kit_fast/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-by-sheets-and-trees-of-pairs	program/fit.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-by-sheets-and-trees-of-pairs	program/pair_leaf.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-by-sheets-and-trees-of-pairs	program/sheets.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-by-sheets-and-trees-of-pairs	program/sheets.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+cells-by-sheets-and-trees-of-pairs	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-in-escape-coordinates	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-in-escape-coordinates	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-in-flat-charts	program/kernel/ (1 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.7803.tar
+cells-in-flat-charts	program/kernel/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+cells-joined-into-sheets	program/regions.py	CPython, setobject.c and the hash of numbers	PSF-2.0	steps, written in Python	here
+cells-minus-minus-n	program/p04/fixed.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-minus-minus-n	program/p04/fixed.py	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+cells-minus-minus-n	program/p04/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+cells-minus-minus-n	program/p07/npamc_emit_qb_v2.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+cells-minus-minus-n	program/p07/npamc_emit_qb_v3.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+cells-minus-minus-n	program/p07/npamh_emit_v5c.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+cells-of-a-ring-with-120-zeros	program/coder.h	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+cells-of-leaves-with-one-root-each	program/hypot_from_glibc.h	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in C	here
+cells-of-leaves-with-one-root-each	program/records.cpp	CPython, cmathmodule.c, complexobject.c	PSF-2.0	steps, written in C	here
+cells-of-single-solutions-in-a-corner-chart	program/cell_texts.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-single-solutions-in-a-corner-chart	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-single-solutions-in-a-strip-chart	program/cell_texts.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-single-solutions-in-a-strip-chart	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-single-solutions-in-a-third-chart	program/cell_texts.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-single-solutions-in-a-third-chart	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-single-solutions-in-two-scaled-charts	program/cell_texts.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-single-solutions-in-two-scaled-charts	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-far-part-signs-minus-minus	program/lib/ext_box/small_steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-far-part-signs-minus-minus	program/lib/npa_emit_fmv4_v3.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+cells-of-the-far-part-signs-minus-minus	program/lib/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+cells-of-the-far-part-signs-minus-minus	program/lib/small_steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-far-part-signs-minus-minus	program/lib/writer_1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	tables.10006.tar
+cells-of-the-far-part-signs-minus-minus	program/lib/writer_2.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	tables.10006.tar
+cells-of-the-far-part-signs-minus-minus	program/lib/writer_3.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	tables.10006.tar
+cells-of-the-far-part-signs-minus-minus	program/lib/writer_4.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	tables.10006.tar
+cells-of-the-far-part-signs-minus-minus	program/small_steps.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-far-part-with-light-records	program/series.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-mass-ratios	program/kernel/ (1 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10309.tar
+cells-of-the-mass-ratios	program/kernel/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+cells-of-the-mass-ratios-second-part	program/coder.c	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+cells-of-the-mass-ratios-second-part	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-outer-band	program/kit/digits.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-outer-band	program/kit/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-outer-band	program/kit/length.c	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in C	here
+cells-of-the-outer-band-light-pair	program/cells.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-outer-band-light-pair	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-outer-band-one-zero-at-a-time	program/cells.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-the-outer-band-one-zero-at-a-time	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-trees-over-root-boxes	program/fit_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-trees-over-root-boxes	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-of-trees-over-root-boxes	program/tube_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-one-zero	program/kit/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-one-zero	program/kit/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-one-zero-light-halves	program/kernel.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-one-zero-light-halves	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-one-zero-long-halves	program/kit/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-one-zero-long-halves	program/kit/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-three-parameters-120-roots	program/complex_sum.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+cells-three-parameters-120-roots	program/fast/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+cells-where-two-solutions-meet	program/certificates.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-where-two-solutions-meet	program/inverse.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-where-two-solutions-meet	program/small_products.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-where-two-solutions-meet-other-mass-orders	program/certificates.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-where-two-solutions-meet-other-mass-orders	program/inverse.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-where-two-solutions-meet-other-mass-orders	program/small_products.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-with-a-record-for-every-solution	program/series.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cells-without-a-face-by-split-trees	program/complex_root.py	CPython, cmathmodule.c, complexobject.c	PSF-2.0	steps, written in Python	here
+cells-without-a-face-by-split-trees	program/complex_root.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+cells-without-a-face-by-split-trees	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+census-of-four-quadratic-equations-along-curves	program/steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+census-of-four-quadratic-equations-over-root-cells	program/steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificate-packs-two-parameter-tiles	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificate-packs-two-parameter-tiles-b	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificate-packs-two-parameter-tiles-part-three	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificate-packs-two-parameter-tiles-part-two	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-and-tight-records-from-their-boxes	program/small_steps.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-closed-on-trees-of-boxes	program/engines/ (1 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10309.tar
+certificates-closed-on-trees-of-boxes	program/engines/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+certificates-closed-on-trees-of-boxes	program/engines/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+certificates-closed-on-trees-of-boxes	program/engines/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+certificates-closed-on-trees-of-boxes	program/engines/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+certificates-from-box-and-centre	program/complex_from_glibc.h	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+certificates-from-box-and-centre	program/complex_from_glibc.h	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+certificates-from-boxes-and-roots	program/pk2kit/pk2k/digits.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-from-boxes-and-roots	program/pk2kit/pk2k/pk2fast_v3.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-from-place-and-root	program/newton/mpmath/	mpmath 1.3.0, whole package	BSD-3-Clause	the package itself	here
+certificates-from-place-and-root	program/printer/c1emit/complex_functions.py	CPython, cmathmodule.c, complexobject.c	PSF-2.0	steps, written in Python	here
+certificates-from-place-and-root	program/printer/c1emit/length.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+certificates-in-the-strips	program/codec.c	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+certificates-in-the-strips	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-in-the-strips	program/series.c	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+certificates-many-in-a-file	program/codec.c	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+certificates-many-in-a-file	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-many-in-a-file	program/series.c	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+certificates-of-one-solution-in-scaled-charts	program/inverse.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-of-one-solution-in-scaled-charts	program/records.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-of-one-solution-in-scaled-charts	program/small_products.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-of-one-zero-in-seven-families	program/complex_from_glibc.h	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+certificates-of-one-zero-in-seven-families	program/complex_from_glibc.h	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+certificates-of-second-order	program/numbers.cpp	mpmath 1.3.0, its numbers and linear systems	BSD-3-Clause	steps, written in C++	here
+certificates-of-small-tubes	program/certificate.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+certificates-of-the-class-one-core	program/codec.c	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+certificates-of-the-class-one-core	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-of-the-class-one-core	program/series.c	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+certificates-of-tubes-over-mass-boxes	program/complex_from_glibc.h	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+certificates-of-tubes-over-mass-boxes	program/complex_from_glibc.h	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+certificates-of-whole-boxes-beside-the-line-e-0	program/fit_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-single-and-of-clusters	program/codec.c	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+certificates-single-and-of-clusters	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certificates-single-and-of-clusters	program/series.c	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+certificates-with-very-close-bodies	program/certificates.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+certified-cells-from-start-states	program/cells_kernel.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certified-cells-from-start-states	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certified-tubes-where-one-unknown-is-large	program/fixed_order.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+certified-tubes-where-one-unknown-is-large	program/tube.py	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+class-records-from-box-and-root	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+class-records-from-box-and-root	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+closed-sides-of-collapse-tubes-every-end-mass	program/kernel/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+closed-sides-of-collapse-tubes-every-end-mass	program/kernel/fixed_solve.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+closed-sides-of-collapse-tubes-every-end-mass	program/kernel/pk2fast/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+closed-sides-of-collapse-tubes-every-end-mass	program/kernel/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+collision-tubes-of-the-inner-part	program/certificate.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+collision-tubes-of-the-inner-part	program/digits.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cone-trees-over-459-boxes	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+corner-certificates-over-divided-rectangles	program/plain_matrix.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+corner-certificates-over-divided-rectangles	program/records.cpp	CPython, complexobject.c	PSF-2.0	steps, written in C	here
+corner-certificates-over-divided-rectangles	program/records.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+corner-pieces-from-roots	program/series.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+corner-window-pieces	same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+cover-trees-on-4486-rectangles	program/cones.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-4486-rectangles	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+cover-trees-on-4486-rectangles	program/plain_numbers.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+cover-trees-on-4486-rectangles	program/plain_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-4486-rectangles	program/plain_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+cover-trees-on-rectangles-fifth-part	program/cones.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-fifth-part	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+cover-trees-on-rectangles-fifth-part	program/plain_numbers.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+cover-trees-on-rectangles-fifth-part	program/plain_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-fifth-part	program/plain_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+cover-trees-on-rectangles-fourth-part	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+cover-trees-on-rectangles-fourth-part	program/plain_numbers.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+cover-trees-on-rectangles-fourth-part	program/plain_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-fourth-part	program/plain_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+cover-trees-on-rectangles-from-cells	program/cones.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-from-cells	program/same_digits.c	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+cover-trees-on-rectangles-from-cells	program/same_digits.c	GNU C Library, s_csqrt_template.c	LGPL-2.1-or-later	steps with its scaling	here
+cover-trees-on-rectangles-second-part	program/cones.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-second-part	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+cover-trees-on-rectangles-second-part	program/plain_numbers.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+cover-trees-on-rectangles-second-part	program/plain_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-second-part	program/plain_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+cover-trees-on-rectangles-third-part	program/cones.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	tables.10309.tar
+cover-trees-on-rectangles-third-part	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+cover-trees-on-rectangles-third-part	program/plain_numbers.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+cover-trees-on-rectangles-third-part	program/plain_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-third-part	program/plain_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+cover-trees-on-rectangles-with-parts	program/cones.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-with-parts	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+cover-trees-on-rectangles-with-parts	program/plain_numbers.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+cover-trees-on-rectangles-with-parts	program/plain_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+cover-trees-on-rectangles-with-parts	program/plain_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+crossed-cells-by-box	program/fast/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+crossed-cells-by-box	program/text/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+crossing-leaves-near-a-root	program/fixed_order.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+crossing-leaves-near-a-root	program/fixed_order.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+crossing-leaves-near-a-root	program/fixed_order.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+crossing-leaves-near-a-root	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+determinant-trees-over-boxes	program/floats.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+discs-of-the-near-records	program/writers/fit_a.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+discs-of-the-near-records	program/writers/fit_an.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+discs-of-the-near-records	program/writers/fit_anf.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+extended-tubes-beside-the-second-root-curve	program/fit_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+face-curve-tubes-and-rows	program/codec.cpp	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+face-curve-tubes-and-rows	program/double_order.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+face-sides-from-parts	program/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+face-sides-from-parts	program/fixed_digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+face-sides-from-parts	program/fixed_solve.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+face-sides-from-parts	program/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+face-sides-half-plane	program/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+face-sides-half-plane	program/face_sides.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	tables.9904.tar
+face-sides-half-plane	program/fixed_solve.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+face-sides-half-plane	program/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-poles-corner-chart	program/homotopy_plain.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-records-beside-three-equal-masses	program/fft24.h	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-records-beside-three-equal-masses	program/linear.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-records-beside-three-equal-masses	program/model.h	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+far-records-from-box-and-root	program/series.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-roots-cells	program/fixed_linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-roots-cells	program/same_sum.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+far-roots-cells	program/small_steps.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-roots-lower-part	program/fixed_linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-roots-lower-part	program/same_sum.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+far-roots-lower-part	program/small_steps.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-roots-whole-boxes	program/fixed_linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+far-roots-whole-boxes	program/same_sum.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+far-roots-whole-boxes	program/small_steps.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+files-with-tiles-of-many-families	program/tile_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+finer-certificates-of-the-class-one-core	program/codec.c	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+finer-certificates-of-the-class-one-core	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+finer-certificates-of-the-class-one-core	program/series.c	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+finer-sets-closed-on-tilted-boxes	program/search/ (12 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10705.tar
+finer-sets-closed-on-tilted-boxes	program/search/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+finer-sets-closed-on-tilted-boxes	program/search/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+finer-sets-closed-on-tilted-boxes	program/search/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+finer-sets-closed-on-tilted-boxes	program/search/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+finished-tubes-of-the-outer-part	program/certificate.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+finished-tubes-of-the-outer-part	program/digits.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+fold-cylinders-in-five-charts	program/steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+fold-cylinders-out-of-one-zero	program/steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+halving-trees-of-the-middle-ring	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+halving-trees-of-the-outer-zones	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+kill-checks-of-double-solutions	program/killtree.cpp	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+kills-of-certified-discs-light-chart	program/cube_root_glibc.py	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+kills-of-certified-discs-light-chart	program/fast/fast_models.c	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+kills-of-certified-discs-light-chart	program/same_digits.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+kills-of-certified-discs-light-chart	program/same_digits.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+kills-of-certified-discs-light-chart	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+kills-of-certified-tubes	program/same_digits.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+kills-of-certified-tubes	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+kills-of-certified-tubes-on-trees	program/same_digits.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+kills-of-certified-tubes-on-trees	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+large-corner-leaves-from-their-boxes	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate	program/lattice.py	CPython, complexobject.c	PSF-2.0	steps, written in Python	here
+lattices-along-one-complex-coordinate	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate	program/numbers.c	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate	program/numbers.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+lattices-along-one-complex-coordinate-corner-chart	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate-corner-chart	program/numbers.c	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate-corner-chart	program/numbers.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+lattices-along-one-complex-coordinate-second-part	program/lattice.py	CPython, complexobject.c	PSF-2.0	steps, written in Python	here
+lattices-along-one-complex-coordinate-second-part	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate-second-part	program/numbers.c	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate-second-part	program/numbers.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+lattices-along-one-complex-coordinate-third-part	program/lattice.py	CPython, complexobject.c	PSF-2.0	steps, written in Python	here
+lattices-along-one-complex-coordinate-third-part	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate-third-part	program/numbers.c	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+lattices-along-one-complex-coordinate-third-part	program/numbers.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+leaf-trees-of-two-mass-parameters	program/coder.h	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+leaves-from-best-trees-of-cuts	program/ (4 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	here
+leaves-from-best-trees-of-cuts	program/quotient.cpp	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+leaves-from-best-trees-of-cuts	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-in-the-corner-charts	program/generator/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-of-face-charts-from-box-and-root	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-of-packed-cells	program/leaves.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+leaves-of-packed-cells	program/plain.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-of-packed-cells	program/plain.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+leaves-of-packed-cells	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-of-small-tubes-by-pairs-of-signs	program/same_digits.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+leaves-of-small-tubes-by-pairs-of-signs	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+leaves-of-small-tubes-six-kills	program/cell_record.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+leaves-of-small-tubes-six-kills	program/cell_record.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+leaves-of-the-collar-chart	program/leaf.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-of-the-collar-chart	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-of-the-collar-chart	program/power.c	GNU C Library, e_exp_data.c, e_exp2.c, e_pow_log_data.c (first written by Arm)	LGPL-2.1-or-later	steps and tables	here
+leaves-of-tubes-by-pieces	program/quadratic_roots.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-of-tubes-by-pieces	program/same_digits.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+leaves-of-tubes-by-pieces	program/same_digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+leaves-of-tubes-by-pieces	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+leaves-with-forms-of-first-and-second-order	program/small_steps.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+light-cells-of-pair-boxes	program/fit_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+light-cells-of-tip-charts	program/fit_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+light-records-from-starting-points	program/fixed_linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+light-records-from-starting-points	program/kernels/small_steps.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+light-records-from-starting-points	program/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+light-records-from-starting-points	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+light-records-from-starting-points	program/small_steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+lines-closed-by-two-trees-of-tilted-boxes	program/search/ (3 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10309.tar
+lines-closed-by-two-trees-of-tilted-boxes	program/search/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+lines-closed-by-two-trees-of-tilted-boxes	program/search/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+lines-closed-by-two-trees-of-tilted-boxes	program/search/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+lines-closed-by-two-trees-of-tilted-boxes	program/search/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+more-boxes-closed-by-determinant-trees	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+more-boxes-closed-by-determinant-trees	program/plain_numbers.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+more-boxes-closed-by-determinant-trees	program/plain_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+more-boxes-closed-by-determinant-trees	program/plain_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+near-cells-by-box	program/cells/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-cells-by-box	program/cells/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-cells-by-box	program/cells/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+near-cells-by-box	program/text/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+near-cells-from-box-and-root	program/branch.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-cells-from-box-and-root	program/small_matrices.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-pair-leaves	program/near/core/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-pair-leaves	program/nearw/core/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-pair-leaves	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+near-root-leaves-own-boxes	program/ (2 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	here
+near-root-leaves-own-boxes	program/small_numbers.c	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+near-root-partner-leaves	program/fixed_order.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-root-partner-leaves	program/fixed_order.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-root-partner-leaves	program/fixed_order.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+near-root-partner-leaves	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-sides-of-pair-boxes	program/parts/side/ns_refine_v2.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+near-sides-of-pair-boxes	program/parts/steps/launch_same_linear_algebra_v5.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-sides-of-pair-boxes	program/steps/fixed_linear_v5.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+near-sides-of-pair-boxes	program/steps/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+near-sides-on-curved-pieces	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+neck-columns-cells-and-leaves	program/discs.py	CPython, mathmodule.c, math.hypot	PSF-2.0	steps, written in Python	here
+neck-tubes-from-their-boxes	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+number-files-of-boxes-with-120-tubes	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+number-files-of-boxes-with-120-tubes	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+number-files-of-boxes-with-up-to-120-tubes	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+number-files-of-boxes-with-up-to-120-tubes	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+number-files-of-boxes-with-up-to-120-tubes	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+one-solution-over-regions-of-the-outer-band	program/cells.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+one-solution-over-regions-of-the-outer-band	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+one-zero-cells-on-six-charts	program/kernel.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+one-zero-cells-on-six-charts	program/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+one-zero-cells-on-six-charts-part-two	program/kernel.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+one-zero-cells-on-six-charts-part-two	program/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+order-four-records-from-starting-points	program/fixed_linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+order-four-records-from-starting-points	program/kernels/small_steps.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+order-four-records-from-starting-points	program/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+order-four-records-from-starting-points	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+order-four-records-from-starting-points	program/small_steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+packed-cells	program/series.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+packed-cells	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+packed-cells-tested-four-at-a-time	program/series.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+packed-cells-tested-four-at-a-time	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+packed-pieces-of-further-corner-charts	program/floats.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+packed-pieces-of-further-corner-charts	program/floats.h	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+packed-pieces-of-further-corner-charts	program/floats.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+packed-pieces-of-further-corner-charts	program/linear6.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+packed-trees-of-boxes-with-exact-tests	program/cells.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+pair-boxes-cut-deep-into-certified-parts	program/c/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pair-boxes-cut-deep-into-certified-parts	program/c/start.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pair-boxes-cut-deep-into-certified-parts	program/c/systems.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pair-boxes-cut-deep-into-certified-parts	program/certificate.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pair-certificates	program/y0.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+pair-certificates	program/y0eval.c	CPython, complexobject.c	PSF-2.0	steps, written in C	here
+pair-certificates-at-t-zero-in-parts	program/engine/ (2 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10006.tar
+pair-certificates-at-t-zero-in-parts	program/engine/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+pair-certificates-at-t-zero-in-parts	program/engine/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+pair-certificates-at-t-zero-in-parts	program/engine/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+pair-certificates-at-t-zero-in-parts	program/engine/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+pair-pieces-three-curves	program/series.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pairs-near-a-double-root	program/engines/asm/ (17 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.9101.tar
+pairs-near-a-double-root	program/engines/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+pairs-near-a-double-root	program/engines/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+pairs-near-a-double-root	program/engines/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+pairs-near-a-double-root	program/engines/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+pairs-of-close-solutions-in-one-tube	program/pair_texts.cpp	coder of Matt Mahoney (fpaq0, lpaq, paq: GPL; libzpaq: public domain)	public domain as libzpaq has it	steps of the coder	here
+pairs-of-solutions-that-meet-over-mass-boxes	program/dsolve.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pairs-of-solutions-that-meet-over-mass-boxes	program/fit.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pairs-of-solutions-that-meet-over-mass-boxes	program/power.h	GNU C Library, e_exp_data.c, e_exp2.c, e_pow_log_data.c (first written by Arm)	LGPL-2.1-or-later	steps and tables	here
+pairs-of-zeros-in-one-tube	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pairs-of-zeros-in-one-tube	program/pair_tube.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+parts-of-a-pole-in-smooth-numbers	program/fast_products.cpp	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+pieces-along-a-circle-in-nine-cells	program/length_after_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+pieces-along-a-circle-in-nine-cells	program/records.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+pieces-along-a-circle-in-nine-cells	program/records.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+pieces-and-tubes-in-nine-cells-of-the-row-below	program/length_after_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+pieces-and-tubes-in-nine-cells-of-the-row-below	program/records.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+pieces-and-tubes-in-nine-cells-of-the-row-below	program/records.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+pieces-of-close-pairs-cut-in-cubes	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+pieces-that-follow-a-solution-over-discs	program/discs.c	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+pieces-that-follow-a-solution-over-discs	program/discs.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+pieces-that-follow-a-solution-over-discs	program/systems.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pieces-with-120-tubes-near-a-corner	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pieces-with-120-tubes-near-a-corner	program/small_systems.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pieces-with-120-tubes-near-a-corner	program/starts.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+plain-boxes-with-partner-boxes	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+plain-boxes-with-partner-boxes	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+plain-boxes-with-partner-boxes	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+pole-strip-pieces	program/complex_sum.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+pole-strip-pieces	program/fixed_order.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+pole-strip-pieces	program/fixed_order.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+pole-strip-pieces	program/fixed_order.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+pole-strip-pieces	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+rank-two-mass-boxes	program/search/asm/ (8 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10309.tar
+rank-two-mass-boxes	program/search/bulkcore_v1.c	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+rank-two-mass-boxes	program/search/bulkcore_v1.c	CPython, cmathmodule.c	PSF-2.0	steps, written in C	here
+rank-two-mass-boxes	program/search/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+rank-two-mass-boxes	program/search/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+rank-two-mass-boxes-second-set	program/search/asm/ (9 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10309.tar
+rank-two-mass-boxes-second-set	program/search/bulkcore_v1.c	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+rank-two-mass-boxes-second-set	program/search/bulkcore_v1.c	CPython, cmathmodule.c	PSF-2.0	steps, written in C	here
+rank-two-mass-boxes-second-set	program/search/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+rank-two-mass-boxes-second-set	program/search/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+records-of-leaves-two-near-bodies-from-roots	program/records.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+records-of-piece-boxes-from-the-boxes	program/fixed_linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+records-with-expansions-where-two-bodies-are-close	program/series.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+repaired-cells-wall-cells-and-lower-far-roots	program/series.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+repaired-pieces-minus-minus	program/p04/fixed.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+repaired-pieces-minus-minus	program/p04/fixed.py	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+repaired-pieces-minus-minus	program/p04/npa_utube_v1.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+repaired-pieces-minus-minus	program/p07/npamc_emit_qb_v2.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+repaired-pieces-minus-minus	program/p07/npamc_emit_qb_v3.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+repaired-pieces-minus-minus	program/p07/npamc_emit_qb_v7.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+repaired-pieces-minus-minus	program/p07/npamh_emit_v5c.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+root-certificates-over-boxes	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+roots-over-corner-boxes	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+roots-over-corner-boxes	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+seam-squares-with-sixteen-sheets	program/leaf_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+seams-from-cylinders-into-tiles	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+search-of-end-boxes-for-single-lifts	program/search/ (2 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10104.tar
+search-of-end-boxes-for-single-lifts	program/search/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+search-of-end-boxes-for-single-lifts	program/search/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+search-of-end-boxes-for-single-lifts	program/search/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+search-of-end-boxes-for-single-lifts	program/search/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+seven-equations-with-one-solution-over-a-box	program/small_inverse_v2.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sharper-tubes-on-whole-boxes	program/certificate.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sharper-tubes-on-whole-boxes	program/digits.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheet-tiles-on-fifteen-wall-boxes	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheet-tiles-on-fifteen-wall-boxes	program/tile_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheet-w-box-covers	program/digits/complex_power_glibc.c	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+sheet-w-box-covers	program/digits/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+sheet-w-box-covers	program/digits/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+sheet-w-box-covers	program/oracle_c/ (16 files)	C text written by the compiler of Lean 4	Apache-2.0	made from modules of ours; may hold specialised copies of functions of the library of Lean	tables.8501.tar
+sheets-of-one-zero-over-rectangles	program/tile_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheets-of-solutions-in-four-more-families	program/series_plain.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheets-of-solutions-in-four-more-families	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheets-of-solutions-in-four-more-families	program/tiles.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheets-of-solutions-in-four-more-families	program/tiles.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+sheets-of-solutions-in-seven-more-families	program/series_plain.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheets-of-solutions-in-seven-more-families	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheets-of-solutions-in-seven-more-families	program/tiles.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sheets-of-solutions-in-seven-more-families	program/tiles.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+sheets-over-boxes-in-an-end-chart	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+sides-of-collapse-and-pair-tubes-cut-into-parts	program/c/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-collapse-and-pair-tubes-cut-into-parts	program/c/start.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-collapse-and-pair-tubes-cut-into-parts	program/c/systems.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-collapse-and-pair-tubes-cut-into-parts	program/certificate.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-collapse-tubes	program/kernels/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-collapse-tubes	program/kernels/fixed_solve.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-collapse-tubes	program/kernels/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-collapse-tubes	program/kernels/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+sides-of-collapse-tubes	program/lib/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-seam-tubes-from-parts	program/kit/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-seam-tubes-from-parts	program/kit/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-seam-tubes-from-parts	program/kit/fixed_solve.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-seam-tubes-from-parts	program/kit/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-single-tubes-cut-into-parts	program/c/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-single-tubes-cut-into-parts	program/c/fixed_solve.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-single-tubes-cut-into-parts	program/c/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-single-tubes-cut-into-parts	program/c/start.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+sides-of-single-tubes-cut-into-parts	program/certificate.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+single-certificates-on-tilted-boxes	program/search/ (14 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.11004.tar
+single-certificates-on-tilted-boxes	program/search/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+single-certificates-on-tilted-boxes	program/search/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+single-certificates-on-tilted-boxes	program/search/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+single-certificates-on-tilted-boxes	program/search/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+slice-box-covers	program/gen/gbk/length_after_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+slice-box-covers	program/gen/gbk/slice_cover_v4.py	CPython, complexobject.c	PSF-2.0	steps, written in Python	here
+small-boxes-light-pair-chart	program/cnum.py	CPython 3.14, complexobject.c, cmathmodule.c	PSF-2.0	steps of the quotient and the square root	here
+small-boxes-light-pair-chart	program/hypot.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+small-boxes-out-of-one-zero	program/fit.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+small-boxes-out-of-one-zero	program/leaf_swap.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+small-boxes-out-of-one-zero	program/steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+solution-sheets-in-six-corner-charts	program/engine.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+solution-sheets-in-six-corner-charts	program/engine.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+solution-sheets-near-a-corner-of-two-parameters	program/series_plain.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+solution-sheets-near-a-corner-of-two-parameters	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+solution-sheets-near-a-corner-of-two-parameters	program/tiles.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+solution-sheets-near-a-corner-of-two-parameters	program/tiles.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+solution-sheets-over-cells-in-two-parameters	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+solution-sheets-over-cells-in-two-parameters	program/tile_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+solutions-beside-the-fourth-curve	program/library_hypot.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+solutions-near-a-vanishing-first-mass	program/inverse.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+special-roots-with-a-real-mass	program/search/fixed/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+special-roots-with-a-real-mass	program/search/fixed/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+special-roots-with-a-real-mass	program/search/fixed/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+special-roots-with-a-real-mass	program/search/fixed/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+special-roots-with-a-real-mass	program/search/text/ (8 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.10803.tar
+special-squares-by-a-second-search	program/mpmath/	mpmath 1.3.0, whole package	BSD-3-Clause	the package itself	here
+special-squares-by-a-second-search	program/steps.py	GNU C Library, e_exp_data.c, e_exp2.c, e_pow_log_data.c (first written by Arm)	LGPL-2.1-or-later	steps and tables	here
+special-squares-by-a-second-search	program/steps.py	GNU C Library, s_sin.c, e_atan2.c, e_pow.c and tables	LGPL-2.1-or-later	steps and tables	here
+special-squares-by-a-second-search	program/steps_tables.txt	GNU C Library, e_exp_data.c, e_log_data.c, e_pow_log_data.c, sincostab.c, uatan.tbl	LGPL-2.1-or-later	number tables	here
+special-squares-by-a-second-search	program/ways.py	CPython, cmathmodule.c, complexobject.c	PSF-2.0	steps, written in Python	here
+split-trees-for-two-close-bodies-in-a-kite	program/numbers_of_leaves.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+squares-near-a-zero-weight	program/floating.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+squares-near-a-zero-weight	program/mpmath/	mpmath 1.3.0, whole package	BSD-3-Clause	the package itself	here
+squares-near-a-zero-weight	program/steps.py	GNU C Library, e_exp_data.c, e_exp2.c, e_pow_log_data.c (first written by Arm)	LGPL-2.1-or-later	steps and tables	here
+squares-near-a-zero-weight	program/steps.py	GNU C Library, s_sin.c, e_atan2.c, e_pow.c and tables	LGPL-2.1-or-later	steps and tables	here
+squares-near-a-zero-weight	program/steps_tables.txt	GNU C Library, e_exp_data.c, e_log_data.c, e_pow_log_data.c, sincostab.c, uatan.tbl	LGPL-2.1-or-later	number tables	here
+squares-over-boxes-in-two-parameters	program/hypot_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+squares-over-boxes-in-two-parameters	program/plain.py	CPython, complexobject.c	PSF-2.0	steps, written in Python	here
+strip-box-covers	program/length_after_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+strip-box-covers	program/strip_search.py	CPython, complexobject.c	PSF-2.0	steps, written in Python	here
+strip-tiles-meeting-points	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+strips-near-the-diagonal	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+tail-records-and-pieces	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tests-over-tubes	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tests-over-tubes	program/tubes.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tight-records-from-parent-boxes	program/small_matrices.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tiles-by-following-the-roots	program/base/mpmath/	mpmath 1.3.0, whole package	BSD-3-Clause	the package itself	here
+tiles-by-following-the-roots	program/complex_functions.py	CPython, cmathmodule.c, complexobject.c	PSF-2.0	steps, written in Python	here
+tiles-by-following-the-roots	program/length.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+tiles-class-at-infinity	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+tiles-for-boxes-beside-fold-curves	program/codec.h	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+tiles-for-boxes-beside-fold-curves	program/tile.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tiles-of-one-solution-and-their-seams	program/base.h	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+tiles-of-one-solution-and-their-seams	program/fixed_linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tiles-of-one-solution-and-their-seams	program/tiles.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tiles-with-a-complex-centre	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+tilted-box-certificates	program/engines/ (1 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	tables.9503.tar
+tilted-box-certificates	program/engines/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+tilted-box-certificates	program/engines/cube_root_glibc.c	GNU C Library, s_cbrt.c	LGPL-2.1-or-later	polynomial and steps	here
+tilted-box-certificates	program/engines/exp2_arm.c	Arm Optimized Routines, exp2.c, exp_data.c (also in the GNU C Library)	MIT or Apache-2.0 WITH LLVM-exception	steps and table	here
+tilted-box-certificates	program/engines/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+trees-and-cells-at-the-corner	program/kit/digits.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-and-cells-at-the-corner	program/kit/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-and-cells-at-the-corner	program/kit/length.c	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in C	here
+trees-and-certificates-over-face-cells	program/certificate.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-and-certificates-over-face-cells	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-and-certificates-over-face-cells	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-and-open-parts-in-nine-cells	program/length_after_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+trees-and-open-parts-in-nine-cells	program/records.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+trees-and-open-parts-in-nine-cells	program/records.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+trees-at-the-limit-of-one-chart	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+trees-at-the-limit-of-one-chart	program/from_python.py	CPython 3.14, complexobject.c, cmathmodule.c	PSF-2.0	steps of the quotient and the square root	here
+trees-at-the-limit-of-one-chart	program/roots5.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-boxes-at-a-corner-point	program/fit.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-boxes-at-a-corner-point	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-boxes-on-one-sheet	program/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+trees-of-pairs-near-collinear-solutions	program/fit.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-pairs-near-collinear-solutions	program/pair_leaf.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-pairs-near-collinear-solutions	program/polynomials.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-pairs-near-collinear-solutions	program/polynomials.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+trees-of-pairs-near-collinear-solutions	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-tiles-along-one-solution	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-tiles-along-one-solution	program/linear.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+trees-of-tiles-along-one-zero-in-all-charts	program/hypot_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+trees-of-tiles-along-one-zero-in-all-charts	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-tiles-near-infinity	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-tubes-from-their-zeros	program/radii.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-of-tubes-from-their-zeros	program/radii.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+trees-of-tubes-from-their-zeros	program/tile.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-over-boxes-in-four-dimensions	program/steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+trees-over-boxes-in-four-dimensions	program/steps.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+trees-over-the-core-square	program/leaves.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+trees-over-the-core-square	program/leaves.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+trees-that-empty-boxes-of-positions	program/witnesses.py	CPython, cmathmodule.c	PSF-2.0	steps, written in Python	here
+trees-that-empty-boxes-of-positions	program/witnesses.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tube-cells	program/fit_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tube-certificates-from-box-and-zero	program/certificate.c	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-along-one-line-of-masses	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-and-classes-over-chart-boxes	program/tube_numbers.cpp	coder of Matt Mahoney (fpaq0, lpaq, paq: GPL; libzpaq: public domain)	public domain as libzpaq has it	steps of the coder	here
+tubes-and-trees-of-far-zeros	program/tubecert.cpp	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+tubes-around-single-solutions-over-boxes-of-masses	program/glibc_steps.c	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+tubes-around-single-solutions-over-boxes-of-masses	program/glibc_steps.c	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+tubes-around-very-large-solutions-and-their-trees	program/glibc_steps.c	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+tubes-around-very-large-solutions-and-their-trees	program/glibc_steps.c	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+tubes-at-two-singular-curves	program/inverse.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-beside-two-pole-curves	program/codec.c	LZMA SDK of Igor Pavlov, RangeEnc_ShiftLow	public domain	steps of the range coder	here
+tubes-beside-two-pole-curves	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-beside-two-pole-curves	program/series.c	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+tubes-close-pairs	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-close-pairs	program/tubes.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-covered-by-trees-of-squares	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-covered-by-trees-of-squares	program/tile_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-in-three-classes-of-charts	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-in-three-classes-of-charts	program/tube_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points	program/floats.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points	program/floats.h	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points	program/floats.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-near-infinity-from-start-points	program/linear6.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points	program/table.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-near-infinity-from-start-points-second-part	program/floats.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points-second-part	program/floats.h	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points-second-part	program/floats.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-near-infinity-from-start-points-second-part	program/linear6.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points-second-part	program/table.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-near-infinity-from-start-points-third-part	program/floats.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points-third-part	program/floats.h	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points-third-part	program/floats.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-near-infinity-from-start-points-third-part	program/linear6.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-infinity-from-start-points-third-part	program/table.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-near-the-equilateral-triangle	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-near-the-equilateral-triangle	program/tube.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-next-to-two-equal-masses	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-next-to-two-equal-masses	program/tube.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-120-roots-over-boxes	program/fixed_linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-120-roots-over-boxes	program/length.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-of-120-roots-over-boxes	program/router.py	CPython 3.12 and 3.14, bltinmodule.c, sum()	PSF-2.0	the published method of A. Neumaier (1974), in the order of steps of sum()	here
+tubes-of-120-roots-over-boxes	program/small_steps.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-120-roots-over-boxes	program/small_steps.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-middle-size-from-box-and-centre	program/complex_from_glibc.h	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+tubes-of-middle-size-from-box-and-centre	program/complex_from_glibc.h	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+tubes-of-one-zero-from-packed-rows	program/tile_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-pairs-of-zeros	program/fit.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-pairs-of-zeros	program/series.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-pairs-of-zeros	program/small_inverse.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-the-gluing-zone-from-box-and-centre	program/complex_from_glibc.h	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+tubes-of-the-gluing-zone-from-box-and-centre	program/complex_from_glibc.h	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+tubes-of-the-near-roots	program/fixed_linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-the-near-roots	program/lib/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-the-near-roots	program/lib/same_digits.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-of-the-slice	program/kit/digits.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-the-slice	program/kit/equations.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-the-slice	program/kit/fixed_solve.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-the-slice	program/kit/product.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-two-bodies-falling-together	program/numbers.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-two-bodies-falling-together	program/tube_texts.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-of-two-bodies-falling-together	program/tube_texts.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-on-parts-of-the-neck-boxes	program/fit.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-on-parts-of-the-neck-boxes	program/fit.c	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-on-trees-of-tiles	program/hypot_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+tubes-on-trees-of-tiles	program/linear.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-pairs-of-solutions	program/fixed_fit.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-pairs-of-solutions	program/fixed_linear_v5.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-pairs-of-solutions	program/same_digits.c	published formulas: C. F. Borges, arXiv 1904.09481 (length of a complex number); the half-angle formula (square root)	none needed, the paper is named	own lines, the digits of the GNU C Library	here
+tubes-over-the-band-boxes-near-infinity	program/floats.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-the-band-boxes-near-infinity	program/floats.h	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-the-band-boxes-near-infinity	program/floats.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-over-the-band-boxes-near-infinity	program/linear6.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-the-band-boxes-near-infinity	program/table.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-over-the-band-boxes-second-part	program/floats.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-the-band-boxes-second-part	program/floats.h	pocketfft (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-the-band-boxes-second-part	program/floats.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-over-the-band-boxes-second-part	program/linear6.h	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-over-the-band-boxes-second-part	program/table.h	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-up-to-infinite-mass-ratios	program/glibc_steps.c	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+tubes-up-to-infinite-mass-ratios	program/glibc_steps.c	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+tubes-where-two-solutions-meet	program/cert_numbers.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+tubes-where-two-solutions-meet	program/cert_numbers.py	published formula: C. F. Borges, arXiv 1904.09481 (the GNU C Library forms hypot so)	none needed, the paper is named	length of a complex number, own lines	here
+tubes-where-two-solutions-meet	program/plain_matrices.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+whole-box-cells-of-the-tail	program/fit_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+whole-box-certificates-with-short-records	program/fit_numbers.cpp	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+zeros-and-pairs-of-zeros-on-boxes	program/ (1 assembler files)	assembler text that GCC wrote out of our own C or C++	ours; the pieces of the C++ library of GCC: GPL-3 with the GCC Runtime Library Exception 3.1	output of the compiler, passed on as the exception allows	here
+zeros-and-pairs-of-zeros-on-boxes	program/complex_steps.c	published formulas: R. L. Smith, Algorithm 116, Communications of the ACM 5 (1962) (quotient); C standard, annex G (infinite values)	none needed, the paper is named	own lines, under the names of the functions of GCC's library	here
+zeros-and-pairs-of-zeros-on-boxes	program/library.c	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps with its ranges	here
+zeros-and-pairs-of-zeros-on-boxes	program/library.c	GNU C Library, s_clog_template.c, x2y2m1.c	LGPL-2.1-or-later	steps of the complex logarithm	here
+zeros-and-pairs-of-zeros-on-boxes	program/linear.c	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+zeros-and-pairs-of-zeros-on-boxes	program/long_product.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+zeros-bounded-over-boxes-by-seven-tests	program/cones.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here
+zeros-bounded-over-boxes-by-seven-tests	program/from_glibc.py	GNU C Library, e_hypot.c	LGPL-2.1-or-later	steps, written in Python	here
+zeros-bounded-over-boxes-by-seven-tests	program/from_python.py	CPython 3.14, complexobject.c, cmathmodule.c	PSF-2.0	steps of the quotient and the square root	here
+zeros-bounded-over-boxes-by-seven-tests	program/quintic.py	NumPy, loops over arrays	BSD-3-Clause	the order of the operations	here
+zeros-bounded-over-boxes-by-seven-tests	program/quintic.py	OpenBLAS and LAPACK (inside numpy)	BSD-3-Clause	the order of the operations	here

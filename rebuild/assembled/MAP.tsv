@@ -1,0 +1,4 @@
+# pattern	files in the list	way	used by	options	what such a file says
+^X12HM\.c[0-9]+_[0-9]+_[0-9a-f]{8}$	1314	assembled	the X12HC file of the same pair	-	One pair (a cell of masses, one of three classes): a list of tiles covers the cell in all four branches (CellCovU), and each tile is shut by its certificates but for the sets of blocks listed in R (TileKill).
+^X12HC\.c[0-9]+_[0-9]+_[0-9a-f]{8}$	1314	assembled	X12HD.Dg39_3a521155	-	The same pair: every set of masses listed in R is closed in the two forms that the join asks for (closeGK, closeHGK), provided that the case of the cubic equations is closed (EdgeClosed EqCubesReg).
+^X12HR\..*$	13782	assembled	X12HC files	-	Facts that serve several pairs, for instance that a set of blocks in a list lies in the closed set HDFIN.KW of a class (s ⊆ HDFIN.KW ..). One part each: the same declarations, only the imports name assembled files in place of their parts.

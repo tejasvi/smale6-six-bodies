@@ -1,0 +1,1 @@
+-- EKSL-PATTERN cls=mix1 EX=2,-2,-2,2,0,0 E2=0,3,3,0,0,3 MU=4 MC=0 MT=0

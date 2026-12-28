@@ -1,0 +1,2 @@
+FARC\.[A-Za-z0-9_]+	67168	program	the modules FARU and FARD in input 3	-DElab.async=false ?	over each box of three real parameters: exactly one solution (or two, three, five close ones) of the system of the far region near a given polynomial, checked in the kernel
+FARZC\.[A-Za-z0-9_]+	134952	program	the modules FARZD, FARK and FARU in input 3	-DElab.async=false ?	the same statement over the boxes of the zone between the far region and the inner cells

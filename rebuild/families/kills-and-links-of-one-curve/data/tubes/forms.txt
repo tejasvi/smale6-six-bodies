@@ -1,0 +1,644 @@
+The forms of the texts.  A form begins with a line "=== name"; the names stand in the tables.
+In a frame:  @MOD = the name of the module, HEAD = its first comment (from the table), the tubes stand before the line "end", the last line is written once for every tube.
+In a tube:  r# = its name; a definition without a value gets its numbers from the program; @S = shifts of the packed numbers; @DIR = the program of the equations in a slanted or bent
+direction; @9 = the nine numbers of that direction.
+
+=== frame1 : the frame of a file
+import P55E.TubeCV1
+import P55E.ProgsV2
+import MixTMKitLok192V1
+import T11B2BF.UnpV1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! HEAD -/
+
+namespace @MOD
+
+noncomputable section
+
+open MixTM5 MixTMC6 MixTMS MixTMKitsW192 P55E T11B2BF
+
+end
+
+end @MOD
+
+#print axioms @MOD.r#_tubeC ..
+
+=== frame2 : the frame of a file
+import P55E.TubeCV1
+import P55E.ProgsV2
+import MixTMKitLok192V1
+import T11B2BF.UnpV2
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! HEAD -/
+
+namespace @MOD
+
+noncomputable section
+
+open MixTM5 MixTMC6 MixTMS MixTMKitsW192 P55E T11B2BF
+
+end
+
+end @MOD
+
+#print axioms @MOD.r#_tubeBd ..
+
+=== frame3 : the frame of a file
+import P55E.TubeCV1
+import P55E.ProgsV2
+import MixTMKitLok192V1
+import T11B2BF.UnpV2
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! HEAD -/
+
+namespace @MOD
+
+noncomputable section
+
+open MixTM5 MixTMC6 MixTMS MixTMKitsW192 P55E T11B2BF
+
+end
+
+end @MOD
+
+#print axioms @MOD.r#_tubeC ..
+
+=== frame4 : the frame of a file
+import P55E.TubeCV1
+import P55E.ProgsV2
+import MixTMKitLok192V1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! HEAD -/
+
+namespace @MOD
+
+noncomputable section
+
+open MixTM5 MixTMC6 MixTMS MixTMKitsW192 P55E
+
+end
+
+end @MOD
+
+#print axioms @MOD.r#_tubeC ..
+
+=== frame5 : the frame of a file
+import P55E.BaseV1
+import P55E.ProgsV2
+import MixTMKitLok192V1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! HEAD -/
+
+namespace @MOD
+
+noncomputable section
+
+open MixTM5 MixTMC6 MixTMS MixTMKitsW192 P55E
+
+end
+
+end @MOD
+
+#print axioms @MOD.r#_tube ..
+
+=== form1 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63 @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD1m outD1m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD1m outD1m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD1m outD1m progD1m_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form2 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63e @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl @DIR @DIR_o @DIR_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form3 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63e @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl @DIR @DIR_o @DIR_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+theorem r#_tubeBd : P55S.TubeBd K9 K6 progD1m outD1m ⟨@9⟩ r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  P55S.tubeBd_of @DIR_bd r#_tubeC
+
+=== form4 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63 @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD2m outD2m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD2m outD2m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD2m outD2m progD2m_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form5 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63 @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progCp outCp r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progCp outCp r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progCp outCp progCp_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form6 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63 @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progCm outCm r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progCm outCm r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progCm outCm progCm_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form7 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63e @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl @DIR @DIR_o @DIR_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+theorem r#_tubeBd : P55S.TubeBd K9 K6 progD2p outD2p ⟨@9⟩ r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  P55S.tubeBd_of @DIR_bd r#_tubeC
+
+=== form8 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63 @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD2p outD2p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD2p outD2p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD2p outD2p progD2p_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form9 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63e @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl @DIR @DIR_o @DIR_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+theorem r#_tubeBd : P55S.TubeBd K9 K6 progCm outCm ⟨@9⟩ r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  P55S.tubeBd_of @DIR_bd r#_tubeC
+
+=== form10 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63 @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD1p outD1p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD1p outD1p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD1p outD1p progD1p_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form11 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63 @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progA outA r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progA outA r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progA outA progA_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form12 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD2p outD2p
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD2p outD2p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD2p outD2p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD2p outD2p progD2p_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form13 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63e @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl @DIR @DIR_o @DIR_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+theorem r#_tubeBd : P55S.TubeBd K9 K6 progCp outCp ⟨@9⟩ r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  P55S.tubeBd_of @DIR_bd r#_tubeC
+
+=== form14 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63e @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl @DIR @DIR_o @DIR_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+theorem r#_tubeBd : P55S.TubeBd K9 K6 progD2m outD2m ⟨@9⟩ r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  P55S.tubeBd_of @DIR_bd r#_tubeC
+
+=== form15 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_Xd : List (ℕ × ℕ)
+noncomputable def r#_Yd : List (List (ℕ × ℕ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := nw63 @S r#_Xd r#_Yd
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progB outB r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progB outB r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progB outB progB_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form16 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progCm outCm
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progCm outCm r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progCm outCm r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progCm outCm progCm_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form17 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD1m outD1m
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD1m outD1m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD1m outD1m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD1m outD1m progD1m_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form18 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD1m outD1m
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD1m outD1m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD1m outD1m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD1m outD1m progD1m_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form19 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progCp outCp
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progCp outCp r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progCp outCp r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progCp outCp progCp_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form20 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD2m outD2m
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD2m outD2m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD2m outD2m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD2m outD2m progD2m_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form21 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progCm outCm
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progCm outCm r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progCm outCm r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progCm outCm progCm_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form22 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progCp outCp
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progCp outCp r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progCp outCp r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progCp outCp progCp_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form23 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD2p outD2p
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD2p outD2p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD2p outD2p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD2p outD2p progD2p_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form24 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD2m outD2m
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD2m outD2m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD2m outD2m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD2m outD2m progD2m_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form25 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD1p outD1p
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD1p outD1p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD1p outD1p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD1p outD1p progD1p_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form26 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progA outA
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progA outA r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progA outA r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progA outA progA_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form27 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progB outB
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progB outB r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progB outB r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progB outB progB_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form28 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD2p outD2p
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD2p outD2p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tube : TubeB K9 K6 progD2p outD2p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tube_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD2p outD2p progD2p_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form29 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD1m outD1m
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD1m outD1m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tube : TubeB K9 K6 progD1m outD1m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tube_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD1m outD1m progD1m_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form30 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD2m outD2m
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD2m outD2m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tube : TubeB K9 K6 progD2m outD2m r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tube_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD2m outD2m progD2m_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form31 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progB outB
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progB outB r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tube : TubeB K9 K6 progB outB r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tube_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progB outB progB_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form32 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD1p outD1p
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD1p outD1p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tube : TubeB K9 K6 progD1p outD1p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tube_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD1p outD1p progD1p_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form33 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progCm outCm
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progCm outCm r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tube : TubeB K9 K6 progCm outCm r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tube_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progCm outCm progCm_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form34 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progCp outCp
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progCp outCp r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tube : TubeB K9 K6 progCp outCp r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tube_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progCp outCp progCp_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form35 : a tube
+def r#_pc : List ℤ
+def r#_h : List ℤ
+def r#_x0 : List (ℤ × ℤ)
+def r#_y0 : List (List (ℤ × ℤ))
+def r#_rR : List ℕ
+def r#_rI : List ℕ
+def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progA outA
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progA outA r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tube : TubeB K9 K6 progA outA r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tube_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progA outA progA_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form36 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progA outA
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progA outA r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progA outA r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progA outA progA_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form37 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 @DIR @DIR_o
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl @DIR @DIR_o @DIR_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+theorem r#_tubeBd : P55S.TubeBd K9 K6 progCm outCm ⟨@9⟩ r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  P55S.tubeBd_of @DIR_bd r#_tubeC
+
+=== form38 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 progD1p outD1p
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 progD1p outD1p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 progD1p outD1p r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl progD1p outD1p progD1p_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+
+=== form39 : a tube
+noncomputable def r#_pc : List ℤ
+noncomputable def r#_h : List ℤ
+noncomputable def r#_x0 : List (ℤ × ℤ)
+noncomputable def r#_y0 : List (List (ℤ × ℤ))
+noncomputable def r#_rR : List ℕ
+noncomputable def r#_rI : List ℕ
+noncomputable def r#_B : List (ℤ × ℤ × ℕ × ℕ)
+noncomputable def r#_nw : List CT × List (List CT) := newton Ks 3 8 6 3 r#_pc r#_h r#_x0 r#_y0 @DIR @DIR_o
+theorem r#_ok : (checkE K9 K6 K6 K3 K9_lok K6_lok 3 8 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_nw.2 && rcB K9 K6 r#_nw.1 r#_rR r#_rI r#_B) = true := by decide +kernel
+theorem r#_tubeC : TubeC K9 K6 @DIR @DIR_o r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  tubeC_of K9 K6 K6 K3 K9_lok K6_lok rfl rfl rfl @DIR @DIR_o @DIR_ok _ _ _ _ _ _ (by norm_num) (by norm_num) (by norm_num) r#_rR r#_rI rfl rfl _ _ r#_B r#_ok
+theorem r#_tubeBd : P55S.TubeBd K9 K6 progD2p outD2p ⟨@9⟩ r#_pc r#_h r#_rR r#_rI r#_nw.1 r#_B :=
+  P55S.tubeBd_of @DIR_bd r#_tubeC
+

@@ -1,0 +1,1 @@
+list:names/finished-tubes.txt	1688	tubes-of-the-slice	the finished tube of the side: its box, centres, radii and chart are read out of the text	PJF\.M[CS]\.(C[0-9]+F[0-9]+[A-Z]*)T([0-9]{3})[0-9].*  ->  SMT\.\1\.B\2

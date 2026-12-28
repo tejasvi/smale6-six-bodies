@@ -1,0 +1,152 @@
+written
+as expected   PT=1 LOGIC=0 KA ok
+as expected   PT=1 LOGIC=0 KB ok
+as expected   PT=1 LOGIC=0 KL ok
+as expected   PT=1 LOGIC=0 KC1 REFUSED while replaying declaration 'b': (kernel) unknown constant 'a'
+as expected   PT=1 LOGIC=0 KC2 REFUSED while replaying declaration 'a': (kernel) unknown constant 'a'
+as expected   PT=1 LOGIC=0 KC3 REFUSED while replaying declaration 'kc.886': (kernel) unknown constant 'kc.885'
+as expected   PT=1 LOGIC=0 KC4 REFUSED while replaying declaration 'kc.886': (kernel) unknown constant 'kc.885'
+as expected   PT=1 LOGIC=0 KD1 REFUSED while replaying declaration 'ka.1234': (kernel) declaration type mismatch, 'ka.1234' has type   True but it is expected to have type   False
+as expected   PT=1 LOGIC=0 KD2 REFUSED while replaying declaration 'w': (kernel) declaration type mismatch, 'w' has type   True but it is expected to have type   False
+as expected   PT=1 LOGIC=0 KD3 REFUSED while replaying declaration 'u': (kernel) unknown constant 'nowhere'
+as expected   PT=1 LOGIC=0 KD4 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=1 LOGIC=0 KD5 REFUSED while replaying declaration 'x': (kernel) unknown constant 'y'
+as expected   PT=1 LOGIC=0 KR1 REFUSED Invalid recursor KE.rec
+as expected   PT=1 LOGIC=0 KR2 REFUSED while replaying declaration 'KE.recOn': (kernel) application type mismatch   KE.s a✝ argument has type   KO but function has type   KE → K
+as expected   PT=1 LOGIC=0 KR3 REFUSED while replaying declaration 'KT': (kernel) invalid nested inductive datatype 'List', nested inductive datatypes parameters cannot contain loca
+as expected   PT=1 LOGIC=0 KR4 REFUSED while replaying declaration 'kc5': (kernel) declaration type mismatch, 'kc5' has type   Eq (kcheck 5) (kcheck 5) but it is expected to have ty
+as expected   PT=1 LOGIC=0 KR5 REFUSED while replaying declaration 'kc_comm': (kernel) declaration type mismatch, 'kc_comm' has type   ∀ (n : Nat), Eq (kadd n 0) n but it is expec
+as expected   PT=1 LOGIC=0 KR6 REFUSED Invalid recursor KEq.rec
+as expected   PT=1 LOGIC=1 KA LOGIC ok, left 0 computations of 2000 constants
+as expected   PT=1 LOGIC=1 KB LOGIC ok, left 0 computations of 2000 constants
+as expected   PT=1 LOGIC=1 KL LOGIC ok, left 1 computations of 146 constants, sum 3f3c972f2f43c2db
+as expected   PT=1 LOGIC=1 KC1 REFUSED while replaying declaration 'b': (kernel) unknown constant 'a'
+as expected   PT=1 LOGIC=1 KC2 REFUSED while replaying declaration 'a': (kernel) unknown constant 'a'
+as expected   PT=1 LOGIC=1 KC3 REFUSED while replaying declaration 'kc.886': (kernel) unknown constant 'kc.885'
+as expected   PT=1 LOGIC=1 KC4 REFUSED while replaying declaration 'kc.886': (kernel) unknown constant 'kc.885'
+as expected   PT=1 LOGIC=1 KD1 REFUSED while replaying declaration 'ka.1234': (kernel) declaration type mismatch, 'ka.1234' has type   True but it is expected to have type   False
+as expected   PT=1 LOGIC=1 KD2 REFUSED while replaying declaration 'w': (kernel) declaration type mismatch, 'w' has type   True but it is expected to have type   False
+as expected   PT=1 LOGIC=1 KD3 REFUSED while replaying declaration 'u': (kernel) unknown constant 'nowhere'
+as expected   PT=1 LOGIC=1 KD4 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=1 LOGIC=1 KD5 REFUSED while replaying declaration 'x': (kernel) unknown constant 'y'
+as expected   PT=1 LOGIC=1 KR1 REFUSED Invalid recursor KE.rec
+as expected   PT=1 LOGIC=1 KR2 REFUSED while replaying declaration 'KE.recOn': (kernel) application type mismatch   KE.s a✝ argument has type   KO but function has type   KE → K
+as expected   PT=1 LOGIC=1 KR3 REFUSED while replaying declaration 'KT': (kernel) invalid nested inductive datatype 'List', nested inductive datatypes parameters cannot contain loca
+as expected   PT=1 LOGIC=1 KR4 REFUSED while replaying declaration 'kc5': (kernel) declaration type mismatch, 'kc5' has type   Eq (kcheck 5) (kcheck 5) but it is expected to have ty
+as expected   PT=1 LOGIC=1 KR5 REFUSED while replaying declaration 'kc_comm': (kernel) declaration type mismatch, 'kc_comm' has type   ∀ (n : Nat), Eq (kadd n 0) n but it is expec
+as expected   PT=1 LOGIC=1 KR6 REFUSED Invalid recursor KEq.rec
+as expected   PT=2 LOGIC=0 KA ok
+as expected   PT=2 LOGIC=0 KB ok
+as expected   PT=2 LOGIC=0 KL ok
+as expected   PT=2 LOGIC=0 KC1 REFUSED while replaying declaration 'b': (kernel) unknown constant 'a'
+as expected   PT=2 LOGIC=0 KC2 REFUSED while replaying declaration 'a': (kernel) unknown constant 'a'
+as expected   PT=2 LOGIC=0 KC3 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=2 LOGIC=0 KC4 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=2 LOGIC=0 KD1 REFUSED while replaying declaration 'ka.1234': (kernel) declaration type mismatch, 'ka.1234' has type   True but it is expected to have type   False
+as expected   PT=2 LOGIC=0 KD2 REFUSED while replaying declaration 'w': (kernel) declaration type mismatch, 'w' has type   True but it is expected to have type   False
+as expected   PT=2 LOGIC=0 KD3 REFUSED while replaying declaration 'u': (kernel) unknown constant 'nowhere'
+as expected   PT=2 LOGIC=0 KD4 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=2 LOGIC=0 KD5 REFUSED while replaying declaration 'x': (kernel) unknown constant 'y'
+as expected   PT=2 LOGIC=0 KR1 REFUSED Invalid recursor KE.rec
+as expected   PT=2 LOGIC=0 KR2 REFUSED Invalid recursor KE.rec
+as expected   PT=2 LOGIC=0 KR3 REFUSED while replaying declaration 'KT': (kernel) invalid nested inductive datatype 'List', nested inductive datatypes parameters cannot contain loca
+as expected   PT=2 LOGIC=0 KR4 REFUSED while replaying declaration 'kc5': (kernel) declaration type mismatch, 'kc5' has type   Eq (kcheck 5) (kcheck 5) but it is expected to have ty
+as expected   PT=2 LOGIC=0 KR5 REFUSED while replaying declaration 'kc_comm': (kernel) declaration type mismatch, 'kc_comm' has type   ∀ (n : Nat), Eq (kadd n 0) n but it is expec
+as expected   PT=2 LOGIC=0 KR6 REFUSED Invalid recursor KEq.rec
+as expected   PT=2 LOGIC=1 KA LOGIC ok, left 0 computations of 2000 constants
+as expected   PT=2 LOGIC=1 KB LOGIC ok, left 0 computations of 2000 constants
+as expected   PT=2 LOGIC=1 KL LOGIC ok, left 1 computations of 146 constants, sum 3f3c972f2f43c2db
+as expected   PT=2 LOGIC=1 KC1 REFUSED while replaying declaration 'b': (kernel) unknown constant 'a'
+as expected   PT=2 LOGIC=1 KC2 REFUSED while replaying declaration 'a': (kernel) unknown constant 'a'
+as expected   PT=2 LOGIC=1 KC3 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=2 LOGIC=1 KC4 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=2 LOGIC=1 KD1 REFUSED while replaying declaration 'ka.1234': (kernel) declaration type mismatch, 'ka.1234' has type   True but it is expected to have type   False
+as expected   PT=2 LOGIC=1 KD2 REFUSED while replaying declaration 'w': (kernel) declaration type mismatch, 'w' has type   True but it is expected to have type   False
+as expected   PT=2 LOGIC=1 KD3 REFUSED while replaying declaration 'u': (kernel) unknown constant 'nowhere'
+as expected   PT=2 LOGIC=1 KD4 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=2 LOGIC=1 KD5 REFUSED while replaying declaration 'x': (kernel) unknown constant 'y'
+as expected   PT=2 LOGIC=1 KR1 REFUSED while replaying declaration 'KE.brecOn.go': (kernel) application type mismatch   F_1 KE.z PUnit.unit argument has type   PUnit but function ha
+as expected   PT=2 LOGIC=1 KR2 REFUSED Invalid recursor KE.rec
+as expected   PT=2 LOGIC=1 KR3 REFUSED while replaying declaration 'KT': (kernel) invalid nested inductive datatype 'List', nested inductive datatypes parameters cannot contain loca
+as expected   PT=2 LOGIC=1 KR4 REFUSED while replaying declaration 'kc_all': (kernel) application type mismatch   id (Eq.refl Bool.true) argument has type   Eq Bool.true Bool.true b
+as expected   PT=2 LOGIC=1 KR5 REFUSED while replaying declaration 'kc_comm': (kernel) declaration type mismatch, 'kc_comm' has type   ∀ (n : Nat), Eq (kadd n 0) n but it is expec
+as expected   PT=2 LOGIC=1 KR6 REFUSED Invalid recursor KEq.rec
+as expected   PT=16 LOGIC=0 KA ok
+as expected   PT=16 LOGIC=0 KB ok
+as expected   PT=16 LOGIC=0 KL ok
+as expected   PT=16 LOGIC=0 KC1 REFUSED while replaying declaration 'b': (kernel) unknown constant 'a'
+as expected   PT=16 LOGIC=0 KC2 REFUSED while replaying declaration 'a': (kernel) unknown constant 'a'
+as expected   PT=16 LOGIC=0 KC3 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=16 LOGIC=0 KC4 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=16 LOGIC=0 KD1 REFUSED while replaying declaration 'ka.1234': (kernel) declaration type mismatch, 'ka.1234' has type   True but it is expected to have type   False
+as expected   PT=16 LOGIC=0 KD2 REFUSED while replaying declaration 'w': (kernel) declaration type mismatch, 'w' has type   True but it is expected to have type   False
+as expected   PT=16 LOGIC=0 KD3 REFUSED while replaying declaration 'u': (kernel) unknown constant 'nowhere'
+as expected   PT=16 LOGIC=0 KD4 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=16 LOGIC=0 KD5 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=16 LOGIC=0 KR1 REFUSED Invalid recursor KE.rec
+as expected   PT=16 LOGIC=0 KR2 REFUSED while replaying declaration 'KE.brecOn.go': (kernel) application type mismatch   KE.s a✝ argument has type   KO but function has type   KE 
+as expected   PT=16 LOGIC=0 KR3 REFUSED while replaying declaration 'KT': (kernel) invalid nested inductive datatype 'List', nested inductive datatypes parameters cannot contain loca
+as expected   PT=16 LOGIC=0 KR4 REFUSED while replaying declaration 'kc5': (kernel) declaration type mismatch, 'kc5' has type   Eq (kcheck 5) (kcheck 5) but it is expected to have ty
+as expected   PT=16 LOGIC=0 KR5 REFUSED while replaying declaration 'kc_comm': (kernel) declaration type mismatch, 'kc_comm' has type   ∀ (n : Nat), Eq (kadd n 0) n but it is expec
+as expected   PT=16 LOGIC=0 KR6 REFUSED Invalid recursor KEq.rec
+as expected   PT=16 LOGIC=1 KA LOGIC ok, left 0 computations of 2000 constants
+as expected   PT=16 LOGIC=1 KB LOGIC ok, left 0 computations of 2000 constants
+as expected   PT=16 LOGIC=1 KL LOGIC ok, left 1 computations of 146 constants, sum 3f3c972f2f43c2db
+as expected   PT=16 LOGIC=1 KC1 REFUSED while replaying declaration 'b': (kernel) unknown constant 'a'
+as expected   PT=16 LOGIC=1 KC2 REFUSED while replaying declaration 'a': (kernel) unknown constant 'a'
+as expected   PT=16 LOGIC=1 KC3 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=16 LOGIC=1 KC4 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=16 LOGIC=1 KD1 REFUSED while replaying declaration 'ka.1234': (kernel) declaration type mismatch, 'ka.1234' has type   True but it is expected to have type   False
+as expected   PT=16 LOGIC=1 KD2 REFUSED while replaying declaration 'w': (kernel) declaration type mismatch, 'w' has type   True but it is expected to have type   False
+as expected   PT=16 LOGIC=1 KD3 REFUSED while replaying declaration 'u': (kernel) unknown constant 'nowhere'
+as expected   PT=16 LOGIC=1 KD4 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=16 LOGIC=1 KD5 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=16 LOGIC=1 KR1 REFUSED while replaying declaration 'KE.brecOn.go': (kernel) application type mismatch   F_1 KE.z PUnit.unit argument has type   PUnit but function ha
+as expected   PT=16 LOGIC=1 KR2 REFUSED while replaying declaration 'KE.brecOn.go': (kernel) application type mismatch   KE.s a✝ argument has type   KO but function has type   KE 
+as expected   PT=16 LOGIC=1 KR3 REFUSED while replaying declaration 'KT': (kernel) invalid nested inductive datatype 'List', nested inductive datatypes parameters cannot contain loca
+as expected   PT=16 LOGIC=1 KR4 REFUSED while replaying declaration 'kc_all': (kernel) application type mismatch   id (Eq.refl Bool.true) argument has type   Eq Bool.true Bool.true b
+as expected   PT=16 LOGIC=1 KR5 REFUSED while replaying declaration 'kc_comm': (kernel) declaration type mismatch, 'kc_comm' has type   ∀ (n : Nat), Eq (kadd n 0) n but it is expec
+as expected   PT=16 LOGIC=1 KR6 REFUSED Invalid recursor KEq.rec
+as expected   PT=64 LOGIC=0 KA ok
+as expected   PT=64 LOGIC=0 KB ok
+as expected   PT=64 LOGIC=0 KL ok
+as expected   PT=64 LOGIC=0 KC1 REFUSED while replaying declaration 'b': (kernel) unknown constant 'a'
+as expected   PT=64 LOGIC=0 KC2 REFUSED while replaying declaration 'a': (kernel) unknown constant 'a'
+as expected   PT=64 LOGIC=0 KC3 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=64 LOGIC=0 KC4 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=64 LOGIC=0 KD1 REFUSED while replaying declaration 'ka.1234': (kernel) declaration type mismatch, 'ka.1234' has type   True but it is expected to have type   False
+as expected   PT=64 LOGIC=0 KD2 REFUSED while replaying declaration 'w': (kernel) declaration type mismatch, 'w' has type   True but it is expected to have type   False
+as expected   PT=64 LOGIC=0 KD3 REFUSED while replaying declaration 'u': (kernel) unknown constant 'nowhere'
+as expected   PT=64 LOGIC=0 KD4 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=64 LOGIC=0 KD5 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=64 LOGIC=0 KR1 REFUSED Invalid recursor KE.rec
+as expected   PT=64 LOGIC=0 KR2 REFUSED while replaying declaration 'KE.brecOn.go': (kernel) application type mismatch   KE.s a✝ argument has type   KO but function has type   KE 
+as expected   PT=64 LOGIC=0 KR3 REFUSED while replaying declaration 'KT': (kernel) invalid nested inductive datatype 'List', nested inductive datatypes parameters cannot contain loca
+as expected   PT=64 LOGIC=0 KR4 REFUSED while replaying declaration 'kc5': (kernel) declaration type mismatch, 'kc5' has type   Eq (kcheck 5) (kcheck 5) but it is expected to have ty
+as expected   PT=64 LOGIC=0 KR5 REFUSED while replaying declaration 'kc_comm': (kernel) declaration type mismatch, 'kc_comm' has type   ∀ (n : Nat), Eq (kadd n 0) n but it is expec
+as expected   PT=64 LOGIC=0 KR6 REFUSED Invalid recursor KEq.rec
+as expected   PT=64 LOGIC=1 KA LOGIC ok, left 0 computations of 2000 constants
+as expected   PT=64 LOGIC=1 KB LOGIC ok, left 0 computations of 2000 constants
+as expected   PT=64 LOGIC=1 KL LOGIC ok, left 1 computations of 146 constants, sum 3f3c972f2f43c2db
+as expected   PT=64 LOGIC=1 KC1 REFUSED while replaying declaration 'b': (kernel) unknown constant 'a'
+as expected   PT=64 LOGIC=1 KC2 REFUSED while replaying declaration 'a': (kernel) unknown constant 'a'
+as expected   PT=64 LOGIC=1 KC3 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=64 LOGIC=1 KC4 REFUSED while replaying declaration 'kc.1806': (kernel) unknown constant 'kc.1805'
+as expected   PT=64 LOGIC=1 KD1 REFUSED while replaying declaration 'ka.1234': (kernel) declaration type mismatch, 'ka.1234' has type   True but it is expected to have type   False
+as expected   PT=64 LOGIC=1 KD2 REFUSED while replaying declaration 'w': (kernel) declaration type mismatch, 'w' has type   True but it is expected to have type   False
+as expected   PT=64 LOGIC=1 KD3 REFUSED while replaying declaration 'u': (kernel) unknown constant 'nowhere'
+as expected   PT=64 LOGIC=1 KD4 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=64 LOGIC=1 KD5 REFUSED while replaying declaration 'y': (kernel) unknown constant 'x'
+as expected   PT=64 LOGIC=1 KR1 REFUSED Invalid recursor KE.rec
+as expected   PT=64 LOGIC=1 KR2 REFUSED Invalid recursor KE.rec
+as expected   PT=64 LOGIC=1 KR3 REFUSED while replaying declaration 'KT': (kernel) invalid nested inductive datatype 'List', nested inductive datatypes parameters cannot contain loca
+as expected   PT=64 LOGIC=1 KR4 REFUSED while replaying declaration 'kc5': (kernel) declaration type mismatch, 'kc5' has type   Eq (kcheck 5) (kcheck 5) but it is expected to have ty
+as expected   PT=64 LOGIC=1 KR5 REFUSED while replaying declaration 'kc_comm': (kernel) declaration type mismatch, 'kc_comm' has type   ∀ (n : Nat), Eq (kadd n 0) n but it is expec
+as expected   PT=64 LOGIC=1 KR6 REFUSED Invalid recursor KEq.rec
+as expected   the good lines of PT=2 and PT=1 are the same, LOGIC=0 (dff0752b23713e9d)
+as expected   the good lines of PT=16 and PT=1 are the same, LOGIC=0 (dff0752b23713e9d)
+as expected   the good lines of PT=64 and PT=1 are the same, LOGIC=0 (dff0752b23713e9d)
+as expected   the good lines of PT=2 and PT=1 are the same, LOGIC=1 (259dae7d1555dafd)
+as expected   the good lines of PT=16 and PT=1 are the same, LOGIC=1 (259dae7d1555dafd)
+as expected   the good lines of PT=64 and PT=1 are the same, LOGIC=1 (259dae7d1555dafd)
+ALL 150 AS EXPECTED

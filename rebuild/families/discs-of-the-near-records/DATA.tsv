@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/discs-of-the-near-records`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/calls.tsv.zst	5678265	671e3e360254fb519f973d2e123487870a709ee1f9514100cc65d1a997767ab1	tables.10309.tar
+data/cells.tsv.zst	12573817	7e9e288a4e41783553260fd8539b7a547d90d584f41bbab4087f31332fc1763b	tables.10309.tar
+data/tubes.tsv.zst	2536844	1674a85dc219962c73f6af5834a62d1a267f278e31e3f7e514d7eb61f53915c6	tables.10309.tar

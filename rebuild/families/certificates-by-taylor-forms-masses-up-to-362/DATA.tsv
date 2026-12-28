@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-by-taylor-forms-masses-up-to-362`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv.zst	372663	3d438a48ef6febf474f109cd8f257c6434c87e1b5175a13a2707ec2ce36d582c	tables.10309.tar
+data/joints.tar.zst	884995	cbba39e08ffb2c12d37ad65caf6209ac9db485f1462565ff4522d5354f888a22	tables.10309.tar

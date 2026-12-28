@@ -1,0 +1,4 @@
+PPAO1\.WP\d+[A-Z]\d+S\d+[A-Za-z0-9]*	5656	texts	P3BC.PAFinalV1	-DElab.async=false ?	the test that sends the points of one piece to their group of records
+PPAO1\.O\d+[A-Za-z0-9]*	2026	texts	P3BC.PAFinalV1	-DElab.async=false ?	the owners of the groups of one leaf
+PPAO1\.R\d+V\d+	224	texts	P3BC.PAFinalV1	-DElab.async=false ?	one leaf: its groups with their tests put together
+PPAO1\.(?!WP\d+[A-Z]\d+S\d+[A-Za-z0-9]*$|O\d+[A-Za-z0-9]*$|R\d+V\d+$).*	50	texts	P3BC.PAFinalV1	-DElab.async=false ?	the cover of the corner and the glue between the files above

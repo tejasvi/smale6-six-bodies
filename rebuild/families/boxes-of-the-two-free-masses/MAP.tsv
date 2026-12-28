@@ -1,0 +1,4 @@
+MBX_.*_Q[0-9]+	47348	texts	the files RF and F of the same box	-DElab.async=false ?	windows of one box of the masses closed one by one: no solution that the theorem has to exclude lies in the window (theorems w.. : UClosedU ..), out of the discs, separations and special tiles that cover it
+MBX_.*_(RF|F|R)[0-9]+	10145	texts	MMB files (the box as a whole), then MMC_cp03, MMC_cp04, MMC_cp01 and 58 other closing files of the rows	-DElab.async=false ?	the closed windows of one box as trees (theorems cA.. : TT.All UClosedU ..)
+MBX_.*_A	706	texts	the files P of the same box	-DElab.async=false ?	the list of all windows of one box of the masses, as numbers
+MBX_.*_P[0-9]+	42253	texts	MMB files (the box as a whole)	-DElab.async=false ?	the kernel computes that the windows of the list cover a part of the box: every mass, T and value of the first unknown lies in one of them (theorems n..: ctOKN, ctOKF, ctOK or t6OKN .. = true)

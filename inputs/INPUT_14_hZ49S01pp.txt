@@ -1,0 +1,131 @@
+INPUT 14
+not needed by the closing text of this release: the field `c146_ttr49`, for which it was made, follows from the proof of input 6 and covers of the real solutions
+printed out of a compiled file of an earlier, longer version of the proof, which is not in the list of this release
+class 146 of the files, diagram 29 of Chang and Chen: t = 1, Y_3 = 0, S different from 0, signs (+,+): no degenerate solution with m1 = m2
+
+STATEMENT, printed by Lean out of the compiled file:
+  L6E14.TriKill.ZD49TieSliceExclAt 1 1 0 1
+
+OWN DEFINITIONS THAT IT USES: 23; NAMES FROM LEAN AND MATHLIB: 71
+
+## C146Tie65And49Bridge_v1 | theorem | Smale6AllMasses.C146TieBridge.C146J7Top._proof_1 : (1 + 1).AtLeastTwo
+## C146Tie65And49Bridge_v1 | theorem | Smale6AllMasses.C146TieBridge.C146J7Top._proof_2 : (2 + 1).AtLeastTwo
+## C146Tie65And49Bridge_v1 | theorem | Smale6AllMasses.C146TieBridge.C146TieTop65._proof_1 : (3 + 1).AtLeastTwo
+## C146Tie65And49Bridge_v1 | theorem | Smale6AllMasses.C146TieBridge.C146TieTop65._proof_2 : (8 + 1).AtLeastTwo
+## C146Tie65And49Bridge_v1 | def | Smale6AllMasses.C146TieBridge.ZD41J6 : ℂ → ℂ → (Fin 15 → ℂ) → Matrix (Fin 6) (Fin 6) ℂ
+   := fun sg2 sg3 x ↦
+  Matrix.of fun i j ↦
+    -2 *
+      Smale6AllMasses.C146TieBridge.c146RC (x 0) (x 1) (x 2) 1 (sg2 * x 3 ^ 2) (sg3 * x 4 ^ 2) (x 5) (x 6) (x 7) (x 8) (x 9) (x 10) (x 11) (x 12) (x 13) (x 14)
+        (Smale6AllMasses.C146TieBridge.zdRows i) (Smale6AllMasses.C146TieBridge.zdCols j)
+## C146Tie65And49Bridge_v1 | theorem | Smale6AllMasses.C146TieBridge.ZD41J6._proof_1 : NeZero (14 + 1)
+## C146Tie65And49Bridge_v1 | def | Smale6AllMasses.C146TieBridge.ZD49Tie : ℂ → ℂ → Set (Fin 15 → ℂ)
+   := fun sg2 sg3 ↦
+  {x |
+    Smale6AllMasses.C146TieBridge.ZDTieF sg2 sg3 x ∧
+      x 7 = 0 ∧ ¬x 0 * x 1 * x 2 * x 8 * (x 0 * x 5 + x 1 * x 6 + 9 * x 8) = 0 ∧ ∃ v, ¬v = 0 ∧ (Smale6AllMasses.C146TieBridge.ZD41J6 sg2 sg3 x).mulVec v = 0}
+## C146Tie65And49Bridge_v1 | def | Smale6AllMasses.C146TieBridge.ZDTieF : ℂ → ℂ → (Fin 15 → ℂ) → Prop
+   := fun sg2 sg3 x ↦
+  x 9 ^ 2 * (1 - sg2 * x 3 ^ 2) * (x 5 - x 6) = 1 ∧
+    x 10 ^ 2 * (1 - sg3 * x 4 ^ 2) * (x 5 - x 7) = 1 ∧
+      x 11 ^ 2 * 1 * (x 5 - x 8) = 1 ∧
+        x 12 ^ 2 * (sg2 * x 3 ^ 2 - sg3 * x 4 ^ 2) * (x 6 - x 7) = 1 ∧
+          x 13 ^ 2 * (sg2 * x 3 ^ 2) * (x 6 - x 8) = 1 ∧
+            x 14 ^ 2 * (sg3 * x 4 ^ 2) * (x 7 - x 8) = 1 ∧
+              1 = x 1 * x 9 ^ 3 * (1 - sg2 * x 3 ^ 2) + x 2 * x 10 ^ 3 * (1 - sg3 * x 4 ^ 2) + 1 * x 11 ^ 3 * 1 ∧
+                sg2 * x 3 ^ 2 = x 0 * x 9 ^ 3 * (sg2 * x 3 ^ 2 - 1) + x 2 * x 12 ^ 3 * (sg2 * x 3 ^ 2 - sg3 * x 4 ^ 2) + 1 * x 13 ^ 3 * (sg2 * x 3 ^ 2) ∧
+                  sg3 * x 4 ^ 2 = x 0 * x 10 ^ 3 * (sg3 * x 4 ^ 2 - 1) + x 1 * x 12 ^ 3 * (sg3 * x 4 ^ 2 - sg2 * x 3 ^ 2) + 1 * x 14 ^ 3 * (sg3 * x 4 ^ 2) ∧
+                    x 0 * x 11 ^ 3 + x 1 * x 13 ^ 3 * (sg2 * x 3 ^ 2) + x 2 * x 14 ^ 3 * (sg3 * x 4 ^ 2) = 0 ∧
+                      x 6 = x 0 * x 9 ^ 3 * (x 6 - x 5) + x 2 * x 12 ^ 3 * (x 6 - x 7) + 1 * x 13 ^ 3 * (x 6 - x 8) ∧
+                        x 7 = x 0 * x 10 ^ 3 * (x 7 - x 5) + x 1 * x 12 ^ 3 * (x 7 - x 6) + 1 * x 14 ^ 3 * (x 7 - x 8) ∧ x 0 * x 3 * x 4 + x 1 * x 4 + x 2 * x 3 = 0
+## C146Tie65And49Bridge_v1 | def | Smale6AllMasses.C146TieBridge.c146RC : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Matrix (Fin 7) (Fin 7) ℂ
+   := fun m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 ↦
+  Matrix.of
+    ![Smale6AllMasses.C146TieBridge.c146RC_r0✝ m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35,
+      Smale6AllMasses.C146TieBridge.c146RC_r1✝ m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35,
+      Smale6AllMasses.C146TieBridge.c146RC_r2✝ m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35,
+      Smale6AllMasses.C146TieBridge.c146RC_r3✝ m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35,
+      Smale6AllMasses.C146TieBridge.c146RC_r4✝ m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35,
+      Smale6AllMasses.C146TieBridge.c146RC_r5✝ m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35,
+      Smale6AllMasses.C146TieBridge.c146RC_r6✝ m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35]
+## C146Tie65And49Bridge_v1 | def | Smale6AllMasses.C146TieBridge.zdCols : Fin 6 → Fin 7
+   := ![1, 2, 3, 4, 5, 6]
+## C146Tie65And49Bridge_v1 | def | Smale6AllMasses.C146TieBridge.zdE : (Fin 15 → ℂ) → ℂ
+   := fun x ↦ x 0 * x 1 * x 9 + x 0 * x 2 * x 10 + x 1 * x 2 * x 12 + x 0 * 1 * x 11 + x 1 * 1 * x 13 + x 2 * 1 * x 14
+## C146Tie65And49Bridge_v1 | def | Smale6AllMasses.C146TieBridge.zdHold : ℝ → ℝ → ℝ → ℝ → Prop
+   := fun m1 m2 m3 e ↦
+  (4 * m1 + 4 * m2 + 4 * m3 + 4 * 4 + 4 * 1 + m1 * m2 + m1 * m3 + m1 * 4 + m1 * 1 + m2 * m3 + m2 * 4 + m2 * 1 + m3 * 4 + m3 * 1 + 4 * 1) ^ 3 ≤
+    (4 + m1 + m2 + m3 + 4 + 1) * e ^ 3
+## C146Tie65And49Bridge_v1 | def | Smale6AllMasses.C146TieBridge.zdRows : Fin 6 → Fin 7
+   := ![0, 1, 2, 3, 5, 6]
+## C146Tie65And49Bridge_v1 | theorem | Smale6AllMasses.C146TieBridge.zdRows._proof_1 : NeZero (6 + 1)
+## C146Tie65And49Bridge_v1 | def | _private.C146Tie65And49Bridge_v1.0.Smale6AllMasses.C146TieBridge.c146RC_r0 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 7 → ℂ
+   := fun _m1 m2 m3 m5 A2 A3 _B1 _B2 _B3 _B5 P12 P13 P15 _P23 _P25 _P35 ↦
+  ![P12 ^ 3 * m2 / 2 + P13 ^ 3 * m3 / 2 + P15 ^ 3 * m5 / 2 + 1, -P12 ^ 3 * m2 / 2, -P13 ^ 3 * m3 / 2,
+    3 * A2 ^ 2 * P12 ^ 5 * m2 / 2 - 3 * A2 * P12 ^ 5 * m2 + 3 * A3 ^ 2 * P13 ^ 5 * m3 / 2 - 3 * A3 * P13 ^ 5 * m3 + 3 * P12 ^ 5 * m2 / 2 + 3 * P13 ^ 5 * m3 / 2 +
+      3 * P15 ^ 5 * m5 / 2,
+    -3 * A2 ^ 2 * P12 ^ 5 * m2 / 2 + 3 * A2 * P12 ^ 5 * m2 - 3 * P12 ^ 5 * m2 / 2, -3 * A3 ^ 2 * P13 ^ 5 * m3 / 2 + 3 * A3 * P13 ^ 5 * m3 - 3 * P13 ^ 5 * m3 / 2,
+    -3 * P15 ^ 5 * m5 / 2]
+## C146Tie65And49Bridge_v1 | def | _private.C146Tie65And49Bridge_v1.0.Smale6AllMasses.C146TieBridge.c146RC_r1 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 7 → ℂ
+   := fun m1 _m2 m3 m5 A2 A3 _B1 _B2 _B3 _B5 P12 _P13 _P15 P23 P25 _P35 ↦
+  ![-P12 ^ 3 * m1 / 2, P12 ^ 3 * m1 / 2 + P23 ^ 3 * m3 / 2 + P25 ^ 3 * m5 / 2 + 1, -P23 ^ 3 * m3 / 2,
+    -3 * A2 ^ 2 * P12 ^ 5 * m1 / 2 + 3 * A2 * P12 ^ 5 * m1 - 3 * P12 ^ 5 * m1 / 2,
+    3 * A2 ^ 2 * P12 ^ 5 * m1 / 2 + 3 * A2 ^ 2 * P23 ^ 5 * m3 / 2 + 3 * A2 ^ 2 * P25 ^ 5 * m5 / 2 - 3 * A2 * A3 * P23 ^ 5 * m3 - 3 * A2 * P12 ^ 5 * m1 +
+        3 * A3 ^ 2 * P23 ^ 5 * m3 / 2 +
+      3 * P12 ^ 5 * m1 / 2,
+    -3 * A2 ^ 2 * P23 ^ 5 * m3 / 2 + 3 * A2 * A3 * P23 ^ 5 * m3 - 3 * A3 ^ 2 * P23 ^ 5 * m3 / 2, -3 * A2 ^ 2 * P25 ^ 5 * m5 / 2]
+## C146Tie65And49Bridge_v1 | def | _private.C146Tie65And49Bridge_v1.0.Smale6AllMasses.C146TieBridge.c146RC_r2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 7 → ℂ
+   := fun m1 m2 _m3 m5 A2 A3 _B1 _B2 _B3 _B5 _P12 P13 _P15 P23 _P25 P35 ↦
+  ![-P13 ^ 3 * m1 / 2, -P23 ^ 3 * m2 / 2, P13 ^ 3 * m1 / 2 + P23 ^ 3 * m2 / 2 + P35 ^ 3 * m5 / 2 + 1,
+    -3 * A3 ^ 2 * P13 ^ 5 * m1 / 2 + 3 * A3 * P13 ^ 5 * m1 - 3 * P13 ^ 5 * m1 / 2,
+    -3 * A2 ^ 2 * P23 ^ 5 * m2 / 2 + 3 * A2 * A3 * P23 ^ 5 * m2 - 3 * A3 ^ 2 * P23 ^ 5 * m2 / 2,
+    3 * A2 ^ 2 * P23 ^ 5 * m2 / 2 - 3 * A2 * A3 * P23 ^ 5 * m2 + 3 * A3 ^ 2 * P13 ^ 5 * m1 / 2 + 3 * A3 ^ 2 * P23 ^ 5 * m2 / 2 + 3 * A3 ^ 2 * P35 ^ 5 * m5 / 2 -
+        3 * A3 * P13 ^ 5 * m1 +
+      3 * P13 ^ 5 * m1 / 2,
+    -3 * A3 ^ 2 * P35 ^ 5 * m5 / 2]
+## C146Tie65And49Bridge_v1 | def | _private.C146Tie65And49Bridge_v1.0.Smale6AllMasses.C146TieBridge.c146RC_r3 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 7 → ℂ
+   := fun m1 m2 m3 _m5 A2 A3 _B1 _B2 _B3 _B5 _P12 _P13 P15 _P23 P25 P35 ↦
+  ![-P15 ^ 3 * m1 / 2, -P25 ^ 3 * m2 / 2, -P35 ^ 3 * m3 / 2, -3 * P15 ^ 5 * m1 / 2, -3 * A2 ^ 2 * P25 ^ 5 * m2 / 2, -3 * A3 ^ 2 * P35 ^ 5 * m3 / 2,
+    3 * A2 ^ 2 * P25 ^ 5 * m2 / 2 + 3 * A3 ^ 2 * P35 ^ 5 * m3 / 2 + 3 * P15 ^ 5 * m1 / 2]
+## C146Tie65And49Bridge_v1 | def | _private.C146Tie65And49Bridge_v1.0.Smale6AllMasses.C146TieBridge.c146RC_r4 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 7 → ℂ
+   := fun _m1 m2 m3 m5 _A2 _A3 B1 B2 B3 B5 P12 P13 P15 _P23 _P25 _P35 ↦
+  ![3 * B1 ^ 2 * P12 ^ 5 * m2 / 2 + 3 * B1 ^ 2 * P13 ^ 5 * m3 / 2 + 3 * B1 ^ 2 * P15 ^ 5 * m5 / 2 - 3 * B1 * B2 * P12 ^ 5 * m2 - 3 * B1 * B3 * P13 ^ 5 * m3 -
+            3 * B1 * B5 * P15 ^ 5 * m5 +
+          3 * B2 ^ 2 * P12 ^ 5 * m2 / 2 +
+        3 * B3 ^ 2 * P13 ^ 5 * m3 / 2 +
+      3 * B5 ^ 2 * P15 ^ 5 * m5 / 2,
+    -3 * B1 ^ 2 * P12 ^ 5 * m2 / 2 + 3 * B1 * B2 * P12 ^ 5 * m2 - 3 * B2 ^ 2 * P12 ^ 5 * m2 / 2,
+    -3 * B1 ^ 2 * P13 ^ 5 * m3 / 2 + 3 * B1 * B3 * P13 ^ 5 * m3 - 3 * B3 ^ 2 * P13 ^ 5 * m3 / 2, P12 ^ 3 * m2 / 2 + P13 ^ 3 * m3 / 2 + P15 ^ 3 * m5 / 2 + 1,
+    -P12 ^ 3 * m2 / 2, -P13 ^ 3 * m3 / 2, -P15 ^ 3 * m5 / 2]
+## C146Tie65And49Bridge_v1 | def | _private.C146Tie65And49Bridge_v1.0.Smale6AllMasses.C146TieBridge.c146RC_r5 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 7 → ℂ
+   := fun m1 _m2 m3 m5 _A2 _A3 B1 B2 B3 B5 P12 _P13 _P15 P23 P25 _P35 ↦
+  ![-3 * B1 ^ 2 * P12 ^ 5 * m1 / 2 + 3 * B1 * B2 * P12 ^ 5 * m1 - 3 * B2 ^ 2 * P12 ^ 5 * m1 / 2,
+    3 * B1 ^ 2 * P12 ^ 5 * m1 / 2 - 3 * B1 * B2 * P12 ^ 5 * m1 + 3 * B2 ^ 2 * P12 ^ 5 * m1 / 2 + 3 * B2 ^ 2 * P23 ^ 5 * m3 / 2 + 3 * B2 ^ 2 * P25 ^ 5 * m5 / 2 -
+            3 * B2 * B3 * P23 ^ 5 * m3 -
+          3 * B2 * B5 * P25 ^ 5 * m5 +
+        3 * B3 ^ 2 * P23 ^ 5 * m3 / 2 +
+      3 * B5 ^ 2 * P25 ^ 5 * m5 / 2,
+    -3 * B2 ^ 2 * P23 ^ 5 * m3 / 2 + 3 * B2 * B3 * P23 ^ 5 * m3 - 3 * B3 ^ 2 * P23 ^ 5 * m3 / 2, -P12 ^ 3 * m1 / 2,
+    P12 ^ 3 * m1 / 2 + P23 ^ 3 * m3 / 2 + P25 ^ 3 * m5 / 2 + 1, -P23 ^ 3 * m3 / 2, -P25 ^ 3 * m5 / 2]
+## C146Tie65And49Bridge_v1 | def | _private.C146Tie65And49Bridge_v1.0.Smale6AllMasses.C146TieBridge.c146RC_r6 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 7 → ℂ
+   := fun m1 m2 _m3 m5 _A2 _A3 B1 B2 B3 B5 _P12 P13 _P15 P23 _P25 P35 ↦
+  ![-3 * B1 ^ 2 * P13 ^ 5 * m1 / 2 + 3 * B1 * B3 * P13 ^ 5 * m1 - 3 * B3 ^ 2 * P13 ^ 5 * m1 / 2,
+    -3 * B2 ^ 2 * P23 ^ 5 * m2 / 2 + 3 * B2 * B3 * P23 ^ 5 * m2 - 3 * B3 ^ 2 * P23 ^ 5 * m2 / 2,
+    3 * B1 ^ 2 * P13 ^ 5 * m1 / 2 - 3 * B1 * B3 * P13 ^ 5 * m1 + 3 * B2 ^ 2 * P23 ^ 5 * m2 / 2 - 3 * B2 * B3 * P23 ^ 5 * m2 + 3 * B3 ^ 2 * P13 ^ 5 * m1 / 2 +
+            3 * B3 ^ 2 * P23 ^ 5 * m2 / 2 +
+          3 * B3 ^ 2 * P35 ^ 5 * m5 / 2 -
+        3 * B3 * B5 * P35 ^ 5 * m5 +
+      3 * B5 ^ 2 * P35 ^ 5 * m5 / 2,
+    -P13 ^ 3 * m1 / 2, -P23 ^ 3 * m2 / 2, P13 ^ 3 * m1 / 2 + P23 ^ 3 * m2 / 2 + P35 ^ 3 * m5 / 2 + 1, -P35 ^ 3 * m5 / 2]
+## L6E14.C146ZDPPResidV1 | theorem | L6E14.TriKill.ZD41ResidPosHPP._proof_1 : NeZero (14 + 1)
+## L6E14.C146ZDPPResidV1 | def | L6E14.TriKill.ZD49TieSliceExclAt : ℂ → ℂ → Fin 15 → Fin 15 → Prop
+   := fun sg2 sg3 i j ↦
+  ∀ (x : Fin 15 → ℂ),
+    Smale6AllMasses.C146TieBridge.ZD49Tie sg2 sg3 x →
+      x i = x j →
+        ∀ (m1 m2 m3 e : ℝ),
+          0 < m1 →
+            0 < m2 → 0 < m3 → 0 < e → x 0 = ↑m1 → x 1 = ↑m2 → x 2 = ↑m3 → Smale6AllMasses.C146TieBridge.zdE x = ↑e → ¬Smale6AllMasses.C146TieBridge.zdHold m1 m2 m3 e
+
+NAMES FROM LEAN AND MATHLIB: [Real.instLE, Real, instHDiv, NonUnitalCommRing.toNonUnitalNonAssocCommRing, Equiv.instEquivLike, HMul.hMul, Real.instZero, Set.ofPred, Matrix, Matrix.of, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, Complex.instDivInvMonoid, Exists, Complex.instMul, Fin.instOfNat, Equiv, HDiv.hDiv, NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring, Pi.instZero, instOfNatNat, LE.le, Complex.instNatCast, Complex.instNonUnitalCommRing, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instAdd, Real.instOne, Real.instMonoid, instHAdd, And, instHSub, HPow.hPow, HAdd.hAdd, Nat.instNeZeroSucc, Nat, Real.instMul, NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing, LT.lt, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, One.toOfNat1, instAddNat, Zero.toOfNat0, Complex.instSub, instHPow, Complex.instAdd, Complex, NeZero, OfNat.ofNat, Fin, Matrix.mulVec, Eq, DFunLike.coe, Matrix.vecCons, instOfNatAtLeastTwo, Not, Complex.instOne, Monoid.toNPow, Complex.instNeg, Neg.neg, EquivLike.toFunLike, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Real.instNatCast, Set]
+MODULES THAT HOLD THESE DEFINITIONS: [C146Tie65And49Bridge_v1, L6E14.C146ZDPPResidV1]

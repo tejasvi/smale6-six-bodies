@@ -1,0 +1,2 @@
+K03T2\.\S+	106	texts	D3ASM1.LastThmR23, in input 33	--threads=1 --tstack=1048576 ?	two neighbouring pieces of a tree of cells carry the same solution through their common wall: a certified solution at one mass point of the wall lies in both of them (theorem w0)
+K03T4\.\S+	57	texts	D3ASM1.LastThmR23, in input 33	--threads=1 --tstack=1048576 ?	the same as K03T2, for other pairs of pieces

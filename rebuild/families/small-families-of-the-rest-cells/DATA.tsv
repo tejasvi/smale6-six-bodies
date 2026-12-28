@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/small-families-of-the-rest-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+names/rcmm_texts.txt	609470	731c1f81154303b8456099318766b63b59855d11382edbf1500db273a66c58c9	tables.8101.tar

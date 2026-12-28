@@ -1,0 +1,4 @@
+NPAMMF3F\.(ChPFe[A-Za-z0-9_]*|RowsPFeH)	5	texts	P3BHI1B.D3Final.V1	-DElab.async=false	the chart as a straight-line program with seven outputs, its compiled form and the check that both have the same rows
+NPAMMF3N\..*	400	texts	P3BHI1B.D3Final.V1	-DElab.async=false	near parts beside the far part: raw tables and their checks
+NPAMMF3S\..*	1	texts	P3BHI1B.D3Final.V1	-DElab.async=false	the lemma that joins a cell out of its finer parts
+NPAP1T\.(?!MMF3B\.).*	12485	texts	P3BHI1B.D3Final.V1	-DElab.async=false	pieces of the near and pinned parts that join these cells to their neighbours

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-along-a-path-of-solutions`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/start_solutions.txt	6423967	d6f853b07aaa853608a2f894f3a2ee2db8fb2430d3dc6d87f93eee6a1e14c4f5	tables.10309.tar
+samples/RCB07/HOC41/P1323TubeData.lean	1337522	c96c4e47d8c003cdb173976dd6c10cb2267d7b9c829967d77803704c8f961116	tables.10309.tar

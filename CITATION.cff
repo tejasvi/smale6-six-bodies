@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the paper."
+title: "Software and data for \"Finiteness of central configurations of six bodies in the plane for all positive masses\""
+authors:
+  - family-names: Tomar
+    given-names: Tejasvi Singh
+    orcid: "https://orcid.org/0000-0003-4668-3639"
+doi: 10.5281/zenodo.25666396
+version: "1"
+date-released: "2026-12-28"
+repository-code: "https://github.com/tejasvi/smale6-six-bodies"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Finiteness of central configurations of six bodies in the plane for all positive masses"
+  authors:
+    - family-names: Tomar
+      given-names: Tejasvi Singh
+      orcid: "https://orcid.org/0000-0003-4668-3639"
+  doi: 10.5281/zenodo.25666398
+  year: 2026

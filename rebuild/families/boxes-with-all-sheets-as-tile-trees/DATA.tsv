@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-with-all-sheets-as-tile-trees`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv	1388496	9e3ce0e57a61adf56bc398ac7adad58a33bc745aed026f30d19473504dab43a4	tables.10309.tar
+data/fibres.jsonl	8908247	21e3bea2592ff16d07a03d8f85edb4e3361353ec2b95cdba61a016996e6dd25c	tables.10309.tar
+data/new_sums.tsv	2125671	c1b7d76d06933798d2cd59dd5c936d8aae7f1cdcd29e0f033db243abc2ee8118	tables.10309.tar
+data/seeds.jsonl	6810785	49d592103659387c1db5f1abb79a896da7dc1cb1d5084d2864e3aa92b2424464	tables.10309.tar
+samples/HXLH_cAk00aaa.lean	339056	d158e10a9c996e1177c615e57ff3c05389ec1ea6bf66aa40350607aef9a42945	tables.10309.tar

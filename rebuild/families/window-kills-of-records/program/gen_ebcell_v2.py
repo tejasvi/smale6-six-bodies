@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""gen_ebcell_v2.py:
+11..14) on the labelled kx = 3 affine Mono front (my Lean SymTM.MonoS4: monoStage1B4 / Stage1SoundT4 / stage1Sound_aff4), as a Lean module
+EB2CellI.<NAME>, for the Lean cost per cell and as the per-cell emission pattern of the batch.
+Twin = py/ebaff_batch_v1.py env3 with LABELS (= SymTM.Mono4.monoEnv4: slot 8 = linC2 (tc, ht) on kit axis 2, 11 = I, 12 = wC ball,
+13 / 14 = MixTMR.csqrt of the label polynomials) + X.akvalues over X.AffOps (complex radius symbols) on the compiled program
+(gen_ebcell_v1.kc_compile, = JK2KG.KC.compileProg, checked 0 / 163 on MonoI).  Module: prog := JK2KG.EBT2V1.rootProg ++ EBLab.TPMonoI.tailSteps
+(= EBLab.TPMonoI.rootProg by rfl), hwP (wfProg by decide +kernel), recP, cellP, hs2P, hlP (2^80 literals of the 62 outputs), hlitP,
+cok (monoStage1B4 ... = true by decide +kernel), s1 : SymTM.MonoS4.Stage1SoundT4 prog false (dL recP sigma false) cellP hlP ks tc ht.
+usage: gen_ebcell_v2.py PROGJSON RECFILE IDX SIGMA DEPTH CELLIDX ESC TLO:THI G OUTDIR NAME"""
+import json
+import os
+import sys
+import time
+
+sys.set_int_max_str_digits(0)
+import gen_ebcell_v1 as GC  # noqa: E402
+import ebaff_batch_v1 as BB  # noqa: E402
+
+PV, TP, EH, T, X, M1, M2, CK = BB.PV, BB.TP, BB.EH, BB.T, BB.X, BB.M1, BB.M2, BB.CK
+IMPORTS = ['SymTMMonoStage1V4', 'HVRK.HvDeadR5V2', 'JK2KGEBT2ProgV1', 'EBLab.TailProgMonoIV1', 'MixTMKitsS128W1024V1', 'MixTMKitLokS128W1024V1']
+OPENS = 'open HA1.GK HA1.GK.TM2 L8B.F1.Iv MinkALeaf RCF2 HVRK.HT HVRK.HC HVRK.TS HVRK.HD HVRK.R5C HVRK.R5D'
+
+RCF2_WIN = [304, 305, 306, 307, 303, 333, 334, 335, 336, 332, 373, 374, 375, 376, 372, 402, 403, 404, 405, 401, 446, 447, 448, 449, 445,
+            475, 476, 477, 478, 474, 515, 516, 517, 518, 514, 544, 545, 546, 547, 543, 588, 589, 590, 591, 587, 617, 618, 619, 620, 616,
+            657, 658, 659, 660, 656, 686, 687, 688, 689, 685, 277, 346, 419, 488, 561, 630]
+
+
+def main():
+    a = sys.argv[1:]
+    pj, recf, idx, sigma, depth, cidx = a[0], a[1], int(a[2]), int(a[3]), int(a[4]), int(a[5])
+    esc = [int(x) for x in a[6].split(',')]
+    tcell = tuple(int(x) for x in a[7].split(':'))
+    G, outdir, name = int(a[8]), a[9], a[10]
+    t0 = time.time()
+    BB.LABELS[0] = True
+    pr = json.load(open(pj))
+    prog, m = GC.kc_compile([(s['kind'], s['x']) for s in pr['steps']])
+    outs = {k: int(v) for k, v in pr['outputs'].items()}
+    need = sorted(set(outs[n + '_' + b] for b in CK.BRANCHES for n in ('Z', 'Y11', 'N10', 'N00', 'BD')) | {outs['Dc'], outs['msum']})
+    with open(recf) as fh:
+        for i, ln in enumerate(fh):
+            if i == idx:
+                dd = json.loads(ln)
+                break
+    huge = dd.get('chart', 'plain') == 'huge'
+    D = TP.record(dd, bool(sigma), False)
+    d = dict(pc=list(D['pc']), h=list(D['h']), rR=list(D['rR']), rI=list(D['rI']),
+             P=[[(a_, b_, v) for (a_, b_), v in D['P'][j].items()] for j in range(12)])
+    cells = []
+    EH.leaves(EH.uniform_tree(2 * depth), ([D['pc'][0], D['pc'][1]], [D['h'][0], D['h'][1]]), cells)
+    cb = cells[cidx]
+    ks = [2 ** (80 - e) for e in esc]
+    K = T.mk_kit(G, 128, 1024)
+    o = [cb[0][0] - D['pc'][0], cb[0][1] - D['pc'][1]]
+    hb = [cb[1][0], cb[1][1]]
+    O = X.AffOps(K, M2.radM2(K, d))
+    env = BB.env3(K, d, o, hb, ks, tcell)
+    assert env is not None, 'label sqrtOK failed'
+    regs1, f1 = X.akvalues(O, env, M1.frontM(huge))
+    env2 = [X.tget(O, regs1, r) for r in M1.outsM(huge)[:24]]
+    regs2, f2 = X.akvalues(O, env2, prog)
+    print('twin flags %s %s (%.1f s)' % (f1, f2, time.time() - t0), flush=True)
+    slots = sorted(set(outs[n + '_' + b] for b in CK.BRANCHES for n in ('Z', 'Y11', 'N10', 'N00', 'BD')) | {outs['Dc'], outs['msum']}
+                   | set(RCF2_WIN) | {54, 251, 13, 14})
+    hs2, lits = [], {}
+    for s_ in slots:
+        r = m[s_]
+        hd = (r,) + tuple(M2.hull_data2(K, O.collapse(X.tget(O, regs2, r))))
+        hs2.append(hd)
+        lits[s_] = M2.lit_of2(K.S, s_, hd)
+    rl = {s_: CK.RL(lits[s_][1][0], lits[s_][2][0], 80, lits[s_][1][1], lits[s_][2][1]) for s_ in slots}
+    br = CK.chk_all_branches(80, rl, outs, 10000, tcell[1], 1024)
+    print('chkR on this cell (t %d:%d): %d / 12 branches; worst %s' % (tcell[0], tcell[1], sum(1 for v in br.values() if v[0]),
+          max((v[1] if v[1] is not None else float('inf')) for v in br.values())), flush=True)
+    tc = (tcell[0] + tcell[1]) * BB.SC80 // 2048
+    ht = (tcell[1] - tcell[0]) * BB.SC80 // 2048 + 1
+    kit, klok = 'MixTMKitsS128W1024.K%d' % G, 'MixTMKitsS128W1024.K%d_lok' % G
+    psl = 'EB2CellI.%s.prog' % name
+    sig = 'true' if sigma else 'false'
+    dl = '(dL recP %s false)' % sig
+    out = []
+    w = out.append
+    for im in IMPORTS:
+        w('import %s' % im)
+    w('')
+    w('set_option autoImplicit false')
+    w('set_option maxRecDepth 200000')
+    w('set_option maxHeartbeats 0')
+    w('')
+    w('/-! EB2CellI.%s (generated by py/gen_ebcell_v2.py): ONE light-m5 E_B cell of the sqrt-free MonoI program on the' % name)
+    w('labelled kx = 3 affine Mono front (SymTM.MonoS4.monoStage1B4, complex radius symbols, kit %s), record %s line %d sigma %d,' % (
+        kit, os.path.basename(recf), idx, sigma))
+    w('depth %d cell %d, t-cell [%d, %d] / 1024, KG exponents %s. -/' % (depth, cidx, tcell[0], tcell[1], esc))
+    w('')
+    w(OPENS)
+    w('')
+    w('namespace EB2CellI.%s' % name)
+    w('/-- MonoI program (= EBLab.TPMonoI.rootProg of EBLab.RootMonoIV1, by rfl) -/')
+    w('def prog : List Step := JK2KG.EBT2V1.rootProg ++ EBLab.TPMonoI.tailSteps')
+    w('theorem hwP : JK2KG.KC.wfProg %s = true := by decide +kernel' % psl)
+    PV.rec_lean(w, 'recP', dd)
+    w('noncomputable def cellP : BoxL := %s' % EH.box_lean(cb))
+    w('noncomputable def hs2P : List MixTMS.HullD := %s' % EH.lst(['(%d, %s, %s, %d, %d, %d)' % (h[0], EH.il(h[1]), EH.il(h[2]), h[3], h[4], h[5])
+                                                                    for h in hs2]))
+    w('noncomputable def hlP : List (Nat × (Int × Int) × (Int × Int)) := %s' % EH.lst(
+        ['((%d : Nat), (%s, %s), (%s, %s))' % (s_, EH.il(lits[s_][1][0]), EH.il(lits[s_][1][1]), EH.il(lits[s_][2][0]), EH.il(lits[s_][2][1]))
+         for s_ in slots]))
+    w('theorem hlitP : ∀ x ∈ hlP, x.1 < 24 + %s.length ∧ ∃ dd ∈ hs2P, dd.1 = JK2KG.KC.regOf %s x.1 ∧' % (psl, psl))
+    w('    SymTM.MonoS2.LitOfDM2 %s.S dd x := by' % kit)
+    w('  unfold SymTM.MonoS2.LitOfDM2; decide +kernel')
+    ksl = '(%d, %d, %d)' % tuple(ks)
+    w('theorem cok : SymTM.MonoS4.monoStage1B4 %s %s %s false %s cellP %s (%d : Int) (%d : Int) [] hs2P = true := by decide +kernel' % (
+        kit, klok, psl, dl, ksl, tc, ht))
+    w('theorem s1 : SymTM.MonoS4.Stage1SoundT4 %s false %s cellP hlP %s (%d : Int) (%d : Int) :=' % (psl, dl, ksl, tc, ht))
+    w('  SymTM.MonoS4.stage1Sound_aff4 %s %s %s hwP false %s cellP hlP %s (%d : Int) (%d : Int) [] hs2P cok hlitP' % (
+        kit, klok, psl, dl, ksl, tc, ht))
+    w('end EB2CellI.%s' % name)
+    w('')
+    w('#print axioms EB2CellI.%s.s1' % name)
+    os.makedirs(os.path.join(outdir, 'EB2CellI'), exist_ok=True)
+    open(os.path.join(outdir, 'EB2CellI', name + '.lean'), 'w').write('\n'.join(out) + '\n')
+    print('wrote %s (%.1f s)' % (os.path.join(outdir, 'EB2CellI', name + '.lean'), time.time() - t0), flush=True)
+
+
+if __name__ == '__main__':
+    main()

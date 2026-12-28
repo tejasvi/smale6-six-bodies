@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/corner-leaves-printed-from-tables`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates-k1.book.zst	1242205536	1706e81aad568bbce22b3aacfec0f64d81343f546a225206eca80961942c973c	tables.6801.tar
+data/certificates-k3.book.zst	192942212	a7f3724332f862c04006d205e0a667ff3d27f04b052e22e269e670829301be66	tables.6801.tar
+data/certificates-up.book.zst	16543944	75dbdd40e591fbad21bc735432e8a170c1ddd48ce4efe4f8d5554b1035c597f0	tables.6801.tar
+data/index.tsv.zst	991171	d3b0d75045179f4629cdd4ecece518c96b519e3d5374660d29f1d064754798b9	tables.6801.tar
+data/tests.book.zst	8408077	62f94750d8cb0b17f96bc12bb359ccffa3df04c6fb573183528d67aae27f3d43	tables.6801.tar
+samples/LHBB1/LHBLeaf/K1AS0000P0.lean	648216	884cbf4f2d4ee8566042538336272332640ee49dc75f210413fcfa18a35dd4c2	tables.6801.tar

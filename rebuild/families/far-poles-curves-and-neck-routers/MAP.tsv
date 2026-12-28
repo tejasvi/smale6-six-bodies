@@ -1,0 +1,14 @@
+list:names/farpoleunhn_library.txt	68	library	D3ASM1.LastThmR23	-DElab.async=false ?	the definitions and lemmas of this package
+list:names/farpoleunhn_texts.txt	105576	texts	D3ASM1.LastThmR23	-DElab.async=false ?	for a box of the far part that leaves records open: a zero in such a record lies in one of the named tubes along the known curves (face11 and its like)
+list:names/npghve_library.txt	115	library	RCCOV1L.NPGMP.TopV14	-DElab.async=false ?	the definitions and lemmas of this package
+list:names/npghve_texts.txt	14990	texts	RCCOV1L.NPGMP.TopV14	-DElab.async=false ?	one leaf in the second chart, the partner of a leaf of the neck: its tubes (Rec), their checks (Ch), that they lie apart (Sep), and the family that they form
+list:names/farpoleringn_library.txt	32	library	D3ASM1.LastThmR23	-DElab.async=false ?	the definitions and lemmas of this package
+list:names/farpoleringn_texts.txt	13836	texts	D3ASM1.LastThmR23	-DElab.async=false ?	the ring around the pole: checks of leaves (L), and tiles with exactly one zero for every mass, glued to families (G)
+list:names/farpolelawn_library.txt	4	library	D3ASM1.LastThmR23	-DElab.async=false ?	the definitions and lemmas of this package
+list:names/farpolelawn_texts.txt	7965	texts	D3ASM1.LastThmR23	-DElab.async=false ?	for all masses of one box along the curve K = (2 + p)/(1 + p)^2 and one class: no solution has gE = 0 (census_all), or only those held by the named records
+list:names/npgpmo_library.txt	2	library	RCCOV1L.NPGPM.TopV14 and RCCOV1L.NPGMP.TopV14	-DElab.async=false ?	the definitions and lemmas of this package
+list:names/npgpmo_texts.txt	5495	texts	RCCOV1L.NPGPM.TopV14 and RCCOV1L.NPGMP.TopV14	-DElab.async=false ?	near groups of one cell of the neck: every solution of the group lies in one of the listed pieces (own0T, own1T)
+list:names/farpolewn_library.txt	136	library	D3ASM1.LastThmR23	-DElab.async=false ?	the definitions and lemmas of this package
+list:names/cut-12.txt.zst	3547	texts	D3ASM1.LastThmR23	-DElab.async=false ?	curves of zeros of the far part: cells of a strip along a curve, each a tube that passes its tests (held); boxes at the corner of the curve K = (2 + p)/(1 + p)^2 (LawB); and the statements put together from them
+list:names/farpoleen_library.txt	57	library	D3ASM1.LastThmR23	-DElab.async=false ?	the definitions and lemmas of this package
+list:names/farpoleen_texts.txt	3391	texts	D3ASM1.LastThmR23	-DElab.async=false ?	for all masses of one box in the chart near small eta and one class: no solution has gE = 0, or only those held by the named records

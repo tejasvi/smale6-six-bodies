@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-beside-an-edge-y-below-one`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/starts.txt.xz	973476	14e5a0cb0b31cf42bb7cd2a278c454118b2667068a2d64076ec4cf1bf9af5d9a	tables.9604.tar
+samples/NPC0XYB/BoxC1E6T1200DataV1.lean	4222407	88973d8d438fe824bc9544ce3d221f8e30a2df7276990bb0fd60d6c6f397d10d	tables.9604.tar

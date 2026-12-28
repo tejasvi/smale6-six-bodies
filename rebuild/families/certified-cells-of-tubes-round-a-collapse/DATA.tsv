@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certified-cells-of-tubes-round-a-collapse`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells_00.zst	21581564	e72fd18536c6a384d558252f26a38a960581732611099931704a8dd1fe1ba983	tables.10206.tar
+data/texts_00.tar.zst	12437757	1c2b4592c57e92fffd46a6675b1c8f7ac97ef750d8032cfd1f697038718a50a8	tables.10206.tar
+samples/R0CT/R0O_mx2_W04_R0PX00006_0_coll_T000_b7.lean	552238	aed58a78160054d767fb629d2d6c21fe0f2d13fd90a2aa10b3e243c84e23fca9	tables.10206.tar

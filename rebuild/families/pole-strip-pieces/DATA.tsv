@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pole-strip-pieces`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/fit.xz	394572	c7c46965fddc89d39bef4370530db436fda375a3c50f71bda31ddfddd6a1ddd3	tables.10309.tar
+data/pieces.tsv.xz	455204	a787f978f481cc943d70484ca65e5fa30477de5a6a7776c822b33c83512ab388	tables.10309.tar
+data/sums.tsv.xz	1245632	ecda2154732348ec2da1f73aa2b83e892e1fd0f2bb343c60d5653de2386c5265	tables.10309.tar
+samples/C1PD1/SXT/R0PP1M1B0t002_w_010L0_n0s0.lean	165463	1cc22ab17ef662e1e46552d12a124ca758cfb112fcf077d3f916ea2c17eef3fa	tables.10309.tar
+samples/C1PY/L/R0PP2M3B0t007_w_110_n19y26.lean	106334	4065fde669f606938f7026ec7fab20d3e6ee038eb684ff8caa77a40a1065449f	tables.10309.tar
+samples/C1PY/T/R0PP1M1B0t000_w_110_n0y0.lean	165619	66c77d21d821ce7ef6d3a35df7bbc81cff75f0396f669f1850b3edef7e253fc1	tables.10309.tar

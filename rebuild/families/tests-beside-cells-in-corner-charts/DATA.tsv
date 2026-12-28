@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tests-beside-cells-in-corner-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells-01.zst	469009730	0ecb004d2665f970dbee070ff3f747fdbaf1f49b4ad2e9f29227a898570ceeb8	tables.9001.tar
+data/names.tsv.zst	670800	80ab60ac7127c8b24c043606495ababe5759f83b8c3dd553f7ad55addafd3838	tables.9001.tar

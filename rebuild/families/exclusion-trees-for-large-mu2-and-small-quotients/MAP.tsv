@@ -1,0 +1,7 @@
+# names	files	way	used by	options	what such a file says
+NSK6BSQ34J[0-9]+	21896	program	input 1, by way of NSTopFinalFar_v3	-DElab.async=false ?	sixteen trees of cuts, stored in long whole numbers, and kernel checks of them: the first boxes (rr_j) and, where they are not in files of their own, the portions (okRangeG okAt a n = true)
+NSK6BSQ34J[0-9]+P[0-9]+	47119	program	input 1, by way of NSTopFinalFar_v3	-DElab.async=false ?	kernel checks of a part of these portions (okRangeG okAt a n = true)
+NSK6BSQ34J[0-9]+Glue	21896	program	input 1, by way of NSTopFinalFar_v3	-DElab.async=false ?	no point outside the region FarSHand7 with |u| <= 1 and |P| <= 1 has mu2, u and P in one of these sixteen boxes (rootsOK)
+NSG48[KPQ][0-9]+C[0-9]+K[0-9]+(N[0-9]+)?B[0-9]+[A-Z]?	4823	program	input 1, by way of NSTopFinalQh0B_v1	-DElab.async=false ?	trees of cuts for at most 128 boxes, stored in long whole numbers, and kernel checks of them, as above
+NSG48[KPQ][0-9]+C[0-9]+K[0-9]+(N[0-9]+)?B[0-9]+[A-Z]?P[0-9]+	13108	program	input 1, by way of NSTopFinalQh0B_v1	-DElab.async=false ?	kernel checks of a part of the portions
+NSG48[KPQ][0-9]+C[0-9]+K[0-9]+(N[0-9]+)?B[0-9]+[A-Z]?Glue	4823	program	input 1, by way of NSTopFinalQh0B_v1	-DElab.async=false ?	no point outside the region RegR (or RegRW3) with mu2 <= 64 and |Q/P| <= 1/2 has mu2, u or 1/u, and Q/P in one of these boxes (rootsOK)

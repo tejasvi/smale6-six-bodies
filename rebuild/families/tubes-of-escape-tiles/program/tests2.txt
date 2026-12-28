@@ -1,0 +1,17 @@
+import WUD_%TUBE%
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option Elab.async false
+
+/-! WUC_%TUBE%_%NUMBER% (t11lean2 e1new_tube_emit_v1 = h4s2port e1tube_emit_v3): E1 cross escape tube CHECKS, %TABLE% row %ROW%, arm %ARM% (one decide +kernel per tile
+or face tile; soundness WallTube3.loc3 / faceIm3 / faceIn3 / faceRe3 with WallTubeE1.TE1_good). -/
+
+namespace WUC_%TUBE%_%NUMBER%
+open HpureE3Zone2 WallE1 WallTube WallTube2 WallTube3 WallTubeE1 WUD_%TUBE%
+
+%TESTS%
+
+end WUC_%TUBE%_%NUMBER%
+

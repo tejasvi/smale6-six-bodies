@@ -1,0 +1,24 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-over-the-band-boxes-second-part`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/lists/C143CHLH.B10P.B10_H11_K6.xz	2842716	70194a4d0344f9a8523aae9a0396a0cc9e52532ca5877d944ae961adf372f022	tables.10903.tar
+data/lists/C143CHLH.B10P.B10_H12_K11.xz	2125616	280d4ba89fb4060487b5353e569b8f4b44967c4e5c264e65369b96176b5a1a1a	tables.10903.tar
+data/lists/C143CHLH.B10P.BMX_H11_K5.xz	749304	03800fa6343a0fae3fdd2e9c16f0c9ada690e38e8eaea52cbb4bb4d4cbd44a8b	tables.10903.tar
+data/lists/C143TRIO.Kill.K12.xz	1012292	13bbaad0f18612374e8627d3550efdda5b97cb7b887ca4ed36d00823465f7fb2	tables.10903.tar
+data/lists/C143TRIO.Kill.K13.xz	609488	35f195f008434fa6aa389c5e27f0c1aa1c37b04e7f92bc704f775c540e96a959	tables.10903.tar
+data/lists/C143TRIO.KillMix.K10.xz	809900	bd3dfda7135669eb2c9173ea5f60c1ece05e949bfd18a173a9c4ef90bf086220	tables.10903.tar
+data/lists/C143TRIO.KillMix.K11.xz	519656	3178445ef0730ce92cc61a2a342954933d5f8e44cd02afcfbfd4f6ba5972bf45	tables.10903.tar
+data/lists/C143TRIO.UEdge.K10.xz	416860	e2bc653815d94229fd0575fcbb801cfa979c8be8d5506d3e5431fa08cd0b8551	tables.10903.tar
+data/lists/C143TRIO.UEdge.K11.xz	868728	216cbda75d9ded76759a431747e5bdb34b5795e4762316180f12e52df08a8f18	tables.10903.tar
+data/lists/C143TRIO.UEdge.K12.xz	806912	b33b78cc6319d51d3d8b052f887fa8e2f7041344754c4cdd7a74e94f5224846e	tables.10903.tar
+data/lists/C143TRIO.UEdge.K13.xz	1177180	09d3bdf7e90b3c6784223428ac3fc36b5b9038c39806834fd2bb1de690139a10	tables.10903.tar
+data/pieces/000.xz	4646712	fd30c1a9db701c40d779d0029f32c86884a0c8c847bee28b7213e01a9195465d	tables.10903.tar
+data/pieces/001.xz	8955124	c9fdf54677c5afbbdd9dc85f55ca3b80246d87f3a012058c639ebc172190d5b1	tables.10903.tar
+data/pieces/002.xz	5618392	ebba2b24871d2d3b6e2712f2e7de0daf37e7a445a90ed34df1182e56ec89d85d	tables.10903.tar
+data/pieces/003.xz	4416984	b2258f4d8ff4f355b59badf20651972adf6a444e62ff238c72067ee16d940643	tables.10903.tar
+data/pieces/004.xz	4371532	830a522b65d714c77259d73561eecc2570386414e31614886622cfb584efd6c7	tables.10903.tar
+data/pieces/005.xz	4274720	140535af128d9798aeb30fd0ad1674a1cdc3972bec94bbc6082e8701123a3cd0	tables.10903.tar
+data/pieces/006.xz	4341288	485d15da60f4898e99c3676e6a8ce087a72b531e814f9c4ef84600bd7eb9f32c	tables.10903.tar
+data/pieces/007.xz	4737896	d09d7a73c089af4c6d606fc3d6ea926c35f550681cf908fd6381c891a5c03fb4	tables.10903.tar
+data/pieces/008.xz	4972076	9bfcdbc73ba41d348fb5dda806c7865d7b44200a342d5dff501bfaaf7e38a0a1	tables.10903.tar
+data/pieces/009.xz	2496440	b63960cd39b6ed83a73abaf55f64a63c664ed489f580723b351271c72627c731	tables.10903.tar
+data/sums.tsv.xz	2793388	3ed79363300c64ce92b3927e6c09dc65cce082f884d7ff65f981d041864ba092	tables.10903.tar

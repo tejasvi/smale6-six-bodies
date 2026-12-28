@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/exclusion-trees-where-mu2-u-is-small`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv.xz	2413836	b80594a6938ec3b5f14aa1eda6b8cd8022caa67b9f587692b01ad6dfcd6debb5	tables.10903.tar
+data/trees-001.xz	945948	ec091b4699563f5e5f57121934e4a42d1235c3a326d2798b1faed45bde3abee1	tables.10903.tar
+data/trees-002.xz	835500	b0da16507e146b00e99508d2c42c6fa59d85efd4fe729bd29ecf6484b3e512ed	tables.10903.tar
+data/trees-003.xz	748900	ab0fd474d9f5275effc6f7caada4236d581a79ac6728a454786563e6121d4b24	tables.10903.tar

@@ -1,0 +1,1 @@
+/-! kills of the certificates of %s (own copy of the data), cell %s, class %d (hdPair1, kill/killstem_v%d.py; input 3, line 494) -/

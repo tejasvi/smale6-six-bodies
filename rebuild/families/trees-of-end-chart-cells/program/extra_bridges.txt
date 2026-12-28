@@ -1,0 +1,31 @@
+def extra_bridges(G, t, LO, HI, maxpts=int(os.environ.get('XPTS','16'))):
+    made = [0]
+    def walk(t, lo, hi):
+        if t[0] == 'nopt':
+            k, m = t[1], t[2]; u, v = [], []
+            G._face(t[-2], lo, GL.sub(hi, k, m), k, m, True, u); G._face(t[-1], GL.sub(lo, k, m), hi, k, m, False, v)
+            ts = [j for j in range(3) if j != k]; tried = 0; done = False; shown = False
+            for a, l1, h1 in u:
+                for c, l2, h2 in v:
+                    r = [(max(l1[j], l2[j]), min(h1[j], h2[j])) for j in ts]
+                    if not all(x < y for x, y in r): continue
+                    for X in GL.pts(r, ts, k, m, GL.DENSE):
+                        if tried >= maxpts: break
+                        if not ptok(X) or X in G.bridges: continue
+                        tried += 1
+                        if not shown:
+                            shown = True; dd = np.abs(evf(a, X) - evf(c, X)).ravel(); rc_ = FC[c][3].ravel(); ra_ = FC[a][3].ravel(); jj = int(np.argmax(dd / rc_))
+                            print('XB wall', k, m, 'pair', a, c, 'X', X, 'worst unknown', jj, 'centre gap', float(dd[jj]), 'rad a', float(ra_[jj]), 'rad c', float(rc_[jj]), 'boxes', B[a], B[c], flush=True)
+                        z = bridge(X, a, c)
+                        if z is not None: G.bridges[X] = z; made[0] += 1; done = True; print('XB made at', X, 'pair', a, c, flush=True); break
+                    if done or tried >= maxpts: break
+                if done or tried >= maxpts: break
+            if not done: print('XB none at wall', k, m, 'tried', tried, flush=True)
+        if t[0] in ('cut', 'brg', 'sep', 'nopt'):
+            k, m = t[1], t[2]; walk(t[-2], lo, GL.sub(hi, k, m)); walk(t[-1], GL.sub(lo, k, m), hi)
+    walk(t, LO, HI); return made[0]
+for xr_ in range(3):
+    if not G.open or G.holes: break
+    xm_ = extra_bridges(G, t, LO, HI); print('extra bridges', xm_, 'open before', len(G.open), flush=True)
+    if not xm_: break
+    nb = dict(G.bridges); tc_ = G.tc; G = GLU(B, ftest2, outb if REG else None, ptok, btmax=int(os.environ.get("BTMAX", "60"))); G.tc = tc_; G.bridges = nb; t = G.build(LO, HI)

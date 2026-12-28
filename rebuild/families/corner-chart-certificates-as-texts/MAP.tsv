@@ -1,0 +1,4 @@
+list:names/corner-point-derivatives	9	texts	C143CORNU.CPAsmV3 (input 20)	--threads=1	evaluates the equations in the coordinates at the corner point, their Jacobian and the test of a leaf in Taylor models over a box, with the proof that the true values lie in the result
+list:names/fold-quadtrees	340	texts	C143NRTOP.SkelV7 (input 20)	--threads=1	one node of a tree of boxes for a family of solutions near a fold (`checkSheetTreeG checkFoldLeaf .. = true` and its second form): a leaf with its certificate, or four children joined
+list:names/pole-corner	172	texts	X12HD.Dg39_3a521155 (input 3)	--threads=1	one box at the corner next to a pole: every lift of a certified set lies in a set that is already closed
+list:names/second-fold-bounds	13	texts	C143NRTOP.SkelV7 (input 20)	--threads=1	the equations of the second family near equal masses, their Jacobian, both in Taylor models with proofs, the test of a leaf, and the theorem that joins its two trees

@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/collar-certificates-printed-from-tables`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.zst	393132	9bd34459558bb193c8621d590fa66b0aa45aad62ad7be3e66c4db414fd26d67d	tables.9401.tar
+data/tcorner1-lbcolgap.book.zst	6565729	2c1da21c16c43e8222b06fae9e993a920eeb14e3a52e9b20496b4ad5e2fcec2d	tables.9401.tar
+data/tcorner1-lbcolleaf.book.zst	23496103	2fa52f7a922abcb313f51d1356f8b04491d6b02c91fa1c9456e2deebd46d65cd	tables.9401.tar
+data/tcorner1-lbcolmgap.book.zst	51896280	e1e52e5b38430e3a9dab53a8a70168a3537212e7849ddf5e9d6582162842eabe	tables.9401.tar
+data/tcorner1-lbcolmleaf.book.zst	226940759	9d01049daaa53d5fd74051786f17d49984223397149b88fbe13e82ceed8b254d	tables.9401.tar
+data/tcorner1-lbcolmunion.book.zst	12431656	aca8fb306e54ea7e9eab11228fd0e4528e55e7e94d23f2bf0a2603d901ea6524	tables.9401.tar
+data/tcorner1-lbcolunion.book.zst	1274009	d5f018747e1e81b135af73bba947417e832614cea2c3db7800f02932504f6fee	tables.9401.tar
+samples/TCorner1/LBColLeaf/C0P42.lean	406168	e99df91a9af5fd7a9326269f691fad9f558de77a8abb9b3c9b59d57ecb00ac35	tables.9401.tar

@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/own-root-records-of-the-neck-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/records.tsv.xz	2059540	997543c9b9370371717b55e7328d88ae139a8d307dca4a4d5d9376321ec60e18	tables.10309.tar
+samples/N3BOwnR/N3B_s21o128_r3_001/s21o128_r3_b42946.lean	754382	e13dbd29cb4fcd9bc462b4365d12c66167cbaefac99ed8f1fad25907dcb8815f	tables.10309.tar
+samples/N3BOwnR/N3B_s23o128_r1_003/s23o128_r1_b43272.lean	453950	181149e39c1f598e1f460b64147ee9df5db6991a2d56c25085a92caf33589d4f	tables.10309.tar

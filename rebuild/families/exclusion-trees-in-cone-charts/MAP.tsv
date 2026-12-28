@@ -1,0 +1,5 @@
+# names	files	way	used by	options	what such a file says
+^WC(A|CA)[A-Za-z0-9]*[0-9]_[0-9]+$	132590	program	input 1, by way of the files <series>Glue_<g>	--threads=1 -DElab.async=false ?	a few boxes in a cone chart with five real coordinates; for each the kernel computes that all tests of a small tree of cases pass and which smaller boxes are left over (cert_c<k>)
+^WC(B|C[I-U])[A-Za-z0-9]*[0-9]_[0-9]+$	613483	program	input 1, by way of the files <series>Glue_<g>	--threads=1 -DElab.async=false ?	the same in a cone chart with six real coordinates
+^WC(A|B|C[A-U])[A-Za-z0-9]*[0-9]Glue_[0-9]+$	23282	program	input 1	--threads=1 -DElab.async=false ?	joins the certificates of a series: a box is done when its certificate is right and its left-over boxes are done (ok_c<k>); for the first boxes: outside of a stated region no solution lies in them (root_.., top_..)
+^WC(A|B|C[A-U])[A-Za-z0-9]*[0-9]Roots$	1645	program	input 1	--threads=1 -DElab.async=false ?	imports the last joining file of a series and prints the axioms of its last theorems

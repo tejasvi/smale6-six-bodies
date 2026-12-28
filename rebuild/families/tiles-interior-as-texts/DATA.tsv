@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tiles-interior-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+part_00.tar.zst	1725622939	64632f0717654d08a4a3c86b05cb5ec3795577abc40a5580cb7086762c9d802e	tiles-interior-as-texts.part_00.tar.zst
+part_01.tar.zst	763945573	ae4023bcec73a27bafc4e896ba9cc29570755625b68b4be6368145bd987fef0a	tiles-interior-as-texts.part_01.tar.zst
+part_02.tar.zst	422295	314ec946934dc57450dc30869c660448e736ccf82f0a5bc7c387f3ef224ef790	tiles-interior-as-texts.part_02.tar.zst

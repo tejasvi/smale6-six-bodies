@@ -1,0 +1,16 @@
+written
+as expected   full K0: REFUSED while replaying declaration 't0': (kernel) declaration type mismatch, 't0' has type   Eq Bool.true Bool.true but it is expected to have type  
+as expected   logic K0: LOGIC ok, left 1 computations of 1 constants, sum 650a1677c0ace0c7
+as expected   full K1: REFUSED while replaying declaration 'u1': (kernel) unknown constant 't1.cut.0'
+as expected   logic K1: LOGIC ok, left 1 computations of 2 constants, sum 650a1677c0ace0c7
+as expected   full K2: REFUSED while replaying declaration 'u2': (kernel) unknown constant 't2.cut.0'
+as expected   logic K2: LOGIC ok, left 1 computations of 2 constants, sum 0cf8995ce05971dc
+as expected   full K3: REFUSED while replaying declaration 'u3': (kernel) unknown constant 't0.cut.0'
+as expected   logic K3: REFUSED while replaying declaration 'u3': (kernel) unknown constant 't0.cut.0'
+as expected   full K4: REFUSED while replaying declaration 't4': (kernel) application type mismatch   of_decide_eq_true (Eq.refl Bool.true) argument has type   Eq Bool.true 
+as expected   logic K4: REFUSED while replaying declaration 't4': (kernel) application type mismatch   of_decide_eq_true (Eq.refl Bool.true) argument has type   Eq Bool.true 
+as expected   full K5: ok
+as expected   logic K5: LOGIC ok, left 1 computations of 1 constants, sum 0cf8995ce05971dc
+as expected   full K6: REFUSED while replaying declaration 't6': (kernel) application type mismatch   Eq.refl argument has type   Type but function has type   ∀ {α : Type 1}
+as expected   logic K6: LOGIC ok, left 1 computations of 1 constants, sum 0cf8995ce05971dc
+ALL 14 AS EXPECTED

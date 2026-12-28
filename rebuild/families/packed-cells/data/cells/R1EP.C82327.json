@@ -1,0 +1,1 @@
+{"files": {"0": {"boxes": 62, "flip": false, "form": 0, "settings": ["avx2"]}, "1": {"boxes": 300, "flip": true, "form": 0, "settings": ["avx2"]}, "2": {"boxes": 160, "flip": true, "form": 0, "settings": ["avx2"]}}, "forms": [[[], "by decide +kernel"]]}

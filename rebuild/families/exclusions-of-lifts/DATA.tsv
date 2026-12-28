@@ -1,0 +1,13 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/exclusions-of-lifts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates-1.tar.zst	825550710	0fd80913fb8c73b3869a87c3c9fcdf95ac8fd2c8d62929a698c2d4d8086005a6	exclusions-of-lifts.certificates-1.tar.zst
+data/certificates-2.tar.zst	784414252	1237d045f2cae70a3a1fadabfe5e47d083da8f70ff318175c670ee4798befc47	exclusions-of-lifts.certificates-2.tar.zst
+data/tables-0.zst	10384241	80edfb92a83475cbebcf162e48a8d00d667301b4ae8d9759906b39722f808b63	tables.10309.tar
+data/tables-1.zst	1299721649	bfc9ec74c7dea50936907dc5869c76f68c1f92ae181709eaa19c6b722bd0e017	exclusions-of-lifts.tables-1.zst
+data/tables-2.zst	1289210203	09081ec547ff36d73fce6318ea8b0792e4eaf534a0be44b902199fd2e126ed2a	exclusions-of-lifts.tables-2.zst
+data/tables-3.zst	1299202835	0baaa62202bd1cd430de7eb1341a584712c88ebf6dd27ff5f9d82fc51f0a35ec	exclusions-of-lifts.tables-3.zst
+data/tables-4.zst	1291153034	b628b63fb04dbc4db7bead2d5b96fce9d7b36f165316e9b26b6c83ae20f7d11c	exclusions-of-lifts.tables-4.zst
+data/tables-5.zst	1298295639	9d6b653a85c594b410114c6448532956c2162b695a60a5441923e03f52b4b05a	exclusions-of-lifts.tables-5.zst
+data/tables-6.zst	1282601928	4fac64172c406167894fa66affeda900cbcf41d9651766e6add517913b8fa7f0	exclusions-of-lifts.tables-6.zst
+data/tables-7.zst	998416440	d807213bae59407eaaf324ac575a7c5ce35ebc1ea7398130d2e213de986c5c41	exclusions-of-lifts.tables-7.zst
+names/certificates.list.zst	435717	6854ac7e0cfe2b4a10483ec88fb720870bed78efebe12506f0e13b0d2c425dea	tables.10309.tar

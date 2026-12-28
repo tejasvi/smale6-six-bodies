@@ -1,0 +1,19 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/more-hard-cells-from-their-certificates`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+NEUTRAL_SUMS.tsv.zst	7163851	b1cb4b01219fb2e6cd478007ce6b00016204438867a78ac519fcf518d2ee1c1e	tables.10803.tar
+data/certificates.xz	13414140	338ee76184b034802f0a95499b019acc3a5c88d96928187e3afc6898759db15c	tables.10803.tar
+data/forms.xz	1453344	05c73011f03db54a0295cd3fde09e16301446273543b92048b9b3d50195fc203	tables.10803.tar
+data/places.xz	26526772	62f3f99ada087d43d4ae7110e0c4411668dd76e7b2f62f6c48a6cd8f13dff58f	tables.10803.tar
+data/texts.xz	128888	0354f19052667d4e695f260b502c4878699bf175d8b5b47b3e676323c2e0619f	tables.10803.tar
+program/chain/p07/py/kroot_gen_v3.py	60903	fc4c766d9878805feb2051ef737f368f31eda9924c8aabe067020b591a584c28	tables.10803.tar
+program/chain/p07/py/kroot_ph_v2.py	90181	828f9de3a324da56a3edea112be153f1331f60597840cf2b0cbfdf8cfa555b3a	tables.10803.tar
+program/chain/p12/lean/src/EBF/Stage1WCoreV1.lean	60016	b73a9425232f9c24426b2eed8656c399e2cf10f0249e5c0c5b20f7ed6b36a5b0	tables.10803.tar
+program/chain/p13/py/ebtail_mix1_V1.json	108193	e790d1ee470ef0c6e042731710f716ea634d6438ad6a72386a0f6927ae28918c	tables.10803.tar
+program/chain/p19/nopos/ebtail_mix1_vg13_v1.json	118842	2b0333c1b1f56514f07be8aa4949fdccb06ffb83466371e735621dbf2a9eeed9	tables.10803.tar
+program/chain/p26/py/pintail_v2.json	53861	2554a74eb6eaaee3d736c739c867dc553e7a0e80702f77d7d592564359488f4a	tables.10803.tar
+program/chain/p26/runs/caseb/caseb_tcovH_progs_v1.json	119299	41019de75ef42372573c0c842c32d0e95b22c76b844063ea7ce73c14eabc6999	tables.10803.tar
+program/chain/p30/py/kroot_kl_v1.py	114095	ea485eda9e20f8237ca5556cccfe4d9e909d5b16c66225010ec9d8dfebc23190	tables.10803.tar
+samples/PHEW01/E0043a.lean	1007222	65f818e93b22573221780fd550a59b1a095967a4899def378685594a4eac5171	tables.10803.tar
+samples/PHEZL26/E0003j.lean	339539	52e2d2bdb2827922a1b6e7ae54ae4c77d29ab5a548b8ad655f143b72e9f3a422	tables.10803.tar
+samples/PHLF379/E0022a.lean	719484	acf31d08fbccd4c82d12fb2ffb875f25d403579ca1b5d4778735dff975d5f0bf	tables.10803.tar
+samples/PHLN465/E0002crK00.lean	385908	b8cee3e03427bfc6fd72e669963ef5cfc7e6cdb2d7ef2e2838305811310a857e	tables.10803.tar

@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-three-parameters-120-roots`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/INV23LX_PNa_v1.json	759222	21c1cef9fd5dab60f0e6b2d39c3c6f5e6a5acf89d61137706b19ff8f7f53c463	tables.10309.tar
+data/cells.tsv	1691203	e39e363f6822d1e05152a51678d1151fe1be0572b85934932460f597c8345395	tables.10309.tar
+data/gen_NR_MM_B2U_v1.json	310075	337d4ad193b19fb552165392ef9c7749fbb08262d30ee81782e320093fb48392	tables.10309.tar
+data/gen_NR_MM_K.json	866050	fe8b6eeb366f0fc545515d889dd02ed52c5cc2de3f1ef53c458b8028cf23b87c	tables.10309.tar
+samples/NPAMH1/PAD885/C2240st0dw1w0w0t1q0t1w1t0w0N1/B3.lean	1135130	d53d98561269e29286d069edebf65bdccf864b9b17ca068cc5729e017a551569	tables.10309.tar

@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-and-classes-over-chart-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/frames-1.xz	401582060	105380a264b426895d5ad4267fd78a6830873c654c0c2bfb916b0f2f60041e40	tubes-and-classes-over-chart-boxes.frames-1.xz
+data/index.tsv.xz	1135668	d4c4c2c62eea940f98f8cda23ded9779abfd3bf42af14b084c34ef70a81cd4fb	tables.10309.tar
+data/new_sums.tsv	1202812	b07e33dc655f43792ee424e204727ff076fd6445f2f75bc779ba52e9f25f11a0	tables.10309.tar
+data/numbers-1.gz	1899830641	7e3505313171cb08995cb7ba04015d324b4e4d50e1bcd3212a06b30ea083589b	tubes-and-classes-over-chart-boxes.numbers-1.gz
+data/numbers-2.gz	1899853173	75f04978b55aac3c2b8238cdad81dfa22c86ba5dd01f7fc218a1404d6df84271	tubes-and-classes-over-chart-boxes.numbers-2.gz
+data/numbers-3.gz	564552027	1c7ca3bddfce00854896e2eb70b8a20768c436ddb59606e3a14ac25aae181b27	tubes-and-classes-over-chart-boxes.numbers-3.gz
+data/pieces.tsv	578518	123f5f71cc26a56692810c6e8231ef84f54f14087f19212b1d5844316618c046	tables.10309.tar
+data/systems.txt	896683	633c92195903075d091581c403e410ea0969e4fac806b6d63467af6eed4cbb47	tables.10309.tar

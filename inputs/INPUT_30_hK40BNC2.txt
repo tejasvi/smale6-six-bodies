@@ -1,0 +1,657 @@
+INPUT 30
+theorem K40Asm.Fields.hK40BNC2
+module K40Asm.Fields
+class 146 of the files, diagram 29 of Chang and Chen: t different from 1, S and all Y_k different from 0, Q not on a line with all P_kl positive: the linearized equations of Q have no solution v other than 0 at which the cubic form of the next order vanishes
+
+STATEMENT, printed by Lean out of the compiled file:
+  Smale6AllMasses.Open34Closures.C146Open.C146K40B_NC2
+
+OWN DEFINITIONS THAT IT USES: 101; NAMES FROM LEAN AND MATHLIB: 228
+
+## ACCurveDVRPlaceBridge_v1 | inductive | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace : (K : Type u_1) →
+  (O_p : Type u_2) →
+    (K_p : Type u_3) → [inst : Field K] → [inst_1 : CommRing O_p] → [inst_2 : Field K_p] → [Algebra K O_p] → [Algebra K K_p] → Type (max (max u_1 u_2) u_3)
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.ev0 : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p →+* K
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.4
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.inj : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p →+* K_p
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.1
+## ACCurveDVRPlaceBridge_v1 | constructor | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.mk : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] →
+            [inst_3 : Algebra K O_p] →
+              [inst_4 : Algebra K K_p] →
+                (inj : O_p →+* K_p) →
+                  (∀ (c : K), inj ((Algebra.algebraMap K O_p) c) = (Algebra.algebraMap K K_p) c) →
+                    Function.Injective ⇑inj →
+                      (ev0 : O_p →+* K) →
+                        (∀ (c : K), ev0 ((Algebra.algebraMap K O_p) c) = c) →
+                          (pi_u : O_p) →
+                            ev0 pi_u = 0 →
+                              ¬inj pi_u = 0 →
+                                (∀ (u : O_p), ∃ t, u = (Algebra.algebraMap K O_p) (ev0 u) + pi_u * t) → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.pi_u : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.6
+## ACCurveDVRPlaceBridge_v1 | inductive | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint : {R : Type u_1} → {K_p : Type u_2} → [inst : CommRing R] → [inst_1 : Field K_p] → [Algebra R K_p] → R → R → R → R → R → R → Type u_2
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.E_val : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] → [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.4
+## ACCurveDVRPlaceBridge_v1 | constructor | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.mk : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] →
+          {m0 m1 m2 m3 m4 m5 : R} →
+            (z w : Fin 6 → K_p) →
+              (p : Fin 6 → Fin 6 → K_p) →
+                (E_val : K_p) →
+                  (∀ (i j : Fin 6), p i j = p j i) →
+                    (∀ (i : Fin 6),
+                        Smale6AllMasses.Cell147PsubDeduction.acForce6
+                            (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                              ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5))
+                            z p i =
+                          0) →
+                      (∀ (i : Fin 6),
+                          Smale6AllMasses.Cell147PsubDeduction.acForce6
+                              (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                                ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5))
+                              w p i =
+                            0) →
+                        (∀ (i j : Fin 6), ¬i = j → p i j ^ 2 * (z i - z j) * (w i - w j) - 1 = 0) →
+                          (let mKp := fun i ↦
+                              Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                                ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5) i;
+                            mKp 0 * mKp 1 * p 0 1 + mKp 0 * mKp 2 * p 0 2 + mKp 0 * mKp 3 * p 0 3 + mKp 0 * mKp 4 * p 0 4 + mKp 0 * mKp 5 * p 0 5 +
+                                                    mKp 1 * mKp 2 * p 1 2 +
+                                                  mKp 1 * mKp 3 * p 1 3 +
+                                                mKp 1 * mKp 4 * p 1 4 +
+                                              mKp 1 * mKp 5 * p 1 5 +
+                                            mKp 2 * mKp 3 * p 2 3 +
+                                          mKp 2 * mKp 4 * p 2 4 +
+                                        mKp 2 * mKp 5 * p 2 5 +
+                                      mKp 3 * mKp 4 * p 3 4 +
+                                    mKp 3 * mKp 5 * p 3 5 +
+                                  mKp 4 * mKp 5 * p 4 5 -
+                                E_val =
+                              0) →
+                            Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.p : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.3
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.w : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.2
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.z : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.1
+## AKGermValuationsAndTrees_v1 | def | Smale6AllMasses.GermBridge.germVD : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : Field R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra K O_p] →
+                  [inst_5 : Algebra K K_p] →
+                    [inst_6 : Algebra R K_p] →
+                      (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) →
+                        Smale6AllMasses.GermBridge.CompleteDVRUniformizer P →
+                          {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → ℤ
+   := fun {R} {K} {O_p} {K_p} [Field R] [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] P hD {m0 m1 m2 m3 m4 m5} pt i j ↦
+  if hij : i = j then 0 else Smale6AllMasses.GermBridge.dvrOrdInt P hD (pt.p i j) ⋯
+## AKGermValuationsAndTrees_v1 | theorem | Smale6AllMasses.GermBridge.germVD._proof_1 : ∀ {R : Type u_2} {K_p : Type u_1} [inst : Field R] [inst_1 : Field K_p] [inst_2 : Algebra R K_p] {m0 m1 m2 m3 m4 m5 : R}
+  (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i j : Fin 6), ¬i = j → ¬pt.p i j = 0
+## AKGermValuationsAndTrees_v1 | def | Smale6AllMasses.GermBridge.germVW : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : Field R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra K O_p] →
+                  [inst_5 : Algebra K K_p] →
+                    [inst_6 : Algebra R K_p] →
+                      (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) →
+                        Smale6AllMasses.GermBridge.CompleteDVRUniformizer P →
+                          {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → ℤ
+   := fun {R} {K} {O_p} {K_p} [Field R] [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] P hD {m0 m1 m2 m3 m4 m5} pt i j ↦
+  if hij : i = j then 0 else Smale6AllMasses.GermBridge.dvrOrdInt P hD (pt.w i - pt.w j) ⋯
+## AKGermValuationsAndTrees_v1 | theorem | Smale6AllMasses.GermBridge.germVW._proof_1 : ∀ {R : Type u_2} {K_p : Type u_1} [inst : Field R] [inst_1 : Field K_p] [inst_2 : Algebra R K_p] {m0 m1 m2 m3 m4 m5 : R}
+  (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i j : Fin 6), ¬i = j → ¬pt.w i - pt.w j = 0
+## AKGermValuationsAndTrees_v1 | def | Smale6AllMasses.GermBridge.germVZ : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : Field R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra K O_p] →
+                  [inst_5 : Algebra K K_p] →
+                    [inst_6 : Algebra R K_p] →
+                      (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) →
+                        Smale6AllMasses.GermBridge.CompleteDVRUniformizer P →
+                          {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → ℤ
+   := fun {R} {K} {O_p} {K_p} [Field R] [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] P hD {m0 m1 m2 m3 m4 m5} pt i j ↦
+  if hij : i = j then 0 else Smale6AllMasses.GermBridge.dvrOrdInt P hD (pt.z i - pt.z j) ⋯
+## AKGermValuationsAndTrees_v1 | theorem | Smale6AllMasses.GermBridge.germVZ._proof_1 : ∀ {R : Type u_2} {K_p : Type u_1} [inst : Field R] [inst_1 : Field K_p] [inst_2 : Algebra R K_p] {m0 m1 m2 m3 m4 m5 : R}
+  (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i j : Fin 6), ¬i = j → ¬pt.z i - pt.z j = 0
+## C146Outer64RegBCubic_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → ℂ
+   := fun m1 m2 m3 m5 Z1 Z2 Z3 W1 W2 W3 W5 P12 P13 P15 P23 P25 P35 v ↦
+  have dz2 := v 0;
+  have dz3 := v 1;
+  have dw1 := v 2;
+  have dw2 := v 3;
+  have dw3 := v 4;
+  have dw5 := v 5;
+  have pairTerm := fun Pij dZ dW dz dw ↦
+    have a := dz / dZ;
+    have b := dw / dW;
+    Pij * (a + b) * (5 * a ^ 2 - 2 * a * b + 5 * b ^ 2);
+  ↑m1 * ↑m2 * pairTerm P12 (Z1 - Z2) (W1 - W2) (-dz2) (dw1 - dw2) + ↑m1 * ↑m3 * pairTerm P13 (Z1 - Z3) (W1 - W3) (-dz3) (dw1 - dw3) +
+          ↑m1 * ↑m5 * pairTerm P15 Z1 (W1 - W5) 0 (dw1 - dw5) +
+        ↑m2 * ↑m3 * pairTerm P23 (Z2 - Z3) (W2 - W3) (dz2 - dz3) (dw2 - dw3) +
+      ↑m2 * ↑m5 * pairTerm P25 Z2 (W2 - W5) dz2 (dw2 - dw5) +
+    ↑m3 * ↑m5 * pairTerm P35 Z3 (W3 - W5) dz3 (dw3 - dw5)
+## C146Outer64RegBCubic_v1 | theorem | Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F._proof_1 : NeZero (5 + 1)
+## C146Outer64RegBCubic_v1 | theorem | Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F._proof_2 : (4 + 1).AtLeastTwo
+## C146Outer64RegBCubic_v1 | theorem | Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F._proof_3 : (1 + 1).AtLeastTwo
+## CC6CellCurveBridge2_l6e8_v1 | def | CC6Compose.CellOrd.CurveOrders : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint (m 0) (m 1) (m 2) (m 3) (m 4) (m 5) → Prop
+   := fun {m} G q pt ↦
+  (∀ (i j : Fin 6),
+      i ≠ j →
+        ↑(Smale6AllMasses.GermBridge.germVZ Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt i j) =
+          ↑q * CC6Compose.CellOrd.ordN G.z ↑i ↑j) ∧
+    (∀ (i j : Fin 6),
+        i ≠ j →
+          ↑(Smale6AllMasses.GermBridge.germVW Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt i j) =
+            ↑q * CC6Compose.CellOrd.ordN G.w ↑i ↑j) ∧
+      (∀ (i j : Fin 6),
+          i ≠ j →
+            ↑(Smale6AllMasses.GermBridge.germVD Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt i j) =
+              ↑q * HahnSeries.order (G.p i j)) ∧
+        (∀ (i : Fin 6), pt.z i = 0 ↔ G.z i = 0) ∧
+          (∀ (i : Fin 6), pt.w i = 0 ↔ G.w i = 0) ∧
+            (∀ (i : Fin 6),
+                G.z i ≠ 0 →
+                  ∃ k,
+                    Smale6AllMasses.GermBridge.dvrOrd Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.z i) = ↑k ∧
+                      ↑k = ↑q * CC6Compose.CellOrd.ordN G.z (↑i) 6) ∧
+              ∀ (i : Fin 6),
+                G.w i ≠ 0 →
+                  ∃ k,
+                    Smale6AllMasses.GermBridge.dvrOrd Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.w i) = ↑k ∧
+                      ↑k = ↑q * CC6Compose.CellOrd.ordN G.w (↑i) 6
+## CC6CellCurveBridge2_l6e8_v1 | theorem | CC6Compose.CellOrd.CurveOrders._proof_1 : NeZero (5 + 1)
+## CC6CellCurveBridgeE_l6e8_v1 | def | CC6Compose.CellOrd.EndE : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+   := fun {m0 m1 m2 m3 m4 m5} pt ↦
+  (∃ E, E ≠ 0 ∧ pt.E_val = HahnSeries.C E ∧ pt.E_val = (Algebra.algebraMap ℂ (LaurentSeries ℂ)) E) ∧
+    Smale6AllMasses.GermBridge.dvrOrd Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt.E_val = ↑0
+## CC6CellOrders_l6e8_v1 | def | CC6Compose.CellOrd.ordN : (Fin 6 → CC6Full.Ser) → ℕ → ℕ → ℚ
+   := fun z p q ↦ HahnSeries.order (CC6Compose.CellOrd.posN z p - CC6Compose.CellOrd.posN z q)
+## CC6CellOrders_l6e8_v1 | def | CC6Compose.CellOrd.posN : (Fin 6 → CC6Full.Ser) → ℕ → CC6Full.Ser
+   := fun z p ↦ if h : p < 6 then z ⟨p, h⟩ else 0
+## CC6Full.Germ.Basic | inductive | CC6Full.Germ : (n : ℕ) → (Fin n → ℝ) → Type
+## CC6Full.Germ.Basic | def | CC6Full.Germ.E : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → ℂ
+   := fun n m self ↦ self.8
+## CC6Full.Germ.Basic | constructor | CC6Full.Germ.mk : {n : ℕ} →
+  {m : Fin n → ℝ} →
+    (z w : Fin n → CC6Full.Ser) →
+      (p : Fin n → Fin n → CC6Full.Ser) →
+        (∀ (k l : Fin n), p k l = p l k) →
+          (∀ (k : Fin n), z k = ∑ l ∈ Finset.univ.erase k, CC6Full.cS ↑(m l) * CC6Full.termZ p z k l) →
+            (∀ (k : Fin n), w k = ∑ l ∈ Finset.univ.erase k, CC6Full.cS ↑(m l) * CC6Full.termZ p w k l) →
+              (∀ (k l : Fin n), k ≠ l → p k l ^ 2 * (z k - z l) * (w k - w l) = 1) →
+                (E : ℂ) →
+                  E ≠ 0 →
+                    ∑ k, ∑ l ∈ Finset.univ.erase k, CC6Full.cS (↑(m k) * ↑(m l)) * p k l = CC6Full.cS (2 * E) → CC6Full.LowAt p z → CC6Full.LowAt p w → CC6Full.Germ n m
+## CC6Full.Germ.Basic | def | CC6Full.Germ.p : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → Fin n → CC6Full.Ser
+   := fun n m self ↦ self.3
+## CC6Full.Germ.Basic | def | CC6Full.Germ.w : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → CC6Full.Ser
+   := fun n m self ↦ self.2
+## CC6Full.Germ.Basic | def | CC6Full.Germ.z : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → CC6Full.Ser
+   := fun n m self ↦ self.1
+## CC6Full.Germ.Basic | def | CC6Full.LowAt : {n : ℕ} → (Fin n → Fin n → CC6Full.Ser) → (Fin n → CC6Full.Ser) → Prop
+   := fun {n} p h ↦
+  (∀ (k : Fin n), ↑(-2) ≤ HahnSeries.orderTop (h k)) ∧
+    (∀ (k l : Fin n), k ≠ l → ↑(-2) ≤ HahnSeries.orderTop (CC6Full.termZ p h k l)) ∧
+      ((∃ k, HahnSeries.orderTop (h k) = ↑(-2)) ∨ ∃ k l, k ≠ l ∧ HahnSeries.orderTop (CC6Full.termZ p h k l) = ↑(-2))
+## CC6Full.Germ.Basic | def | CC6Full.Ser : Type
+   := HahnSeries ℚ ℂ
+## CC6Full.Germ.Basic | def | CC6Full.cS : ℂ → CC6Full.Ser
+   := fun c ↦ HahnSeries.C c
+## CC6Full.Germ.Basic | def | CC6Full.termZ : {n : ℕ} → (Fin n → Fin n → CC6Full.Ser) → (Fin n → CC6Full.Ser) → Fin n → Fin n → CC6Full.Ser
+   := fun {n} p h k l ↦ p k l ^ 3 * (h k - h l)
+## CC6Glue170_l6e8_v4 | def | CC6Compose.CellOrd.OnRay170 : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → Prop
+   := fun {m} G ↦
+  ∃ A B C s,
+    Smale6AllMasses.Cell170MarginFree.Distinct3 A B C ∧
+      0 < s ∧ ∀ (i j : Fin 6), i ≠ j → -HahnSeries.order (G.p i j) = s * ↑(Smale6AllMasses.Cell170MarginFree.xMat170 A B C i j)
+## Cell146OnLocCurve11Core_v1 | inductive | Smale6AllMasses.Open34Closures.ResClasses.C146OnLocCoreData : {O_p : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing O_p] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra ℂ O_p] →
+          [inst_3 : Algebra ℂ K_p] →
+            [inst_4 : Algebra ℝ K_p] →
+              (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ O_p K_p) →
+                Smale6AllMasses.GermBridge.CompleteDVRUniformizer P →
+                  {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → ℤ → ℤ → ℤ → List (Fin 6) → Prop
+## Cell146OnLocCurve11Core_v1 | constructor | Smale6AllMasses.Open34Closures.ResClasses.C146OnLocCoreData.mk : ∀ {O_p : Type u_1} {K_p : Type u_2} [inst : CommRing O_p] [inst_1 : Field K_p] [inst_2 : Algebra ℂ O_p] [inst_3 : Algebra ℂ K_p] [inst_4 : Algebra ℝ K_p]
+  {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ O_p K_p} {hD : Smale6AllMasses.GermBridge.CompleteDVRUniformizer P} {m0 m1 m2 m3 m4 m5 : ℝ}
+  {pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5} {q p dX : ℤ} {zw : List (Fin 6)},
+  1 ≤ q →
+    1 ≤ p →
+      1 ≤ dX →
+        p < 2 * dX →
+          Smale6AllMasses.GermBridge.dvrOrd P hD (pt.z 0) = ↑(-2 * q + 2 * dX - p) ∧
+              Smale6AllMasses.GermBridge.dvrOrd P hD (pt.z 4) = ↑(-2 * q + 2 * dX - p) ∧ Smale6AllMasses.GermBridge.dvrOrd P hD (pt.z 5) = ↑(-2 * q + 2 * dX - p) →
+            Smale6AllMasses.GermBridge.dvrOrd P hD (pt.z 1) = ↑(-2 * q) ∧
+                Smale6AllMasses.GermBridge.dvrOrd P hD (pt.z 2) = ↑(-2 * q) ∧ Smale6AllMasses.GermBridge.dvrOrd P hD (pt.z 3) = ↑(-2 * q) →
+              Smale6AllMasses.GermBridge.germVZ P hD pt 0 4 = 2 * p + 2 * dX - 2 * q ∧
+                  Smale6AllMasses.GermBridge.germVZ P hD pt 0 5 = 2 * p + 2 * dX - 2 * q ∧ Smale6AllMasses.GermBridge.germVZ P hD pt 4 5 = 2 * p + 2 * dX - 2 * q →
+                (∀ (i j : Fin 6), i = 1 ∨ i = 2 ∨ i = 3 ∨ i = 5 → j = 1 ∨ j = 2 ∨ j = 3 ∨ j = 5 → ¬i = j → Smale6AllMasses.GermBridge.germVZ P hD pt i j = -2 * q) →
+                  (∀ (a k : Fin 6), a = 0 ∨ a = 4 → k = 1 ∨ k = 2 ∨ k = 3 → Smale6AllMasses.GermBridge.germVZ P hD pt a k = -2 * q) →
+                    Smale6AllMasses.GermBridge.dvrOrd P hD (pt.w 0) = ↑(2 * q - 2 * dX) ∧ Smale6AllMasses.GermBridge.dvrOrd P hD (pt.w 4) = ↑(2 * q - 2 * dX) →
+                      (∀ (k : Fin 6), k = 1 ∨ k = 2 ∨ k = 3 ∨ k = 5 → ↑(2 * q) ≤ Smale6AllMasses.GermBridge.dvrOrd P hD (pt.w k)) →
+                        (∀ k ∈ zw, ↑(2 * q + 1) ≤ Smale6AllMasses.GermBridge.dvrOrd P hD (pt.w k)) →
+                          (∀ (k : Fin 6), k = 1 ∨ k = 2 ∨ k = 3 ∨ k = 5 → k ∉ zw → Smale6AllMasses.GermBridge.dvrOrd P hD (pt.w k) = ↑(2 * q)) →
+                            Smale6AllMasses.GermBridge.germVW P hD pt 0 4 = 2 * q - 2 * dX ∧
+                                Smale6AllMasses.GermBridge.germVW P hD pt 0 5 = 2 * q - 2 * dX ∧ Smale6AllMasses.GermBridge.germVW P hD pt 4 5 = 2 * q - 2 * dX →
+                              (∀ (i j : Fin 6),
+                                  i = 1 ∨ i = 2 ∨ i = 3 ∨ i = 5 → j = 1 ∨ j = 2 ∨ j = 3 ∨ j = 5 → ¬i = j → Smale6AllMasses.GermBridge.germVW P hD pt i j = 2 * q) →
+                                (∀ (a k : Fin 6), a = 0 ∨ a = 4 → k = 1 ∨ k = 2 ∨ k = 3 → Smale6AllMasses.GermBridge.germVW P hD pt a k = 2 * q - 2 * dX) →
+                                  Smale6AllMasses.GermBridge.germVD P hD pt 0 4 = -p ∧
+                                      Smale6AllMasses.GermBridge.germVD P hD pt 0 5 = -p ∧ Smale6AllMasses.GermBridge.germVD P hD pt 4 5 = -p →
+                                    (∀ (i j : Fin 6),
+                                        i = 1 ∨ i = 2 ∨ i = 3 ∨ i = 5 → j = 1 ∨ j = 2 ∨ j = 3 ∨ j = 5 → ¬i = j → Smale6AllMasses.GermBridge.germVD P hD pt i j = 0) →
+                                      (∀ (a k : Fin 6), a = 0 ∨ a = 4 → k = 1 ∨ k = 2 ∨ k = 3 → Smale6AllMasses.GermBridge.germVD P hD pt a k = dX) →
+                                        Smale6AllMasses.Open34Closures.ResClasses.C146OnLocCoreData P hD pt q p dX zw
+## Cell146OnLocRankJ7_v1 | def | Smale6AllMasses.Open34Closures.ResClasses.c146J7Mat : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Matrix (Fin 7) (Fin 6) ℂ
+   := fun m1 m2 m3 m5 Z1 Z2 Z3 W1 W2 W3 W5 P12 P13 P15 P23 P25 P35 ↦
+  have c1 := ↑m1;
+  have c2 := ↑m2;
+  have c3 := ↑m3;
+  have c5 := ↑m5;
+  have a12 := P12 ^ 3;
+  have a13 := P13 ^ 3;
+  have a15 := P15 ^ 3;
+  have a23 := P23 ^ 3;
+  have a25 := P25 ^ 3;
+  have a35 := P35 ^ 3;
+  have bz12 := 3 * P12 ^ 5 * (Z1 - Z2) ^ 2;
+  have bz13 := 3 * P13 ^ 5 * (Z1 - Z3) ^ 2;
+  have bz15 := 3 * P15 ^ 5 * Z1 ^ 2;
+  have bz23 := 3 * P23 ^ 5 * (Z2 - Z3) ^ 2;
+  have bz25 := 3 * P25 ^ 5 * Z2 ^ 2;
+  have bz35 := 3 * P35 ^ 5 * Z3 ^ 2;
+  have bw12 := 3 * P12 ^ 5 * (W1 - W2) ^ 2;
+  have bw13 := 3 * P13 ^ 5 * (W1 - W3) ^ 2;
+  have bw23 := 3 * P23 ^ 5 * (W2 - W3) ^ 2;
+  have bw25 := 3 * P25 ^ 5 * (W2 - W5) ^ 2;
+  have bw35 := 3 * P35 ^ 5 * (W3 - W5) ^ 2;
+  !![c2 * a12, c3 * a13, -(c2 * bz12 + c3 * bz13 + c5 * bz15), c2 * bz12, c3 * bz13, c5 * bz15;
+    2 + c1 * a12 + c3 * a23 + c5 * a25, -(c3 * a23), -(c1 * bz12), c1 * bz12 + c3 * bz23 + c5 * bz25, -(c3 * bz23), -(c5 * bz25);
+    -(c2 * a23), 2 + c1 * a13 + c2 * a23 + c5 * a35, -(c1 * bz13), -(c2 * bz23), c1 * bz13 + c2 * bz23 + c5 * bz35, -(c5 * bz35);
+    c2 * a25, c3 * a35, c1 * bz15, c2 * bz25, c3 * bz35, -(c1 * bz15 + c2 * bz25 + c3 * bz35);
+    -(c2 * bw12), -(c3 * bw13), 2 + c2 * a12 + c3 * a13 + c5 * a15, -(c2 * a12), -(c3 * a13), -(c5 * a15);
+    c1 * bw12 + c3 * bw23 + c5 * bw25, -(c3 * bw23), -(c1 * a12), 2 + c1 * a12 + c3 * a23 + c5 * a25, -(c3 * a23), -(c5 * a25);
+    -(c2 * bw23), c1 * bw13 + c2 * bw23 + c5 * bw35, -(c1 * a13), -(c2 * a23), 2 + c1 * a13 + c2 * a23 + c5 * a35, -(c5 * a35)]
+## Cell146OnLocRankJ7_v1 | theorem | Smale6AllMasses.Open34Closures.ResClasses.c146J7Mat._proof_1 : (2 + 1).AtLeastTwo
+## Cell146OnLocRankJ7_v1 | theorem | Smale6AllMasses.Open34Closures.ResClasses.c146J7Mat._proof_2 : (1 + 1).AtLeastTwo
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146K40B_NC2 : Prop
+   := ∀ {m : Fin 6 → ℝ},
+  (∀ (k : Fin 6), 0 < m k) →
+    m 5 ^ 2 * (m 0 + m 4) ^ 4 = m 0 ^ 3 * m 4 ^ 3 →
+      ¬m 0 = m 4 →
+        ∀ (G : CC6Full.Germ 6 m),
+          RealCurve.GermReal G →
+            ¬CC6Compose.CellOrd.OnRay170 G →
+              ∀ {q : ℕ} (hq : 0 < q) (a : L6E12.Bridge.LaurentPres G q hq)
+                (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint (m 0) (m 1) (m 2) (m 3) (m 4) (m 5)),
+                CC6Compose.CellOrd.CurveOrders G q pt →
+                  CC6Compose.CellOrd.EndE pt →
+                    pt.E_val = HahnSeries.C G.E →
+                      (∀ (k : Fin 6), pt.z k = 0 ↔ pt.w k = 0) →
+                        ∀ (p dX : ℤ),
+                          Smale6AllMasses.Open34Closures.ResClasses.C146OnLocCoreData Smale6AllMasses.Open34Closures.laurentPlace
+                              Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt (↑q) p dX [] →
+                            (∃ e,
+                                0 < e ∧
+                                  pt.E_val = (Algebra.algebraMap ℝ (LaurentSeries ℂ)) e ∧
+                                    (m 0 * m 1 + m 0 * m 2 + m 0 * m 3 + m 0 * m 4 + m 0 * m 5 + m 1 * m 2 + m 1 * m 3 + m 1 * m 4 + m 1 * m 5 + m 2 * m 3 + m 2 * m 4 +
+                                                m 2 * m 5 +
+                                              m 3 * m 4 +
+                                            m 3 * m 5 +
+                                          m 4 * m 5) ^
+                                        3 ≤
+                                      (m 0 + m 1 + m 2 + m 3 + m 4 + m 5) * e ^ 3) →
+                              ∀ (t : ℝ),
+                                0 < t →
+                                  ¬t = 1 →
+                                    Smale6AllMasses.Open34Closures.ResClasses.Kite169 (m 0) (m 4) (m 5) t ((m 0 + m 4 + m 5) / m 5) →
+                                      9 < (m 0 + m 4 + m 5) / m 5 →
+                                        2 * dX = 3 * p →
+                                          ¬Smale6AllMasses.Open34Closures.C146Open.CollinearZPosP Smale6AllMasses.Open34Closures.laurentPlace
+                                                Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt ↑q →
+                                            ∀ (H : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData),
+                                              H.m0 = m 0 →
+                                                H.m1 = m 1 →
+                                                  H.m2 = m 2 →
+                                                    H.m3 = m 3 →
+                                                      H.m4 = m 4 →
+                                                        H.m5 = m 5 →
+                                                          H.t = t →
+                                                            H.Z1 =
+                                                                Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                  Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.z 1) (-2 * ↑q) →
+                                                              H.Z2 =
+                                                                  Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                    Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.z 2) (-2 * ↑q) →
+                                                                H.Z3 =
+                                                                    Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                      Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.z 3) (-2 * ↑q) →
+                                                                  H.W1 =
+                                                                      Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                        Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.w 1) (2 * ↑q) →
+                                                                    H.W2 =
+                                                                        Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                          Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.w 2) (2 * ↑q) →
+                                                                      H.W3 =
+                                                                          Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                            Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.w 3) (2 * ↑q) →
+                                                                        H.W5 =
+                                                                            Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                              Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.w 5) (2 * ↑q) →
+                                                                          H.P12 =
+                                                                              Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                                Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.p 1 2) 0 →
+                                                                            H.P13 =
+                                                                                Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                                  Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.p 1 3) 0 →
+                                                                              H.P15 =
+                                                                                  Smale6AllMasses.Open34Closures.R31.r31Coeff Smale6AllMasses.Open34Closures.laurentPlace
+                                                                                    Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.p 1 5) 0 →
+                                                                                H.P23 =
+                                                                                    Smale6AllMasses.Open34Closures.R31.r31Coeff
+                                                                                      Smale6AllMasses.Open34Closures.laurentPlace
+                                                                                      Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.p 2 3) 0 →
+                                                                                  H.P25 =
+                                                                                      Smale6AllMasses.Open34Closures.R31.r31Coeff
+                                                                                        Smale6AllMasses.Open34Closures.laurentPlace
+                                                                                        Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.p 2 5) 0 →
+                                                                                    H.P35 =
+                                                                                        Smale6AllMasses.Open34Closures.R31.r31Coeff
+                                                                                          Smale6AllMasses.Open34Closures.laurentPlace
+                                                                                          Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.p 3 5) 0 →
+                                                                                      False
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | theorem | Smale6AllMasses.Open34Closures.C146Open.C146K40B_NC2._proof_1 : NeZero (5 + 1)
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | theorem | Smale6AllMasses.Open34Closures.C146Open.C146K40B_NC2._proof_2 : (8 + 1).AtLeastTwo
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | inductive | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData : Type
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.P12 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.29
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.P13 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.30
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.P15 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.31
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.P23 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.32
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.P25 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.33
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.P35 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.34
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.W1 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.23
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.W2 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.24
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.W3 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.25
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.W5 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.26
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.Z1 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.20
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.Z2 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.21
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.Z3 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℂ
+   := fun self ↦ self.22
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.m0 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℝ
+   := fun self ↦ self.1
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.m1 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℝ
+   := fun self ↦ self.2
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.m2 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℝ
+   := fun self ↦ self.3
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.m3 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℝ
+   := fun self ↦ self.4
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.m4 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℝ
+   := fun self ↦ self.5
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.m5 : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℝ
+   := fun self ↦ self.6
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | constructor | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.mk : (m0 m1 m2 m3 m4 m5 t e : ℝ) →
+  0 < m0 →
+    0 < m1 →
+      0 < m2 →
+        0 < m3 →
+          0 < m4 →
+            0 < m5 →
+              0 < t →
+                ¬t = 1 →
+                  0 < e →
+                    m0 = t ^ 2 * m4 →
+                      m5 * (t ^ 2 + 1) ^ 2 = t ^ 3 * m4 →
+                        (Z1 Z2 Z3 W1 W2 W3 W5 W0 W4 P12 P13 P15 P23 P25 P35 P01 P02 P03 P41 P42 P43 S : ℂ) →
+                          ¬S = 0 →
+                            W4 = -↑t ^ 2 * W0 →
+                              ↑m1 * Z1 + ↑m2 * Z2 + ↑m3 * Z3 = 0 →
+                                ↑m1 * W1 + ↑m2 * W2 + ↑m3 * W3 + ↑(m0 + m4 + m5) * W5 + S = 0 →
+                                  ↑m1 * P15 ^ 3 * Z1 + ↑m2 * P25 ^ 3 * Z2 + ↑m3 * P35 ^ 3 * Z3 = 0 →
+                                    P12 ^ 2 * (Z1 - Z2) * (W1 - W2) = 1 →
+                                      P13 ^ 2 * (Z1 - Z3) * (W1 - W3) = 1 →
+                                        P23 ^ 2 * (Z2 - Z3) * (W2 - W3) = 1 →
+                                          P15 ^ 2 * Z1 * (W1 - W5) = 1 →
+                                            P25 ^ 2 * Z2 * (W2 - W5) = 1 →
+                                              P35 ^ 2 * Z3 * (W3 - W5) = 1 →
+                                                Z1 = ↑m2 * P12 ^ 3 * (Z1 - Z2) + ↑m3 * P13 ^ 3 * (Z1 - Z3) + ↑m5 * P15 ^ 3 * Z1 →
+                                                  Z2 = ↑m1 * P12 ^ 3 * (Z2 - Z1) + ↑m3 * P23 ^ 3 * (Z2 - Z3) + ↑m5 * P25 ^ 3 * Z2 →
+                                                    Z3 = ↑m1 * P13 ^ 3 * (Z3 - Z1) + ↑m2 * P23 ^ 3 * (Z3 - Z2) + ↑m5 * P35 ^ 3 * Z3 →
+                                                      W1 = ↑m2 * P12 ^ 3 * (W1 - W2) + ↑m3 * P13 ^ 3 * (W1 - W3) + ↑m5 * P15 ^ 3 * (W1 - W5) →
+                                                        W2 = ↑m1 * P12 ^ 3 * (W2 - W1) + ↑m3 * P23 ^ 3 * (W2 - W3) + ↑m5 * P25 ^ 3 * (W2 - W5) →
+                                                          W3 = ↑m1 * P13 ^ 3 * (W3 - W1) + ↑m2 * P23 ^ 3 * (W3 - W2) + ↑m5 * P35 ^ 3 * (W3 - W5) →
+                                                            ↑e = ↑m1 * ↑m2 * P12 + ↑m1 * ↑m3 * P13 + ↑m2 * ↑m3 * P23 + ↑m5 * (↑m1 * P15 + ↑m2 * P25 + ↑m3 * P35) →
+                                                              ↑e = ↑m1 * Z1 * W1 + ↑m2 * Z2 * W2 + ↑m3 * Z3 * W3 →
+                                                                P01 ^ 2 * -Z1 * W0 = 1 →
+                                                                  P02 ^ 2 * -Z2 * W0 = 1 →
+                                                                    P03 ^ 2 * -Z3 * W0 = 1 →
+                                                                      P41 ^ 2 * -Z1 * W4 = 1 →
+                                                                        P42 ^ 2 * -Z2 * W4 = 1 →
+                                                                          P43 ^ 2 * -Z3 * W4 = 1 →
+                                                                            ↑m0 * (↑m1 * P01 + ↑m2 * P02 + ↑m3 * P03) + ↑m4 * (↑m1 * P41 + ↑m2 * P42 + ↑m3 * P43) = 0 →
+                                                                              (m0 * m1 + m0 * m2 + m0 * m3 + m0 * m4 + m0 * m5 + m1 * m2 + m1 * m3 + m1 * m4 + m1 * m5 +
+                                                                                                m2 * m3 +
+                                                                                              m2 * m4 +
+                                                                                            m2 * m5 +
+                                                                                          m3 * m4 +
+                                                                                        m3 * m5 +
+                                                                                      m4 * m5) ^
+                                                                                    3 ≤
+                                                                                  (m0 + m1 + m2 + m3 + m4 + m5) * e ^ 3 →
+                                                                                (∃ v,
+                                                                                    ¬v = 0 ∧
+                                                                                      (Smale6AllMasses.Open34Closures.ResClasses.c146J7Mat m1 m2 m3 m5 Z1 Z2 Z3 W1 W2 W3
+                                                                                                W5 P12 P13 P15 P23 P25 P35).mulVec
+                                                                                            v =
+                                                                                          0 ∧
+                                                                                        Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F m1 m2 m3 m5 Z1 Z2 Z3 W1
+                                                                                            W2 W3 W5 P12 P13 P15 P23 P25 P35 v =
+                                                                                          0) →
+                                                                                  Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData
+## Cell146OnLocRegBNon64LeadAndExcl_v1 | def | Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData.t : Smale6AllMasses.Open34Closures.C146Open.C146RegBNon64LeadData → ℝ
+   := fun self ↦ self.7
+## Cell146OnLocRegBRealPosPClose_v1 | def | Smale6AllMasses.Open34Closures.C146Open.CollinearZPosP : {O_p : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing O_p] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra ℂ O_p] →
+          [inst_3 : Algebra ℂ K_p] →
+            [inst_4 : Algebra ℝ K_p] →
+              (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ O_p K_p) →
+                Smale6AllMasses.GermBridge.CompleteDVRUniformizer P →
+                  {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → ℤ → Prop
+   := fun {O_p} {K_p} [CommRing O_p] [Field K_p] [Algebra ℂ O_p] [Algebra ℂ K_p] [Algebra ℝ K_p] P hD {m0 m1 m2 m3 m4 m5} pt q ↦
+  (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.z 2) (-2 * q) / Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.z 1) (-2 * q)).im = 0 ∧
+    (0 < (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 1 2) 0).re ∧ (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 1 2) 0).im = 0) ∧
+      (0 < (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 1 3) 0).re ∧ (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 1 3) 0).im = 0) ∧
+        (0 < (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 2 3) 0).re ∧ (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 2 3) 0).im = 0) ∧
+          (0 < (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 1 5) 0).re ∧ (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 1 5) 0).im = 0) ∧
+            (0 < (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 2 5) 0).re ∧ (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 2 5) 0).im = 0) ∧
+              0 < (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 3 5) 0).re ∧ (Smale6AllMasses.Open34Closures.R31.r31Coeff P hD (pt.p 3 5) 0).im = 0
+## Cell146OnLocRegBRealPosPClose_v1 | theorem | Smale6AllMasses.Open34Closures.C146Open.CollinearZPosP._proof_1 : NeZero (5 + 1)
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.acForce6 : {L : Type u_1} → [CommRing L] → (Fin 6 → L) → (Fin 6 → L) → (Fin 6 → Fin 6 → L) → Fin 6 → L
+   := fun {L} [CommRing L] m U D i ↦
+  m i * U i -
+    ((((((if ↑i = 0 then 0 else m i * m 0 * D i 0 ^ 3 * (U i - U 0)) + if ↑i = 1 then 0 else m i * m 1 * D i 1 ^ 3 * (U i - U 1)) +
+            if ↑i = 2 then 0 else m i * m 2 * D i 2 ^ 3 * (U i - U 2)) +
+          if ↑i = 3 then 0 else m i * m 3 * D i 3 ^ 3 * (U i - U 3)) +
+        if ↑i = 4 then 0 else m i * m 4 * D i 4 ^ 3 * (U i - U 4)) +
+      if ↑i = 5 then 0 else m i * m 5 * D i 5 ^ 3 * (U i - U 5))
+## Cell147PsubArbitraryTailDeduction_v1 | theorem | Smale6AllMasses.Cell147PsubDeduction.acForce6._proof_1 : NeZero (5 + 1)
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6 : {A : Type u_1} → A → A → A → A → A → A → Fin 6 → A
+   := fun {A} a0 a1 a2 a3 a4 a5 i ↦
+  match ↑i with
+  | 0 => a0
+  | 1 => a1
+  | 2 => a2
+  | 3 => a3
+  | 4 => a4
+  | x => a5
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → (Unit → motive 1) → (Unit → motive 2) → (Unit → motive 3) → (Unit → motive 4) → ((x : ℕ) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 h_5 h_6 ↦
+  dite (x = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦
+      dite (x = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ dite (x = 3) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦ dite (x = 4) (Eq.ndrec_symm (h_5 ())) fun h_5 ↦ h_6 x
+## Cell170Ordered20Balance_v1 | def | Smale6AllMasses.Cell170MarginFree.Distinct3 : Fin 6 → Fin 6 → Fin 6 → Prop
+   := fun A B C ↦ ¬A = B ∧ ¬A = C ∧ ¬B = C
+## Cell170Ordered20Balance_v1 | def | Smale6AllMasses.Cell170MarginFree.xMat170 : Fin 6 → Fin 6 → Fin 6 → Fin 6 → Fin 6 → ℤ
+   := fun A B C i j ↦
+  if i = j then 0
+  else
+    if (i = A ∨ i = B ∨ i = C) ∧ (j = A ∨ j = B ∨ j = C) then 4
+    else if (i = A ∨ i = B) ∧ ¬(j = A ∨ j = B ∨ j = C) ∨ (j = A ∨ j = B) ∧ ¬(i = A ∨ i = B ∨ i = C) then -2 else 0
+## CellO34T2Class169GermCore_v1 | def | Smale6AllMasses.Open34Closures.ResClasses.Kite169 : ℝ → ℝ → ℝ → ℝ → ℝ → Prop
+   := fun m0 m4 m5 t kap ↦ 0 < t ∧ m4 * t ^ 3 = m5 * (t ^ 2 + 1) ^ 2 ∧ m0 = t ^ 2 * m4 ∧ kap * m5 = m0 + m4 + m5
+## CellO34T2R31DvrBase_v1 | def | Smale6AllMasses.Open34Closures.R31.r31Coeff : {K : Type u_2} →
+  {O_p : Type u_3} →
+    {K_p : Type u_4} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] →
+            [inst_3 : Algebra K O_p] →
+              [inst_4 : Algebra K K_p] →
+                (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) → Smale6AllMasses.GermBridge.CompleteDVRUniformizer P → K_p → ℤ → K
+   := fun {K} {O_p} {K_p} [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] P hD x n ↦
+  if h : ↑n ≤ Smale6AllMasses.GermBridge.dvrOrd P hD x then P.ev0 (Classical.choose ⋯) else 0
+## CellO34T2R31DvrBase_v1 | theorem | Smale6AllMasses.Open34Closures.R31.r31Coeff._proof_1 : ∀ {K : Type u_3} {O_p : Type u_1} {K_p : Type u_2} [inst : Field K] [inst_1 : CommRing O_p] [inst_2 : Field K_p] [inst_3 : Algebra K O_p] [inst_4 : Algebra K K_p]
+  (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) (hD : Smale6AllMasses.GermBridge.CompleteDVRUniformizer P) (x : K_p) (n : ℤ),
+  ↑n ≤ Smale6AllMasses.GermBridge.dvrOrd P hD x → ∃ u, x = P.inj P.pi_u ^ n * P.inj u
+## HahnLaurentDVRBridge_v1 | def | Smale6AllMasses.Open34Closures.hahnEmbQ : (q : ℕ) → 0 < q → LaurentSeries ℂ →+* HahnSeries ℚ ℂ
+   := fun q hq ↦ HahnSeries.embDomainRingHom (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) ⋯ ⋯
+## HahnLaurentDVRBridge_v1 | def | Smale6AllMasses.Open34Closures.laurentPlace : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ (PowerSeries ℂ) (LaurentSeries ℂ)
+   := { inj := HahnSeries.ofPowerSeries ℤ ℂ, hinj_alg := Smale6AllMasses.Open34Closures.laurentPlace._proof_1, hinj_mono := ⋯, ev0 := PowerSeries.constantCoeff, hev_c := ⋯,
+  pi_u := PowerSeries.X, hev_pi := Smale6AllMasses.Open34Closures.laurentPlace._proof_2, hpi_ne_zero := Smale6AllMasses.Open34Closures.laurentPlace._proof_3,
+  taylor_step := Smale6AllMasses.Open34Closures.laurentPlace._proof_4 }
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_1 : ∀ (c : ℂ), (HahnSeries.ofPowerSeries ℤ ℂ) ((Algebra.algebraMap ℂ (PowerSeries ℂ)) c) = (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_2 : PowerSeries.constantCoeff PowerSeries.X = 0
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_3 : (HahnSeries.ofPowerSeries ℤ ℂ) PowerSeries.X = 0 → False
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_4 : ∀ (u : PowerSeries ℂ), ∃ t, u = (Algebra.algebraMap ℂ (PowerSeries ℂ)) (PowerSeries.constantCoeff u) + PowerSeries.X * t
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace_completeDVR : Smale6AllMasses.GermBridge.CompleteDVRUniformizer Smale6AllMasses.Open34Closures.laurentPlace
+## HahnLaurentDVRBridge_v1 | def | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ : ℕ → ℤ →+ ℚ
+   := fun q ↦ { toFun := fun k ↦ ↑k / ↑q, map_zero' := ⋯, map_add' := ⋯ }
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ._proof_1 : ∀ (q : ℕ), ↑0 / ↑q = 0
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ._proof_2 : ∀ (q : ℕ) (a b : ℤ), ↑(a + b) / ↑q = ↑a / ↑q + ↑b / ↑q
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ_injective : ∀ (q : ℕ), 0 < q → Function.Injective ⇑(Smale6AllMasses.Open34Closures.scaleZtoQ✝ q)
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ_le_iff : ∀ (q : ℕ), 0 < q → ∀ (a b : ℤ), (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) a ≤ (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) b ↔ a ≤ b
+## L6E12.Bridge.CC6HahnQV1 | inductive | L6E12.Bridge.LaurentPres : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → (q : ℕ) → 0 < q → Type
+## L6E12.Bridge.CC6HahnQV1 | constructor | L6E12.Bridge.LaurentPres.mk : {m : Fin 6 → ℝ} →
+  {G : CC6Full.Germ 6 m} →
+    {q : ℕ} →
+      {hq : 0 < q} →
+        (zL wL : Fin 6 → LaurentSeries ℂ) →
+          (pL : Fin 6 → Fin 6 → LaurentSeries ℂ) →
+            (∀ (i : Fin 6), G.z i = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (zL i)) →
+              (∀ (i : Fin 6), G.w i = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (wL i)) →
+                (∀ (i j : Fin 6), G.p i j = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (pL i j)) → L6E12.Bridge.LaurentPres G q hq
+## RealCurve.Bridge | def | RealCurve.GermReal : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → Prop
+   := fun {m} G ↦ (∀ (k : Fin 6), G.z k = 0 ↔ G.w k = 0) ∧ RealCurve.HolderE (m 0) (m 1) (m 2) (m 3) (m 4) (m 5) G.E
+## RealCurve.Bridge | theorem | RealCurve.GermReal._proof_1 : NeZero (5 + 1)
+## RealCurve.Bridge | def | RealCurve.HolderE : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → ℂ → Prop
+   := fun m0 m1 m2 m3 m4 m5 E ↦ ∃ e, 0 < e ∧ E = ↑e ∧ RealCurve.sigma6 m0 m1 m2 m3 m4 m5 ^ 3 ≤ (m0 + m1 + m2 + m3 + m4 + m5) * e ^ 3
+## RealCurve.Holder | def | RealCurve.sigma6 : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ
+   := fun m0 m1 m2 m3 m4 m5 ↦
+  m0 * m1 + m0 * m2 + m0 * m3 + m0 * m4 + m0 * m5 + m1 * m2 + m1 * m3 + m1 * m4 + m1 * m5 + m2 * m3 + m2 * m4 + m2 * m5 + m3 * m4 + m3 * m5 + m4 * m5
+## ValuedCurveDVRPlace_v1 | inductive | Smale6AllMasses.GermBridge.CompleteDVRUniformizer : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → Prop
+## ValuedCurveDVRPlace_v1 | theorem | Smale6AllMasses.GermBridge.CompleteDVRUniformizer.h_dvr_decomp : ∀ {K : Type u_1} {O_p : Type u_2} {K_p : Type u_3} [inst : Field K] [inst_1 : CommRing O_p] [inst_2 : Field K_p] [inst_3 : Algebra K O_p] [inst_4 : Algebra K K_p]
+  {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p},
+  Smale6AllMasses.GermBridge.CompleteDVRUniformizer P → ∀ (x : K_p), ¬x = 0 → ∃ k u, ¬P.ev0 u = 0 ∧ x = P.inj P.pi_u ^ k * P.inj u
+## ValuedCurveDVRPlace_v1 | constructor | Smale6AllMasses.GermBridge.CompleteDVRUniformizer.mk : ∀ {K : Type u_1} {O_p : Type u_2} {K_p : Type u_3} [inst : Field K] [inst_1 : CommRing O_p] [inst_2 : Field K_p] [inst_3 : Algebra K O_p] [inst_4 : Algebra K K_p]
+  {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p},
+  (∀ (u : O_p), ¬P.ev0 u = 0 → IsUnit u) →
+    (∀ (x : K_p), ¬x = 0 → ∃ k u, ¬P.ev0 u = 0 ∧ x = P.inj P.pi_u ^ k * P.inj u) → Smale6AllMasses.GermBridge.CompleteDVRUniformizer P
+## ValuedCurveDVRPlace_v1 | def | Smale6AllMasses.GermBridge.dvrOrd : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] →
+            [inst_3 : Algebra K O_p] →
+              [inst_4 : Algebra K K_p] →
+                (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) → Smale6AllMasses.GermBridge.CompleteDVRUniformizer P → K_p → WithTop ℤ
+   := fun {K} {O_p} {K_p} [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] P hD x ↦
+  if hx : x = 0 then ⊤ else ↑(Smale6AllMasses.GermBridge.dvrOrdInt P hD x hx)
+## ValuedCurveDVRPlace_v1 | def | Smale6AllMasses.GermBridge.dvrOrdInt : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] →
+            [inst_3 : Algebra K O_p] →
+              [inst_4 : Algebra K K_p] →
+                (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) → Smale6AllMasses.GermBridge.CompleteDVRUniformizer P → (x : K_p) → ¬x = 0 → ℤ
+   := fun {K} {O_p} {K_p} [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] P hD x hx ↦ Classical.choose ⋯
+
+NAMES FROM LEAN AND MATHLIB: [Int.instAddCommGroup, Rat.addCommMonoid, Rat.instOfNat, Int.cast, Int.instAddCommMonoid, HahnSeries.order, Unit.unit, instDecidableNot, NormedCommRing.toSeminormedCommRing, False, Int.instIsStrictOrderedRing, Real.instLE, Rat.instMul, Real, CommRing, HahnSeries.instSemiring, instHDiv, NonUnitalCommRing.toNonUnitalNonAssocCommRing, Equiv.instEquivLike, RCLike.toNormedAlgebra, HMul.hMul, HahnSeries.instNonAssocSemiring, Finset.univ, Complex.commRing, Algebra.algebraMap, Real.instZero, AddGroupWithOne.toAddGroup, WithTop.instPreorder, CommSemiring.toSemiring, Int.instLinearOrder, Matrix, HahnSeries.instSub, Complex.im, Real.instDivInvMonoid, HahnSeries.orderTop, Matrix.of, AddMonoid.toAddZeroClass, Rat, instDecidableEqFin, Nat.instAtLeastTwoHAddOfNat, AddGroupWithOne.toAddMonoidWithOne, Zero.ofOfNat0, HSub.hSub, DivInvMonoid.toZPow, Complex.instZero, Real.instLT, IsUnit, Algebra, Rat.addMonoid, Int.decLe, Classical.propDecidable, NonUnitalNonAssocSemiring.toMulZeroClass, Preorder.toLE, RingHom, Membership.mem, Complex.instDivInvMonoid, Exists, CommCStarAlgebra.toNormedCommRing, Field.toDivisionRing, Complex.instMul, HahnSeries.powerSeriesAlgebra, AddZeroClass.toAddZero, AddMonoidHom.mk, DivisionRing.toDivInvMonoid, Complex.addGroupWithOne, Algebra.id, Fin.mk, Rat.instIntCast, Fin.instOfNat, Equiv, HahnSeries.instAddCommMonoid, HahnSeries.instZero, Distrib.toAdd, HDiv.hDiv, NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring, Pi.instZero, HahnSeries.embDomainRingHom, Int.instNegInt, MvPowerSeries.instAlgebra, IsStrictOrderedRing.toIsOrderedCancelAddMonoid, Ne, DivisionRing.toRing, Int.instPreorder, PowerSeries.constantCoeff_C, instOfNatNat, Complex.instRCLike, Int, Int.instAddMonoid, PowerSeries.X, LE.le, Complex.instNatCast, PowerSeries.constantCoeff, Complex.instNonUnitalCommRing, Rat.instLE, Real.commRing, ZeroHom.mk, MvPowerSeries.instCommRing, Fin.val, Complex.ofReal, Nat.cast, Field.toSemifield, WithTop.some, Field.toCommRing, NPow.toPow, dite, Fin.fintype, instDistribOfSemiring, Int.instMul, Real.instAdd, Complex.re, Real.instOne, MvPowerSeries.instSemiring, SubNegMonoid.toSub, Int.instLTInt, AddMonoidWithOne.toOne, Real.instMonoid, AddZero.toZero, List, instHAdd, And, Unit, CommRing.toCommSemiring, Iff, RingHom.instFunLike, instHSub, AddGroup.toSubNegMonoid, WithTop.top, HPow.hPow, List.instMembership, WithTop.decidableLE, instOfNat, Distrib.toMul, HAdd.hAdd, Nat.instNeZeroSucc, Complex.instCommSemiring, NonAssocSemiring.toNonUnitalNonAssocSemiring, Nat, Real.instMul, NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing, LT.lt, Eq.ndrec_symm, Semiring.toMonoid, Matrix.vecEmpty, Rat.instPreorder, Rat.instIsStrictOrderedRing, DivInvMonoid.toDiv, Rat.instPartialOrder, SeminormedCommRing.toSeminormedRing, Nat.decLt, Int.instAdd, HahnSeries.instField, Classical.choose, One.toOfNat1, instAddNat, AddZero.toAdd, Zero.toOfNat0, Rat.instLT, Int.instSub, HahnSeries.instOne, Real.normedField, ZPow.toPow, instDecidableEqNat, Semifield.toCommSemiring, Or, instNatCastInt, Complex.instSub, LaurentSeries, instHPow, Function.Injective, instCommCStarAlgebraComplex, PowerSeries, instLTNat, instDecidableAnd, Complex.instAdd, HahnSeries.ofPowerSeries_injective, CommRing.toRing, Complex, AddMonoidHom, NeZero, Top.top, AddMonoidHom.instFunLike, OfNat.ofNat, Finset.erase, Fin, HahnSeries.C, Matrix.mulVec, Real.instField, Semiring.toNonAssocSemiring, HahnSeries, Ring.toSemiring, Eq, Field, DFunLike.coe, instDecidableOr, Matrix.vecCons, Rat.semiring, Semiring.toAddCommMonoid, Ring.toAddGroupWithOne, instOfNatAtLeastTwo, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, Complex.instNeg, Finset.sum, Rat.instDiv, HahnSeries.instMul, Neg.neg, Int.instLEInt, NormedAlgebra.toAlgebra, Rat.instNatCast, Complex.instField, MulZeroClass.toZero, Rat.instNeg, EquivLike.toFunLike, Nat.AtLeastTwo, Int.instSemiring, Real.instCommSemiring, HahnSeries.ofPowerSeries, Int.instPartialOrder, instMulZeroClassOfSemiring, Complex.instSemiring, instHMul, List.nil, WithTop, Real.instNatCast, ite, Int.instIsOrderedAddMonoid]
+MODULES THAT HOLD THESE DEFINITIONS: [Cell147PsubArbitraryTailDeduction_v1, RealCurve.Holder, Cell146OnLocRegBNon64LeadAndExcl_v1, Cell170Ordered20Balance_v1, C146Outer64RegBCubic_v1, Cell146OnLocRegBRealPosPClose_v1, CellO34T2Class169GermCore_v1, Cell146OnLocRankJ7_v1, CC6Full.Germ.Basic, CC6Glue170_l6e8_v4, Cell146OnLocCurve11Core_v1, HahnLaurentDVRBridge_v1, ACCurveDVRPlaceBridge_v1, AKGermValuationsAndTrees_v1, CC6CellCurveBridge2_l6e8_v1, CC6CellCurveBridgeE_l6e8_v1, L6E12.Bridge.CC6HahnQV1, ValuedCurveDVRPlace_v1, RealCurve.Bridge, CellO34T2R31DvrBase_v1, CC6CellOrders_l6e8_v1]

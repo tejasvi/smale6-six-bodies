@@ -1,0 +1,14 @@
+#!/bin/bash
+# SCLU/chartU2.bin: pair planner of the united kit U2 = program hgpU2 beside this file, on the letters of larger boxes; up to five settings inside 600 s by the clock, the cheapest finished plan (the kernel checks whatever plan comes)
+d=$(dirname "$(readlink -f "$0")"); a=("$@"); best=""; bq=999999999999; first=""
+[ "${a[0]}" = inner ] || exec "$d/hgpU2" "$@"
+run() { local p q; p=$(timeout $((SECONDS < 595 ? 600 - SECONDS : 1)) "$d/hgpU2" "${a[@]:0:20}" $1 $4 "${a[22]}" $2 $3 2>/dev/null)
+  q=$(printf '%s\n' "$p" | awk '/^# INNER/ {for (i = 1; i <= NF; i++) {if ($i == "closed") c = $(i+1); if ($i == "quiet_ms") q = $(i+1)}} END {if (c == "true") print q}')
+  [ -z "$first" ] && first=$p
+  if [ -n "$q" ] && [ "$q" -lt "$bq" ]; then best=$p; bq=$q; fi; }
+run 300 "6 600 0 0 2" "1 4" 20
+if [ "$bq" -gt 90000 ]; then run 300 "6 1500 0 0 2" "1 4" 20; fi
+if [ -z "$best" ]; then run 300 "8 1500 0 0 2" "1 4" 20; fi
+if [ -z "$best" ]; then run 900 "6 1500 0 0 2" "1 4" 26; fi
+if [ -z "$best" ]; then run 600 "7 1500 1 7 2" "1 4" 20; fi
+printf '%s\n' "${best:-$first}"

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-near-a-root-in-charts-with-corners`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/chain.tsv	359926	4b90fa59ff17fb449283d658db99a1bb7518f36501c4c8a2e4de233c013c8d11	tables.10309.tar
+samples/TSH1L/Q11BPc000RecV1.lean	10654149	3c36133edf03776615211f8d7d6e557d42fa277aa9f077e7e48e7ee9e5548f8e	tables.10309.tar

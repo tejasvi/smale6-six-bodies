@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/packed-certificates-of-the-inner-corner`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tsv.xz	2401388	a822fd72597793b207b874ddd6b2d4f2b74dfef969725dd0ddd4c2768f868ded	tables.10309.tar
+data/modules.tsv	1163070	79ab50d64d3c2132fc47d59abf94559dca10b15991de907e3dcc384c7c4a5e8f	tables.10309.tar

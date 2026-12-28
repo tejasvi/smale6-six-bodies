@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-of-the-gluing-zone-from-box-and-centre`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/book000.zst	5766784	528fd596c9e91d60418484ed3a83d9f8bb68772ec314bf7d42e187bd8340fc4f	tables.10104.tar
+data/book001.zst	6211677	08ae338aa8048f652c00d5e93eed5e4ef089f94d9c0d2b9c605825329c88492b	tables.10104.tar
+data/book002.zst	9016160	08045a7b647068431fee881fd9c5d12d2918711cc389da45d8f0feabec384c47	tables.10104.tar
+data/book003.zst	8948404	7606dbf5480eb5dbebe8ddd1e092dd16eb97bf7fbda6fd633b7144fb5f6fd28f	tables.10104.tar
+data/book004.zst	5630055	255a99b3a4c7df8bcdfb2a09a1be4474a30fad4d790e7edf2e1fbb4a18984aca	tables.10104.tar
+data/book005.zst	580621	3304ed63cf84091a21ff0ec052b3f2637913f4a5e54d263ad30df6ec37e94442	tables.10104.tar

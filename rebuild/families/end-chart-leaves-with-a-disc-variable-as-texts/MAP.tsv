@@ -1,0 +1,4 @@
+S0L1WN\.L6\..*	22940	texts	D3ASM1.LastThmR23 (input 33), by way of the joins of the same package	--threads=1 -DElab.async=false	neighbouring leaves held against each other: the kernel computes the integer test ptRaw of one leaf against another at one point of each of the two discs, and finds it true
+S0L1WN\.(R6|R1)\..*	4772	texts	D3ASM1.LastThmR23 (input 33), by way of the joins of the same package	--threads=1 -DElab.async=false	further tests of neighbouring leaves of the same cover, on single rows of it
+S0L1WN\.(?!(NbrE|NbrF|NbrL|TBrV1|TExV1|TInstV1|TSemV1)$)[A-Za-z0-9]+	30	texts	D3ASM1.LastThmR23 (input 33), by way of the joins of the same package	--threads=1 -DElab.async=false	tables, parameters and joins of the cover
+S0L1WN\.(NbrE|NbrF|NbrL|TBrV1|TExV1|TInstV1|TSemV1)	7	library	files of this package and of the ones above it	--threads=1 -DElab.async=false	definitions and general theorems of the package, written by a person

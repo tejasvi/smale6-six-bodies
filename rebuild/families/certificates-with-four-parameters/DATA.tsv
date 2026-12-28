@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-with-four-parameters`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/units.zip	51511606	2c30d53908c8f7855ce80d4664d006617abb965959666823f9d83b46ac43c41c	tables.10206.tar

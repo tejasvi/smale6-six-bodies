@@ -1,0 +1,11 @@
+What was written by the programs of this folder and compared with the published list of Lean texts (SHA-256 of the whole file)
+
+all of them, no difference:       5,116 files T<task>.Tree
+                                  2,414 files of data/others
+                                 12,678 files R1EW1.GF with their own records put in (the text around the records; the records themselves below)
+files with certificates:         97,203 of 97,203, no difference (boxes of all packages and all thin layers; 690 processor hours)
+in a bare system:                    92 files over all packages, chosen by lot, written in a sealed Debian 13 with nothing but its own packages,
+                                        Python 3.14.11, numpy and mpmath (glibc 2.41): no difference
+under other conditions:             375 files with the Haswell kernel of OpenBLAS and without AVX-512 in numpy, no difference
+                                     48 files with Python 3.14.11, numpy 2.5.4 and glibc 2.41, no difference
+by a hand that did not make it:     244 files over all lines of MAP.tsv and 18 packages, no difference; three changed digits in the tables were seen

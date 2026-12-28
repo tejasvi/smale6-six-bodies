@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cover-trees-on-rectangles-fourth-part`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv.xz	713284	75cd1a9cd21bab6a606428192ce151c779d2b3b5b4105193bb71660338eec29d	tables.10309.tar
+data/new_sums.tsv.xz	3524136	3dd7cbec58ad5a03f1046426b6171e04e2764cf57d9301fc6cfd2de46b2c0c9e	tables.10309.tar

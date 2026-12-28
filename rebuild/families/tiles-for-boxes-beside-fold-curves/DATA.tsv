@@ -1,0 +1,13 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tiles-for-boxes-beside-fold-curves`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/blocks_00.zst	44986021	ab7f9ec2b37e930f7c09ad4f927c4ef8db45be20f62ea1b9a5f3c4af9947a9c0	tables.9201.tar
+data/blocks_01.zst	44996524	0daf877b61000b22ba6b26ad17c1549da11a9430fc61c1e51fa75ad764394325	tables.9201.tar
+data/blocks_02.zst	44997423	9b8533348aaafa1c2eb0c8521c9780404401124e110a47ad797e68f6950b55f6	tables.9201.tar
+data/blocks_03.zst	44991209	cb627e46cec2b9744f137d54bdff70567778c5aaa46f42bd9d6899875d2958c8	tables.9201.tar
+data/blocks_04.zst	44986799	40b0164aaa29b235121e9bd80aafb50a6fae4a471ce75eb8557e937f7eb185f6	tables.9201.tar
+data/blocks_05.zst	44999717	34f5ee72e6078caaa08d6fdda70a52834412bc8dcdd8789ab1400ece169f59e6	tables.9201.tar
+data/blocks_06.zst	44985837	b8ad3331b6d31aa8a471c64accbeb4c4d7b908491e51752ce46a671aa41b7b9f	tables.9201.tar
+data/blocks_07.zst	44995351	32ce13f7a401d9126cb1258171f063460a8973162d92bd4ff8aa010119df1dd7	tables.9201.tar
+data/blocks_08.zst	28330943	43023da6150c2ad1b419554782a6a0a9068d4af79352b63186bf03d3358d8618	tables.9201.tar
+data/index.tsv	1605102	a3c7c50b325f8eeea0bd2c1781256870626be5c022341f5c2867f55e2b4e15cf	tables.9201.tar
+sums.tsv.xz	1162456	005f1fdb5b565d7a51b3b3c18c845ad3e85ab62324ec9f14fe94edecb1a99258	tables.9201.tar

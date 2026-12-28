@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-over-pairs-of-solutions`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates.tsv.zst	616766	7f1704d806e539215e555fa0cb3e57d62872d344ec3e165db71f4c7afaf6bc6e	tables.10309.tar
+data/starts.tar.zst	1035232	7327b862ff50b8653dbb240c09861e7c64db876a2375f2aff50815089ef8837d	tables.10309.tar

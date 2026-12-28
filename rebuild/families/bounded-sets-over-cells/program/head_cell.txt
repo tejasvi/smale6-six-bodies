@@ -1,0 +1,2 @@
+/-! E5PF%s.%s (e5pf1 generated, tools/e5pf_emit_v%d.py): bdd of %s over the cell of %s,
+`[%d, %d] x [%d, %d] / 2^80` (%d leaves: %s). -/

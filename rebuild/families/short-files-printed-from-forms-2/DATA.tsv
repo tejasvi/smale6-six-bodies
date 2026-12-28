@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/short-files-printed-from-forms-2`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/forms.json.xz	2788216	955a3e7b9e5edc8d920783c1bb210db2b5ddc76a109a8724fc425a063a9d9ecb	tables.8004.tar
+data/new_sums.tsv.xz	3594008	e54346ac2d272ef290c86ad3794adeb509a5d0cb5bbc2323aeb44c9c93107a18	tables.8004.tar
+data/table.tsv.xz	115257636	24d70cef3e58e400376ddeb49c60751f353e91da4f2b1edf3c52050d10e868bd	tables.8004.tar

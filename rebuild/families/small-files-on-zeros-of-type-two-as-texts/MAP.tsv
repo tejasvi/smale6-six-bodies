@@ -1,0 +1,3 @@
+T2C\.[BD]_[01][0-2]0[mp]{3}V1	72	texts	the region files of input 33	-j1 --threads=1 -DElab.async=false ?	one zero of type 2 over the region B or D: exactly one zero of the tube set over every mass of the region (theorems on_B, on_D)
+T2C\.(BD1G|HS)V1	2	texts	the region files of input 33	-j1 --threads=1 -DElab.async=false ?	the 36 zeros of type 2 over the region BD1 as pieces for the join, and the rows of the regions as lists of half planes
+T13C\.CB\.(PE|pKtn)V1	2	texts	the chart files of input 33	-j1 --threads=1 -DElab.async=false ?	a chart next to a corner of the mass region: its rows, the maps to the ten unknowns and back, and the theorem that they fit

@@ -1,0 +1,13 @@
+import PK2.XGRelocV1
+import {N}Ch
+
+set_option autoImplicit false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+
+namespace {N}ChH
+
+theorem hwf : PK2.wfB (12 + 3) {N}Ch.body = true := by decide +kernel
+theorem hout : ∀ i < 12, {N}Ch.outB.getD i 0 < 12 + 3 + {N}Ch.body.length := by decide +kernel
+
+end {N}ChH

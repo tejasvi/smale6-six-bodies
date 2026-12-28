@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pair-tubes-saved-numbers`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/crossing-sides.book.zst	225720470	777a794446803d4219366033c4a342b36ece9c4cf994cd1eae4e37e45dfd583e	tables.8501.tar
+data/index.tsv.zst	1434908	b85127b3072ac74ca9f2a2d2b6bc568ddd2b05251c859d23ff96c16248988f1c	tables.8501.tar
+data/light-joins.book.zst	55807722	af900de122303c4235c02119c5baec496da498a022f0cbd6d2557a8055b8697d	tables.8501.tar
+data/light-sides-a.book.zst	29324846	437232235ca903869dc434cb4be0370d2d8cf8bf257c2fc2e09b2c940d906851	tables.8501.tar
+data/light-sides.book.zst	346954508	814a2f2c90d3cb8cd825892a602ee940264b8c5fdaff78b6370cab7083910812	tables.8501.tar
+data/pair-boxes.book.zst	64753633	271835294f32abc1c3384d19cf34d526ccae618c04cdc22fe6aaf92c2e74416c	tables.8501.tar
+data/pair-cells-finite-end.book.zst	10211572	511e76f1cdf1ac10b5550f489d9b58ce7d61ab63e6f58f4ace0c0f7b9803c588	tables.8501.tar
+data/pair-cells.book.zst	23186907	7d6655e0b2a7a6f8140f415a85cb81e9b2d71083006339d116137013e51b9201	tables.8501.tar
+samples/R0PK/KillSd/kb20_0071.lean	448679	a61bbf4856c66bcf28c0e8cb0e59db21825da5c3ebfd1c854357d2d9c477f350	tables.8501.tar

@@ -1,0 +1,221 @@
+"""polynomials in three variables with error bounds, as whole numbers"""
+
+
+def nsub(a, b):
+    return a - b if a >= b else 0
+
+
+def ndiv(a, b):
+    return a // b if b != 0 else 0
+
+
+def nmod(a, b):
+    return a % b if b != 0 else a
+
+
+def toN(a):
+    return a if a > 0 else 0
+
+
+def absDig(q, s1, ones, bias):
+    f = (q >> s1) & ones
+    n = nsub(ones, f)
+    return (q ^ nsub(bias, n)) + n
+
+
+def cdivN(z, k):
+    return (z + nsub(1 << k, 1)) >> k
+
+
+class Lay:
+    def __init__(self, n, d, SC, s):
+        self.n, self.d, self.SC, self.s = n, d, SC, s
+        D = 2 * d + 1
+        kept = keptIdx(D, n, d, 1)
+        self.kept = kept
+        ms = 2 ** s - 1
+        nkpos = max(kept) + 1
+        self.NK = len(kept)
+        self.NKpos = nkpos
+        self.NFpos = D ** n
+        self.VSH = [s * D ** i for i in range(n)]
+        self.ONE = 2 ** SC
+        self.HALF = 2 ** (s - 1)
+        self.MS = ms
+        self.TOPK = s * nkpos
+        allp = list(range(self.NFpos))
+        allK = list(range(nkpos))
+        top = ms ^ (2 ** (s - 10) - 1)
+        self.ONESF = slots(s, allp, 1)
+        self.BIASF = slots(s, allp, 2 ** (s - 1))
+        self.ONESK = slots(s, allK, 1)
+        self.BIASKF = slots(s, allK, 2 ** (s - 1))
+        self.KEEPF = slots(s, kept, 2 ** (s - SC) - 1)
+        self.BIASK = slots(s, kept, 2 ** (s - 1 - SC))
+        self.KEEPALL = slots(s, kept, ms)
+        keptset = set(kept)
+        self.HIGH = slots(s, [j for j in allp if j not in keptset], ms)
+        self.BAD = slots(s, allK, ms) - slots(s, kept, ms - top)
+
+
+def keptIdx(D, k, b, Dp):
+    if k == 0:
+        return [0]
+    out = []
+    for a in range(b + 1):
+        for j in keptIdx(D, k - 1, b - a, Dp * D):
+            out.append(j + a * Dp)
+    return out
+
+
+def slots(s, js, v):
+    acc = 0
+    for j in js:
+        acc |= v << (s * j)
+    return acc
+
+ZERO = (0, 0, 0, 0)
+
+def cst(a, b):
+    return (a, b, abs(a) + abs(b), 0)
+
+
+def bvar(ly, i):
+    vs = ly.VSH[i] if i < len(ly.VSH) else 0
+    return (ly.ONE << vs, 0, ly.ONE, 0)
+
+
+def add(x, y):
+    return (x[0] + y[0], x[1] + y[1], x[2] + y[2], x[3] + y[3])
+
+
+def sub(x, y):
+    return (x[0] - y[0], x[1] - y[1], x[2] + y[2], x[3] + y[3])
+
+
+def neg(x):
+    return (-x[0], -x[1], x[2], x[3])
+
+
+def smul(k, x):
+    return (k * x[0], k * x[1], abs(k) * x[2], abs(k) * x[3])
+
+
+def adde(x, r):
+    return (x[0], x[1], x[2], x[3] + r)
+
+
+def hi(x):
+    return x[2] + x[3]
+
+
+def part(ly, x):
+    q = toN(x + ly.BIASF)
+    A = absDig(q, nsub(ly.s, 1), ly.ONESF, ly.BIASF)
+    P = ((q >> ly.SC) & ly.KEEPF) - ly.BIASK
+    return P, nmod(A & ly.KEEPALL, ly.MS), nmod(A & ly.HIGH, ly.MS)
+
+
+def mul(ly, a, b):
+    k1 = b[0] * (a[0] + a[1])
+    k2 = a[0] * (b[1] - b[0])
+    k3 = a[1] * (b[0] + b[1])
+    prP, prks, prdrop = part(ly, k1 - k3)
+    piP, piks, pidrop = part(ly, k1 + k2)
+    T = a[3] * (b[2] + b[3]) + b[3] * a[2]
+    nk2 = ly.NK + ly.NK
+    m = (prP, piP, cdivN(prks + piks, ly.SC) + nk2, cdivN(prdrop + pidrop + T, ly.SC) + nk2)
+    return m, (a[2] + 1) * (b[2] + 1) < ly.HALF
+
+
+def l1N(ly, P):
+    return nmod(absDig(toN(P + ly.BIASKF), nsub(ly.s, 1), ly.ONESK, ly.BIASKF), ly.MS)
+
+
+def norm(ly, x):
+    return (x[0], x[1], l1N(ly, x[0]) + l1N(ly, x[1]), x[3]), x[2] < ly.HALF
+
+
+def mkOk1(ly, P):
+    qi = P + ly.BIASKF
+    q = toN(qi)
+    return (0 <= qi) and ((q >> ly.TOPK) == 0) and ((absDig(q, nsub(ly.s, 1), ly.ONESK, ly.BIASKF) & ly.BAD) == 0)
+
+
+def mk(ly, re_, im_):
+    return (re_, im_, l1N(ly, re_) + l1N(ly, im_), 0), (mkOk1(ly, re_) and mkOk1(ly, im_))
+
+
+def rcp(ly, a, r):
+    pm, g1 = mul(ly, a, r)
+    sn, g2 = norm(ly, sub(cst(ly.ONE, 0), pm))
+    sig = hi(sn)
+    den = nsub(ly.ONE, sig)
+    e = ndiv(nsub(r[2] * sig + den, 1), den)
+    return (r[0], r[1], r[2], e), (g1 and g2 and (sig < ly.ONE) and (r[3] == 0))
+
+
+def evalP(ly, prog, fins, pins, seeds):
+    res = []
+    ok = True
+
+    def getB(x):
+        i = len(res) - 1 - (x - 1 if x >= 1 else 0)
+        return res[i] if 0 <= i < len(res) else ZERO
+
+    for nd in prog:
+        t = nd[0]
+        if t == 'bv':
+            res.append(bvar(ly, nd[1]))
+        elif t == 'fv':
+            res.append(fins[nd[1]] if nd[1] < len(fins) else ZERO)
+        elif t == 'pv':
+            res.append(pins[nd[1]] if nd[1] < len(pins) else ZERO)
+        elif t == 'cst':
+            res.append(cst(nd[1], nd[2]))
+        elif t == 'add':
+            res.append(add(getB(nd[1]), getB(nd[2])))
+        elif t == 'sub':
+            res.append(sub(getB(nd[1]), getB(nd[2])))
+        elif t == 'neg':
+            res.append(neg(getB(nd[1])))
+        elif t == 'mul':
+            m, g = mul(ly, getB(nd[1]), getB(nd[2]))
+            res.append(m)
+            ok = ok and g
+        elif t == 'smul':
+            res.append(smul(nd[1], getB(nd[2])))
+        elif t == 'rcp':
+            sd = seeds[nd[2]] if nd[2] < len(seeds) else ZERO
+            m, g = rcp(ly, getB(nd[1]), sd)
+            res.append(m)
+            ok = ok and g
+        elif t == 'norm':
+            m, g = norm(ly, getB(nd[1]))
+            res.append(m)
+            ok = ok and g
+        else:
+            raise ValueError(nd)
+    return res, ok
+
+
+def nodeAt(res, k):
+    # newest-first index nsub(nsub(len,1),k) -> oldest-first index
+    L = len(res)
+    i_new = nsub(nsub(L, 1), k)
+    i = L - 1 - i_new
+    return res[i] if 0 <= i < L else ZERO
+
+
+def mkAll(ly, ds):
+    out = []
+    ok = True
+    for (a, b) in ds:
+        m, g = mk(ly, a, b)
+        out.append(m)
+        ok = ok and g
+    return out, ok
+
+
+def dig0(ly, P):
+    return ((P + ly.HALF) % (1 << ly.s)) - ly.HALF

@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/packed-trees-of-boxes-in-five-and-six-parameters`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.xz	312368	ea756d9c81adef03acd6f7dc2c95b70dbe0b353918c3c154ca883a3a29b2d7e1	tables.11004.tar
+data/codes.xz	4227348	3c8191b8e6ca368f9a7bb607c941c5dd51fb885ee8c31c9f47a42f01ba7b1edb	tables.11004.tar
+data/sums.tsv.xz	1601676	cd05921b3321fb20ca8f1c46fd83e89b85498227a798676af2798c7e4e397ef7	tables.11004.tar

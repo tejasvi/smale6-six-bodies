@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/finished-tubes-of-the-outer-part`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/matrices.txt.zst	3068723	0910ac542f167d1625859e18370b145f8387ab396fc211f9c02f0e501308d8b2	tables.10309.tar
+data/modules.tsv.zst	854597	fc9c654d9e82dc8282780ec71574426e4935eda22cbc18081b9302655962961d	tables.10309.tar
+data/tubes.tsv.zst	21030835	03704c352c41179df8a5794c87f19b7db9db95f143a9894a374882d4acf88e91	tables.10309.tar

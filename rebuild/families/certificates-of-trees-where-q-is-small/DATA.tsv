@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-of-trees-where-q-is-small`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv	341409	5c71080bd5e1667c523017962234db16a7cdcb7bae0772336eb3ad89324e8457	tables.9301.tar
+data/sums.tsv.xz	46804308	5b4b2e3eb23e2434bc6d406ff620490ab359df8ab9a39f10c89938bfc61d36df	tables.9301.tar
+data/trees.tsv.xz	299567436	b12f715e5ff3cb438e4914cd5e3a0af40f48b372d1ccb44047eb2c25835625f2	tables.9301.tar

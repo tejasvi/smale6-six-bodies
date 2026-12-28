@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certified-cells-from-start-states`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells_00.xz	48574316	a23ea2c5fcdab1a01509b11c6354125f7ac3180c9fe8e7322b13e8ff513d98a8	tables.9904.tar
+data/cells_01.xz	48631888	116a315ddec72c673175137b4e1c8c36788827af095846044344f99a05a88151	tables.9904.tar
+data/cells_02.xz	26377952	9ba2fa45fb92dc4505ab0bfe09d564baf266bdd8981fe491b06862bd5419c4cf	tables.9904.tar
+data/fits.txt.xz	5826152	aeab6927ebc21421eda8ed678ee2485251005ccbc2c322b335900a88057cce08	tables.9904.tar
+data/new_sums.tsv.xz	3390208	0ba2e76abc53bee49545eabf0ece4232c71cecf2593f9d18e313f7f71a586925	tables.9904.tar
+samples/T9PH2/CB/BL4PZeC/O0461PZeP0.lean	2866042	bf1a22f5fadf3eecb9e99b62842de5c4e541db1d3f1ed7ea8529151db85fb44a	tables.9904.tar
+samples/T9PH2/CB/BLLYwC/O0425sqLYwP22.lean	682757	533b843db65df8049cbecbbb180814f6436b872e4862ea17ec3bd83a5ce4ae35	tables.9904.tar
+samples/T9PH2/CB/CR0KC/P03O1000xP315.lean	1301044	103103cde5a8afdd2b6097bcda4dfa1049d9b542978c40301c0fa25f384f66bf	tables.9904.tar

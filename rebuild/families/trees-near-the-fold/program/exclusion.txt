@@ -1,0 +1,133 @@
+import <<P>>CnfF0V1
+import <<P>>CnfF1V1
+import <<P>>CnfF2V1
+import <<P>>CnfF3V1
+import <<TREE>>
+import <<TREE>>_scale
+import P4BFD.ScaleCnfV1
+import H11FD.FDTableV3
+import H11FD.FDCoreDiscV1
+import H11FD.FDKpuV1
+import P3DCL.<<MODULE>>
+
+set_option autoImplicit false
+set_option exponentiation.threshold 2048
+set_option maxRecDepth 100000
+set_option maxHeartbeats 8000000
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+
+/-! # <<ME>> (h11apb1h1 / p4bEA1, py/fdx_emit_unit_excl_v3.py, kp-parametric): Layer-A chart-level exclusions for <<CORE>>
+(variants <<VARIANTS>> H11FD3.classFD; tree <<TREE>> + scale <<TREE>>_scale + range P3DCL.<<MODULE>>.P3DCL.FD.<<THEOREM>>). -/
+
+namespace <<ME>>
+open TM2L C116L.E3 C133R2 P4BFD.Link <<P>> RCKIT.MRA
+
+noncomputable section
+
+def kpU : ℤ × ℤ × ℤ := <<A1>>
+def kqU : ℤ × ℤ × ℤ := <<A2>>
+def kpA : ℤ := <<A>>
+def kpB : ℤ := <<B>>
+
+theorem kcraw_eq : <<TREE>>_scale.KCraw = KCt kpU kqU := by decide +kernel
+
+theorem kpU_val : RCKITL2.dyC kpU = ⟨(<<A>> : ℝ) / 2 ^ 41, (<<B>> : ℝ) / 2 ^ 41⟩ := by
+  unfold kpU RCKITL2.dyC
+  apply Complex.ext <;> simp <;> norm_num
+
+theorem kqu_eq : RCKITL2.dyC kqU = -RCKITL2.dyC kpU := by
+  rw [kpU_val]; unfold kqU RCKITL2.dyC
+  apply Complex.ext <;> simp <;> norm_num
+
+theorem kpu_ne : RCKITL2.dyC kpU ≠ 0 := by
+  rw [kpU_val]; intro h0; have h1 := congrArg Complex.re h0; norm_num at h1
+
+<<COORDINATES>>
+
+private theorem tile_eq : <<TILE>> = <<SIDES>> := by decide +kernel
+
+private theorem core_excl_aux {cz : RCOV2Z.Chart} {zw : ℂ} (AF : AFactsGenZ (-1) (-1) zw cz)
+    (NF : RCH2c.NeckFacts (toV2 cz) (r13 (toV2 cz)) (r23 (toV2 cz)))
+    (f : Fin 4)
+    (hC : P4BFD.FD.FDChart2 <<S>> (if f.1 % 2 = 0 then 1 else -1) ((if f.1 / 2 = 0 then 1 else -1) * RCKITL2.dyC kpU) (toV2 cz))
+    (hhd : ‖H11FD.hhX (toV2 cz) - 1‖ ≤ 29 / 1024)
+    (h23 : (1 : ℝ) / 20 ≤ r23 (toV2 cz))
+    (hmem : H11L2.Box.Mem (<<TILE>>) (H11FD.ptC4 (toV2 cz))) : False := by
+  rw [tile_eq] at hmem
+  <<I0>>; simp only [H11FD.ptC4, H11L2.Q.val, ↓reduceIte] at h0
+  <<I1>>; simp only [H11FD.ptC4, H11L2.Q.val, one_ne_zero, ↓reduceIte] at h1
+  <<I2>>; simp only [H11FD.ptC4, H11L2.Q.val, OfNat.ofNat_ne_zero, Nat.reduceEqDiff, ↓reduceIte] at h2
+  <<I3>>; simp only [H11FD.ptC4, H11L2.Q.val, OfNat.ofNat_ne_zero, Nat.reduceEqDiff, ↓reduceIte] at h3
+  <<H0a>> le_trans (by norm_num) h0.1
+  <<H0b>> le_trans h0.2 (by norm_num)
+  <<H1a>> le_trans (by norm_num) h1.1
+  <<H1b>> le_trans h1.2 (by norm_num)
+  <<H2a>> le_trans (by norm_num) h2.1
+  <<H2b>> le_trans h2.2 (by norm_num)
+  <<H3a>> le_trans (by norm_num) h3.1
+  <<H3b>> le_trans h3.2 (by norm_num)
+  have hhd' : ‖P3DCL.Q.hh (toV2 cz) - ⟨1, 0⟩‖ ≤ (29 / 1024 : ℝ) := hhd
+  obtain ⟨hxlo, hxhi, hylo, hyhi, v, hvsq, hvre0, hvre1, hvim0, hvim1⟩ :=
+    P3DCL.FD.<<THEOREM>> AF hC.2 hC.1.2.2.2.2.2.2.2 hC.1.2.1 h0a h0b h1a h1b h2a h2b h3a h3b hhd'
+  set c := toV2 cz
+  set xs : List ℝ := [r13 c, r23 c, (P3DCL.Q.w c).re, (P3DCL.Q.w c).im, (P3DCL.QV.x c <<S>>).re, (P3DCL.QV.x c <<S>>).im, v.re, v.im, 0, 0]
+  have hbox : <<BOX>> := by
+    simp only [xs, InBox, P3DCL.Q.w, cv0, cv1, cv2, cv3, cv4, cv5, cv6, cv7, cv8, cv9, hw0, hw1, hw2, hw3, hw4, hw5, hw6, hw7, hw8, hw9]
+    refine ⟨abs_le.mpr ⟨by linarith [h0a], by linarith [h0b]⟩, abs_le.mpr ⟨by linarith [h1a], by linarith [h1b]⟩,
+      abs_le.mpr ⟨by linarith [h2a], by linarith [h2b]⟩, abs_le.mpr ⟨by linarith [h3a], by linarith [h3b]⟩,
+      abs_le.mpr ⟨by linarith [hxlo], by linarith [hxhi]⟩, abs_le.mpr ⟨by linarith [hylo], by linarith [hyhi]⟩,
+      abs_le.mpr ⟨by linarith [hvre0], by linarith [hvre1]⟩, abs_le.mpr ⟨by linarith [hvim0], by linarith [hvim1]⟩,
+      by norm_num, by norm_num, trivial⟩
+  have hqk := <<TREE>>.tK_root xs hbox
+  have hy_eq : <<TREE>>_scale.KCraw.map RCKITL2.dyC = ysR kpU kqU := by rw [kcraw_eq]; rfl
+  have hraw : CNFden (den P (List.map (fun x : ℝ => (x : ℂ)) xs ++ ysR kpU kqU)) PhiG := by
+    have h1 := (P4BFD.Scale.cnf_scale _ _ <<TREE>>_scale.E (<<TREE>>_scale.hat_raw xs rfl) PhiG).1 hqk
+    rw [hy_eq] at h1; exact h1
+  have hxsm : ‖P3DCL.QV.x c <<S>>‖ < 1 := by
+    have hsq : ‖P3DCL.QV.x c <<S>>‖ ^ 2 < 1 := by
+      rw [Complex.sq_norm, Complex.normSq_apply]; nlinarith
+    nlinarith [norm_nonneg (P3DCL.QV.x c <<S>>)]
+  have hIn : FDIn xs c <<S>> v := ⟨rfl, rfl, rfl, Complex.re_add_im _, Complex.re_add_im _, Complex.re_add_im _, hvsq, by linarith, hxsm⟩
+  have hr13 : |r13 c - 1| ≤ 1 / 16 := abs_le.mpr ⟨by linarith, by linarith⟩
+  have hr23hi : r23 c ≤ 1 / 2 := by linarith
+  fin_cases f
+  · simp only [Fin.zero_eta, Fin.isValue, Nat.zero_mod, Nat.zero_div, ↓reduceIte, one_mul] at hC
+    exact not_cnf_f0 AF NF xs kpU kqU v hIn _ rfl kpu_ne hC hr13 h23 hr23hi <<MORE>>hraw
+  · simp only [Fin.mk_one, Fin.isValue, Nat.one_mod, Nat.reduceDiv, ↓reduceIte, one_mul, one_ne_zero] at hC
+    exact not_cnf_f1 AF NF xs kpU kqU v hIn _ rfl kpu_ne hC hr13 h23 hr23hi <<MORE>>hraw
+  · simp only [Fin.reduceFinMk, Fin.isValue, Nat.reduceMod, Nat.reduceDiv, ↓reduceIte, neg_one_mul, one_ne_zero] at hC
+    exact not_cnf_f2 AF NF xs kpU kqU v hIn _ kqu_eq (neg_ne_zero.mpr kpu_ne) hC hr13 h23 hr23hi <<MORE>>hraw
+  · simp only [Fin.reduceFinMk, Fin.isValue, Nat.reduceMod, Nat.reduceDiv, ↓reduceIte, neg_one_mul, one_ne_zero] at hC
+    exact not_cnf_f3 AF NF xs kpU kqU v hIn _ kqu_eq (neg_ne_zero.mpr kpu_ne) hC hr13 h23 hr23hi <<MORE>>hraw
+
+<<EACH>>/-- **Layer-A direct exclusion (`H11FD3`, <<v1>>)** -/
+<<v2>>{kp : ℕ → ℕ → ℕ → ℕ → ℂ} (hkp : <<v3>>RCKITL2.dyC kpU)
+    {cz : RCOV2Z.Chart} {zw : ℂ} (AF : AFactsGenZ (-1) (-1) zw cz)
+    (NF : RCH2c.NeckFacts (toV2 cz) (r13 (toV2 cz)) (r23 (toV2 cz)))
+    (hC : H11FD3.classFDk kp (H11FD.nC1 + H11FD.nC2 + H11FD.nPAu + H11FD.nPNu + <<v4>>) (toV2 cz))
+    (hmem : H11L2.Box.Mem (H11FD3.tileFD (H11FD.nC1 + H11FD.nC2 + H11FD.nPAu + H11FD.nPNu + <<v4>>)) (H11FD.ptC4 (toV2 cz))) : False := by
+  rw [H11FD3.classFDk_co kp (by decide) (by decide)] at hC
+  change H11L2.Box.Mem (H11FD.tileFD _) _ at hmem
+  rw [H11FD.tileFD_co (by decide) (by decide)] at hmem
+  have hhd := H11FD2.co_hh_disc hC.1
+  obtain ⟨i, -, hfd, -⟩ := hC.1
+  <<eT>>
+  <<eC>>
+  <<eS>>
+  <<eK>>
+  <<eD>>
+  <<eP>>
+  rw [eT] at hmem; rw [eC] at hhd; rw [eS, eD, eK, eP, eC] at hfd
+  simp only [H11FD.sgnB, H11FD.rep, ↓reduceIte, one_ne_zero] at hfd hhd
+  rw [hkp] at hfd
+  exact core_excl_aux AF NF <<v5>> (by simpa using hfd) hhd hC.2 hmem
+
+<<END>>end
+
+end <<ME>>
+
+#print axioms <<ME>>.excl_v20
+#print axioms <<ME>>.excl_v21
+#print axioms <<ME>>.excl_v22
+#print axioms <<ME>>.excl_v23

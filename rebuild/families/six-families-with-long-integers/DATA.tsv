@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/six-families-with-long-integers`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/KTR0M.book.zst	666096366	766b51d5ff1bf8c9c199ec7462b82c1af16327abcf87de30df032da8c81d51ef	six-families-with-long-integers.KTR0M.book.zst
+data/MU2C.book.zst	865807794	f4821719694d99aed0dd3adfe50ffbb85a9df303a6b26c97cb983f0ce0dd33f3	six-families-with-long-integers.MU2C.book.zst
+data/PC2BL.book.zst	712556955	2e08158b561c8b1e76082ad5065a6354614bebc665f44beb0d3e7fe74c4bea13	six-families-with-long-integers.PC2BL.book.zst
+data/S0L1T.book.zst	111726267	14156e2c23a2849692da5bd129e45b3b62b38934a3eb509dfe9b8f57b7659043	six-families-with-long-integers.S0L1T.book.zst
+data/SLTD.book.zst	653905641	be9e6dae5fe5e57c2b2ec00e91dbb22e46a9ac614a3c1f077dae1cce1421bdc4	six-families-with-long-integers.SLTD.book.zst
+data/SLTW.book.zst	1061548899	dca4e7403fc2f052c8858abe00722b8f32e9264295f63485c326f41f3d5f392d	six-families-with-long-integers.SLTW.book.zst
+data/index.tsv.zst	3625493	6931c466a9085c566b744f99af399e6e3379d86adeb50f20bc26ed62688b4a8f	tables.10309.tar
+data/samples.book.zst	5854446	e2f78317b6f9be741dfb1274c74dea3a256c74d7bc856fa0127e87f0dc8e6eaa	tables.10309.tar

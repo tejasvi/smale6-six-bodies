@@ -1,0 +1,13 @@
+P55Q[YZ]\.[A-Za-z0-9]+\.K[0-9]+	11940	program	P55XT, P55XU, P55XV, then P1CG.. below CoreTopFinalV41 in input 3	-DElab.async=false	one smaller tube inside of a large one: its numbers, the tree of cuts of its box and on every small box the kernel test that no curve of solutions with the signs of the core ends over it
+P55X[TU]\.[A-Za-z0-9_]+\.F[0-9A-Za-z]+	2866	program	P1CG.. below CoreTopFinalV41 in input 3	-DElab.async=false	large tubes closed by smaller tubes inside or by one test of the whole tube: the numbers of the records agree, the smaller tubes lie inside and cover the box, therefore TubeKillZ holds
+P55XV\.[A-Za-z0-9_]+\.F[0-9A-Za-z]+	18967	texts	SLTG.., P1CG.., SLUL.. below CoreTopFinalV41 in input 3	-DElab.async=false	the same for tubes whose numbers were compared in a file of P55XI, also over slanted boxes (TubeKillBd): only names, no calculation
+P55QZ\.GP4	1	texts	P55QZ, P55XT, P55XU below CoreTopFinalV41 in input 3	-DElab.async=false	the first programs of the tests, written out as lists, for one of the two signs
+P1WU\..+	967	texts	D3ASM1.LastThmR23 in input 33	-DElab.async=false ?	finished boxes of the outer band in one chart, put together to larger boxes with their hull
+P6F\..+	126	texts	D3ASM1.LastThmR23 in input 33	-DElab.async=false ?	boxes of one chart checked by the kernel, and the covering made of them
+P0I\.I[0-9]+	42	texts	D3ASM1.LastThmR23 in input 33	-DElab.async=false ?	one box of an interval covering
+P1F\..+	30	texts	D3ASM1.LastThmR23 in input 33	-DElab.async=false ?	one box at an edge, checked by the kernel
+P7H\..+	4	texts	D3ASM1.LastThmR23 in input 33	-DElab.async=false ?	a bound that a number is not zero, and its use
+P80P\..+|P2X\..+	3	texts	D3ASM1.LastThmR23 in input 33	-DElab.async=false ?	a chart and one relation in it
+P74F\..+	40	texts	CoreTopFinalV41 in input 3	-DElab.async=false ?	the four sides of the pieces of one strip
+P77G\..+	111	texts	beside the 39 statements	-DElab.async=false ?	segments of one curve and their cells
+Q012HE\..+	169	texts	D3ASM1.LastThmR23 in input 33	-DElab.async=false ? (stored head changed)	cells at the corner of one strip: lists of numbers, the calculation on them and their tree

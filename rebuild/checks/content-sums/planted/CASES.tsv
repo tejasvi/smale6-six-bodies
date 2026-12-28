@@ -1,0 +1,39 @@
+# what is changed in Base.lean	the words before	the words after (\n = end of line)	other	CONTENT	STATEMENTS      (= the sum stays, x it has to change)
+the same text			-	=	=
+another plain comment	-- a plain comment	-- a comment, changed	-	=	=
+another stored head	A small text for the test	A little text for the test	-	=	=
+another comment of a definition	numbers that no statement names	numbers, two and seven	-	=	=
+two blank lines more	def half : Nat	\n\ndef half : Nat	-	=	=
+the other option async			async	=	=
+another folder, so another path in the stored warning			folder	=	=
+another module name, so another private name			module	=	=
+two theorems in the other order	theorem half_four : half 4 = 2 := by decide\n\ntheorem box_width (a b : Nat) (h : a ≤ b) : (box a b).hi - (box a b).lo = b - a := by\n  simp only [box]\n  omega\n	theorem box_width (a b : Nat) (h : a ≤ b) : (box a b).hi - (box a b).lo = b - a := by\n  simp only [box]\n  omega\n\ntheorem half_four : half 4 = 2 := by decide\n	-	=	=
+a number in data that no statement names	[2, 7, 1, 8]	[2, 7, 1, 9]	-	x	=
+two numbers exchanged in data that a statement names	[3, 1, 4, 1, 5, 9, 2, 6]	[1, 3, 4, 1, 5, 9, 2, 6]	-	x	x
+another proof	table.sum = 31 := by decide	table.sum = 31 := rfl	-	x	=
+another statement	n ≤ 9 := by	n ≤ 10 := by	-	x	x
+another name of a theorem	theorem half_four	theorem half_of_four	-	x	x
+one theorem more	end Planted	theorem half_five : half 5 = 2 := by decide\n\nend Planted	-	x	x
+one theorem less	theorem half_four : half 4 = 2 := by decide\n		-	x	x
+another name of a variable in a statement	theorem two_first (t : Two) : t.first = t.first	theorem two_first (s : Two) : s.first = s.first	-	x	x
+an implicit variable made explicit	theorem turn {α : Type u}	theorem turn (α : Type u)	-	x	x
+another name of a universe parameter	universe u\n	universe v\n	u=v	x	x
+an axiom that nobody uses	end Planted	axiom more : ∀ n : Nat, n = 0\n\nend Planted	-	x	x
+a proof with sorry	half 4 = 2 := by decide	half 4 = 2 := by sorry	-	x	x
+a proof by compiled code	half 4 = 2 := by decide	half 4 = 2 := by native_decide	-	x	x
+an import more	universe u\n	import Lean.Data.Json\n\nuniverse u\n	top	x	=
+an abbreviation in place of a definition	def free	abbrev free	-	x	=
+an unsafe definition	def free	unsafe def free	-	x	=
+another type of a field that a statement names	  second : Nat	  second : Int	-	x	x
+constructors in the other order (Lean makes theorems that name them)	  | red\n  | green	  | green\n  | red	-	x	x
+another value of an opaque constant	opaque closed : Nat := 5	opaque closed : Nat := 6	-	x	=
+another letter in a string	"abc"	"abd"	-	x	=
+the last digit of a long number	901234567890\n	901234567891\n	-	x	=
+another value of a private definition that a statement names	secret : Nat := 12	secret : Nat := 14	-	x	x
+the other field of a pair	Nat := p.1	Nat := p.2	-	x	=
+have in place of let in a definition (Lean makes a have of both)	Nat := let x := 3	Nat := have x := 3	-	=	=
+have in place of let in a statement	(let x := 3; x + 1) = 4	(have x := 3; x + 1) = 4	-	x	x
+another proof inside a definition that a statement names	max a b, by omega⟩	max a b, Nat.le_trans (Nat.min_le_left a b) (Nat.le_max_left a b)⟩	-	x	=
+another type in a constructor of a recursive type that a statement names	| leaf (value : Nat)	| leaf (value : Int)	-	x	x
+another type of a type declared together with one that a statement names	Odd (n + 1)\nend	Odd (n + 1 + 0)\nend	-	x	x
+another number in a partial function	walk (n / 2)	walk (n / 3)	-	x	=

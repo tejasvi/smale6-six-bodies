@@ -1,0 +1,32 @@
+/- {{name}}: from its {{m}} checks ({{n}} portions) to the statement about the whole box, over Smale6AllMasses.CaseIpB2.NSVPol.TreeHY13AmFH.treeCheckH_sound.
+   G53 chart A Y13AmF (tests NSWVIdY13AmF_3, checker v1, kill hints) -/
+import NSVTreeHY13AmFH_v1
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+open Smale6AllMasses.CaseIpB2.NSVPol
+
+def OK (B : Box) (A : Nat) : Prop :=
+  forall (Reg : NSDFormPoint -> Prop) (hReg : forall p, (Smale6AllMasses.CaseIpB2.NSVPol.RegY13B (-1)) p -> Reg p) (hBall : forall p, Smale6AllMasses.CaseIpB2.NSVPol.Y13BallT p -> Reg p), forall e, Nat.testBit A e = true -> KillOKPol Smale6AllMasses.CaseIpB2.NSVPol.Y13AAt (Smale6AllMasses.CaseIpB2.NSVPol.FibY13A (-1)) Reg B
+
+theorem ok_of (B : Box) (A : Nat) (t : NSTree) (L : List (Prod Box Nat))
+    (hc : tcK B A t = (true, L)) (hL : forall x, x ∈ L -> OK x.1 x.2) : OK B A :=
+  fun Reg hReg hBall => Smale6AllMasses.CaseIpB2.NSVPol.TreeHY13AmFH.treeCheckH_sound Reg hReg hBall 0 B A t L hc (fun x hx => hL x hx Reg hReg hBall)
+
+theorem allK : forall k, k < NCH -> okAt k = true := fun k hk =>
+  {{chain}} k (Nat.zero_le k) (Nat.lt_of_lt_of_le hk (by decide))
+
+theorem root_{{name}} (Reg : NSDFormPoint -> Prop) (hReg : forall p, (Smale6AllMasses.CaseIpB2.NSVPol.RegY13B (-1)) p -> Reg p) (hBall : forall p, Smale6AllMasses.CaseIpB2.NSVPol.Y13BallT p -> Reg p) :
+    KillOKPol Smale6AllMasses.CaseIpB2.NSVPol.Y13AAt (Smale6AllMasses.CaseIpB2.NSVPol.FibY13A (-1)) Reg (boxK 0) :=
+  have ok_c0 : OK (boxK 0) (aK 0) := Smale6AllMasses.CaseIpB2.NSO2.SlabK.all_ok tcK boxK aK treeK kidsK NCH OK ok_of allK 0 (by decide)
+  ok_c0 Reg hReg hBall 0 (by decide)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.root_{{name}}

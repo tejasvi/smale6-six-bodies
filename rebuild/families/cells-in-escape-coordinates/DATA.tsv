@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-in-escape-coordinates`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.tsv.zst	34732396	ea1c30e2a532b98ca54e8c178d79edd318c48dd71f97078740f6a5250fff5332	tables.10206.tar
+samples/PEGC/Ltopn0014.lean	1220115	9291f09d443f7e932ba19710922851f9c1ecbb15464e54d8321bcf6fa9218bf5	tables.10206.tar

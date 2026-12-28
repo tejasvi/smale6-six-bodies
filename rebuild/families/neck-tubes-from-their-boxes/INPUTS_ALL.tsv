@@ -1,0 +1,27 @@
+# folder	input	files	given by	what
+box-certificates-rotated-chart	none	0	-	-
+boxes-on-fold-rows	FLW494\.KS\.F[12]_.*	1126500	?	certificates of single roots: the polynomials and trees of the files FPK.D are computed out of them (the tables in data/rows name those that are read, 1126500 of the 1160455 with such a name)
+boxes-on-fold-rows	FLW494\.K\.F[12]_.*	178279	?	certificates of two roots close to each other, read in the same way (178279 of the 184181 with such a name)
+boxes-on-fold-rows	E1FR\.F2\.PT\..*	56619	fold-rows-and-closings-as-texts	one tile of a fold row with its root sets: a file FPK.P is made out of the text of its tile
+boxes-on-fold-rows	E1FR\.F2\.Row\..*	1718	fold-rows-and-closings-as-texts	one fold row, or one group of its tiles: a file FPK.R is made out of the text of its row
+boxes-with-one-zero-beside-a-double-curve	none	0	-	-
+bundles-of-certified-tubes	none	0	-	-
+chain-cover-boxes-second-family	none	0	-	-
+closed-tubes-finer-parts-and-links	none	0	-	-
+closed-tubes-near-a-pole	none	0	-	-
+fold-rows-other-charts	list:names/read-from-A2FL2.txt	4348	fold-rows-leaves-and-separations	certificates of single roots: the polynomials and trees of the files FPK.E are computed out of them
+fold-rows-other-charts	list:names/read-from-WT1LB.txt	1437	rows-of-single-roots	certificates of single roots: the polynomials and trees of the files FPK.E are computed out of them
+forms-over-certificates	MixTMCensus[A-Za-z0-9_]+	1651831	census-certificates	the certificates (box, start or centre, radii) that a module of LinCore, QuaCore or ChartCore covers; the lists in data/ name them
+forms-over-certificates	MixPairCert\.[^.]+\.K[1-5]W1(60|92)_[0-9]+	1943441	pair-certificates	the certificates of two zeros that a module of PaiCore covers; the list data/PaiCore.tsv.zst names them
+forms-over-certificates	MixPairCert\.[^.]+B\.DB_[0-9]+	60664	pair-certificates	the data lines (pairData) of these certificates
+leaves-of-small-tubes-six-kills	list:names/certificate_modules.txt	15683	?	the certificate of the tube is read out of the text of its certificate module (lists cert in namespace T<k>); three of them, for the samples, lie in data/certificates
+regions-of-tip-cells	none	0	-	-
+search-over-mass-ratio-squares	none	0	-	-
+trees-joined-from-their-certificates	AnnHkL[12]r[0-9]+_[0-9]+	1205917	?	the certificate files of the trees AnnHkL..r.. (boxes, trees of cases, children); make.sh looks for them in OUT; they come as texts
+trees-joined-from-their-certificates	AnnHwL[12]r[0-9]+_[0-9]+	309889	?	the same for the trees AnnHwL..r..
+trees-joined-from-their-certificates	AnnH2L[12]r[0-9]+_[0-9]+	1133	?	the same for the four trees AnnH2L..r..
+tubes-along-one-line-of-masses	none	0	-	-
+tubes-and-trees-of-far-zeros	none	0	-	-
+tubes-light-chart	list:names/certificates-read.txt.zst	253581	certified-discs-light-chart	the Lean texts of the certificates that the blocks name: the program reads the whole numbers of each certificate out of OUT/GCPL/<name>.lean
+tubes-on-the-collar	none	0	-	-
+tubes-round-one-zero	list:names/certificate-modules.zst	181909	census-certificates	the texts of the certificates whose lifts these modules rule out: box, starting values, radii and orders are read out of them

@@ -1,0 +1,20 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-with-four-zeros`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/F4a03.txt.xz	50752552	17697e8de86607dd79241838f3941de608e32aba9c119d8d340bb552d8716c06	tables.9802.tar
+data/F4a04.txt.xz	28290408	9252726e259282d90924c8e9ee1858ec6d3f5d05dfa24851d53dcb6a065256ff	tables.9802.tar
+data/F4a05.txt.xz	28927928	57504f5434c07347c278ba6aa0cb7227411e4cffc169fad0f47796586fb99cde	tables.9802.tar
+data/F4a06.txt.xz	24943312	59e37905290f1cfc001dbd6a96a287273dcdd0e0abcd435498be1cc5d555e026	tables.9802.tar
+data/F4a07.txt.xz	1034800	927e776cfa2e3d4fa294fce979986db883a63ad6d484648d8ff016d9e2b0e00d	tables.9802.tar
+data/F4a08.txt.xz	686836	86dc4979afed5c0e312816212346eb12a916f3002b0823143c4612663e2bc566	tables.9802.tar
+data/F4a09.txt.xz	958316	b20b67e4dad2d800c89d3558686e78b77ba7c85bf53b52dff55bcaea3cd49340	tables.9802.tar
+data/F4a10.txt.xz	1644516	1a3c48002c8d354061fa452aff13998521d0e032bb9960093d174ebcf4c9e787	tables.9802.tar
+data/F4a11.txt.xz	1372748	b73e9d04530916aaa24e27e277492bd9169ccad04cbf89576d525d570197fdf2	tables.9802.tar
+data/F4a12.txt.xz	2313656	098fefafd9edd6f5e9d3320128312d35226e6bbaaaa272b940e9c7d0ad3a85bc	tables.9802.tar
+data/F4a13.txt.xz	618932	ca086c40b38cdded1f7736ee405b7e46752221a860d28e290c97eefd08441d73	tables.9802.tar
+data/F4b00.txt.xz	4198408	6d06b5d4deaa8585e474d35270e81a3bcfb847b16fc447b91c3da988070f1881	tables.9802.tar
+data/F4b01.txt.xz	4457792	14232cb77bc92a5bf93897a5c150ecb7e878b00d7ddb7670805e5d1b197a9679	tables.9802.tar
+data/F4b02.txt.xz	3210696	18ffd1cb93bf5e36186cc8eac444dbb4dd2ceae8e3ff679916c48873b62535dc	tables.9802.tar
+data/F4b03.txt.xz	2431932	39e2eef56a091e30665535b9050a42fe7d49f07ec324b1a067db87fafe4321fb	tables.9802.tar
+data/F4b04.txt.xz	8894640	3079398258c756137baf4222a031cfbf9780adee9c5f3299c06bcf3d34fd6f56	tables.9802.tar
+data/F4b05.txt.xz	14161260	161a2831a8fc3535939e3b532ec4105f8ea1651a672adf125ee1af9ea0de1a3b	tables.9802.tar
+sums.tsv.xz	656460	743db76f74c87cab827fd0869d64cb64ae0b4d300aceb48eff6b2f1a442b6562	tables.9802.tar

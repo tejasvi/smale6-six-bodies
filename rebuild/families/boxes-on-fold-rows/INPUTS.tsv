@@ -1,0 +1,4 @@
+FLW494\.KS\.F[12]_.*	1126500	root-certificates-in-three-parameters	certificates of single roots: the polynomials and trees of the files FPK.D are computed out of them (the tables in data/rows name those that are read, 1126500 of the 1160455 with such a name)
+FLW494\.K\.F[12]_.*	178279	root-certificates-in-three-parameters	certificates of two roots close to each other, read in the same way (178279 of the 184181 with such a name)
+E1FR\.F2\.PT\..*	56619	fold-rows-and-closings-as-texts	one tile of a fold row with its root sets: a file FPK.P is made out of the text of its tile
+E1FR\.F2\.Row\..*	1718	fold-rows-and-closings-as-texts	one fold row, or one group of its tiles: a file FPK.R is made out of the text of its row

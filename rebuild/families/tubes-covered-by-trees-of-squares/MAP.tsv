@@ -1,0 +1,6 @@
+W4E1Q\.[A-Za-z0-9]+\.S[0-9]+	3780	program	GBC127B1.HpPkg1FinalV2 (input 35)	-DElab.async=false ?	a shard of packed certificates for small tiles of one tube: the kernel computes the test of each tile (c<i>), and all of them hold (ok)
+W4E1Q\.[A-Za-z0-9]+\.F[0-9]+	733	program	GBC127B1.HpPkg1FinalV2 (input 35)	-DElab.async=false ?	the same for the tiles near a fold, where two zeros meet
+W4E1Q\.[A-Za-z0-9]+\.Q[0-9]+_[0-9]+_[0-9]+	3792	program	GBC127B1.HpPkg1FinalV2 (input 35)	-DElab.async=false ?	a part of the tree of squares that covers one side of the tube: the kernel checks its sub-trees (R<i>_ok, K<i>_ok) and takes their edge strips
+W4E1Q\.[A-Za-z0-9]+\.Q[0-9]+_[0-9]+(_[XR][0-9]+|_V)?	1511	program	GBC127B1.HpPkg1FinalV2 (input 35)	-DElab.async=false ?	the parts of one tree put together: that the edges of neighbours fit (X), that every leaf names a tested tile (R, refs), the upper nodes (V) and their check
+W4E1Q\.[A-Za-z0-9]+\.(L|QF[0-9]+_[0-9]+)	58	program	GBC127B1.HpPkg1FinalV2 (input 35)	-DElab.async=false ?	the list of all shards of one tube, every one tested (hS, hF)
+W4E1Q\.[A-Za-z0-9]+\.X	29	program	GBC127B1.HpPkg1FinalV2 (input 35)	-DElab.async=false ?	the result for one tube: it is a valid tube over its box (valid4)

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pieces-with-120-tubes-near-a-corner`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/two_record_files.tar.zst	3809814	c3bdd7d558ac3f901d29ef6b9b96dd5e80d85f30d059b62f171008f69fce8580	tables.10309.tar
+samples/MMCT1P/CPW_48_0_896R2E6RecV1.lean	17350626	eddb138c140c1f4de9a036d7d03d6d1c5dc69a53fae72a9427092e32207c0273	tables.10309.tar

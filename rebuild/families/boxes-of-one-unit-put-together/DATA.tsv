@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-of-one-unit-put-together`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/closings.txt.xz	620584	0817dbcee273649f233dbbd19d5a0ec920c4686815eb30290168537b885b8f3c	tables.8901.tar
+data/new_sums.tsv	308104	03af76150d2b05c560a368a4511cb807c5766a7e6be0894a3d65ab3633c4cab4	tables.8901.tar
+data/units.txt.xz	1080512	f5b2289d64a7f69c597617ed83e3e347eb8c93a7de487c698861a01f742890c1	tables.8901.tar

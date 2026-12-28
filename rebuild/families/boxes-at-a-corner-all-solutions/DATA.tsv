@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-at-a-corner-all-solutions`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/TTRG2/FarX/Q10r428l950nDataV1.lean	468842	7579cd976208f7b9b701f6340b4116c703671afd3d45b083ecbb99e0c7bdcdb7	tables.10309.tar

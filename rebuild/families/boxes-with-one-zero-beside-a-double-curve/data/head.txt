@@ -1,0 +1,1 @@
+/-! # MODULE (escBlowP1, emit_s_v2.py): 1 one-zero boxes in chart S of the curve CURVE, sign SIGN -/

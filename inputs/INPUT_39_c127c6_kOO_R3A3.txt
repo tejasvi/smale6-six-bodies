@@ -1,0 +1,1445 @@
+INPUT 39
+theorem KitesV1.input39
+module KitesJoin
+class 127 of the files, diagram 88 of Chang and Chen: X and Y symmetric kites, relation of order one of the antiphase class, m5 = m6: no end
+
+STATEMENT, printed by Lean out of a compiled file of an earlier, longer version of the proof, where another theorem has the same statement:
+  C127Asm.OpenKite127L_OO_R3A3
+
+OWN DEFINITIONS THAT IT USES: 442; NAMES FROM LEAN AND MATHLIB: 326
+
+## ACCurveDVRPlaceBridge_v1 | inductive | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace : (K : Type u_1) →
+  (O_p : Type u_2) →
+    (K_p : Type u_3) → [inst : Field K] → [inst_1 : CommRing O_p] → [inst_2 : Field K_p] → [Algebra K O_p] → [Algebra K K_p] → Type (max (max u_1 u_2) u_3)
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.ev0 : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p →+* K
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.4
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.inj : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p →+* K_p
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.1
+## ACCurveDVRPlaceBridge_v1 | constructor | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.mk : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] →
+            [inst_3 : Algebra K O_p] →
+              [inst_4 : Algebra K K_p] →
+                (inj : O_p →+* K_p) →
+                  (∀ (c : K), inj ((Algebra.algebraMap K O_p) c) = (Algebra.algebraMap K K_p) c) →
+                    Function.Injective ⇑inj →
+                      (ev0 : O_p →+* K) →
+                        (∀ (c : K), ev0 ((Algebra.algebraMap K O_p) c) = c) →
+                          (pi_u : O_p) →
+                            ev0 pi_u = 0 →
+                              ¬inj pi_u = 0 →
+                                (∀ (u : O_p), ∃ t, u = (Algebra.algebraMap K O_p) (ev0 u) + pi_u * t) → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace.pi_u : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → O_p
+   := fun K O_p K_p [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] self ↦ self.6
+## ACCurveDVRPlaceBridge_v1 | inductive | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint : {R : Type u_1} → {K_p : Type u_2} → [inst : CommRing R] → [inst_1 : Field K_p] → [Algebra R K_p] → R → R → R → R → R → R → Type u_2
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.E_val : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] → [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.4
+## ACCurveDVRPlaceBridge_v1 | constructor | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.mk : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] →
+          {m0 m1 m2 m3 m4 m5 : R} →
+            (z w : Fin 6 → K_p) →
+              (p : Fin 6 → Fin 6 → K_p) →
+                (E_val : K_p) →
+                  (∀ (i j : Fin 6), p i j = p j i) →
+                    (∀ (i : Fin 6),
+                        Smale6AllMasses.Cell147PsubDeduction.acForce6
+                            (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                              ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5))
+                            z p i =
+                          0) →
+                      (∀ (i : Fin 6),
+                          Smale6AllMasses.Cell147PsubDeduction.acForce6
+                              (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                                ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5))
+                              w p i =
+                            0) →
+                        (∀ (i j : Fin 6), ¬i = j → p i j ^ 2 * (z i - z j) * (w i - w j) - 1 = 0) →
+                          (let mKp := fun i ↦
+                              Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap R K_p) m0) ((Algebra.algebraMap R K_p) m1) ((Algebra.algebraMap R K_p) m2)
+                                ((Algebra.algebraMap R K_p) m3) ((Algebra.algebraMap R K_p) m4) ((Algebra.algebraMap R K_p) m5) i;
+                            mKp 0 * mKp 1 * p 0 1 + mKp 0 * mKp 2 * p 0 2 + mKp 0 * mKp 3 * p 0 3 + mKp 0 * mKp 4 * p 0 4 + mKp 0 * mKp 5 * p 0 5 +
+                                                    mKp 1 * mKp 2 * p 1 2 +
+                                                  mKp 1 * mKp 3 * p 1 3 +
+                                                mKp 1 * mKp 4 * p 1 4 +
+                                              mKp 1 * mKp 5 * p 1 5 +
+                                            mKp 2 * mKp 3 * p 2 3 +
+                                          mKp 2 * mKp 4 * p 2 4 +
+                                        mKp 2 * mKp 5 * p 2 5 +
+                                      mKp 3 * mKp 4 * p 3 4 +
+                                    mKp 3 * mKp 5 * p 3 5 +
+                                  mKp 4 * mKp 5 * p 4 5 -
+                                E_val =
+                              0) →
+                            Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.p : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.3
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.w : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.2
+## ACCurveDVRPlaceBridge_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint.z : {R : Type u_1} →
+  {K_p : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : Field K_p] →
+        [inst_2 : Algebra R K_p] → {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → K_p
+   := fun R K_p [CommRing R] [Field K_p] [Algebra R K_p] m0 m1 m2 m3 m4 m5 self ↦ self.1
+## AKGermValuationsAndTrees_v1 | def | Smale6AllMasses.GermBridge.germVD : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : Field R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra K O_p] →
+                  [inst_5 : Algebra K K_p] →
+                    [inst_6 : Algebra R K_p] →
+                      (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) →
+                        Smale6AllMasses.GermBridge.CompleteDVRUniformizer P →
+                          {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → ℤ
+   := fun {R} {K} {O_p} {K_p} [Field R] [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] P hD {m0 m1 m2 m3 m4 m5} pt i j ↦
+  if hij : i = j then 0 else Smale6AllMasses.GermBridge.dvrOrdInt P hD (pt.p i j) ⋯
+## AKGermValuationsAndTrees_v1 | theorem | Smale6AllMasses.GermBridge.germVD._proof_1 : ∀ {R : Type u_2} {K_p : Type u_1} [inst : Field R] [inst_1 : Field K_p] [inst_2 : Algebra R K_p] {m0 m1 m2 m3 m4 m5 : R}
+  (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i j : Fin 6), ¬i = j → ¬pt.p i j = 0
+## AKGermValuationsAndTrees_v1 | def | Smale6AllMasses.GermBridge.germVW : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : Field R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra K O_p] →
+                  [inst_5 : Algebra K K_p] →
+                    [inst_6 : Algebra R K_p] →
+                      (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) →
+                        Smale6AllMasses.GermBridge.CompleteDVRUniformizer P →
+                          {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → ℤ
+   := fun {R} {K} {O_p} {K_p} [Field R] [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] P hD {m0 m1 m2 m3 m4 m5} pt i j ↦
+  if hij : i = j then 0 else Smale6AllMasses.GermBridge.dvrOrdInt P hD (pt.w i - pt.w j) ⋯
+## AKGermValuationsAndTrees_v1 | theorem | Smale6AllMasses.GermBridge.germVW._proof_1 : ∀ {R : Type u_2} {K_p : Type u_1} [inst : Field R] [inst_1 : Field K_p] [inst_2 : Algebra R K_p] {m0 m1 m2 m3 m4 m5 : R}
+  (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i j : Fin 6), ¬i = j → ¬pt.w i - pt.w j = 0
+## AKGermValuationsAndTrees_v1 | def | Smale6AllMasses.GermBridge.germVZ : {R : Type u_1} →
+  {K : Type u_2} →
+    {O_p : Type u_3} →
+      {K_p : Type u_4} →
+        [inst : Field R] →
+          [inst_1 : Field K] →
+            [inst_2 : CommRing O_p] →
+              [inst_3 : Field K_p] →
+                [inst_4 : Algebra K O_p] →
+                  [inst_5 : Algebra K K_p] →
+                    [inst_6 : Algebra R K_p] →
+                      (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) →
+                        Smale6AllMasses.GermBridge.CompleteDVRUniformizer P →
+                          {m0 m1 m2 m3 m4 m5 : R} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → ℤ
+   := fun {R} {K} {O_p} {K_p} [Field R] [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] [Algebra R K_p] P hD {m0 m1 m2 m3 m4 m5} pt i j ↦
+  if hij : i = j then 0 else Smale6AllMasses.GermBridge.dvrOrdInt P hD (pt.z i - pt.z j) ⋯
+## AKGermValuationsAndTrees_v1 | theorem | Smale6AllMasses.GermBridge.germVZ._proof_1 : ∀ {R : Type u_2} {K_p : Type u_1} [inst : Field R] [inst_1 : Field K_p] [inst_2 : Algebra R K_p] {m0 m1 m2 m3 m4 m5 : R}
+  (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i j : Fin 6), ¬i = j → ¬pt.z i - pt.z j = 0
+## C127AsmChain6_c116L_v2 | def | C127Asm.Ctx127c6 : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → {q : ℕ} → 0 < q → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint (m 0) (m 1) (m 2) (m 3) (m 4) (m 5) → Prop
+   := fun {m} G {q} hq pt ↦
+  G.HasDiagram (CC6Compose.toDiagram (L6CheckK.F1.classes6L.getD 127 (Inhabited.default, 0)).1) ∧
+    G.ell ≤ 0 ∧
+      RealCurve.GermReal G ∧
+        ¬CC6Compose.CellOrd.OnRay170 G ∧
+          CC6Compose.CellOrd.CurveOrders G q pt ∧
+            CC6Compose.CellOrd.CellOrders (CC6Compose.V3.diagOfL L6CheckK.F1.classes6L 127) { nodes := [127, 97], leafO := Option.none }
+                { nodes := [94, 127], leafO := Option.none }
+                [(1, [0, 2, 3, 4]), (2, [0, 2, 3, 4]), (3, [0, 2, 3, 4]), (4, [0, 2, 3, 4]), (6, [0, 5]), (11, [0, 1]), (0, [0, 5]), (5, [0, 1]), (7, [0, 2, 3, 4]),
+                  (8, [0, 2, 3, 4]), (9, [0, 2, 3, 4]), (10, [0, 2, 3, 4]), (12, [0, 5, 6, 7, 8, 10, 11, 13]), (13, [1, 2, 3, 4, 9, 12, 14, 15])]
+                (CC6Compose.CellOrd.ordN G.z) (CC6Compose.CellOrd.ordN G.w) ∧
+              CC6Compose.CellOrd.PosZero { nodes := [127, 97], leafO := Option.none } G.z ∧
+                CC6Compose.CellOrd.PosZero { nodes := [94, 127], leafO := Option.none } G.w ∧
+                  Smale6AllMasses.Open34Closures.C127CellOrders.Class127AllPLaurentVal (2 * q) pt ∧
+                    Smale6AllMasses.Open34Closures.C127CellOrders.C127BinaryOrder1TorqueStmt (2 * q) pt ∧
+                      CC6Compose.CellOrd.EndE pt ∧ pt.E_val = HahnSeries.C G.E ∧ ∀ (k : Fin 6), pt.z k = 0 ↔ pt.w k = 0
+## C127AsmChain6_c116L_v2 | theorem | C127Asm.Ctx127c6._proof_1 : NeZero (5 + 1)
+## C127AsmChain6_c116L_v2 | def | C127Asm.Mink127 : {m0 m1 m2 m3 m4 m5 : ℝ} → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+   := fun {m0 m1 m2 m3 m4 m5} p pt ↦
+  ∃ a b,
+    a ≠ 0 ∧
+      b ≠ 0 ∧
+        (a * (pt.z 1).coeff (-↑p)).im = 0 ∧
+          (a * (pt.z 2).coeff (-↑p)).im = 0 ∧
+            (a * (pt.z 3).coeff (-↑p)).im = 0 ∧
+              (a * (pt.z 4).coeff (-↑p)).im = 0 ∧
+                (b * (pt.w 1).coeff ↑p).im = 0 ∧ (b * (pt.w 2).coeff ↑p).im = 0 ∧ (b * (pt.w 3).coeff ↑p).im = 0 ∧ (b * (pt.w 4).coeff ↑p).im = 0
+## C127AsmChain6_c116L_v2 | def | C127Asm.RConj127 : {m0 m1 m2 m3 m4 m5 : ℝ} → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → ℂ → Prop
+   := fun {m0 m1 m2 m3 m4 m5} p pt c ↦
+  (pt.w 1).coeff ↑p = c * (starRingEnd ℂ) ((pt.z 1).coeff (-↑p)) ∧
+    (pt.w 2).coeff ↑p = c * (starRingEnd ℂ) ((pt.z 2).coeff (-↑p)) ∧
+      (pt.w 3).coeff ↑p = c * (starRingEnd ℂ) ((pt.z 3).coeff (-↑p)) ∧ (pt.w 4).coeff ↑p = c * (starRingEnd ℂ) ((pt.z 4).coeff (-↑p))
+## C127AsmChain6_c116L_v2 | def | C127Asm.RealP05 : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+   := fun {m0 m1 m2 m3 m4 m5} pt ↦ ((pt.p 0 5).coeff 0).im = 0
+## C127AsmChain6_c116L_v2 | def | C127Asm.RealP127 : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+   := fun {m0 m1 m2 m3 m4 m5} pt ↦
+  ((pt.p 1 2).coeff 0).im = 0 ∧
+    ((pt.p 1 3).coeff 0).im = 0 ∧ ((pt.p 1 4).coeff 0).im = 0 ∧ ((pt.p 2 3).coeff 0).im = 0 ∧ ((pt.p 2 4).coeff 0).im = 0 ∧ ((pt.p 3 4).coeff 0).im = 0
+## C127AsmCx6_c116L_v1 | def | C127Asm.ComplexCase127c6R : {m0 m1 m2 m3 m4 m5 : ℝ} → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+   := fun {m0 m1 m2 m3 m4 m5} p pt ↦
+  ¬C127Asm.RealP05 pt ∧ ¬C127Asm.RealP127 pt ∨ C127Asm.RealP05 pt ∧ (¬∃ c, C127Asm.RConj127 p pt c) ∧ ¬(C127Asm.Mink127 p pt ∧ C127Asm.RealP127 pt)
+## C127AsmCxKite_c116L_v1 | def | C127Asm.KiteCore : (Fin 4 → ℝ) → (Fin 4 → ℂ) → Prop
+   := fun mv Z ↦ mv 0 = mv 1 ∧ Z 1 = (starRingEnd ℂ) (Z 0) ∧ (Z 0).im ≠ 0 ∧ 0 < (Z 2).re ∧ (Z 2).im = 0 ∧ 0 < (Z 3).re ∧ (Z 3).im = 0
+## C127AsmCxKite_c116L_v1 | theorem | C127Asm.KiteCore._proof_1 : NeZero (3 + 1)
+## C127AsmCxKite_c116L_v1 | def | C127Asm.KiteT1Core : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → ℝ → Prop
+   := fun mv Z y α β mu ↦
+  (∀ (k : Fin 4), y k ^ 2 * Z k = 1) ∧
+    y 1 = (starRingEnd ℂ) (y 0) ∧
+      (y 2).im = 0 ∧
+        (y 3).im = 0 ∧ (∀ (k : Fin 4), α k = 1 ∨ α k = -1) ∧ (∀ (k : Fin 4), β k = 1 ∨ β k = -1) ∧ C127Asm.PsumK mv α y * ↑mu + Complex.I * C127Asm.PsumK mv β y = 0
+## C127AsmCxKite_c116L_v1 | def | C127Asm.PsumK : (Fin 4 → ℝ) → (Fin 4 → ℝ) → (Fin 4 → ℂ) → ℂ
+   := fun mv a y ↦ ↑(mv 0 * a 0) * y 0 + ↑(mv 1 * a 1) * y 1 + ↑(mv 2 * a 2) * y 2 + ↑(mv 3 * a 3) * y 3
+## C127AsmCxKite_c116L_v1 | def | C127Asm.ResOO : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → Prop
+   := fun mv Z y α β ↦
+  α 0 = -α 1 ∧
+    β 0 = -β 1 ∧
+      (mv 2 * α 2 * (y 2).re + mv 3 * α 3 * (y 3).re) * (mv 2 * β 2 * (y 2).re + mv 3 * β 3 * (y 3).re) + 4 * mv 0 ^ 2 * α 0 * β 0 * (y 0).im ^ 2 = 0 ∧
+        ¬(α 0 * β 0 = α 2 * β 2 ∧ α 0 * β 0 = α 3 * β 3)
+## C127AsmCxKite_c116L_v1 | theorem | C127Asm.ResOO._proof_1 : (3 + 1).AtLeastTwo
+## C127AsmCxKite_c116L_v1 | def | C127Asm.ZK : {m0 m1 m2 m3 m4 m5 : ℝ} → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Equiv.Perm (Fin 4) → ℂ → Fin 4 → ℂ
+   := fun {m0 m1 m2 m3 m4 m5} p pt σ lam k ↦ lam * (pt.z (Smale6AllMasses.Class127Dziobek.k4Embed (σ k))).coeff (-↑p)
+## C127AsmCxKite_c116L_v1 | def | C127Asm.mvK : ℝ → ℝ → ℝ → ℝ → Equiv.Perm (Fin 4) → Fin 4 → ℝ
+   := fun m1 m2 m3 m4 σ k ↦ ![m1, m2, m3, m4] (σ k)
+## C127AsmCxKite_c116L_v2 | def | C127Asm.KiteBridgeL : ℝ → ℝ → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Equiv.Perm (Fin 4) → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → Prop
+   := fun m0 m5 W0 D0 D5 σ lam y α β ↦ ∃ s0, s0 ^ 2 * -W0 = lam ∧ ∀ (k : Fin 4), D0 (σ k) = ↑(α k) * s0 * y k ∧ D5 (σ k) = ↑(β k) * Complex.I * ↑√(m5 / m0) * s0 * y k
+## C127AsmCxKite_c116L_v2 | def | C127Asm.KiteT1CoreL : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → ℝ → ℝ → ℝ → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Equiv.Perm (Fin 4) → ℂ → Prop
+   := fun mv Z y α β mu m0 m5 W0 D0 D5 σ lam ↦ C127Asm.KiteT1Core mv Z y α β mu ∧ C127Asm.KiteBridgeL m0 m5 W0 D0 D5 σ lam y α β
+## C127AsmKiteK50_c116L_v1 | def | C127Asm.OO50Reg : {m0 m1 m2 m3 m4 m5 : ℝ} →
+  ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Equiv.Perm (Fin 4) → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → ℝ) → Prop
+   := fun {m0 m1 m2 m3 m4 m5} p pt sigma lam y alpha beta ↦
+  have eps := alpha 0 * beta 0;
+  have m4s := fun i ↦ ![m1, m2, m3, m4] (sigma i);
+  have m4v' := ![m4s 0, m4s 0, m4s 2, m4s 3];
+  have Z' := fun i ↦ lam * (pt.z (Smale6AllMasses.Class127Dziobek.k4Embed (sigma i))).coeff (-↑p);
+  have W' := fun i ↦ 1 / lam * (pt.w (Smale6AllMasses.Class127Dziobek.k4Embed (sigma i))).coeff ↑p;
+  have P' := fun i l ↦ (pt.p (Smale6AllMasses.Class127Dziobek.k4Embed (sigma i)) (Smale6AllMasses.Class127Dziobek.k4Embed (sigma l))).coeff 0;
+  have b0 := fun k ↦ if k = 0 ∨ k = 1 then ↑(m4v' k * alpha k) * -Complex.I * (y k / Z' k) else ↑(m4v' k * (-eps * alpha k)) * (y k / Z' k);
+  have A := 2 * m4s 0 * alpha 0 * (W' 0 * y 0).im + eps * (m4s 2 * alpha 2 * (W' 2).re * (y 2).re + m4s 3 * alpha 3 * (W' 3).re * (y 3).re);
+  have C := 2 * m4s 0 * alpha 0 * (y 0 / Z' 0).im + eps * (m4s 2 * alpha 2 * ((y 2).re / (Z' 2).re) + m4s 3 * alpha 3 * ((y 3).re / (Z' 3).re));
+  have M4 := m1 + m2 + m3 + m4;
+  have s4 := m1 * m2 + m1 * m3 + m1 * m4 + m2 * m3 + m2 * m4 + m3 * m4;
+  have E4 :=
+    (Smale6AllMasses.Class127Dziobek.k4CoreEnergy ![m1, m2, m3, m4] fun i l ↦
+        (pt.p (Smale6AllMasses.Class127Dziobek.k4Embed i) (Smale6AllMasses.Class127Dziobek.k4Embed l)).coeff 0).re;
+  have cr := E4 * M4 ^ (↑3)⁻¹ / s4;
+  have P_cr := 22 - 3 * cr;
+  have Q_cr := 9 * (cr - 1);
+  ∀ (dz0 dw0 : Fin 4 → ℂ),
+    dz0 2 = 0 →
+      (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowZ m4v' Z' W' P' dz0 dw0 i = 0) →
+        (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowW m4v' Z' W' P' dz0 dw0 i = b0 i) →
+          have K0 := (Smale6AllMasses.Class127Dziobek.k4CoreT3K m4v' Z' W' dz0 dw0 b0 P').re;
+          have K := -K0;
+          (0 ≤ A ∧ 0 ≤ C ∧ K ≤ 0 ∧ (0 < A ∨ 0 < C ∨ K < 0) ∨ A ≤ 0 ∧ C ≤ 0 ∧ 0 ≤ K ∧ (A < 0 ∨ C < 0 ∨ 0 < K)) ∨
+            (A ≤ 0 ∧ C ≤ 0 ∧ (A < 0 ∨ C < 0) ∧ (M4 ^ 2 * -K - 10800 * -A) ^ 3 < 5467500 * M4 ^ 2 * (-C) ^ 3 ∧ 64 * E4 ^ 3 * -K ≤ 3 * -A * M4 ^ 3 + 3 * -C * E4 * M4 ^ 2 ∨
+                0 ≤ A ∧ 0 ≤ C ∧ (0 < A ∨ 0 < C) ∧ (M4 ^ 2 * K - 10800 * A) ^ 3 < 5467500 * M4 ^ 2 * C ^ 3 ∧ 64 * E4 ^ 3 * K ≤ 3 * A * M4 ^ 3 + 3 * C * E4 * M4 ^ 2) ∨
+              cr ≤ 31 / 12 ∧
+                  (A ≤ 0 ∧ C ≤ 0 ∧ (A < 0 ∨ C < 0) ∧ 64 * (Q_cr ^ 2 * M4 ^ 2 * -K - 3 * -A * P_cr ^ 2) ^ 3 ≤ 27 * Q_cr ^ 2 * M4 ^ 2 * (-C) ^ 3 * P_cr ^ 4 ∨
+                    0 ≤ A ∧ 0 ≤ C ∧ (0 < A ∨ 0 < C) ∧ 64 * (Q_cr ^ 2 * M4 ^ 2 * K - 3 * A * P_cr ^ 2) ^ 3 ≤ 27 * Q_cr ^ 2 * M4 ^ 2 * C ^ 3 * P_cr ^ 4) ∨
+                cr ≤ 31 / 12 ∧
+                  0 < |A| ∧
+                    Q_cr ^ 2 * M4 ^ 2 * |C| ^ 3 ≤ 64 * |A| ^ 3 * P_cr ^ 2 ∧
+                      27 * Q_cr ^ 2 * M4 ^ 2 * |C| ^ 3 * P_cr ^ 4 ≤ 64 * (3 * |A| * P_cr ^ 2 - Q_cr ^ 2 * M4 ^ 2 * |K|) ^ 3
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_1 : NeZero (3 + 1)
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_10 : (11 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_11 : (26 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_2 : (1 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_3 : (21 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_4 : (2 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_5 : (8 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_6 : (10799 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_7 : (5467499 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_8 : (63 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OO50Reg._proof_9 : (30 + 1).AtLeastTwo
+## C127AsmKiteK50_c116L_v1 | def | C127Asm.OpenKite127L_OO_R3A3 : Prop
+   := ∀ {m : Fin 6 → ℝ},
+  (∀ (k : Fin 6), 0 < m k) →
+    ∀ (G : CC6Full.Germ 6 m) {q : ℕ} (hq : 0 < q) (x : L6E12.Bridge.LaurentPres G q hq)
+      (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint (m 0) (m 1) (m 2) (m 3) (m 4) (m 5)),
+      C127Asm.Ctx127c6 G hq pt →
+        C127Asm.HoldK4_127 pt →
+          C127Asm.ComplexCase127c6R (2 * q) pt →
+            ∀ (σ : Equiv.Perm (Fin 4)) (lam : ℂ) (y : Fin 4 → ℂ) (α β : Fin 4 → ℝ),
+              lam ≠ 0 →
+                C127Asm.KiteCore (C127Asm.mvK (m 1) (m 2) (m 3) (m 4) σ) (C127Asm.ZK (2 * q) pt σ lam) →
+                  C127Asm.KiteT1CoreL (C127Asm.mvK (m 1) (m 2) (m 3) (m 4) σ) (C127Asm.ZK (2 * q) pt σ lam) y α β (√((m 0 / m 5) ^ 3)) (m 0) (m 5)
+                      ((pt.w 0).coeff (-↑(2 * q))) (fun k ↦ (pt.p 0 (Smale6AllMasses.Class127Dziobek.k4Embed k)).coeff ↑(2 * q))
+                      (fun k ↦ (pt.p (Smale6AllMasses.Class127Dziobek.k4Embed k) 5).coeff ↑(2 * q)) σ lam →
+                    C127Asm.ResOO (C127Asm.mvK (m 1) (m 2) (m 3) (m 4) σ) (C127Asm.ZK (2 * q) pt σ lam) y α β →
+                      (C127T3.NondegDT1 (m 0) (m 5) (m 1) (m 2) (m 3) (m 4) (fun i ↦ (pt.z i).coeff (-↑(2 * q))) (fun i ↦ (pt.w i).coeff ↑(2 * q))
+                          (fun i j ↦ (pt.p i j).coeff 0) (fun i ↦ (pt.p 0 i).coeff ↑(2 * q)) fun i ↦ (pt.p i 5).coeff ↑(2 * q)) →
+                        C127Asm.RealP05 pt →
+                          (Smale6AllMasses.Class127Dziobek.ComplexKiteSym (C127Asm.mvK (m 1) (m 2) (m 3) (m 4) σ 0) (C127Asm.mvK (m 1) (m 2) (m 3) (m 4) σ 2)
+                              (C127Asm.mvK (m 1) (m 2) (m 3) (m 4) σ 3) (C127Asm.ZK (2 * q) pt σ lam) (C127Asm.WK (2 * q) pt σ lam) fun i l ↦
+                              (pt.p (Smale6AllMasses.Class127Dziobek.k4Embed (σ i)) (Smale6AllMasses.Class127Dziobek.k4Embed (σ l))).coeff 0) →
+                            α 0 * β 0 * α 2 * β 2 = -1 ∧ α 0 * β 0 * α 3 * β 3 = -1 →
+                              m 0 = m 5 →
+                                ¬(β 0 * (y 0).im * (α 2 * (y 2).re) < 0 ∧ β 0 * (y 0).im * (α 3 * (y 3).re) < 0) →
+                                  ¬C127Asm.OO50Reg (2 * q) (C127T3.diagZero pt) σ lam y α β → False
+## C127AsmKiteK50_c116L_v1 | theorem | C127Asm.OpenKite127L_OO_R3A3._proof_1 : NeZero (5 + 1)
+## C127AsmKiteWire_c116L_v1 | def | C127Asm.WK : {m0 m1 m2 m3 m4 m5 : ℝ} → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Equiv.Perm (Fin 4) → ℂ → Fin 4 → ℂ
+   := fun {m0 m1 m2 m3 m4 m5} p pt σ lam k ↦ 1 / lam * (pt.w (Smale6AllMasses.Class127Dziobek.k4Embed (σ k))).coeff ↑p
+## C127AsmScope6_c116L_v1 | def | C127Asm.HoldK4_127 : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+   := fun {m0 m1 m2 m3 m4 m5} pt ↦
+  0 < (Smale6AllMasses.Class127Dziobek.k4Energy0 pt).re ∧
+    (m1 * m2 + m1 * m3 + m1 * m4 + m2 * m3 + m2 * m4 + m3 * m4) ^ 3 < (m1 + m2 + m3 + m4) * (Smale6AllMasses.Class127Dziobek.k4Energy0 pt).re ^ 3
+## C127T3.ConvV1 | def | C127T3.diagZero : {m0 m1 m2 m3 m4 m5 : ℝ} →
+  Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5
+   := fun {m0 m1 m2 m3 m4 m5} pt ↦
+  { z := pt.z, w := pt.w, p := fun i j ↦ if i = j then 0 else pt.p i j, E_val := pt.E_val, hp_sym := ⋯, hfz := ⋯, hfw := ⋯, hdist := ⋯, hU_pot := ⋯ }
+## C127T3.ConvV1 | theorem | C127T3.diagZero._proof_1 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i j : Fin 6),
+  (if i = j then 0 else pt.p i j) = if j = i then 0 else pt.p j i
+## C127T3.ConvV1 | theorem | C127T3.diagZero._proof_2 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i : Fin 6),
+  Smale6AllMasses.Cell147PsubDeduction.acForce6
+      (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m0) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m1)
+        ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m2) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m3) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m4)
+        ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m5))
+      pt.z (fun i j ↦ if i = j then 0 else pt.p i j) i =
+    0
+## C127T3.ConvV1 | theorem | C127T3.diagZero._proof_3 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i : Fin 6),
+  Smale6AllMasses.Cell147PsubDeduction.acForce6
+      (Smale6AllMasses.Cell147PsubDeduction.vec6 ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m0) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m1)
+        ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m2) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m3) ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m4)
+        ((Algebra.algebraMap ℝ (LaurentSeries ℂ)) m5))
+      pt.w (fun i j ↦ if i = j then 0 else pt.p i j) i =
+    0
+## C127T3.ConvV1 | theorem | C127T3.diagZero._proof_4 : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} (pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5) (i j : Fin 6),
+  ¬i = j → (if i = j then 0 else pt.p i j) ^ 2 * (pt.z i - pt.z j) * (pt.w i - pt.w j) - 1 = 0
+## C127T3.ConvV1 | theorem | C127T3.diagZero._proof_5 : NeZero (5 + 1)
+## C127T3.ConvV1 | theorem | C127T3.diagZero._proof_6 : (type of 60707 nodes, not printed)
+## C127T3.CoreV2 | def | C127T3.c6b : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun m0 mk m5 Zk D0k D5k ↦ mk * (m0 * D0k + m5 * D5k) / Zk
+## C127T3.DT1V1 | def | C127T3.CoreNondegRel : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m4 Z1 Z2 Z3 Z4 W1 W2 W3 W4 d12 d13 d14 d23 d24 d34 c2 c3 c4 ↦
+  ∀ (dz2 dz3 dz4 dw1 dw2 dw3 dw4 : ℂ),
+    Smale6AllMasses.Class127Asym.Universal4BodyLinSys m1 m2 m3 m4 Z1 Z2 Z3 Z4 W1 W2 W3 W4 d12 d13 d14 d23 d24 d34 0 0 0 0 0 dz2 dz3 dz4 dw1 dw2 dw3 dw4 →
+      c2 * dz2 + c3 * dz3 + c4 * dz4 = 0 → dz2 = 0 ∧ dz3 = 0 ∧ dz4 = 0 ∧ dw1 = 0 ∧ dw2 = 0 ∧ dw3 = 0 ∧ dw4 = 0
+## C127T3.DT1V1 | def | C127T3.NondegDT1 : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Prop
+   := fun m0 m5 m1 m2 m3 m4 Z W P D0 D5 ↦
+  C127T3.CoreNondegRel m1 m2 m3 m4 (Z 1) (Z 2) (Z 3) (Z 4) (W 1) (W 2) (W 3) (W 4) (P 1 2) (P 1 3) (P 1 4) (P 2 3) (P 2 4) (P 3 4)
+    (C127T3.c6b (↑m0) (↑m2) (↑m5) (Z 2) (D0 2) (D5 2)) (C127T3.c6b (↑m0) (↑m3) (↑m5) (Z 3) (D0 3) (D5 3)) (C127T3.c6b (↑m0) (↑m4) (↑m5) (Z 4) (D0 4) (D5 4))
+## C127T3.DT1V1 | theorem | C127T3.NondegDT1._proof_1 : NeZero (5 + 1)
+## CC6CellCurveBridge2_l6e8_v1 | def | CC6Compose.CellOrd.CurveOrders : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint (m 0) (m 1) (m 2) (m 3) (m 4) (m 5) → Prop
+   := fun {m} G q pt ↦
+  (∀ (i j : Fin 6),
+      i ≠ j →
+        ↑(Smale6AllMasses.GermBridge.germVZ Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt i j) =
+          ↑q * CC6Compose.CellOrd.ordN G.z ↑i ↑j) ∧
+    (∀ (i j : Fin 6),
+        i ≠ j →
+          ↑(Smale6AllMasses.GermBridge.germVW Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt i j) =
+            ↑q * CC6Compose.CellOrd.ordN G.w ↑i ↑j) ∧
+      (∀ (i j : Fin 6),
+          i ≠ j →
+            ↑(Smale6AllMasses.GermBridge.germVD Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt i j) =
+              ↑q * HahnSeries.order (G.p i j)) ∧
+        (∀ (i : Fin 6), pt.z i = 0 ↔ G.z i = 0) ∧
+          (∀ (i : Fin 6), pt.w i = 0 ↔ G.w i = 0) ∧
+            (∀ (i : Fin 6),
+                G.z i ≠ 0 →
+                  ∃ k,
+                    Smale6AllMasses.GermBridge.dvrOrd Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.z i) = ↑k ∧
+                      ↑k = ↑q * CC6Compose.CellOrd.ordN G.z (↑i) 6) ∧
+              ∀ (i : Fin 6),
+                G.w i ≠ 0 →
+                  ∃ k,
+                    Smale6AllMasses.GermBridge.dvrOrd Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR (pt.w i) = ↑k ∧
+                      ↑k = ↑q * CC6Compose.CellOrd.ordN G.w (↑i) 6
+## CC6CellCurveBridge2_l6e8_v1 | theorem | CC6Compose.CellOrd.CurveOrders._proof_1 : NeZero (5 + 1)
+## CC6CellCurveBridgeE_l6e8_v1 | def | CC6Compose.CellOrd.EndE : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+   := fun {m0 m1 m2 m3 m4 m5} pt ↦
+  (∃ E, E ≠ 0 ∧ pt.E_val = HahnSeries.C E ∧ pt.E_val = (Algebra.algebraMap ℂ (LaurentSeries ℂ)) E) ∧
+    Smale6AllMasses.GermBridge.dvrOrd Smale6AllMasses.Open34Closures.laurentPlace Smale6AllMasses.Open34Closures.laurentPlace_completeDVR pt.E_val = ↑0
+## CC6CellOrders_l6e8_v1 | def | CC6Compose.CellOrd.CellOrders : L6.F2.Diag → L6.F2S.TS → L6.F2S.TS → List (ℕ × List ℕ) → (ℕ → ℕ → ℚ) → (ℕ → ℕ → ℚ) → Prop
+   := fun D tz tw am oz ow ↦
+  ∃ hz hw,
+    L6.F2S.Cond D { T := tz, h := hz } { T := tw, h := hw } ∧
+      L6.F2S.argminIdx D { T := tz, h := hz } { T := tw, h := hw } = am ∧
+        (∀ (p q : ℕ), p < 7 → q < 7 → tz.sameLeaf p q = Bool.false → oz p q = { T := tz, h := hz }.e p q) ∧
+          ∀ (p q : ℕ), p < 7 → q < 7 → tw.sameLeaf p q = Bool.false → ow p q = { T := tw, h := hw }.e p q
+## CC6CellOrders_l6e8_v1 | def | CC6Compose.CellOrd.ordN : (Fin 6 → CC6Full.Ser) → ℕ → ℕ → ℚ
+   := fun z p q ↦ HahnSeries.order (CC6Compose.CellOrd.posN z p - CC6Compose.CellOrd.posN z q)
+## CC6CellOrders_l6e8_v1 | def | CC6Compose.CellOrd.posN : (Fin 6 → CC6Full.Ser) → ℕ → CC6Full.Ser
+   := fun z p ↦ if h : p < 6 then z ⟨p, h⟩ else 0
+## CC6CellPosZero_l6e8_v1 | def | CC6Compose.CellOrd.PosZero : L6.F2S.TS → (Fin 6 → CC6Full.Ser) → Prop
+   := fun T z ↦ ∀ (k : Fin 6), T.sameLeaf (↑k) 6 = Bool.true ↔ z k = 0
+## CC6Compose.EnumCore | def | CC6Compose.circlesOf : ℕ → Finset (Fin 6)
+   := fun c ↦ {k | L6F1.circled c ↑k = Bool.true}
+## CC6Compose.EnumCore | def | CC6Compose.strokesOf : (ℕ → ℕ → Bool) → Finset (Fin 6 × Fin 6)
+   := fun s ↦ {p | p.1 < p.2 ∧ s ↑p.1 ↑p.2 = Bool.true}
+## CC6Compose.EnumCore | def | CC6Compose.toDiagram : L6F1.Diagram → CC6Full.Diagram 6
+   := fun d ↦
+  { zStrokes := CC6Compose.strokesOf (L6F1.zStroke d.e), wStrokes := CC6Compose.strokesOf (L6F1.wStroke d.e), zCircles := CC6Compose.circlesOf d.zc,
+    wCircles := CC6Compose.circlesOf d.wc }
+## CC6Compose.V3.Interface | def | CC6Compose.V3.diagOfL : List (L6F1.Diagram × ℕ) → ℕ → L6.F2.Diag
+   := fun L k ↦ L6.F2.Diag.ofF1 (L.getD k (Inhabited.default, 0)).1
+## CC6Full.Germ.Basic | inductive | CC6Full.Germ : (n : ℕ) → (Fin n → ℝ) → Type
+## CC6Full.Germ.Basic | def | CC6Full.Germ.E : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → ℂ
+   := fun n m self ↦ self.8
+## CC6Full.Germ.Basic | def | CC6Full.Germ.ell : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → ℚ
+   := fun {n} {m} G ↦ (∑ k, ∑ l ∈ Finset.univ.erase k, G.x k l) / 2
+## CC6Full.Germ.Basic | constructor | CC6Full.Germ.mk : {n : ℕ} →
+  {m : Fin n → ℝ} →
+    (z w : Fin n → CC6Full.Ser) →
+      (p : Fin n → Fin n → CC6Full.Ser) →
+        (∀ (k l : Fin n), p k l = p l k) →
+          (∀ (k : Fin n), z k = ∑ l ∈ Finset.univ.erase k, CC6Full.cS ↑(m l) * CC6Full.termZ p z k l) →
+            (∀ (k : Fin n), w k = ∑ l ∈ Finset.univ.erase k, CC6Full.cS ↑(m l) * CC6Full.termZ p w k l) →
+              (∀ (k l : Fin n), k ≠ l → p k l ^ 2 * (z k - z l) * (w k - w l) = 1) →
+                (E : ℂ) →
+                  E ≠ 0 →
+                    ∑ k, ∑ l ∈ Finset.univ.erase k, CC6Full.cS (↑(m k) * ↑(m l)) * p k l = CC6Full.cS (2 * E) → CC6Full.LowAt p z → CC6Full.LowAt p w → CC6Full.Germ n m
+## CC6Full.Germ.Basic | def | CC6Full.Germ.p : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → Fin n → CC6Full.Ser
+   := fun n m self ↦ self.3
+## CC6Full.Germ.Basic | def | CC6Full.Germ.w : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → CC6Full.Ser
+   := fun n m self ↦ self.2
+## CC6Full.Germ.Basic | def | CC6Full.Germ.wCircle : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → Prop
+   := fun {n} {m} G k ↦ HahnSeries.orderTop (G.w k) = ↑(-2)
+## CC6Full.Germ.Basic | def | CC6Full.Germ.wStroke : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → Fin n → Prop
+   := fun {n} {m} G k l ↦ k ≠ l ∧ HahnSeries.orderTop (CC6Full.termZ G.p G.w k l) = ↑(-2)
+## CC6Full.Germ.Basic | def | CC6Full.Germ.x : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → Fin n → ℚ
+   := fun {n} {m} G k l ↦ -HahnSeries.order (G.p k l)
+## CC6Full.Germ.Basic | def | CC6Full.Germ.z : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → CC6Full.Ser
+   := fun n m self ↦ self.1
+## CC6Full.Germ.Basic | def | CC6Full.Germ.zCircle : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → Prop
+   := fun {n} {m} G k ↦ HahnSeries.orderTop (G.z k) = ↑(-2)
+## CC6Full.Germ.Basic | def | CC6Full.Germ.zStroke : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → Fin n → Fin n → Prop
+   := fun {n} {m} G k l ↦ k ≠ l ∧ HahnSeries.orderTop (CC6Full.termZ G.p G.z k l) = ↑(-2)
+## CC6Full.Germ.Basic | def | CC6Full.LowAt : {n : ℕ} → (Fin n → Fin n → CC6Full.Ser) → (Fin n → CC6Full.Ser) → Prop
+   := fun {n} p h ↦
+  (∀ (k : Fin n), ↑(-2) ≤ HahnSeries.orderTop (h k)) ∧
+    (∀ (k l : Fin n), k ≠ l → ↑(-2) ≤ HahnSeries.orderTop (CC6Full.termZ p h k l)) ∧
+      ((∃ k, HahnSeries.orderTop (h k) = ↑(-2)) ∨ ∃ k l, k ≠ l ∧ HahnSeries.orderTop (CC6Full.termZ p h k l) = ↑(-2))
+## CC6Full.Germ.Basic | def | CC6Full.Ser : Type
+   := HahnSeries ℚ ℂ
+## CC6Full.Germ.Basic | def | CC6Full.cS : ℂ → CC6Full.Ser
+   := fun c ↦ HahnSeries.C c
+## CC6Full.Germ.Basic | def | CC6Full.termZ : {n : ℕ} → (Fin n → Fin n → CC6Full.Ser) → (Fin n → CC6Full.Ser) → Fin n → Fin n → CC6Full.Ser
+   := fun {n} p h k l ↦ p k l ^ 3 * (h k - h l)
+## CC6Full.Germ.Diagram | inductive | CC6Full.Diagram : ℕ → Type
+## CC6Full.Germ.Diagram | constructor | CC6Full.Diagram.mk : {n : ℕ} → Finset (Fin n × Fin n) → Finset (Fin n × Fin n) → Finset (Fin n) → Finset (Fin n) → CC6Full.Diagram n
+## CC6Full.Germ.Diagram | def | CC6Full.Diagram.ord2 : {n : ℕ} → Fin n → Fin n → Fin n × Fin n
+   := fun {n} k l ↦ (Min.min k l, Max.max k l)
+## CC6Full.Germ.Diagram | def | CC6Full.Diagram.wCircles : {n : ℕ} → CC6Full.Diagram n → Finset (Fin n)
+   := fun n self ↦ self.4
+## CC6Full.Germ.Diagram | def | CC6Full.Diagram.wS : {n : ℕ} → CC6Full.Diagram n → Fin n → Fin n → Prop
+   := fun {n} D k l ↦ k ≠ l ∧ CC6Full.Diagram.ord2 k l ∈ D.wStrokes
+## CC6Full.Germ.Diagram | def | CC6Full.Diagram.wStrokes : {n : ℕ} → CC6Full.Diagram n → Finset (Fin n × Fin n)
+   := fun n self ↦ self.2
+## CC6Full.Germ.Diagram | def | CC6Full.Diagram.zCircles : {n : ℕ} → CC6Full.Diagram n → Finset (Fin n)
+   := fun n self ↦ self.3
+## CC6Full.Germ.Diagram | def | CC6Full.Diagram.zS : {n : ℕ} → CC6Full.Diagram n → Fin n → Fin n → Prop
+   := fun {n} D k l ↦ k ≠ l ∧ CC6Full.Diagram.ord2 k l ∈ D.zStrokes
+## CC6Full.Germ.Diagram | def | CC6Full.Diagram.zStrokes : {n : ℕ} → CC6Full.Diagram n → Finset (Fin n × Fin n)
+   := fun n self ↦ self.1
+## CC6Full.Germ.Diagram | def | CC6Full.Germ.HasDiagram : {n : ℕ} → {m : Fin n → ℝ} → CC6Full.Germ n m → CC6Full.Diagram n → Prop
+   := fun {n} {m} G D ↦
+  (∀ (k l : Fin n), G.zStroke k l ↔ D.zS k l) ∧
+    (∀ (k l : Fin n), G.wStroke k l ↔ D.wS k l) ∧ (∀ (k : Fin n), G.zCircle k ↔ k ∈ D.zCircles) ∧ ∀ (k : Fin n), G.wCircle k ↔ k ∈ D.wCircles
+## CC6Glue170_l6e8_v4 | def | CC6Compose.CellOrd.OnRay170 : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → Prop
+   := fun {m} G ↦
+  ∃ A B C s,
+    Smale6AllMasses.Cell170MarginFree.Distinct3 A B C ∧
+      0 < s ∧ ∀ (i j : Fin 6), i ≠ j → -HahnSeries.order (G.p i j) = s * ↑(Smale6AllMasses.Cell170MarginFree.xMat170 A B C i j)
+## Cell127All9TorqueClosure_v1 | def | Smale6AllMasses.Open34Closures.cell127IsBridge : Fin 6 → Fin 6 → Bool
+   := fun i j ↦
+  (Decidable.decide (↑i = 0) || Decidable.decide (↑i = 5)) &&
+      (Decidable.decide (↑j = 1) || Decidable.decide (↑j = 2) || Decidable.decide (↑j = 3) || Decidable.decide (↑j = 4)) ||
+    (Decidable.decide (↑j = 0) || Decidable.decide (↑j = 5)) &&
+      (Decidable.decide (↑i = 1) || Decidable.decide (↑i = 2) || Decidable.decide (↑i = 3) || Decidable.decide (↑i = 4))
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.acForce6 : {L : Type u_1} → [CommRing L] → (Fin 6 → L) → (Fin 6 → L) → (Fin 6 → Fin 6 → L) → Fin 6 → L
+   := fun {L} [CommRing L] m U D i ↦
+  m i * U i -
+    ((((((if ↑i = 0 then 0 else m i * m 0 * D i 0 ^ 3 * (U i - U 0)) + if ↑i = 1 then 0 else m i * m 1 * D i 1 ^ 3 * (U i - U 1)) +
+            if ↑i = 2 then 0 else m i * m 2 * D i 2 ^ 3 * (U i - U 2)) +
+          if ↑i = 3 then 0 else m i * m 3 * D i 3 ^ 3 * (U i - U 3)) +
+        if ↑i = 4 then 0 else m i * m 4 * D i 4 ^ 3 * (U i - U 4)) +
+      if ↑i = 5 then 0 else m i * m 5 * D i 5 ^ 3 * (U i - U 5))
+## Cell147PsubArbitraryTailDeduction_v1 | theorem | Smale6AllMasses.Cell147PsubDeduction.acForce6._proof_1 : NeZero (5 + 1)
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6 : {A : Type u_1} → A → A → A → A → A → A → Fin 6 → A
+   := fun {A} a0 a1 a2 a3 a4 a5 i ↦
+  match ↑i with
+  | 0 => a0
+  | 1 => a1
+  | 2 => a2
+  | 3 => a3
+  | 4 => a4
+  | x => a5
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → (Unit → motive 1) → (Unit → motive 2) → (Unit → motive 3) → (Unit → motive 4) → ((x : ℕ) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 h_5 h_6 ↦
+  dite (x = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦
+      dite (x = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ dite (x = 3) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦ dite (x = 4) (Eq.ndrec_symm (h_5 ())) fun h_5 ↦ h_6 x
+## Cell170Ordered20Balance_v1 | def | Smale6AllMasses.Cell170MarginFree.Distinct3 : Fin 6 → Fin 6 → Fin 6 → Prop
+   := fun A B C ↦ ¬A = B ∧ ¬A = C ∧ ¬B = C
+## Cell170Ordered20Balance_v1 | def | Smale6AllMasses.Cell170MarginFree.xMat170 : Fin 6 → Fin 6 → Fin 6 → Fin 6 → Fin 6 → ℤ
+   := fun A B C i j ↦
+  if i = j then 0
+  else
+    if (i = A ∨ i = B ∨ i = C) ∧ (j = A ∨ j = B ∨ j = C) then 4
+    else if (i = A ∨ i = B) ∧ ¬(j = A ∨ j = B ∨ j = C) ∨ (j = A ∨ j = B) ∧ ¬(i = A ∨ i = B ∨ i = C) then -2 else 0
+## Class127AllPSubleadingKernelTorque_v1 | def | Smale6AllMasses.Class127Dziobek.K4LinRowW : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m Z W P dz dw i ↦
+  ↑(m i) * dw i -
+    ∑ j,
+      if j = i then 0 else ↑(m i) * ↑(m j) * (P i j ^ 3 * (dw i - dw j) - 3 / 2 * P i j ^ 5 * ((dz i - dz j) * (W i - W j) + (Z i - Z j) * (dw i - dw j)) * (W i - W j))
+## Class127AllPSubleadingKernelTorque_v1 | def | Smale6AllMasses.Class127Dziobek.K4LinRowZ : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m Z W P dz dw i ↦
+  ↑(m i) * dz i -
+    ∑ j,
+      if j = i then 0 else ↑(m i) * ↑(m j) * (P i j ^ 3 * (dz i - dz j) - 3 / 2 * P i j ^ 5 * ((dz i - dz j) * (W i - W j) + (Z i - Z j) * (dw i - dw j)) * (Z i - Z j))
+## Class127AllPSubleadingKernelTorque_v1 | theorem | Smale6AllMasses.Class127Dziobek.K4LinRowZ._proof_1 : (2 + 1).AtLeastTwo
+## Class127AllPSubleadingKernelTorque_v1 | theorem | Smale6AllMasses.Class127Dziobek.K4LinRowZ._proof_2 : (1 + 1).AtLeastTwo
+## Class127Cell6Order0HolderAndRealDichotomy_v1 | def | Smale6AllMasses.Class127Dziobek.k4Energy0 : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → ℂ
+   := fun {m0 m1 m2 m3 m4 m5} pt ↦
+  ↑(m1 * m2) * (pt.p 1 2).coeff 0 + ↑(m1 * m3) * (pt.p 1 3).coeff 0 + ↑(m1 * m4) * (pt.p 1 4).coeff 0 + ↑(m2 * m3) * (pt.p 2 3).coeff 0 +
+      ↑(m2 * m4) * (pt.p 2 4).coeff 0 +
+    ↑(m3 * m4) * (pt.p 3 4).coeff 0
+## Class127Cell6Order0HolderAndRealDichotomy_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4Energy0._proof_1 : NeZero (5 + 1)
+## Class127ComplexDziobek_v1 | inductive | Smale6AllMasses.Class127Dziobek.Complex4BodyCore : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → Prop
+## Class127ComplexDziobek_v1 | constructor | Smale6AllMasses.Class127Dziobek.Complex4BodyCore.mk : ∀ {m : Fin 4 → ℝ} {Z W : Fin 4 → ℂ} {P : Fin 4 → Fin 4 → ℂ},
+  (∀ (k : Fin 4), 0 < m k) →
+    (∀ (i j : Fin 4), P i j = P j i) →
+      (∀ (i j : Fin 4), ¬i = j → P i j ^ 2 * (Z i - Z j) * (W i - W j) = 1) →
+        (∀ (i : Fin 4), (↑(m i) * Z i - ∑ j, if j = i then 0 else ↑(m i) * ↑(m j) * P i j ^ 3 * (Z i - Z j)) = 0) →
+          (∀ (i : Fin 4), (↑(m i) * W i - ∑ j, if j = i then 0 else ↑(m i) * ↑(m j) * P i j ^ 3 * (W i - W j)) = 0) →
+            Smale6AllMasses.Class127Dziobek.Complex4BodyCore m Z W P
+## Class127ComplexDziobek_v1 | theorem | Smale6AllMasses.Class127Dziobek.dzDC._proof_1 : NeZero (3 + 1)
+## Class127ComplexDziobek_v1 | def | Smale6AllMasses.Class127Dziobek.dzDC.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → (Unit → motive 1) → (Unit → motive 2) → ((x : ℕ) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 ↦
+  dite (x = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦ dite (x = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦ dite (x = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ h_4 x
+## Class127ComplexDziobek_v1 | def | Smale6AllMasses.Class127Dziobek.k4CoreEnergy : (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℂ) → ℂ
+   := fun m P ↦ ↑(m 0 * m 1) * P 0 1 + ↑(m 0 * m 2) * P 0 2 + ↑(m 0 * m 3) * P 0 3 + ↑(m 1 * m 2) * P 1 2 + ↑(m 1 * m 3) * P 1 3 + ↑(m 2 * m 3) * P 2 3
+## Class127ComplexDziobek_v1 | def | Smale6AllMasses.Class127Dziobek.k4Embed : Fin 4 → Fin 6
+   := fun k ↦
+  match ↑k with
+  | 0 => 1
+  | 1 => 2
+  | 2 => 3
+  | x => 4
+## Class127ComplexDziobek_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4Embed._proof_1 : NeZero (5 + 1)
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | def | Smale6AllMasses.Class127Dziobek.k4CoreT3K : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → ℂ
+   := fun m Z W dz dw b P ↦
+  -(1 / 2) *
+      (↑(m 0 * m 1) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 0 - Z 1) (W 0 - W 1) (P 0 1) (dz 0 - dz 1) (dw 0 - dw 1) +
+                ↑(m 0 * m 2) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 0 - Z 2) (W 0 - W 2) (P 0 2) (dz 0 - dz 2) (dw 0 - dw 2) +
+              ↑(m 0 * m 3) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 0 - Z 3) (W 0 - W 3) (P 0 3) (dz 0 - dz 3) (dw 0 - dw 3) +
+            ↑(m 1 * m 2) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (dz 1 - dz 2) (dw 1 - dw 2) +
+          ↑(m 1 * m 3) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (dz 1 - dz 3) (dw 1 - dw 3) +
+        ↑(m 2 * m 3) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (dz 2 - dz 3) (dw 2 - dw 3)) -
+    9 / 8 * (b 0 * dz 0 ^ 2 / Z 0 + b 1 * dz 1 ^ 2 / Z 1 + b 2 * dz 2 ^ 2 / Z 2 + b 3 * dz 3 ^ 2 / Z 3)
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4CoreT3K._proof_1 : NeZero (3 + 1)
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | def | Smale6AllMasses.Class127Dziobek.k4D3UPair : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P a c ↦ -(15 / 8) * P ^ 7 * (a * W + c * Z) ^ 3 + 9 / 2 * P ^ 5 * a * c * (a * W + c * Z)
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4D3UPair._proof_1 : (14 + 1).AtLeastTwo
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4D3UPair._proof_2 : (7 + 1).AtLeastTwo
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4D3UPair._proof_3 : (8 + 1).AtLeastTwo
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4D3UPair._proof_4 : (1 + 1).AtLeastTwo
+## Class127ComplexKiteRigidityAndT1_v1 | inductive | Smale6AllMasses.Class127Dziobek.ComplexKiteSym : ℝ → ℝ → ℝ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → Prop
+## Class127ComplexKiteRigidityAndT1_v1 | constructor | Smale6AllMasses.Class127Dziobek.ComplexKiteSym.mk : ∀ {m0 m2 m3 : ℝ} {Z W : Fin 4 → ℂ} {P : Fin 4 → Fin 4 → ℂ},
+  0 < m0 →
+    0 < m2 →
+      0 < m3 →
+        Smale6AllMasses.Class127Dziobek.Complex4BodyCore ![m0, m0, m2, m3] Z W P →
+          Z 1 = (starRingEnd ℂ) (Z 0) →
+            ¬(Z 0).im = 0 →
+              (Z 2).im = 0 →
+                (Z 3).im = 0 →
+                  W 1 = (starRingEnd ℂ) (W 0) →
+                    (W 2).im = 0 →
+                      (W 3).im = 0 → P 1 2 = (starRingEnd ℂ) (P 0 2) → P 1 3 = (starRingEnd ℂ) (P 0 3) → Smale6AllMasses.Class127Dziobek.ComplexKiteSym m0 m2 m3 Z W P
+## Class127UniversalOrderPDef_nc1 | def | Smale6AllMasses.Class127Asym.Universal4BodyLinSys : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m4 Z1 Z2 Z3 Z4 W1 W2 W3 W4 d12 d13 d14 d23 d24 d34 b1 b2 b3 b4 dz1 dz2 dz3 dz4 dw1 dw2 dw3 dw4 ↦
+  ↑m1 * dz1 + Smale6AllMasses.Class127Asym.univPairZ m1 m2 d12 (Z1 - Z2) dz1 dz2 dw1 dw2 + Smale6AllMasses.Class127Asym.univPairZ m1 m3 d13 (Z1 - Z3) dz1 dz3 dw1 dw3 +
+        Smale6AllMasses.Class127Asym.univPairZ m1 m4 d14 (Z1 - Z4) dz1 dz4 dw1 dw4 =
+      0 ∧
+    ↑m2 * dz2 + Smale6AllMasses.Class127Asym.univPairZ m2 m1 d12 (Z2 - Z1) dz2 dz1 dw2 dw1 + Smale6AllMasses.Class127Asym.univPairZ m2 m3 d23 (Z2 - Z3) dz2 dz3 dw2 dw3 +
+          Smale6AllMasses.Class127Asym.univPairZ m2 m4 d24 (Z2 - Z4) dz2 dz4 dw2 dw4 =
+        0 ∧
+      ↑m3 * dz3 + Smale6AllMasses.Class127Asym.univPairZ m3 m1 d13 (Z3 - Z1) dz3 dz1 dw3 dw1 +
+              Smale6AllMasses.Class127Asym.univPairZ m3 m2 d23 (Z3 - Z2) dz3 dz2 dw3 dw2 +
+            Smale6AllMasses.Class127Asym.univPairZ m3 m4 d34 (Z3 - Z4) dz3 dz4 dw3 dw4 =
+          0 ∧
+        ↑m4 * dz4 + Smale6AllMasses.Class127Asym.univPairZ m4 m1 d14 (Z4 - Z1) dz4 dz1 dw4 dw1 +
+                Smale6AllMasses.Class127Asym.univPairZ m4 m2 d24 (Z4 - Z2) dz4 dz2 dw4 dw2 +
+              Smale6AllMasses.Class127Asym.univPairZ m4 m3 d34 (Z4 - Z3) dz4 dz3 dw4 dw3 =
+            0 ∧
+          ↑m1 * dw1 + Smale6AllMasses.Class127Asym.univPairW m1 m2 d12 (W1 - W2) dz1 dz2 dw1 dw2 +
+                  Smale6AllMasses.Class127Asym.univPairW m1 m3 d13 (W1 - W3) dz1 dz3 dw1 dw3 +
+                Smale6AllMasses.Class127Asym.univPairW m1 m4 d14 (W1 - W4) dz1 dz4 dw1 dw4 =
+              b1 ∧
+            ↑m2 * dw2 + Smale6AllMasses.Class127Asym.univPairW m2 m1 d12 (W2 - W1) dz2 dz1 dw2 dw1 +
+                    Smale6AllMasses.Class127Asym.univPairW m2 m3 d23 (W2 - W3) dz2 dz3 dw2 dw3 +
+                  Smale6AllMasses.Class127Asym.univPairW m2 m4 d24 (W2 - W4) dz2 dz4 dw2 dw4 =
+                b2 ∧
+              ↑m3 * dw3 + Smale6AllMasses.Class127Asym.univPairW m3 m1 d13 (W3 - W1) dz3 dz1 dw3 dw1 +
+                      Smale6AllMasses.Class127Asym.univPairW m3 m2 d23 (W3 - W2) dz3 dz2 dw3 dw2 +
+                    Smale6AllMasses.Class127Asym.univPairW m3 m4 d34 (W3 - W4) dz3 dz4 dw3 dw4 =
+                  b3 ∧
+                ↑m4 * dw4 + Smale6AllMasses.Class127Asym.univPairW m4 m1 d14 (W4 - W1) dz4 dz1 dw4 dw1 +
+                      Smale6AllMasses.Class127Asym.univPairW m4 m2 d24 (W4 - W2) dz4 dz2 dw4 dw2 +
+                    Smale6AllMasses.Class127Asym.univPairW m4 m3 d34 (W4 - W3) dz4 dz3 dw4 dw3 =
+                  b4
+## Class127UniversalOrderPDef_nc1 | def | Smale6AllMasses.Class127Asym.univPairW : ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun mi mj P Y dzi dzj dwi dwj ↦ ↑mi * ↑mj * (3 / 2 * P ^ 5 * Y ^ 2 * (dzi - dzj) + 1 / 2 * P ^ 3 * (dwi - dwj))
+## Class127UniversalOrderPDef_nc1 | def | Smale6AllMasses.Class127Asym.univPairZ : ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun mi mj P X dzi dzj dwi dwj ↦ ↑mi * ↑mj * (1 / 2 * P ^ 3 * (dzi - dzj) + 3 / 2 * P ^ 5 * X ^ 2 * (dwi - dwj))
+## Class127UniversalOrderPDef_nc1 | theorem | Smale6AllMasses.Class127Asym.univPairZ._proof_1 : (1 + 1).AtLeastTwo
+## Class127UniversalOrderPDef_nc1 | theorem | Smale6AllMasses.Class127Asym.univPairZ._proof_2 : (2 + 1).AtLeastTwo
+## HahnClass127AllFiveCellOrdersTorqueWrapper_v1 | def | Smale6AllMasses.Open34Closures.C127CellOrders.C127BinaryOrder1TorqueStmt : {m0 m1 m2 m3 m4 m5 : ℝ} → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+   := fun {m0 m1 m2 m3 m4 m5} p pt ↦
+  have Z1 := (pt.z 1).coeff (-↑p);
+  have Z2 := (pt.z 2).coeff (-↑p);
+  have Z3 := (pt.z 3).coeff (-↑p);
+  have Z4 := (pt.z 4).coeff (-↑p);
+  have W0 := (pt.w 0).coeff (-↑p);
+  have W5 := (pt.w 5).coeff (-↑p);
+  have D01 := (pt.p 0 1).coeff ↑p;
+  have D02 := (pt.p 0 2).coeff ↑p;
+  have D03 := (pt.p 0 3).coeff ↑p;
+  have D04 := (pt.p 0 4).coeff ↑p;
+  have D15 := (pt.p 1 5).coeff ↑p;
+  have D25 := (pt.p 2 5).coeff ↑p;
+  have D35 := (pt.p 3 5).coeff ↑p;
+  have D45 := (pt.p 4 5).coeff ↑p;
+  ↑m1 * Z1 + ↑m2 * Z2 + ↑m3 * Z3 + ↑m4 * Z4 = 0 ∧
+    ↑m0 * W0 + ↑m5 * W5 = 0 ∧
+      (D01 ^ 2 * (-Z1 * W0) = 1 ∧ D02 ^ 2 * (-Z2 * W0) = 1 ∧ D03 ^ 2 * (-Z3 * W0) = 1 ∧ D04 ^ 2 * (-Z4 * W0) = 1) ∧
+        (D15 ^ 2 * (-Z1 * W5) = 1 ∧ D25 ^ 2 * (-Z2 * W5) = 1 ∧ D35 ^ 2 * (-Z3 * W5) = 1 ∧ D45 ^ 2 * (-Z4 * W5) = 1) ∧
+          ↑m1 * (↑m0 * D01 + ↑m5 * D15) + ↑m2 * (↑m0 * D02 + ↑m5 * D25) + ↑m3 * (↑m0 * D03 + ↑m5 * D35) + ↑m4 * (↑m0 * D04 + ↑m5 * D45) = 0
+## HahnClass127AllFiveCellOrdersTorqueWrapper_v1 | theorem | Smale6AllMasses.Open34Closures.C127CellOrders.C127BinaryOrder1TorqueStmt._proof_1 : NeZero (5 + 1)
+## HahnClass127AllFiveCellOrdersTorqueWrapper_v1 | inductive | Smale6AllMasses.Open34Closures.C127CellOrders.Class127AllPLaurentVal : {m0 m1 m2 m3 m4 m5 : ℝ} → ℕ → Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5 → Prop
+## HahnClass127AllFiveCellOrdersTorqueWrapper_v1 | constructor | Smale6AllMasses.Open34Closures.C127CellOrders.Class127AllPLaurentVal.mk : ∀ {m0 m1 m2 m3 m4 m5 : ℝ} {p : ℕ} {pt : Smale6AllMasses.CurveEndToSeriesBridge.UnscaledACCurvePoint m0 m1 m2 m3 m4 m5},
+  0 < p →
+    (∀ (i : Fin 6), i = 0 ∨ i = 5 → ∀ m < ↑p, (pt.z i).coeff m = 0) →
+      (∀ (i : Fin 6), i = 1 ∨ i = 2 ∨ i = 3 ∨ i = 4 → ∀ m < -↑p, (pt.z i).coeff m = 0) →
+        (∀ (i : Fin 6), i = 0 ∨ i = 5 → ∀ m < -↑p, (pt.w i).coeff m = 0) →
+          (∀ (i : Fin 6), i = 1 ∨ i = 2 ∨ i = 3 ∨ i = 4 → ∀ m < ↑p, (pt.w i).coeff m = 0) →
+            (∀ (i j : Fin 6), Smale6AllMasses.Open34Closures.cell127IsBridge i j = Bool.true → ∀ m < ↑p, (pt.p i j).coeff m = 0) →
+              (∀ (i j : Fin 6), i ≠ j → Smale6AllMasses.Open34Closures.cell127IsBridge i j = Bool.false → ∀ m < 0, (pt.p i j).coeff m = 0) →
+                Smale6AllMasses.Open34Closures.C127CellOrders.Class127AllPLaurentVal p pt
+## HahnLaurentDVRBridge_v1 | def | Smale6AllMasses.Open34Closures.hahnEmbQ : (q : ℕ) → 0 < q → LaurentSeries ℂ →+* HahnSeries ℚ ℂ
+   := fun q hq ↦ HahnSeries.embDomainRingHom (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) ⋯ ⋯
+## HahnLaurentDVRBridge_v1 | def | Smale6AllMasses.Open34Closures.laurentPlace : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace ℂ (PowerSeries ℂ) (LaurentSeries ℂ)
+   := { inj := HahnSeries.ofPowerSeries ℤ ℂ, hinj_alg := Smale6AllMasses.Open34Closures.laurentPlace._proof_1, hinj_mono := ⋯, ev0 := PowerSeries.constantCoeff, hev_c := ⋯,
+  pi_u := PowerSeries.X, hev_pi := Smale6AllMasses.Open34Closures.laurentPlace._proof_2, hpi_ne_zero := Smale6AllMasses.Open34Closures.laurentPlace._proof_3,
+  taylor_step := Smale6AllMasses.Open34Closures.laurentPlace._proof_4 }
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_1 : ∀ (c : ℂ), (HahnSeries.ofPowerSeries ℤ ℂ) ((Algebra.algebraMap ℂ (PowerSeries ℂ)) c) = (Algebra.algebraMap ℂ (LaurentSeries ℂ)) c
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_2 : PowerSeries.constantCoeff PowerSeries.X = 0
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_3 : (HahnSeries.ofPowerSeries ℤ ℂ) PowerSeries.X = 0 → False
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace._proof_4 : ∀ (u : PowerSeries ℂ), ∃ t, u = (Algebra.algebraMap ℂ (PowerSeries ℂ)) (PowerSeries.constantCoeff u) + PowerSeries.X * t
+## HahnLaurentDVRBridge_v1 | theorem | Smale6AllMasses.Open34Closures.laurentPlace_completeDVR : Smale6AllMasses.GermBridge.CompleteDVRUniformizer Smale6AllMasses.Open34Closures.laurentPlace
+## HahnLaurentDVRBridge_v1 | def | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ : ℕ → ℤ →+ ℚ
+   := fun q ↦ { toFun := fun k ↦ ↑k / ↑q, map_zero' := ⋯, map_add' := ⋯ }
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ._proof_1 : ∀ (q : ℕ), ↑0 / ↑q = 0
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ._proof_2 : ∀ (q : ℕ) (a b : ℤ), ↑(a + b) / ↑q = ↑a / ↑q + ↑b / ↑q
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ_injective : ∀ (q : ℕ), 0 < q → Function.Injective ⇑(Smale6AllMasses.Open34Closures.scaleZtoQ✝ q)
+## HahnLaurentDVRBridge_v1 | theorem | _private.smale6_collab_08.drafts.b87_stage.HahnLaurentDVRBridge_v1.0.Smale6AllMasses.Open34Closures.scaleZtoQ_le_iff : ∀ (q : ℕ), 0 < q → ∀ (a b : ℤ), (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) a ≤ (Smale6AllMasses.Open34Closures.scaleZtoQ✝ q) b ↔ a ≤ b
+## L6CheckK.F1.Reps.All | def | L6CheckK.F1.classes6L : List (L6F1.Diagram × ℕ)
+   := have y :=
+  have y :=
+    have y :=
+      have y :=
+        have y :=
+          [L6CheckK.F1.Reps.R23.r185, L6CheckK.F1.Reps.R23.r186, L6CheckK.F1.Reps.R23.r187, L6CheckK.F1.Reps.R23.r188, L6CheckK.F1.Reps.R23.r189,
+            L6CheckK.F1.Reps.R23.r190];
+        L6CheckK.F1.Reps.R22.r179 ::
+          L6CheckK.F1.Reps.R22.r180 :: L6CheckK.F1.Reps.R22.r181 :: L6CheckK.F1.Reps.R22.r182 :: L6CheckK.F1.Reps.R22.r183 :: L6CheckK.F1.Reps.R23.r184 :: y;
+      have y :=
+        L6CheckK.F1.Reps.R21.r173 ::
+          L6CheckK.F1.Reps.R21.r174 :: L6CheckK.F1.Reps.R21.r175 :: L6CheckK.F1.Reps.R22.r176 :: L6CheckK.F1.Reps.R22.r177 :: L6CheckK.F1.Reps.R22.r178 :: y;
+      L6CheckK.F1.Reps.R20.r167 ::
+        L6CheckK.F1.Reps.R21.r168 :: L6CheckK.F1.Reps.R21.r169 :: L6CheckK.F1.Reps.R21.r170 :: L6CheckK.F1.Reps.R21.r171 :: L6CheckK.F1.Reps.R21.r172 :: y;
+    have y :=
+      have y :=
+        L6CheckK.F1.Reps.R20.r161 ::
+          L6CheckK.F1.Reps.R20.r162 :: L6CheckK.F1.Reps.R20.r163 :: L6CheckK.F1.Reps.R20.r164 :: L6CheckK.F1.Reps.R20.r165 :: L6CheckK.F1.Reps.R20.r166 :: y;
+      L6CheckK.F1.Reps.R19.r155 ::
+        L6CheckK.F1.Reps.R19.r156 :: L6CheckK.F1.Reps.R19.r157 :: L6CheckK.F1.Reps.R19.r158 :: L6CheckK.F1.Reps.R19.r159 :: L6CheckK.F1.Reps.R20.r160 :: y;
+    have y :=
+      L6CheckK.F1.Reps.R18.r149 ::
+        L6CheckK.F1.Reps.R18.r150 :: L6CheckK.F1.Reps.R18.r151 :: L6CheckK.F1.Reps.R19.r152 :: L6CheckK.F1.Reps.R19.r153 :: L6CheckK.F1.Reps.R19.r154 :: y;
+    L6CheckK.F1.Reps.R17.r143 ::
+      L6CheckK.F1.Reps.R18.r144 :: L6CheckK.F1.Reps.R18.r145 :: L6CheckK.F1.Reps.R18.r146 :: L6CheckK.F1.Reps.R18.r147 :: L6CheckK.F1.Reps.R18.r148 :: y;
+  have y :=
+    have y :=
+      have y :=
+        L6CheckK.F1.Reps.R17.r137 ::
+          L6CheckK.F1.Reps.R17.r138 :: L6CheckK.F1.Reps.R17.r139 :: L6CheckK.F1.Reps.R17.r140 :: L6CheckK.F1.Reps.R17.r141 :: L6CheckK.F1.Reps.R17.r142 :: y;
+      L6CheckK.F1.Reps.R16.r131 ::
+        L6CheckK.F1.Reps.R16.r132 :: L6CheckK.F1.Reps.R16.r133 :: L6CheckK.F1.Reps.R16.r134 :: L6CheckK.F1.Reps.R16.r135 :: L6CheckK.F1.Reps.R17.r136 :: y;
+    have y :=
+      L6CheckK.F1.Reps.R15.r125 ::
+        L6CheckK.F1.Reps.R15.r126 :: L6CheckK.F1.Reps.R15.r127 :: L6CheckK.F1.Reps.R16.r128 :: L6CheckK.F1.Reps.R16.r129 :: L6CheckK.F1.Reps.R16.r130 :: y;
+    L6CheckK.F1.Reps.R14.r119 ::
+      L6CheckK.F1.Reps.R15.r120 :: L6CheckK.F1.Reps.R15.r121 :: L6CheckK.F1.Reps.R15.r122 :: L6CheckK.F1.Reps.R15.r123 :: L6CheckK.F1.Reps.R15.r124 :: y;
+  have y :=
+    have y :=
+      L6CheckK.F1.Reps.R14.r113 ::
+        L6CheckK.F1.Reps.R14.r114 :: L6CheckK.F1.Reps.R14.r115 :: L6CheckK.F1.Reps.R14.r116 :: L6CheckK.F1.Reps.R14.r117 :: L6CheckK.F1.Reps.R14.r118 :: y;
+    L6CheckK.F1.Reps.R13.r107 ::
+      L6CheckK.F1.Reps.R13.r108 :: L6CheckK.F1.Reps.R13.r109 :: L6CheckK.F1.Reps.R13.r110 :: L6CheckK.F1.Reps.R13.r111 :: L6CheckK.F1.Reps.R14.r112 :: y;
+  have y :=
+    L6CheckK.F1.Reps.R12.r101 ::
+      L6CheckK.F1.Reps.R12.r102 :: L6CheckK.F1.Reps.R12.r103 :: L6CheckK.F1.Reps.R13.r104 :: L6CheckK.F1.Reps.R13.r105 :: L6CheckK.F1.Reps.R13.r106 :: y;
+  L6CheckK.F1.Reps.R11.r95 ::
+    L6CheckK.F1.Reps.R12.r96 :: L6CheckK.F1.Reps.R12.r97 :: L6CheckK.F1.Reps.R12.r98 :: L6CheckK.F1.Reps.R12.r99 :: L6CheckK.F1.Reps.R12.r100 :: y;
+have y :=
+  have y :=
+    have y :=
+      have y :=
+        L6CheckK.F1.Reps.R11.r89 ::
+          L6CheckK.F1.Reps.R11.r90 :: L6CheckK.F1.Reps.R11.r91 :: L6CheckK.F1.Reps.R11.r92 :: L6CheckK.F1.Reps.R11.r93 :: L6CheckK.F1.Reps.R11.r94 :: y;
+      L6CheckK.F1.Reps.R10.r83 ::
+        L6CheckK.F1.Reps.R10.r84 :: L6CheckK.F1.Reps.R10.r85 :: L6CheckK.F1.Reps.R10.r86 :: L6CheckK.F1.Reps.R10.r87 :: L6CheckK.F1.Reps.R11.r88 :: y;
+    have y :=
+      L6CheckK.F1.Reps.R9.r77 ::
+        L6CheckK.F1.Reps.R9.r78 :: L6CheckK.F1.Reps.R9.r79 :: L6CheckK.F1.Reps.R10.r80 :: L6CheckK.F1.Reps.R10.r81 :: L6CheckK.F1.Reps.R10.r82 :: y;
+    L6CheckK.F1.Reps.R8.r71 :: L6CheckK.F1.Reps.R9.r72 :: L6CheckK.F1.Reps.R9.r73 :: L6CheckK.F1.Reps.R9.r74 :: L6CheckK.F1.Reps.R9.r75 :: L6CheckK.F1.Reps.R9.r76 :: y;
+  have y :=
+    have y :=
+      L6CheckK.F1.Reps.R8.r65 :: L6CheckK.F1.Reps.R8.r66 :: L6CheckK.F1.Reps.R8.r67 :: L6CheckK.F1.Reps.R8.r68 :: L6CheckK.F1.Reps.R8.r69 :: L6CheckK.F1.Reps.R8.r70 :: y;
+    L6CheckK.F1.Reps.R7.r59 :: L6CheckK.F1.Reps.R7.r60 :: L6CheckK.F1.Reps.R7.r61 :: L6CheckK.F1.Reps.R7.r62 :: L6CheckK.F1.Reps.R7.r63 :: L6CheckK.F1.Reps.R8.r64 :: y;
+  have y :=
+    L6CheckK.F1.Reps.R6.r53 :: L6CheckK.F1.Reps.R6.r54 :: L6CheckK.F1.Reps.R6.r55 :: L6CheckK.F1.Reps.R7.r56 :: L6CheckK.F1.Reps.R7.r57 :: L6CheckK.F1.Reps.R7.r58 :: y;
+  L6CheckK.F1.Reps.R5.r47 :: L6CheckK.F1.Reps.R6.r48 :: L6CheckK.F1.Reps.R6.r49 :: L6CheckK.F1.Reps.R6.r50 :: L6CheckK.F1.Reps.R6.r51 :: L6CheckK.F1.Reps.R6.r52 :: y;
+have y :=
+  have y :=
+    have y :=
+      L6CheckK.F1.Reps.R5.r41 :: L6CheckK.F1.Reps.R5.r42 :: L6CheckK.F1.Reps.R5.r43 :: L6CheckK.F1.Reps.R5.r44 :: L6CheckK.F1.Reps.R5.r45 :: L6CheckK.F1.Reps.R5.r46 :: y;
+    L6CheckK.F1.Reps.R4.r35 :: L6CheckK.F1.Reps.R4.r36 :: L6CheckK.F1.Reps.R4.r37 :: L6CheckK.F1.Reps.R4.r38 :: L6CheckK.F1.Reps.R4.r39 :: L6CheckK.F1.Reps.R5.r40 :: y;
+  have y :=
+    L6CheckK.F1.Reps.R3.r29 :: L6CheckK.F1.Reps.R3.r30 :: L6CheckK.F1.Reps.R3.r31 :: L6CheckK.F1.Reps.R4.r32 :: L6CheckK.F1.Reps.R4.r33 :: L6CheckK.F1.Reps.R4.r34 :: y;
+  L6CheckK.F1.Reps.R2.r23 :: L6CheckK.F1.Reps.R3.r24 :: L6CheckK.F1.Reps.R3.r25 :: L6CheckK.F1.Reps.R3.r26 :: L6CheckK.F1.Reps.R3.r27 :: L6CheckK.F1.Reps.R3.r28 :: y;
+have y :=
+  have y :=
+    L6CheckK.F1.Reps.R2.r17 :: L6CheckK.F1.Reps.R2.r18 :: L6CheckK.F1.Reps.R2.r19 :: L6CheckK.F1.Reps.R2.r20 :: L6CheckK.F1.Reps.R2.r21 :: L6CheckK.F1.Reps.R2.r22 :: y;
+  L6CheckK.F1.Reps.R1.r11 :: L6CheckK.F1.Reps.R1.r12 :: L6CheckK.F1.Reps.R1.r13 :: L6CheckK.F1.Reps.R1.r14 :: L6CheckK.F1.Reps.R1.r15 :: L6CheckK.F1.Reps.R2.r16 :: y;
+have y := L6CheckK.F1.Reps.R0.r5 :: L6CheckK.F1.Reps.R0.r6 :: L6CheckK.F1.Reps.R0.r7 :: L6CheckK.F1.Reps.R1.r8 :: L6CheckK.F1.Reps.R1.r9 :: L6CheckK.F1.Reps.R1.r10 :: y;
+L6CheckK.F1.Reps.R0.r0 :: L6CheckK.F1.Reps.R0.r1 :: L6CheckK.F1.Reps.R0.r2 :: L6CheckK.F1.Reps.R0.r3 :: L6CheckK.F1.Reps.R0.r4 :: y
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r0 : L6F1.Diagram × ℕ
+   := ({ e := 33816576, zc := 24, wc := 36 }, 90)
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r1 : L6F1.Diagram × ℕ
+   := ({ e := 42205184, zc := 24, wc := 38 }, 360)
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r2 : L6F1.Diagram × ℕ
+   := ({ e := 44302336, zc := 24, wc := 39 }, 120)
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r3 : L6F1.Diagram × ℕ
+   := ({ e := 1007419392, zc := 0, wc := 0 }, 20)
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r4 : L6F1.Diagram × ℕ
+   := ({ e := 1024196608, zc := 60, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r5 : L6F1.Diagram × ℕ
+   := ({ e := 1028390912, zc := 62, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r6 : L6F1.Diagram × ℕ
+   := ({ e := 1029439488, zc := 63, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r7 : L6F1.Diagram × ℕ
+   := ({ e := 10813440, zc := 28, wc := 35 }, 180)
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r10 : L6F1.Diagram × ℕ
+   := ({ e := 1011679232, zc := 62, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r11 : L6F1.Diagram × ℕ
+   := ({ e := 1012727808, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r12 : L6F1.Diagram × ℕ
+   := ({ e := 186531840, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r13 : L6F1.Diagram × ℕ
+   := ({ e := 29245440, zc := 63, wc := 63 }, 360)
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r14 : L6F1.Diagram × ℕ
+   := ({ e := 8717312, zc := 0, wc := 34 }, 120)
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r15 : L6F1.Diagram × ℕ
+   := ({ e := 8717312, zc := 24, wc := 34 }, 360)
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r8 : L6F1.Diagram × ℕ
+   := ({ e := 101253120, zc := 60, wc := 60 }, 90)
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r9 : L6F1.Diagram × ℕ
+   := ({ e := 1011679232, zc := 6, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r80 : L6F1.Diagram × ℕ
+   := ({ e := 631284736, zc := 0, wc := 18 }, 720)
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r81 : L6F1.Diagram × ℕ
+   := ({ e := 631284736, zc := 12, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r82 : L6F1.Diagram × ℕ
+   := ({ e := 631284736, zc := 12, wc := 18 }, 720)
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r83 : L6F1.Diagram × ℕ
+   := ({ e := 28632064, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r84 : L6F1.Diagram × ℕ
+   := ({ e := 1057950720, zc := 0, wc := 0 }, 15)
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r85 : L6F1.Diagram × ℕ
+   := ({ e := 1062145024, zc := 62, wc := 0 }, 240)
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r86 : L6F1.Diagram × ℕ
+   := ({ e := 6228992, zc := 35, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r87 : L6F1.Diagram × ℕ
+   := ({ e := 274664448, zc := 35, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r88 : L6F1.Diagram × ℕ
+   := ({ e := 274664448, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r89 : L6F1.Diagram × ℕ
+   := ({ e := 1063193600, zc := 63, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r90 : L6F1.Diagram × ℕ
+   := ({ e := 1059015680, zc := 3, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r91 : L6F1.Diagram × ℕ
+   := ({ e := 1059015680, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r92 : L6F1.Diagram × ℕ
+   := ({ e := 6245376, zc := 33, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r93 : L6F1.Diagram × ℕ
+   := ({ e := 6245376, zc := 29, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r94 : L6F1.Diagram × ℕ
+   := ({ e := 6245376, zc := 35, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r95 : L6F1.Diagram × ℕ
+   := ({ e := 6245376, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r100 : L6F1.Diagram × ℕ
+   := ({ e := 256924672, zc := 0, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r101 : L6F1.Diagram × ℕ
+   := ({ e := 256924672, zc := 18, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r102 : L6F1.Diagram × ℕ
+   := ({ e := 256924672, zc := 46, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r103 : L6F1.Diagram × ℕ
+   := ({ e := 256924672, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r96 : L6F1.Diagram × ℕ
+   := ({ e := 274680832, zc := 33, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r97 : L6F1.Diagram × ℕ
+   := ({ e := 274680832, zc := 61, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r98 : L6F1.Diagram × ℕ
+   := ({ e := 274680832, zc := 35, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r99 : L6F1.Diagram × ℕ
+   := ({ e := 274680832, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r104 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 0, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r105 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 60, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r106 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 18, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r107 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 46, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r108 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 62, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r109 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r110 : L6F1.Diagram × ℕ
+   := ({ e := 257989632, zc := 63, wc := 63 }, 360)
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r111 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 0, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r112 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 12, wc := 0 }, 1440)
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r113 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 14, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r114 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 53, wc := 0 }, 1440)
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r115 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r116 : L6F1.Diagram × ℕ
+   := ({ e := 168921344, zc := 63, wc := 30 }, 720)
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r117 : L6F1.Diagram × ℕ
+   := ({ e := 27400448, zc := 63, wc := 63 }, 360)
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r118 : L6F1.Diagram × ℕ
+   := ({ e := 27924736, zc := 63, wc := 63 }, 720)
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r119 : L6F1.Diagram × ℕ
+   := ({ e := 14883072, zc := 63, wc := 63 }, 360)
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r120 : L6F1.Diagram × ℕ
+   := ({ e := 11737344, zc := 63, wc := 63 }, 720)
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r121 : L6F1.Diagram × ℕ
+   := ({ e := 28514560, zc := 63, wc := 63 }, 720)
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r122 : L6F1.Diagram × ℕ
+   := ({ e := 18913536, zc := 63, wc := 63 }, 120)
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r123 : L6F1.Diagram × ℕ
+   := ({ e := 816920832, zc := 63, wc := 63 }, 720)
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r124 : L6F1.Diagram × ℕ
+   := ({ e := 2442512, zc := 0, wc := 33 }, 30)
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r125 : L6F1.Diagram × ℕ
+   := ({ e := 2442512, zc := 24, wc := 33 }, 180)
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r126 : L6F1.Diagram × ℕ
+   := ({ e := 2442512, zc := 28, wc := 33 }, 120)
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r127 : L6F1.Diagram × ℕ
+   := ({ e := 2442512, zc := 30, wc := 33 }, 30)
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r128 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 0, wc := 0 }, 20)
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r129 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 0, wc := 48 }, 120)
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r130 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 0, wc := 49 }, 40)
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r131 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 12, wc := 48 }, 180)
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r132 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 12, wc := 49 }, 120)
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r133 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 14, wc := 49 }, 20)
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r134 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 0, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r135 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 0, wc := 17 }, 360)
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r136 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 12, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r137 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 12, wc := 17 }, 360)
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r138 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 10, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r139 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 10, wc := 17 }, 720)
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r140 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 14, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r141 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 14, wc := 17 }, 360)
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r142 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 0, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r143 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 0, wc := 17 }, 120)
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r144 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 12, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r145 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 12, wc := 17 }, 360)
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r146 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 14, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r147 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 14, wc := 17 }, 120)
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r148 : L6F1.Diagram × ℕ
+   := ({ e := 808465680, zc := 0, wc := 0 }, 40)
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r149 : L6F1.Diagram × ℕ
+   := ({ e := 808465680, zc := 12, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r150 : L6F1.Diagram × ℕ
+   := ({ e := 808465680, zc := 14, wc := 0 }, 40)
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r151 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 0, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r152 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 12, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r153 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 6, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r154 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 14, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r155 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 57, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r156 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 61, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r157 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r158 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 0, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r159 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 12, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r16 : L6F1.Diagram × ℕ
+   := ({ e := 8717312, zc := 28, wc := 34 }, 120)
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r17 : L6F1.Diagram × ℕ
+   := ({ e := 10814464, zc := 0, wc := 35 }, 120)
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r18 : L6F1.Diagram × ℕ
+   := ({ e := 10814464, zc := 24, wc := 35 }, 360)
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r19 : L6F1.Diagram × ℕ
+   := ({ e := 10814464, zc := 28, wc := 35 }, 120)
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r20 : L6F1.Diagram × ℕ
+   := ({ e := 2114560, zc := 30, wc := 33 }, 90)
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r21 : L6F1.Diagram × ℕ
+   := ({ e := 2376704, zc := 6, wc := 33 }, 360)
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r22 : L6F1.Diagram × ℕ
+   := ({ e := 2376704, zc := 30, wc := 33 }, 360)
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r23 : L6F1.Diagram × ℕ
+   := ({ e := 672678912, zc := 63, wc := 0 }, 240)
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r160 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 10, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r161 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 14, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r162 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 57, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r163 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 61, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r164 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r165 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 0, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r166 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 12, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r167 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 14, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r168 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 57, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r169 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 61, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r170 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 63, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r171 : L6F1.Diagram × ℕ
+   := ({ e := 23369808, zc := 0, wc := 63 }, 120)
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r172 : L6F1.Diagram × ℕ
+   := ({ e := 23369808, zc := 30, wc := 63 }, 360)
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r173 : L6F1.Diagram × ℕ
+   := ({ e := 23369808, zc := 63, wc := 63 }, 120)
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r174 : L6F1.Diagram × ℕ
+   := ({ e := 1010577616, zc := 6, wc := 0 }, 30)
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r175 : L6F1.Diagram × ℕ
+   := ({ e := 1027354832, zc := 6, wc := 0 }, 240)
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r176 : L6F1.Diagram × ℕ
+   := ({ e := 1027354832, zc := 63, wc := 0 }, 240)
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r177 : L6F1.Diagram × ℕ
+   := ({ e := 1031549136, zc := 0, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r178 : L6F1.Diagram × ℕ
+   := ({ e := 1031549136, zc := 6, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r179 : L6F1.Diagram × ℕ
+   := ({ e := 1031549136, zc := 61, wc := 0 }, 240)
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r180 : L6F1.Diagram × ℕ
+   := ({ e := 1031549136, zc := 63, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r181 : L6F1.Diagram × ℕ
+   := ({ e := 1070583600, zc := 0, wc := 0 }, 6)
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r182 : L6F1.Diagram × ℕ
+   := ({ e := 1071632176, zc := 63, wc := 0 }, 60)
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r183 : L6F1.Diagram × ℕ
+   := ({ e := 808468272, zc := 0, wc := 0 }, 10)
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r184 : L6F1.Diagram × ℕ
+   := ({ e := 875577136, zc := 0, wc := 0 }, 180)
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r185 : L6F1.Diagram × ℕ
+   := ({ e := 875577136, zc := 63, wc := 0 }, 180)
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r186 : L6F1.Diagram × ℕ
+   := ({ e := 825507632, zc := 0, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r187 : L6F1.Diagram × ℕ
+   := ({ e := 825507632, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r188 : L6F1.Diagram × ℕ
+   := ({ e := 812728176, zc := 0, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r189 : L6F1.Diagram × ℕ
+   := ({ e := 812728176, zc := 63, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r190 : L6F1.Diagram × ℕ
+   := ({ e := 1073741823, zc := 0, wc := 0 }, 1)
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r24 : L6F1.Diagram × ℕ
+   := ({ e := 1008485376, zc := 7, wc := 0 }, 240)
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r25 : L6F1.Diagram × ℕ
+   := ({ e := 1008485376, zc := 63, wc := 0 }, 240)
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r26 : L6F1.Diagram × ℕ
+   := ({ e := 2442240, zc := 18, wc := 33 }, 360)
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r27 : L6F1.Diagram × ℕ
+   := ({ e := 2442240, zc := 26, wc := 33 }, 720)
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r28 : L6F1.Diagram × ℕ
+   := ({ e := 2442240, zc := 30, wc := 33 }, 360)
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r29 : L6F1.Diagram × ℕ
+   := ({ e := 629179392, zc := 0, wc := 0 }, 180)
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r30 : L6F1.Diagram × ℕ
+   := ({ e := 629179392, zc := 0, wc := 18 }, 360)
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r31 : L6F1.Diagram × ℕ
+   := ({ e := 629179392, zc := 12, wc := 18 }, 180)
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r32 : L6F1.Diagram × ℕ
+   := ({ e := 613450752, zc := 5, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r33 : L6F1.Diagram × ℕ
+   := ({ e := 613450752, zc := 5, wc := 18 }, 720)
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r34 : L6F1.Diagram × ℕ
+   := ({ e := 148669440, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r35 : L6F1.Diagram × ℕ
+   := ({ e := 41714688, zc := 63, wc := 63 }, 720)
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r36 : L6F1.Diagram × ℕ
+   := ({ e := 547718144, zc := 0, wc := 33 }, 720)
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r37 : L6F1.Diagram × ℕ
+   := ({ e := 547718144, zc := 0, wc := 35 }, 720)
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r38 : L6F1.Diagram × ℕ
+   := ({ e := 547718144, zc := 12, wc := 33 }, 720)
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r39 : L6F1.Diagram × ℕ
+   := ({ e := 547718144, zc := 12, wc := 35 }, 720)
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r40 : L6F1.Diagram × ℕ
+   := ({ e := 817939456, zc := 12, wc := 0 }, 120)
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r41 : L6F1.Diagram × ℕ
+   := ({ e := 885048320, zc := 12, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r42 : L6F1.Diagram × ℕ
+   := ({ e := 885048320, zc := 62, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r43 : L6F1.Diagram × ℕ
+   := ({ e := 901825536, zc := 0, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r44 : L6F1.Diagram × ℕ
+   := ({ e := 901825536, zc := 12, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r45 : L6F1.Diagram × ℕ
+   := ({ e := 901825536, zc := 58, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r46 : L6F1.Diagram × ℕ
+   := ({ e := 901825536, zc := 62, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r47 : L6F1.Diagram × ℕ
+   := ({ e := 818988032, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r48 : L6F1.Diagram × ℕ
+   := ({ e := 886096896, zc := 5, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r49 : L6F1.Diagram × ℕ
+   := ({ e := 886096896, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r50 : L6F1.Diagram × ℕ
+   := ({ e := 902874112, zc := 51, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r51 : L6F1.Diagram × ℕ
+   := ({ e := 902874112, zc := 59, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r52 : L6F1.Diagram × ℕ
+   := ({ e := 902874112, zc := 63, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r53 : L6F1.Diagram × ℕ
+   := ({ e := 820036608, zc := 12, wc := 51 }, 360)
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r54 : L6F1.Diagram × ℕ
+   := ({ e := 819250176, zc := 5, wc := 0 }, 1440)
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r55 : L6F1.Diagram × ℕ
+   := ({ e := 819250176, zc := 13, wc := 0 }, 1440)
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r56 : L6F1.Diagram × ℕ
+   := ({ e := 819250176, zc := 63, wc := 0 }, 1440)
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r57 : L6F1.Diagram × ℕ
+   := ({ e := 305710080, zc := 63, wc := 63 }, 720)
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r58 : L6F1.Diagram × ℕ
+   := ({ e := 41468928, zc := 63, wc := 63 }, 1440)
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r59 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 9, wc := 0 }, 1440)
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r60 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 13, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r61 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 51, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r62 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 59, wc := 0 }, 1440)
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r63 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 63, wc := 0 }, 720)
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r64 : L6F1.Diagram × ℕ
+   := ({ e := 6329344, zc := 63, wc := 51 }, 180)
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r65 : L6F1.Diagram × ℕ
+   := ({ e := 40408064, zc := 63, wc := 63 }, 720)
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r66 : L6F1.Diagram × ℕ
+   := ({ e := 41473024, zc := 63, wc := 63 }, 720)
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r67 : L6F1.Diagram × ℕ
+   := ({ e := 10527744, zc := 12, wc := 0 }, 90)
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r68 : L6F1.Diagram × ℕ
+   := ({ e := 10527744, zc := 12, wc := 34 }, 360)
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r69 : L6F1.Diagram × ℕ
+   := ({ e := 10527744, zc := 12, wc := 51 }, 90)
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r70 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 0 }, 180)
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r71 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 48 }, 180)
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r72 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 34 }, 720)
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r73 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 50 }, 360)
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r74 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 51 }, 180)
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r75 : L6F1.Diagram × ℕ
+   := ({ e := 94413824, zc := 0, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r76 : L6F1.Diagram × ℕ
+   := ({ e := 94413824, zc := 0, wc := 18 }, 720)
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r77 : L6F1.Diagram × ℕ
+   := ({ e := 94413824, zc := 12, wc := 0 }, 360)
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r78 : L6F1.Diagram × ℕ
+   := ({ e := 94413824, zc := 12, wc := 18 }, 720)
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r79 : L6F1.Diagram × ℕ
+   := ({ e := 631284736, zc := 0, wc := 0 }, 360)
+## L6E12.Bridge.CC6HahnQV1 | inductive | L6E12.Bridge.LaurentPres : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → (q : ℕ) → 0 < q → Type
+## L6E12.Bridge.CC6HahnQV1 | constructor | L6E12.Bridge.LaurentPres.mk : {m : Fin 6 → ℝ} →
+  {G : CC6Full.Germ 6 m} →
+    {q : ℕ} →
+      {hq : 0 < q} →
+        (zL wL : Fin 6 → LaurentSeries ℂ) →
+          (pL : Fin 6 → Fin 6 → LaurentSeries ℂ) →
+            (∀ (i : Fin 6), G.z i = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (zL i)) →
+              (∀ (i : Fin 6), G.w i = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (wL i)) →
+                (∀ (i j : Fin 6), G.p i j = (Smale6AllMasses.Open34Closures.hahnEmbQ q hq) (pL i j)) → L6E12.Bridge.LaurentPres G q hq
+## L6F1.Rules | inductive | L6F1.Diagram : Type
+## L6F1.Rules | def | L6F1.Diagram.e : L6F1.Diagram → ℕ
+   := fun self ↦ self.1
+## L6F1.Rules | constructor | L6F1.Diagram.mk : ℕ → ℕ → ℕ → L6F1.Diagram
+## L6F1.Rules | def | L6F1.Diagram.wc : L6F1.Diagram → ℕ
+   := fun self ↦ self.3
+## L6F1.Rules | def | L6F1.Diagram.zc : L6F1.Diagram → ℕ
+   := fun self ↦ self.2
+## L6F1.Rules | def | L6F1.bit : ℕ → ℕ → Bool
+   := fun c k ↦ c / 2 ^ k % 2 == 1
+## L6F1.Rules | def | L6F1.circled : ℕ → ℕ → Bool
+   := fun c k ↦ L6F1.bit c k
+## L6F1.Rules | def | L6F1.digit : ℕ → ℕ → ℕ
+   := fun e i ↦ e / 4 ^ i % 4
+## L6F1.Rules | def | L6F1.instInhabitedDiagram : Inhabited L6F1.Diagram
+   := { default := L6F1.instInhabitedDiagram.default }
+## L6F1.Rules | def | L6F1.instInhabitedDiagram.default : L6F1.Diagram
+   := { e := Inhabited.default, zc := Inhabited.default, wc := Inhabited.default }
+## L6F1.Rules | def | L6F1.kind : ℕ → ℕ → ℕ → ℕ
+   := fun e a b ↦ if a = b then 0 else L6F1.digit e (L6F1.ppos a b)
+## L6F1.Rules | def | L6F1.pos : ℕ → ℕ → ℕ
+   := fun a b ↦ b * (b - 1) / 2 + a
+## L6F1.Rules | def | L6F1.ppos : ℕ → ℕ → ℕ
+   := fun a b ↦ if a < b then L6F1.pos a b else L6F1.pos b a
+## L6F1.Rules | def | L6F1.wStroke : ℕ → ℕ → ℕ → Bool
+   := fun e a b ↦ L6F1.kind e a b == 2 || L6F1.kind e a b == 3
+## L6F1.Rules | def | L6F1.zStroke : ℕ → ℕ → ℕ → Bool
+   := fun e a b ↦ L6F1.kind e a b == 1 || L6F1.kind e a b == 3
+## L6F2.Search | inductive | L6.F2.Diag : Type
+## L6F2.Search | constructor | L6.F2.Diag.mk : Array Bool → Array Bool → Array Bool → Array Bool → L6.F2.Diag
+## L6F2.Search | def | L6.F2.Diag.ofF1 : L6F1.Diagram → L6.F2.Diag
+   := fun d ↦
+  {
+    zs :=
+      Array.ofFn fun i ↦
+        have k := ↑i / 6;
+        have l := ↑i % 6;
+        Decidable.decide (k < l) && L6F1.zStroke d.e k l,
+    ws :=
+      Array.ofFn fun i ↦
+        have k := ↑i / 6;
+        have l := ↑i % 6;
+        Decidable.decide (k < l) && L6F1.wStroke d.e k l,
+    zc := Array.ofFn fun k ↦ L6F1.circled d.zc ↑k, wc := Array.ofFn fun k ↦ L6F1.circled d.wc ↑k }
+## L6F2.Search | def | L6.F2.Diag.wc : L6.F2.Diag → Array Bool
+   := fun self ↦ self.4
+## L6F2.Search | def | L6.F2.Diag.ws : L6.F2.Diag → Array Bool
+   := fun self ↦ self.2
+## L6F2.Search | def | L6.F2.Diag.wstroke : L6.F2.Diag → ℕ → ℕ → Bool
+   := fun D k l ↦ D.ws[6 * Min.min k l + Max.max k l]!
+## L6F2.Search | def | L6.F2.Diag.zc : L6.F2.Diag → Array Bool
+   := fun self ↦ self.3
+## L6F2.Search | def | L6.F2.Diag.zs : L6.F2.Diag → Array Bool
+   := fun self ↦ self.1
+## L6F2.Search | def | L6.F2.Diag.zstroke : L6.F2.Diag → ℕ → ℕ → Bool
+   := fun D k l ↦ D.zs[6 * Min.min k l + Max.max k l]!
+## L6F2.Search | inductive | L6.F2.IdName : Type
+## L6F2.Search | constructor | L6.F2.IdName.I : L6.F2.IdName
+## L6F2.Search | constructor | L6.F2.IdName.S : Bool → ℕ → L6.F2.IdName
+## L6F2.Search | constructor | L6.F2.IdName.U : L6.F2.IdName
+## L6F2.Search | def | L6.F2.IdName.casesOn : {motive : L6.F2.IdName → Sort u} →
+  (t : L6.F2.IdName) → ((colour : Bool) → (i : ℕ) → motive (L6.F2.IdName.S colour i)) → motive L6.F2.IdName.U → motive L6.F2.IdName.I → motive t
+   := fun {motive} t S U I ↦ L6.F2.IdName.rec (fun colour i ↦ S colour i) U I t
+## L6F2.Search | recursor | L6.F2.IdName.rec : {motive : L6.F2.IdName → Sort u} →
+  ((colour : Bool) → (i : ℕ) → motive (L6.F2.IdName.S colour i)) → motive L6.F2.IdName.U → motive L6.F2.IdName.I → (t : L6.F2.IdName) → motive t
+## L6F2.Search | inductive | L6.F2.Label : Type
+## L6F2.Search | constructor | L6.F2.Label.E : L6.F2.Label
+## L6F2.Search | def | L6.F2.Label.casesOn : {motive : L6.F2.Label → Sort u} →
+  (t : L6.F2.Label) →
+    ((i : ℕ) → motive (L6.F2.Label.pos i)) →
+      ((i j : ℕ) → motive (L6.F2.Label.cross i j)) →
+        motive L6.F2.Label.E → ((k l : ℕ) → motive (L6.F2.Label.delta k l)) → ((k l : ℕ) → motive (L6.F2.Label.zw k l)) → motive t
+   := fun {motive} t pos cross E delta zw ↦ L6.F2.Label.rec (fun i ↦ pos i) (fun i j ↦ cross i j) E (fun k l ↦ delta k l) (fun k l ↦ zw k l) t
+## L6F2.Search | constructor | L6.F2.Label.cross : ℕ → ℕ → L6.F2.Label
+## L6F2.Search | def | L6.F2.Label.ctorIdx : L6.F2.Label → ℕ
+   := fun x ↦ L6.F2.Label.casesOn x (fun i ↦ 0) (fun i j ↦ 1) 2 (fun k l ↦ 3) fun k l ↦ 4
+## L6F2.Search | constructor | L6.F2.Label.delta : ℕ → ℕ → L6.F2.Label
+## L6F2.Search | constructor | L6.F2.Label.pos : ℕ → L6.F2.Label
+## L6F2.Search | recursor | L6.F2.Label.rec : {motive : L6.F2.Label → Sort u} →
+  ((i : ℕ) → motive (L6.F2.Label.pos i)) →
+    ((i j : ℕ) → motive (L6.F2.Label.cross i j)) →
+      motive L6.F2.Label.E → ((k l : ℕ) → motive (L6.F2.Label.delta k l)) → ((k l : ℕ) → motive (L6.F2.Label.zw k l)) → (t : L6.F2.Label) → motive t
+## L6F2.Search | constructor | L6.F2.Label.zw : ℕ → ℕ → L6.F2.Label
+## L6F2.Search | def | L6.F2.instInhabitedLabel : Inhabited L6.F2.Label
+   := { default := L6.F2.instInhabitedLabel.default }
+## L6F2.Search | def | L6.F2.instInhabitedLabel.default : L6.F2.Label
+   := L6.F2.Label.pos Inhabited.default
+## L6F2.Search | def | L6.F2.pairs6 : Array (ℕ × ℕ)
+   := #[(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5), (2, 3), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5)]
+## L6F2S.Basic | def | L6.F2S.O : ℕ
+   := 6
+## L6F2S.Basic | inductive | L6.F2S.TS : Type
+## L6F2S.Basic | def | L6.F2S.TS.classes : L6.F2S.TS → ℕ → List ℕ
+   := fun T S ↦ List.map T.leafClass (List.filter (fun p ↦ T.lrep p == p) (L6.F2S.toList S))
+## L6F2S.Basic | def | L6.F2S.TS.lca : L6.F2S.TS → ℕ → ℕ → Option ℕ
+   := fun T p q ↦
+  List.foldl
+    (fun acc C ↦
+      if (L6.F2S.mem p C && L6.F2S.mem q C) = Bool.true then
+        match acc with
+        | Option.none => Option.some C
+        | Option.some D => if L6.F2S.subset C D = Bool.true then Option.some C else Option.some D
+      else acc)
+    Option.none T.nodes
+## L6F2S.Basic | def | L6.F2S.TS.lca.match_1 : (motive : Option ℕ → Sort u_1) → (acc : Option ℕ) → (Unit → motive Option.none) → ((D : ℕ) → motive (Option.some D)) → motive acc
+   := fun motive acc h_1 h_2 ↦ Option.casesOn acc (h_1 ()) fun val ↦ h_2 val
+## L6F2S.Basic | def | L6.F2S.TS.leafClass : L6.F2S.TS → ℕ → ℕ
+   := fun T p ↦
+  match T.leafO with
+  | Option.some k => if (p == L6.F2S.O || p == k) = Bool.true then L6.F2S.single L6.F2S.O ||| L6.F2S.single k else L6.F2S.single p
+  | Option.none => L6.F2S.single p
+## L6F2S.Basic | def | L6.F2S.TS.leafClass.match_1 : (motive : Option ℕ → Sort u_1) → (x : Option ℕ) → ((k : ℕ) → motive (Option.some k)) → (Unit → motive Option.none) → motive x
+   := fun motive x h_1 h_2 ↦ Option.casesOn x (h_2 ()) fun val ↦ h_1 val
+## L6F2S.Basic | def | L6.F2S.TS.leafO : L6.F2S.TS → Option ℕ
+   := fun self ↦ self.2
+## L6F2S.Basic | def | L6.F2S.TS.lrep : L6.F2S.TS → ℕ → ℕ
+   := fun T p ↦
+  match T.leafO with
+  | Option.some k => if (p == k) = Bool.true then L6.F2S.O else p
+  | Option.none => p
+## L6F2S.Basic | constructor | L6.F2S.TS.mk : List ℕ → Option ℕ → L6.F2S.TS
+## L6F2S.Basic | def | L6.F2S.TS.nodes : L6.F2S.TS → List ℕ
+   := fun self ↦ self.1
+## L6F2S.Basic | def | L6.F2S.TS.sameLeaf : L6.F2S.TS → ℕ → ℕ → Bool
+   := fun T p q ↦ T.lrep p == T.lrep q
+## L6F2S.Basic | def | L6.F2S.mem : ℕ → ℕ → Bool
+   := fun p c ↦ c.testBit p
+## L6F2S.Basic | def | L6.F2S.single : ℕ → ℕ
+   := fun p ↦ 1 <<< p
+## L6F2S.Basic | def | L6.F2S.ssubset : ℕ → ℕ → Bool
+   := fun c d ↦ L6.F2S.subset c d && c != d
+## L6F2S.Basic | def | L6.F2S.subset : ℕ → ℕ → Bool
+   := fun c d ↦ c &&& d == c
+## L6F2S.Basic | def | L6.F2S.toList : ℕ → List ℕ
+   := fun c ↦ List.filter (fun p ↦ L6.F2S.mem p c) (List.range 7)
+## L6F2S.Search | def | L6.F2S.all : ℕ
+   := 127
+## L6F2S.Search | def | L6.F2S.comOk : L6.F2S.TS → ℕ → Bool
+   := fun T S ↦ T.nodes.contains S && Decidable.decide (3 ≤ L6.F2S.numChildren T S S)
+## L6F2S.Search | def | L6.F2S.numChildren : L6.F2S.TS → ℕ → ℕ → ℕ
+   := fun T S C ↦
+  have subs := List.filter (fun D ↦ L6.F2S.ssubset D C) T.nodes;
+  have maxl := List.filter (fun D ↦ !subs.any fun E ↦ L6.F2S.ssubset D E) subs;
+  have lc := List.filter (fun L ↦ L6.F2S.subset L C && !subs.any fun D ↦ L6.F2S.subset L D) (T.classes S);
+  maxl.length + lc.length
+## L6F2S.SearchL | def | L6.F2S.idCode : L6.F2.IdName → ℕ
+   := fun x ↦
+  match x with
+  | L6.F2.IdName.S Bool.true i => i
+  | L6.F2.IdName.S Bool.false i => 6 + i
+  | L6.F2.IdName.U => 12
+  | L6.F2.IdName.I => 13
+## L6F2S.SearchL | def | L6.F2S.idCode.match_1 : (motive : L6.F2.IdName → Sort u_1) →
+  (x : L6.F2.IdName) →
+    ((i : ℕ) → motive (L6.F2.IdName.S Bool.true i)) →
+      ((i : ℕ) → motive (L6.F2.IdName.S Bool.false i)) → (Unit → motive L6.F2.IdName.U) → (Unit → motive L6.F2.IdName.I) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 ↦ L6.F2.IdName.casesOn x (fun colour i ↦ Bool.casesOn colour (h_2 i) (h_1 i)) (h_3 ()) (h_4 ())
+## L6Sound.F2S.Defs | inductive | L6.F2S.Cond : L6.F2.Diag → L6.F2S.ExpTree → L6.F2S.ExpTree → Prop
+## L6Sound.F2S.Defs | constructor | L6.F2S.Cond.mk : ∀ {D : L6.F2.Diag} {Xz Xw : L6.F2S.ExpTree},
+  Xz.Good →
+    Xw.Good →
+      -2 ≤ Xz.h L6.F2S.all →
+        -2 ≤ Xw.h L6.F2S.all →
+          (∀ (k l : ℕ), k < l → l < 6 → Xz.e k l + 3 * Xw.e k l ≤ 4) →
+            (∀ (k l : ℕ), k < l → l < 6 → 3 * Xz.e k l + Xw.e k l ≤ 4) →
+              (∀ (k l : ℕ), k < l → l < 6 → (Xz.e k l + 3 * Xw.e k l = 4 ↔ D.zstroke k l = Bool.true)) →
+                (∀ (k l : ℕ), k < l → l < 6 → (3 * Xz.e k l + Xw.e k l = 4 ↔ D.wstroke k l = Bool.true)) →
+                  (∀ k < 6, if Xz.T.sameLeaf k L6.F2S.O = Bool.true then D.zc[k]! = Bool.false else Xz.e k L6.F2S.O = -2 ↔ D.zc[k]! = Bool.true) →
+                    (∀ k < 6, if Xw.T.sameLeaf k L6.F2S.O = Bool.true then D.wc[k]! = Bool.false else Xw.e k L6.F2S.O = -2 ↔ D.wc[k]! = Bool.true) →
+                      L6.F2S.comOk Xz.T L6.F2S.all = Bool.true →
+                        L6.F2S.comOk Xw.T L6.F2S.all = Bool.true →
+                          (∀ l ∈ L6.F2S.baseExps Xz Xw, L6.F2S.MinTwice l) →
+                            (List.map (fun kl ↦ L6.F2S.xkl Xz Xw kl.1 kl.2) L6.F2.pairs6.toList).sum ≤ 0 → L6.F2S.Cond D Xz Xw
+## L6Sound.F2S.Defs | inductive | L6.F2S.ExpTree : Type
+## L6Sound.F2S.Defs | def | L6.F2S.ExpTree.Good : L6.F2S.ExpTree → Prop
+   := fun X ↦ L6.F2S.WF X.T L6.F2S.all ∧ ∀ C ∈ X.T.nodes, ∀ D ∈ X.T.nodes, L6.F2S.ssubset C D = Bool.true → X.h D < X.h C
+## L6Sound.F2S.Defs | def | L6.F2S.ExpTree.T : L6.F2S.ExpTree → L6.F2S.TS
+   := fun self ↦ self.1
+## L6Sound.F2S.Defs | def | L6.F2S.ExpTree.e : L6.F2S.ExpTree → ℕ → ℕ → ℚ
+   := fun X p q ↦
+  match X.T.lca p q with
+  | Option.some C => X.h C
+  | Option.none => 0
+## L6Sound.F2S.Defs | def | L6.F2S.ExpTree.h : L6.F2S.ExpTree → ℕ → ℚ
+   := fun self ↦ self.2
+## L6Sound.F2S.Defs | constructor | L6.F2S.ExpTree.mk : L6.F2S.TS → (ℕ → ℚ) → L6.F2S.ExpTree
+## L6Sound.F2S.Defs | def | L6.F2S.MinTwice : List ℚ → Prop
+   := fun l ↦ ∃ i j, i < l.length ∧ j < l.length ∧ i ≠ j ∧ l[i]! = l[j]! ∧ ∀ k < l.length, l[i]! ≤ l[k]!
+## L6Sound.F2S.Defs | inductive | L6.F2S.WF : L6.F2S.TS → ℕ → Prop
+## L6Sound.F2S.Defs | constructor | L6.F2S.WF.mk : ∀ {T : L6.F2S.TS} {S : ℕ},
+  S < 128 →
+    L6.F2S.mem L6.F2S.O S = Bool.true →
+      T.nodes.Nodup →
+        (∀ C ∈ T.nodes, L6.F2S.subset C S = Bool.true) →
+          (∀ C ∈ T.nodes, L6.F2S.twoLeaves T C = Bool.true) →
+            (∀ C ∈ T.nodes, ∀ D ∈ T.nodes, L6.F2S.subset C D = Bool.true ∨ L6.F2S.subset D C = Bool.true ∨ C &&& D = 0) →
+              (L6.F2S.twoLeaves T S = Bool.true → S ∈ T.nodes) →
+                (∀ (k : ℕ), T.leafO = Option.some k → k < 6 ∧ L6.F2S.mem k S = Bool.true ∧ ∀ C ∈ T.nodes, L6.F2S.mem L6.F2S.O C = L6.F2S.mem k C) → L6.F2S.WF T S
+## L6Sound.F2S.Defs | def | L6.F2S.argminPos : List ℚ → List ℕ
+   := fun l ↦ List.filter (fun i ↦ Decidable.decide (∀ k < l.length, l[i]! ≤ l[k]!)) (List.range l.length)
+## L6Sound.F2S.Defs | def | L6.F2S.baseExps : L6.F2S.ExpTree → L6.F2S.ExpTree → List (List ℚ)
+   := fun Xz Xw ↦
+  List.map (L6.F2S.bodyExps Xz Xw Bool.true) (List.range 6) ++ List.map (L6.F2S.bodyExps Xz Xw Bool.false) (List.range 6) ++ [L6.F2S.uExps Xz Xw, L6.F2S.iExps Xz Xw]
+## L6Sound.F2S.Defs | def | L6.F2S.bodyExps : L6.F2S.ExpTree → L6.F2S.ExpTree → Bool → ℕ → List ℚ
+   := fun Xz Xw colour i ↦
+  have X := if colour = Bool.true then Xz else Xw;
+  (if X.T.sameLeaf i L6.F2S.O = Bool.true then [] else [X.e i L6.F2S.O]) ++
+    List.map (fun j ↦ if colour = Bool.true then -(Xz.e i j + 3 * Xw.e i j) / 2 else -(3 * Xz.e i j + Xw.e i j) / 2) (List.filter (fun x ↦ x != i) (List.range 6))
+## L6Sound.F2S.Defs | def | L6.F2S.bodyMeta : L6.F2.Diag → Option ℕ → Bool → ℕ → L6.F2.IdName × List L6.F2.Label × Option (List ℕ)
+   := fun D lo colour i ↦
+  have labels := (if lo = Option.some i then [] else [L6.F2.Label.pos i]) ++ List.map (fun j ↦ L6.F2.Label.cross i j) (List.filter (fun x ↦ x != i) (List.range 6));
+  have forced :=
+    List.filter
+      (fun t ↦
+        match labels[t]! with
+        | L6.F2.Label.pos k => if colour = Bool.true then D.zc[k]! else D.wc[k]!
+        | L6.F2.Label.cross k l => if colour = Bool.true then D.zstroke k l else D.wstroke k l
+        | x => Bool.false)
+      (List.range labels.length);
+  (L6.F2.IdName.S colour i, labels, if forced.isEmpty = Bool.true then Option.none else Option.some forced)
+## L6Sound.F2S.Defs | def | L6.F2S.bodyMeta._sparseCasesOn_1 : {motive : L6.F2.Label → Sort u} →
+  (t : L6.F2.Label) → ((i : ℕ) → motive (L6.F2.Label.pos i)) → ((i j : ℕ) → motive (L6.F2.Label.cross i j)) → (Nat.hasNotBit 3 t.ctorIdx → motive t) → motive t
+   := fun {motive} t pos cross ↦
+  L6.F2.Label.rec (motive := fun t ↦ (Nat.hasNotBit 3 t.ctorIdx → motive t) → motive t) (fun i «else» ↦ pos i) (fun i j «else» ↦ cross i j) (fun «else» ↦ «else» ⋯)
+    (fun k l «else» ↦ «else» ⋯) (fun k l «else» ↦ «else» ⋯) t
+## L6Sound.F2S.Defs | def | L6.F2S.bodyMeta.match_1 : (motive : L6.F2.Label → Sort u_1) →
+  (x : L6.F2.Label) → ((k : ℕ) → motive (L6.F2.Label.pos k)) → ((k l : ℕ) → motive (L6.F2.Label.cross k l)) → ((x : L6.F2.Label) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 ↦ L6.F2S.bodyMeta._sparseCasesOn_1 x (fun i ↦ h_1 i) (fun i j ↦ h_2 i j) fun h ↦ h_3 x
+## L6Sound.F2S.Defs | def | L6.F2S.iExps : L6.F2S.ExpTree → L6.F2S.ExpTree → List ℚ
+   := fun Xz Xw ↦ 0 :: List.map (fun kl ↦ 2 * L6.F2S.xkl Xz Xw kl.1 kl.2) L6.F2.pairs6.toList
+## L6Sound.F2S.Defs | def | L6.F2S.iMeta : L6.F2.IdName × List L6.F2.Label × Option (List ℕ)
+   := (L6.F2.IdName.I, L6.F2.Label.E :: List.map (fun kl ↦ L6.F2.Label.zw kl.1 kl.2) L6.F2.pairs6.toList, Option.none)
+## L6Sound.F2S.Defs | def | L6.F2S.identsMeta : L6.F2.Diag → Option ℕ → Option ℕ → List (L6.F2.IdName × List L6.F2.Label × Option (List ℕ))
+   := fun D lz lw ↦ List.map (L6.F2S.bodyMeta D lz Bool.true) (List.range 6) ++ List.map (L6.F2S.bodyMeta D lw Bool.false) (List.range 6) ++ [L6.F2S.uMeta D, L6.F2S.iMeta]
+## L6Sound.F2S.Defs | def | L6.F2S.restrictLeafO.match_1 : (motive : Option ℕ → Sort u_1) → (lo : Option ℕ) → ((k : ℕ) → motive (Option.some k)) → (Unit → motive Option.none) → motive lo
+   := fun motive lo h_1 h_2 ↦ Option.casesOn lo (h_2 ()) fun val ↦ h_1 val
+## L6Sound.F2S.Defs | def | L6.F2S.twoLeaves : L6.F2S.TS → ℕ → Bool
+   := fun T C ↦ (L6.F2S.toList C).any fun p ↦ (L6.F2S.toList C).any fun q ↦ T.lrep p != T.lrep q
+## L6Sound.F2S.Defs | def | L6.F2S.uExps : L6.F2S.ExpTree → L6.F2S.ExpTree → List ℚ
+   := fun Xz Xw ↦ 0 :: List.map (fun kl ↦ -L6.F2S.xkl Xz Xw kl.1 kl.2) L6.F2.pairs6.toList
+## L6Sound.F2S.Defs | def | L6.F2S.uMeta : L6.F2.Diag → L6.F2.IdName × List L6.F2.Label × Option (List ℕ)
+   := fun D ↦
+  have forced :=
+    List.map (fun x ↦ x + 1)
+      (List.filter
+        (fun pi ↦
+          have kl := L6.F2.pairs6[pi]!;
+          D.zstroke kl.1 kl.2 && D.wstroke kl.1 kl.2)
+        (List.range 15));
+  (L6.F2.IdName.U, L6.F2.Label.E :: List.map (fun kl ↦ L6.F2.Label.delta kl.1 kl.2) L6.F2.pairs6.toList,
+    if forced.isEmpty = Bool.true then Option.none else Option.some forced)
+## L6Sound.F2S.Defs | def | L6.F2S.xkl : L6.F2S.ExpTree → L6.F2S.ExpTree → ℕ → ℕ → ℚ
+   := fun Xz Xw k l ↦ (Xz.e k l + Xw.e k l) / 2
+## L6Sound.F2S.SearchL | def | L6.F2S.argminIdx : L6.F2.Diag → L6.F2S.ExpTree → L6.F2S.ExpTree → List (ℕ × List ℕ)
+   := fun D Xz Xw ↦
+  have es := (L6.F2S.identsMeta D Xz.T.leafO Xw.T.leafO).zip (L6.F2S.baseExps Xz Xw);
+  List.map (fun ie ↦ (L6.F2S.idCode ie.1.1, ie.1.2.2.getD [])) (List.filter (fun ie ↦ ie.1.2.2.isSome) es) ++
+    List.map (fun ie ↦ (L6.F2S.idCode ie.1.1, L6.F2S.argminPos ie.2)) (List.filter (fun ie ↦ ie.1.2.2.isNone) es)
+## RealCurve.Bridge | def | RealCurve.GermReal : {m : Fin 6 → ℝ} → CC6Full.Germ 6 m → Prop
+   := fun {m} G ↦ (∀ (k : Fin 6), G.z k = 0 ↔ G.w k = 0) ∧ RealCurve.HolderE (m 0) (m 1) (m 2) (m 3) (m 4) (m 5) G.E
+## RealCurve.Bridge | theorem | RealCurve.GermReal._proof_1 : NeZero (5 + 1)
+## RealCurve.Bridge | def | RealCurve.HolderE : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → ℂ → Prop
+   := fun m0 m1 m2 m3 m4 m5 E ↦ ∃ e, 0 < e ∧ E = ↑e ∧ RealCurve.sigma6 m0 m1 m2 m3 m4 m5 ^ 3 ≤ (m0 + m1 + m2 + m3 + m4 + m5) * e ^ 3
+## RealCurve.Holder | def | RealCurve.sigma6 : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ
+   := fun m0 m1 m2 m3 m4 m5 ↦
+  m0 * m1 + m0 * m2 + m0 * m3 + m0 * m4 + m0 * m5 + m1 * m2 + m1 * m3 + m1 * m4 + m1 * m5 + m2 * m3 + m2 * m4 + m2 * m5 + m3 * m4 + m3 * m5 + m4 * m5
+## ValuedCurveDVRPlace_v1 | inductive | Smale6AllMasses.GermBridge.CompleteDVRUniformizer : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] → [inst_3 : Algebra K O_p] → [inst_4 : Algebra K K_p] → Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p → Prop
+## ValuedCurveDVRPlace_v1 | theorem | Smale6AllMasses.GermBridge.CompleteDVRUniformizer.h_dvr_decomp : ∀ {K : Type u_1} {O_p : Type u_2} {K_p : Type u_3} [inst : Field K] [inst_1 : CommRing O_p] [inst_2 : Field K_p] [inst_3 : Algebra K O_p] [inst_4 : Algebra K K_p]
+  {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p},
+  Smale6AllMasses.GermBridge.CompleteDVRUniformizer P → ∀ (x : K_p), ¬x = 0 → ∃ k u, ¬P.ev0 u = 0 ∧ x = P.inj P.pi_u ^ k * P.inj u
+## ValuedCurveDVRPlace_v1 | constructor | Smale6AllMasses.GermBridge.CompleteDVRUniformizer.mk : ∀ {K : Type u_1} {O_p : Type u_2} {K_p : Type u_3} [inst : Field K] [inst_1 : CommRing O_p] [inst_2 : Field K_p] [inst_3 : Algebra K O_p] [inst_4 : Algebra K K_p]
+  {P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p},
+  (∀ (u : O_p), ¬P.ev0 u = 0 → IsUnit u) →
+    (∀ (x : K_p), ¬x = 0 → ∃ k u, ¬P.ev0 u = 0 ∧ x = P.inj P.pi_u ^ k * P.inj u) → Smale6AllMasses.GermBridge.CompleteDVRUniformizer P
+## ValuedCurveDVRPlace_v1 | def | Smale6AllMasses.GermBridge.dvrOrd : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] →
+            [inst_3 : Algebra K O_p] →
+              [inst_4 : Algebra K K_p] →
+                (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) → Smale6AllMasses.GermBridge.CompleteDVRUniformizer P → K_p → WithTop ℤ
+   := fun {K} {O_p} {K_p} [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] P hD x ↦
+  if hx : x = 0 then ⊤ else ↑(Smale6AllMasses.GermBridge.dvrOrdInt P hD x hx)
+## ValuedCurveDVRPlace_v1 | def | Smale6AllMasses.GermBridge.dvrOrdInt : {K : Type u_1} →
+  {O_p : Type u_2} →
+    {K_p : Type u_3} →
+      [inst : Field K] →
+        [inst_1 : CommRing O_p] →
+          [inst_2 : Field K_p] →
+            [inst_3 : Algebra K O_p] →
+              [inst_4 : Algebra K K_p] →
+                (P : Smale6AllMasses.CurveEndToSeriesBridge.CurveDVRPlace K O_p K_p) → Smale6AllMasses.GermBridge.CompleteDVRUniformizer P → (x : K_p) → ¬x = 0 → ℤ
+   := fun {K} {O_p} {K_p} [Field K] [CommRing O_p] [Field K_p] [Algebra K O_p] [Algebra K K_p] P hD x hx ↦ Classical.choose ⋯
+
+NAMES FROM LEAN AND MATHLIB: [Int.instAddCommGroup, Rat.addCommMonoid, Option.isNone, instPowNat, Rat.instOfNat, Int.cast, Rat.instDecidableLe, Int.instAddCommMonoid, HahnSeries.order, Unit.unit, instDecidableNot, Inhabited.default, NormedCommRing.toSeminormedCommRing, Real.instPow, False, bne, Int.instIsStrictOrderedRing, Real.instLE, Rat.instMul, Real, CommRing, HahnSeries.instSemiring, instHOrOfOrOp, instHDiv, NonUnitalCommRing.toNonUnitalNonAssocCommRing, instInhabitedProd, Equiv.instEquivLike, RCLike.toNormedAlgebra, HMul.hMul, Option.instDecidableEq, Bool.not, Real.lattice, Nat.ne_of_beq_eq_false, HahnSeries.instNonAssocSemiring, Finset.univ, Complex.commRing, Algebra.algebraMap, Nat.instAndOp, Real.instZero, AddGroupWithOne.toAddGroup, abs, WithTop.instPreorder, CommSemiring.toSemiring, Real.instInv, Int.instLinearOrder, instInhabitedBool, Finset, HahnSeries.instSub, Complex.im, List.map, Real.instDivInvMonoid, Real.instSub, List.contains, HahnSeries.orderTop, AddMonoid.toAddZeroClass, Rat, List.sum, instDecidableEqFin, Nat.instAtLeastTwoHAddOfNat, Array.ofFn, AddGroupWithOne.toAddMonoidWithOne, Zero.ofOfNat0, HSub.hSub, Option.casesOn, HShiftLeft.hShiftLeft, DivInvMonoid.toZPow, Option.getD, Fin.instMin, Complex.instZero, Real.instLT, IsUnit, Algebra, List.instGetElem?NatLtLength, Rat.addMonoid, Nat.shiftRight, Classical.propDecidable, NonUnitalNonAssocSemiring.toMulZeroClass, Preorder.toLE, RingHom, Option.some, instInhabitedNat, Membership.mem, Complex.instDivInvMonoid, List.getD, Exists, CommCStarAlgebra.toNormedCommRing, Field.toDivisionRing, Complex.instMul, HahnSeries.powerSeriesAlgebra, AddZeroClass.toAddZero, AddMonoidHom.mk, DivisionRing.toDivInvMonoid, Complex.addGroupWithOne, Algebra.id, Fin.mk, Rat.instIntCast, Fin.instOfNat, HahnSeries.instAddCommMonoid, HahnSeries.instZero, Distrib.toAdd, HDiv.hDiv, Bool.and, Nat.instMod, NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring, instDecidableEqBool, instHMod, HahnSeries.embDomainRingHom, Nat.hasNotBit, Int.instNegInt, MvPowerSeries.instAlgebra, IsStrictOrderedRing.toIsOrderedCancelAddMonoid, Prod.mk, instSubNat, Real.instAddGroup, Ne, Fin.instMax, List.zip, DivisionRing.toRing, instMulNat, PowerSeries.constantCoeff_C, instOfNatNat, Complex.instRCLike, Int, Int.instAddMonoid, List.range, PowerSeries.X, List.foldl, LE.le, Complex.instNatCast, instLENat, PowerSeries.constantCoeff, Complex.instNonUnitalCommRing, Rat.instLE, Real.commRing, ZeroHom.mk, instBEqOfDecidableEq, MvPowerSeries.instCommRing, Fin.val, Complex.ofReal, Nat.cast, Field.toSemifield, WithTop.some, Field.toCommRing, Array.toList, Prod.fst, NPow.toPow, dite, List.toArray, Fin.fintype, List.cons, instDistribOfSemiring, Real.instAdd, Array, Complex.re, List.Nodup, Real.instOne, MvPowerSeries.instSemiring, SubNegMonoid.toSub, instNatPowNat, Int.instLTInt, AddMonoidWithOne.toOne, Real.instMonoid, Bool.true, AddZero.toZero, Nat.land, Option.none, HOr.hOr, instHAppendOfAppend, List, instHAdd, HMod.hMod, And, BEq.beq, Unit, CommRing.toCommSemiring, Iff, RingHom.instFunLike, Bool.casesOn, instHSub, Inv.inv, Fin.decLt, AddGroup.toSubNegMonoid, WithTop.top, HPow.hPow, List.instMembership, instOfNat, Finset.instSetLike, Distrib.toMul, HAdd.hAdd, Nat.instNeZeroSucc, Max.max, Equiv.Perm, List.isEmpty, Complex.instCommSemiring, NonAssocSemiring.toNonUnitalNonAssocSemiring, Nat, List.filter, Real.instMul, NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing, LT.lt, instLTFin, Real.instNeg, Eq.ndrec_symm, Nat.testBit, Complex.instStarRing, Nat.instDiv, Semiring.toMonoid, Matrix.vecEmpty, Rat.instPreorder, Rat.instIsStrictOrderedRing, Rat.instAdd, DivInvMonoid.toDiv, Rat.instPartialOrder, SeminormedCommRing.toSeminormedRing, Bool, Nat.decLt, HahnSeries.instField, HahnSeries.coeff, Classical.choose, Bool.or, List.any, One.toOfNat1, instAddNat, Real.sqrt, Inhabited, AddZero.toAdd, Zero.toOfNat0, Rat.instLT, Eq.refl, HahnSeries.instOne, instFintypeProd, Real.normedField, ZPow.toPow, instDecidableEqNat, instInhabitedRat, Semifield.toCommSemiring, Or, Nat.instMax, instNatCastInt, Complex.instSub, LaurentSeries, instHPow, instHShiftLeftOfShiftLeft, HAnd.hAnd, Function.Injective, instCommCStarAlgebraComplex, PowerSeries, instLTNat, instDecidableAnd, Complex.instAdd, HahnSeries.ofPowerSeries_injective, CommRing.toRing, Complex, List.instAppend, AddMonoidHom, NeZero, Prod, Option.isSome, Top.top, starRingEnd, AddMonoidHom.instFunLike, OfNat.ofNat, Finset.erase, Bool.false, Fin, Finset.filter, HahnSeries.C, Decidable.decide, Real.instField, Semiring.toNonAssocSemiring, HahnSeries, Ring.toSemiring, Eq, Nat.instOrOp, Field, Prod.snd, List.length, DFunLike.coe, instHAndOfAndOp, instDecidableOr, Matrix.vecCons, Rat.semiring, GetElem?.getElem!, Semiring.toAddCommMonoid, Array.size, Ring.toAddGroupWithOne, instOfNatAtLeastTwo, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, SetLike.instMembership, Complex.instNeg, HAppend.hAppend, Finset.sum, Nat.decLe, Rat.instDiv, Nat.instShiftLeft, Nat.decidableBallLT, HahnSeries.instMul, Neg.neg, Min.min, instMinNat, Int.instLEInt, NormedAlgebra.toAlgebra, Rat.instNatCast, Complex.instField, MulZeroClass.toZero, Rat.instNeg, EquivLike.toFunLike, Nat.AtLeastTwo, Int.instSemiring, HahnSeries.ofPowerSeries, Int.instPartialOrder, instMulZeroClassOfSemiring, Inhabited.mk, Complex.instSemiring, instHMul, List.nil, Option, Complex.I, WithTop, Real.instNatCast, Array.instGetElem?NatLtSize, ite, Int.instIsOrderedAddMonoid]
+MODULES THAT HOLD THESE DEFINITIONS: [L6F2S.SearchL, C127AsmScope6_c116L_v1, Cell147PsubArbitraryTailDeduction_v1, L6CheckK.F1.Reps.All, L6CheckK.F1.Reps.R10, C127AsmKiteWire_c116L_v1, RealCurve.Holder, L6CheckK.F1.Reps.R13, Cell127All9TorqueClosure_v1, L6CheckK.F1.Reps.R5, CC6Compose.V3.Interface, L6CheckK.F1.Reps.R2, L6CheckK.F1.Reps.R12, Cell170Ordered20Balance_v1, L6CheckK.F1.Reps.R19, C127AsmCxKite_c116L_v2, L6F2.Search, CC6CellPosZero_l6e8_v1, L6CheckK.F1.Reps.R11, HahnClass127AllFiveCellOrdersTorqueWrapper_v1, C127T3.DT1V1, L6CheckK.F1.Reps.R9, L6CheckK.F1.Reps.R8, Class127ComplexKiteRigidityAndT1_v1, L6CheckK.F1.Reps.R20, L6CheckK.F1.Reps.R15, CC6Full.Germ.Basic, Class127Cell6Order0HolderAndRealDichotomy_v1, CC6Compose.EnumCore, C127AsmChain6_c116L_v2, Class127AllPSubleadingKernelTorque_v1, L6CheckK.F1.Reps.R21, L6CheckK.F1.Reps.R7, C127AsmCxKite_c116L_v1, L6Sound.F2S.SearchL, L6CheckK.F1.Reps.R16, L6CheckK.F1.Reps.R4, L6CheckK.F1.Reps.R0, CC6Glue170_l6e8_v4, HahnLaurentDVRBridge_v1, ACCurveDVRPlaceBridge_v1, L6CheckK.F1.Reps.R3, AKGermValuationsAndTrees_v1, CC6CellCurveBridge2_l6e8_v1, L6CheckK.F1.Reps.R17, Class127ComplexKiteAntiphaseOOAndRealityChain_v1, Class127UniversalOrderPDef_nc1, CC6CellCurveBridgeE_l6e8_v1, L6E12.Bridge.CC6HahnQV1, ValuedCurveDVRPlace_v1, L6CheckK.F1.Reps.R22, L6F1.Rules, C127T3.CoreV2, L6CheckK.F1.Reps.R1, RealCurve.Bridge, Class127ComplexDziobek_v1, L6F2S.Search, L6CheckK.F1.Reps.R23, CC6Full.Germ.Diagram, L6CheckK.F1.Reps.R18, C127AsmCx6_c116L_v1, L6F2S.Basic, C127AsmKiteK50_c116L_v1, L6CheckK.F1.Reps.R14, CC6CellOrders_l6e8_v1, L6Sound.F2S.Defs, C127T3.ConvV1, L6CheckK.F1.Reps.R6]

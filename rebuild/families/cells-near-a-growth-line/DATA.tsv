@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-near-a-growth-line`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/part-01.book.zst	1257055260	0c3f72bc84facf9764f89ad3d975c3c7d294dc71a2a4f8c72437532ac3ca6e6c	tables.6501.tar
+data/part-02.book.zst	557502106	1c3b28ab16073c002b362eb160adb26b6e1534c78771bf564a5816ea430ac626	tables.6501.tar

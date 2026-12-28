@@ -1,0 +1,45 @@
+/- {{name}}: {{roots}} trees of cuts in {{n}} portions (at most {{most}} leaves each), {{checks}} checks, {{leaves}} tree leaves.
+   The numbers of the trees and the functions that read them. -/
+import NSVQ3FDispDS2C11MXFLV7_v10
+import NSO2PackDefs_v2
+import HLQPackBox_v1
+import NSO2SlabK_v2
+import KDecide_v3
+import NSO2BulkRootsMDefs_v1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option profiler true
+set_option profiler.threshold 100
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSVQ3F.DispD10MXFLV7.S2C11
+
+noncomputable section
+
+{{def tslab}}{{def bslab}}{{def oslab}}{{def aslab}}{{def kslab}}{{def koslab}}{{def rslab}}def NCH : Nat := {{n}}
+def NR : Nat := {{roots}}
+
+def offK (k : Nat) : Nat := (oslab >>> (32 * k)) % 4294967296
+def aK (k : Nat) : Nat := (aslab >>> (8 * k)) % 256
+def boxK (k : Nat) : Box := boxOf bslab k
+def treeK (k : Nat) : NSTree := unpackT2 ((tslab >>> (4 * offK k)) % 2 ^ (4 * (offK (k + 1) - offK k)))
+def kidsK (k : Nat) : List Nat :=
+  let st := (koslab >>> (32 * k)) % 4294967296
+  let cnt := (kslab >>> (32 * st)) % 4294967296
+  (List.range cnt).map (fun i => (kslab >>> (32 * (st + 1 + i))) % 4294967296)
+def rK (i : Nat) : Nat := (rslab >>> (32 * i)) % 4294967296
+def rootBoxR (i : Nat) : Box := Smale6AllMasses.CaseIpB2.NSO2.BulkRoots2.rootBoxM 1 5 256 ({{place}} * 4 + i)
+noncomputable def tcK (B : Box) (A : Nat) (t : NSTree) : Prod Bool (List (Prod Box Nat)) := Smale6AllMasses.CaseIpB2.NSVQ3F.DispD10MXFLV7.S2C11.tcD 0 B A t
+noncomputable def okAt (k : Nat) : Bool := Smale6AllMasses.CaseIpB2.NSO2.SlabK.okAtG tcK boxK aK treeK kidsK NCH k
+def okRoot (i : Nat) : Bool := Smale6AllMasses.CaseIpB2.NSO2.SlabK.okRootG boxK aK rK rootBoxR NCH NR i
+
+
+end
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}

@@ -1,0 +1,6 @@
+MACX1\.[A-Za-z0-9_]+\.UD	48	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	over a box in three parameters the tube around u holds at most one root of the equation for u
+MACX1\.[A-Za-z0-9_]+\.B[0-9]+	576	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	up to ten of 120 solutions of a polynomial system: over the whole box each of them exists in its tube, and at every point of the tube one of the test quantities is positive
+MACX1\.[A-Za-z0-9_]+\.S[0-9]+	3245	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	two solutions that meet on a curve through the box, over smaller boxes beside the curve: a tube and a test for each of the two
+MACX1\.[A-Za-z0-9_]+\.P[0-9]+	9586	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	the same two solutions over smaller boxes on the curve: one tube and one test for both together
+MACX1\.[A-Za-z0-9_]+\.K	41	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	the smaller boxes of each of the two pairs joined: one record of weight two over the whole box
+MACX1\.[A-Za-z0-9_]+\.Piece	48	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	no point of the chart has its parameters in the box and its root u in the tube of the cell

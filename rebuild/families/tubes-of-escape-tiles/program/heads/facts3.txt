@@ -1,0 +1,51 @@
+%IMPORTS%
+import WXK_%NAME%
+import WallTubeColX3d_p1hE1f1_v2
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 8000000
+
+/-! WXP_%NAME% (p1hE1f1, py/emit_colpf_v3.py): column facts (X orientation) of the E1 cross escape tube column %TABLE% row %ROW%:
+tile / face records with `chkRec` from the emitted check theorems, decided arm checks, and `colFacts : ColFactsX arms LO HI KA KB`
+(closed, bounded zero fibres, cover off `E_inner arms`); M3 kill = `WallTubeE1XK.colKillX (colTiles arms) hkill`. -/
+
+noncomputable section
+
+namespace WXP_%NAME%
+
+open HpureE3Zone2 WallCE WallE1 WallTube WallTube2 WallTube3 WallTubeE1X WallTubeColX WallTubeColX3 WallTubeE1XK
+
+theorem andL {a b : Bool} (h : (a && b) = true) : a = true := by cases a <;> simp_all
+theorem andR {a b : Bool} (h : (a && b) = true) : b = true := by cases a <;> cases b <;> simp_all
+theorem chkRec_mk {LO HI : Int} {r : TRec} (hV : chkVals TE1X r.T r.V = true)
+    (hits : ∀ it ∈ r.items, evalItem LO HI r.T r.V it = true) : chkRec LO HI r = true := by
+  unfold chkRec
+  exact (foldl_and_true _ _ _).2 ⟨hV, hits⟩
+
+%BODY%
+
+noncomputable def arms : List ArmRec := [arm_rp, arm_rm, arm_ip, arm_im]
+
+theorem hchk : ∀ A ∈ arms, chkArm A %BOX% = true :=
+  List.forall_mem_cons.2 ⟨chk_rp, List.forall_mem_cons.2 ⟨chk_rm, List.forall_mem_cons.2 ⟨chk_ip, List.forall_mem_cons.2 ⟨chk_im, forall_nil'⟩⟩⟩⟩
+
+theorem hrows : ∀ A ∈ arms, ∀ row ∈ A.rows, ∀ r ∈ row, chkRec (%LO%) (%HI%) r = true :=
+  List.forall_mem_cons.2 ⟨rp_rows_ok, List.forall_mem_cons.2 ⟨rm_rows_ok, List.forall_mem_cons.2 ⟨ip_rows_ok, List.forall_mem_cons.2 ⟨im_rows_ok, forall_nil'⟩⟩⟩⟩
+
+theorem hfaces : ∀ A ∈ arms, ∀ f ∈ A.faces, chkRec (%LO%) (%HI%) f = true :=
+  List.forall_mem_cons.2 ⟨rp_faces_ok, List.forall_mem_cons.2 ⟨rm_faces_ok, List.forall_mem_cons.2 ⟨ip_faces_ok, List.forall_mem_cons.2 ⟨im_faces_ok, forall_nil'⟩⟩⟩⟩
+
+theorem col_eq : colTiles arms = WXK_%NAME%.tilesCol := rfl
+
+theorem hkill : ∀ T ∈ colTiles arms, chkKillM3X T = true :=
+  fun T hT => WXK_%NAME%.kill_all T (col_eq ▸ hT)
+
+/-- **the column facts** of %TABLE% row %ROW% (x3 in [%KA%, %KB%], x2 D_near [%LO%, %HI%], HMIN %HMIN%; scale 2^36) -/
+
+theorem colFacts : ColFactsX arms (%LO%) (%HI%) (%KA%) (%KB%) :=
+  colFactsX_of arms %BOX% (%LO%) (%HI%) (by decide) hchk (fun A hA => hrec_of_rows (hrows A hA)) hfaces
+
+end WXP_%NAME%
+
+#print axioms WXP_%NAME%.colFacts

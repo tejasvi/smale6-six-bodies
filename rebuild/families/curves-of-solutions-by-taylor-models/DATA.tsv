@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/curves-of-solutions-by-taylor-models`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/equations_C42iii.json.xz	312372	e87b7e5db8f733d7d43cadb40be0607619ae99419fd2be58c7844e8a3179a639	tables.10309.tar
+data/lines_C42iii.json.xz	983392	5824a9f7c44fab7efe6568ae3bbd2ea6c707fde91a7e671c6c0e3db433ce55c0	tables.10309.tar
+samples/KP4TMP4L07D02g0_kp_v1.lean	1287879	0dfd38df4aaea822e3b763a3bac7156de856418b54b4c61253e898ae70b36bcc	tables.10309.tar

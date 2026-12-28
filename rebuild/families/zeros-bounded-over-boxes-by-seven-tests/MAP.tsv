@@ -1,0 +1,3 @@
+list:names/whole-boxes.txt	1439	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	up to 20 boxes of the two parameters: for each the kernel computes seven tests, and then all zeros over the box are bounded by one number (theorems hR_.., HROut)
+list:names/pieces.txt	17512	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	the seven tests over pieces of a box that had to be cut, as trees of small boxes: the kernel computes that they hold (theorems tr_.._ok, checkCover)
+list:names/boxes-out-of-pieces.txt	3011	program	H2bP2FinalV1 in input 35	--threads=1 -DElab.async=false	one such box put together: all zeros over it are bounded by one number (theorem hR_.., HROut)

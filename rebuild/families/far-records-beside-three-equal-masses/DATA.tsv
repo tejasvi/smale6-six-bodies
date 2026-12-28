@@ -1,0 +1,16 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/far-records-beside-three-equal-masses`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/records_x1_11751_5.tsv.zst	984996	eabbe1db16ff851d8a72dc74d2d7d9565f79b2c7fd309da02945f1560c6cce29	tables.10309.tar
+data/records_x1_13875_5.tsv.zst	517798	a9e291b013ffbf8e0fa22a229da6a0aa64e99a01200b7eb0f91f20f9c4603223	tables.10309.tar
+data/records_x1_6045_5.tsv.zst	393410	30988a03c184d16804e0de8df7bc01eaabc412f9843f7263c27a75f7ac7b4eed	tables.10309.tar
+data/records_x1_7138_5.tsv.zst	894297	631d6880e539e976b862190eefa413fa494b2c8389759a0bc41cd3cd2dd8bbb9	tables.10309.tar
+data/records_x1_8428_5.tsv.zst	574749	27c1f8cbe76abe8145f4dc831f15877cfe86833b66388019c1e6b3ca1b1bf119	tables.10309.tar
+data/records_x1_9952_5.tsv.zst	530704	dc041cdb8dd99fb38f3dd3104437ad93717a5c929b557e59453c4be2e75a8670	tables.10309.tar
+data/records_x2_16384_5.tsv.zst	513132	8ba18ce52703e358ef23220c0ea37039256cda7955ce1593b1e8b3385bca64c3	tables.10309.tar
+data/records_x2_19483_5.tsv.zst	511697	a7d7cd5ef33e303a10d98460b91f0ff5fe2efd77e2ef119b5c63c240daf79067	tables.10309.tar
+data/records_x2_23170_5.tsv.zst	512027	f4884cde29316fc568f61f3eba6777f417ff83f4e97f442005a049024c279b20	tables.10309.tar
+data/records_x2_27554_5.tsv.zst	509887	81afef9f0a6a66489a728780e0dbda5ab52f99acd310453af7c1b89789dd5fdb	tables.10309.tar
+data/records_x3_32768_5.tsv.zst	504684	a7a9819c09a25f602e1a5f4805d27a35f57d858e5ca9e38451443021993f54d0	tables.10309.tar
+data/records_x3_46340_5.tsv.zst	1698396	e1dac335616a7c6ecc0fd11dd4aa0e89cea47600481b2b5dd2299fa5bdfae8c5	tables.10309.tar
+data/records_x3_55108_5.tsv.zst	648903	0b4e5d316ead27ea94927d61bae5694045f6ef3ea3b2b4e91170c89572e2858b	tables.10309.tar
+data/roots.tsv.zst	301324	99f7ea8589f70245bb9e325be34ae7b70820d84f0087cd0e0175bc1d868eb956	tables.10309.tar

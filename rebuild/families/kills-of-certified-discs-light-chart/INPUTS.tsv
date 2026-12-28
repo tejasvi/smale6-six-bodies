@@ -1,0 +1,1 @@
+GCPL\.Qm?[0-9]+_.*	295673	certified-discs-light-chart	the certificates (box, start values, inverse, radii) that a file excludes; for 1,194,601 files E1FLK.<root>_<ending> the text GCPL.<root>, for the other 8,642 the texts in names/other_certificate_texts.tsv.zst (file TAB texts)	E1FLK\.(Qm?[0-9]+_.+)_(?:[a-z]+[0-9]+(?:[a-z]+[0-9]+)*|[0-9]+)  ->  GCPL\.\1

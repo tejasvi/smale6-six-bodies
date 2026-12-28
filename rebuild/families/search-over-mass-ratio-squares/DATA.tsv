@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/search-over-mass-ratio-squares`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.tsv.xz	2486676	afa72b41cafc8273c2eb78c8bc8a7b96cf425bb1f5ac301eb9c8884f55938f89	tables.10309.tar
+data/parts.xz	993196	b3d763d0c2e67e652676fd6b92c64e29b4432cfbe084f5b0e5767b466aeb1a8e	tables.10309.tar
+data/steps.tsv.xz	1016272	e091db8a58f25c8c98be133d6e4e9a95562baa21948a3c4670c97673cf16e0ba	tables.10309.tar
+data/texts.xz	551720	e8ae206038334cdac5972ace397e1c8aae87f9e92683bfc98199fa7e31b2023c	tables.10309.tar
+samples/RefA2D1/CBX/A00b2k1/R0910/G03332_3.lean	772596	c7cb154057abf9f8de45722eb67393ae634f13ad6584c27586f61c3b96bd30e5	tables.10309.tar

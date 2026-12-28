@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/blocks-round-a-meeting-of-twelve-solutions`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/start.npz.xz	4136024	3964e4bba822f050514e25ecb0f26449a1ec6bd201d073640646b3c2d83b21d9	tables.9604.tar
+data/stored.xz	4035796	6571ee2900a3d9ee369fb3fde01b66ab15facb4fc0c118dea107b9c6ee9e1681	tables.9604.tar

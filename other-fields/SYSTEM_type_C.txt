@@ -1,0 +1,183 @@
+A STATEMENT USED IN THE PROOF OF THE FIELD hL103, FOR DIAGRAM 7 OF CHANG AND CHEN
+theorem Smale6AllMasses.Open34Closures.R48.P103Ival.r48_t0_pair10_false
+module ZariskiLockP103Tail0O2M_P10_v1
+all unknowns and equations of type (C), the two relations of the next orders among them, as the structure P103AlgData; the theorem on top says that there is no solution in one piece of the parameters (r at most 1/64, with bounds for X, Y and the cube roots)
+
+STATEMENT, printed by Lean out of the compiled file:
+  ∀ (D : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData),
+  D.r ≤ 1 / 64 →
+    ∀ {ku kv : Fin 3},
+      ‖Smale6AllMasses.Open34Closures.R48.P103Ival.w3C ^ ↑ku * D.u2 - 1‖ ≤ 1 / 24 →
+        1 / 16 < ‖D.X‖ →
+          ‖Smale6AllMasses.Open34Closures.R48.P103Ival.w3C ^ ↑ku * D.u3 / (Smale6AllMasses.Open34Closures.R48.P103Ival.w3C ^ ↑ku * D.u1) + 1‖ ≤ 1 / 2 →
+            ‖Smale6AllMasses.Open34Closures.R48.P103Ival.w3C ^ ↑kv * D.v2 - 1‖ ≤ 1 / 24 → ‖D.Y‖ ≤ 1 / 16 → False
+
+OWN DEFINITIONS THAT IT USES: 28; NAMES FROM LEAN AND MATHLIB: 61
+
+## ZariskiLockP103Alg_v1 | inductive | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData : Type
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData.X : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData → ℂ
+   := fun self ↦ self.12
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData.Y : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData → ℂ
+   := fun self ↦ self.13
+## ZariskiLockP103Alg_v1 | constructor | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData.mk : (r m4 m5 a4 a5 : ℝ) →
+  (u1 u2 u3 v1 v2 v3 X Y P23h P04 P05 : ℂ) →
+    (s2 s3 : ℝ) →
+      0 < r →
+        r ≤ 1 / 2 →
+          0 < m4 →
+            0 < m5 →
+              m5 ≤ m4 →
+                0 < a4 →
+                  0 < a5 →
+                    a4 ^ 3 = 1 + 1 / r ^ 2 + 1 / (1 - r) ^ 2 + m4 →
+                      a5 ^ 3 = 1 + 1 / r ^ 2 + 1 / (1 - r) ^ 2 + m5 →
+                        s2 = 1 ∨ s2 = -1 →
+                          s3 = 1 ∨ s3 = -1 →
+                            ¬u1 = 0 →
+                              ¬u2 = 0 →
+                                ¬u3 = 0 →
+                                  ¬v1 = 0 →
+                                    ¬v2 = 0 →
+                                      ¬v3 = 0 →
+                                        u1 ^ 3 = 1 + X →
+                                          u2 ^ 3 = 1 - ↑r ^ 3 * X →
+                                            u3 ^ 3 = 1 - (1 - ↑r) ^ 3 * X →
+                                              v1 ^ 3 = 1 + Y →
+                                                v2 ^ 3 = 1 - ↑r ^ 3 * Y →
+                                                  v3 ^ 3 = 1 - (1 - ↑r) ^ 3 * Y →
+                                                    1 / u1 ^ 2 - ↑r / u2 ^ 2 + (↑r - 1) / u3 ^ 2 = 0 →
+                                                      1 / v1 ^ 2 - ↑r / v2 ^ 2 + (↑r - 1) / v3 ^ 2 = 0 →
+                                                        ¬1 / u2 ^ 2 - 1 / u3 ^ 2 = 0 →
+                                                          ¬1 / v2 ^ 2 - 1 / v3 ^ 2 = 0 →
+                                                            ¬X = 0 →
+                                                              ¬Y = 0 →
+                                                                Smale6AllMasses.Open34Closures.R48.p103P12 r X = 0 →
+                                                                  Smale6AllMasses.Open34Closures.R48.p103P12 r Y = 0 →
+                                                                    P04 ^ 3 = 1 / ↑(m4 * m5 / (1 + 1 / r ^ 2 + 1 / (1 - r) ^ 2) + m4) →
+                                                                      P05 ^ 3 = 1 / ↑(m4 * m5 / (1 + 1 / r ^ 2 + 1 / (1 - r) ^ 2) + m5) →
+                                                                        P23h ^ 2 * ↑a4 ^ 2 * ↑a5 ^ 2 * (1 / u2 ^ 2 - 1 / u3 ^ 2) * (1 / v2 ^ 2 - 1 / v3 ^ 2) = 1 →
+                                                                          (let M' := 1 + 1 / r ^ 2 + 1 / (1 - r) ^ 2;
+                                                                            let c4 := ↑(m4 / a4);
+                                                                            let c5 := ↑(m5 / a5);
+                                                                            let k4 := 1 / u2 ^ 2 - 1 / u3 ^ 2;
+                                                                            let k5 := 1 / v2 ^ 2 - 1 / v3 ^ 2;
+                                                                            let sig := (1 + s2 / r ^ 2 + s3 / (1 - r) ^ 2) / M';
+                                                                            ↑r ^ 3 * (↑r - 1) ^ 3 / (16 * P23h) *
+                                                                                (3 * c4 ^ 2 * (X * k4) ^ 2 - 2 * c4 * c5 * (X * k4) * (Y * k5) +
+                                                                                  3 * c5 ^ 2 * (Y * k5) ^ 2) =
+                                                                              ↑m4 * ↑m5 * (↑sig + Complex.I)) →
+                                                                            (¬Smale6AllMasses.Open34Closures.R48.P103Ival.p103DetJAlg r u1 u2 u3 = 0 →
+                                                                                ¬Smale6AllMasses.Open34Closures.R48.P103Ival.p103DetJAlg r v1 v2 v3 = 0 →
+                                                                                  Smale6AllMasses.Open34Closures.R48.P103Ival.p103F1Alg r m4 m5 a4 a5 u1 u2 u3 v1 v2 v3
+                                                                                      P04 P05 =
+                                                                                    Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg r m4 m5 a4 a5 u1 u2 u3 v1 v2 v3
+                                                                                      X Y P23h) →
+                                                                              Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData.r : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData → ℝ
+   := fun self ↦ self.1
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData.u1 : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData → ℂ
+   := fun self ↦ self.6
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData.u2 : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData → ℂ
+   := fun self ↦ self.7
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData.u3 : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData → ℂ
+   := fun self ↦ self.8
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData.v2 : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData → ℂ
+   := fun self ↦ self.10
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.p103DetJAlg : ℝ → ℂ → ℂ → ℂ → ℂ
+   := fun r u1 u2 u3 ↦
+  have rC := ↑r;
+  u1 ^ 3 * (rC ^ 4 * u3 ^ 3 / u2 ^ 2 + (1 - rC) ^ 4 * u2 ^ 3 / u3 ^ 2) + u2 ^ 3 * u3 ^ 3 / u1 ^ 2
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.p103F1Alg : ℝ → ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun r m4 m5 a4 a5 u1 u2 u3 v1 v2 v3 P04 P05 ↦
+  have rC := ↑r;
+  have m2C := 1 / rC ^ 2;
+  have m3C := 1 / (1 - rC) ^ 2;
+  have Mp := 1 + m2C + m3C;
+  have m4C := ↑m4;
+  have m5C := ↑m5;
+  have m0C := m4C * m5C / Mp;
+  have a4C := ↑a4;
+  have a5C := ↑a5;
+  have P14 := u1 / a4C;
+  have P24 := u2 / a4C;
+  have P34 := u3 / a4C;
+  have P15 := v1 / a5C;
+  have P25 := v2 / a5C;
+  have P35 := v3 / a5C;
+  have S4 := P14 + m2C * P24 + m3C * P34;
+  have S5 := P15 + m2C * P25 + m3C * P35;
+  have inv5 := 1 / P15 ^ 2 + m2C / P25 ^ 2 + m3C / P35 ^ 2;
+  m0C * (m4C * P04 * S4 + m5C * P05 * S5 - m4C * m5C * P04 * P05) - m4C * S4 / (m0C + m4C) * inv5 - m4C * (P14 / P15 ^ 2 + m2C * P24 / P25 ^ 2 + m3C * P34 / P35 ^ 2) +
+        (1 - m5C * P15 ^ 3) / (P14 ^ 2 * P15 ^ 2) +
+      m2C * (1 - m5C * P25 ^ 3) / (P24 ^ 2 * P25 ^ 2) +
+    m3C * (1 - m5C * P35 ^ 3) / (P34 ^ 2 * P35 ^ 2)
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.p103SolveA2Alg : ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun r u1 u2 u3 rhs2 rhs3 ↦
+  have rC := ↑r;
+  have A3 := u3 ^ 3 / ((1 - rC) ^ 2 * u1 ^ 5) + (1 - rC) / u3 ^ 2;
+  (-(rC ^ 3 * u3 ^ 3 * rhs2) + A3 * rhs3) * u1 ^ 3 / Smale6AllMasses.Open34Closures.R48.P103Ival.p103DetJAlg r u1 u2 u3
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.p103SolveA3Alg : ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun r u1 u2 u3 rhs2 rhs3 ↦
+  have rC := ↑r;
+  have A2 := u2 ^ 3 / (rC ^ 2 * u1 ^ 5) + rC / u2 ^ 2;
+  (-((1 - rC) ^ 3 * u2 ^ 3 * rhs2) - A2 * rhs3) * u1 ^ 3 / Smale6AllMasses.Open34Closures.R48.P103Ival.p103DetJAlg r u1 u2 u3
+## ZariskiLockP103Alg_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg : ℝ → ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun r m4 m5 a4 a5 u1 u2 u3 v1 v2 v3 X Y P23h ↦
+  have rC := ↑r;
+  have c4 := ↑(m4 / a4);
+  have c5 := ↑(m5 / a5);
+  have k4 := 1 / u2 ^ 2 - 1 / u3 ^ 2;
+  have k5 := 1 / v2 ^ 2 - 1 / v3 ^ 2;
+  have CZ := c4 * k4 / P23h;
+  have CW := c5 * k5 / P23h;
+  have zc := CZ * X;
+  have wc := CW * Y;
+  have dz1 := rC ^ 3 * (rC - 1) ^ 3 * (3 * wc - zc) / 4;
+  have dw1 := -(rC ^ 3 * (rC - 1) ^ 3 * (wc - 3 * zc)) / 4;
+  have rhs_cZ := 3 * rC ^ 5 * (rC - 1) ^ 5 * (wc ^ 2 - 2 * wc * zc + 5 * zc ^ 2) / 16;
+  have rhs_cW := 3 * rC ^ 5 * (rC - 1) ^ 5 * (5 * wc ^ 2 - 2 * wc * zc + zc ^ 2) / 16;
+  have a2 := Smale6AllMasses.Open34Closures.R48.P103Ival.p103SolveA2Alg r u1 u2 u3 (dw1 * k4) (2 * rhs_cZ / (3 * CZ));
+  have a3 := Smale6AllMasses.Open34Closures.R48.P103Ival.p103SolveA3Alg r u1 u2 u3 (dw1 * k4) (2 * rhs_cZ / (3 * CZ));
+  have b2 := Smale6AllMasses.Open34Closures.R48.P103Ival.p103SolveA2Alg r v1 v2 v3 (dz1 * k5) (2 * rhs_cW / (3 * CW));
+  have b3 := Smale6AllMasses.Open34Closures.R48.P103Ival.p103SolveA3Alg r v1 v2 v3 (dz1 * k5) (2 * rhs_cW / (3 * CW));
+  have dw23 := (a2 / u2 ^ 2 - a3 / u3 ^ 2) / k4;
+  have dz23 := (b2 / v2 ^ 2 - b3 / v3 ^ 2) / k5;
+  have dp23 := -(dw23 + dz23) / 2;
+  have FZ2_2 := 3 * CZ * u2 ^ 3 * a2 / 2 - (3 * dp23 + dz23) * CZ * rC ^ 3 * X;
+  have FW2_2 := 3 * CW * v2 ^ 3 * b2 / 2 - (3 * dp23 + dw23) * CW * rC ^ 3 * Y;
+  have uA_over_P23_3 :=
+    (rC - 1) ^ 3 / 64 *
+      (rC ^ 5 * (rC - 1) ^ 2 * (rC + 1) * (7 * wc ^ 3 - 3 * wc ^ 2 * zc - 3 * wc * zc ^ 2 + 7 * zc ^ 3) + 8 * ((3 * wc - zc) * FW2_2 + (3 * zc - wc) * FZ2_2));
+  have uA_over_P23_2 := rC ^ 3 * (rC - 1) ^ 3 * (3 * wc ^ 2 - 2 * wc * zc + 3 * zc ^ 2) / 16;
+  P23h * (uA_over_P23_3 + dp23 * uA_over_P23_2)
+## ZariskiLockP103Alg_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg._proof_1 : (2 + 1).AtLeastTwo
+## ZariskiLockP103Alg_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg._proof_2 : (3 + 1).AtLeastTwo
+## ZariskiLockP103Alg_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg._proof_3 : (1 + 1).AtLeastTwo
+## ZariskiLockP103Alg_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg._proof_4 : (4 + 1).AtLeastTwo
+## ZariskiLockP103Alg_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg._proof_5 : (15 + 1).AtLeastTwo
+## ZariskiLockP103Alg_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg._proof_6 : (63 + 1).AtLeastTwo
+## ZariskiLockP103Alg_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg._proof_7 : (6 + 1).AtLeastTwo
+## ZariskiLockP103Alg_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103UA2Alg._proof_8 : (7 + 1).AtLeastTwo
+## ZariskiLockP103Enc_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.p103C12._proof_1 : (2 + 1).AtLeastTwo
+## ZariskiLockP103Enc_v1 | def | Smale6AllMasses.Open34Closures.R48.P103Ival.w3C : ℂ
+   := { re := -1 / 2, im := √3 / 2 }
+## ZariskiLockP103Enc_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.w3C._proof_1 : (1 + 1).AtLeastTwo
+## ZariskiLockP103P11_v1 | def | Smale6AllMasses.Open34Closures.R48.p103P12 : ℝ → ℂ → ℂ
+   := fun r X ↦
+  have rC := ↑r;
+  have D1 := 1 + X;
+  have D2 := 1 - rC ^ 3 * X;
+  have D3 := 1 - (1 - rC) ^ 3 * X;
+  have S := D2 ^ 2 * D3 ^ 2 - rC ^ 3 * D1 ^ 2 * D3 ^ 2 - (1 - rC) ^ 3 * D1 ^ 2 * D2 ^ 2;
+  S ^ 3 - 27 * rC ^ 3 * (1 - rC) ^ 3 * (D1 * D2 * D3) ^ 4
+## ZariskiLockP103P11_v1 | theorem | Smale6AllMasses.Open34Closures.R48.p103P12._proof_1 : (26 + 1).AtLeastTwo
+## ZariskiLockP103Tail0O2M_P10_v1 | theorem | Smale6AllMasses.Open34Closures.R48.P103Ival.r48_t0_pair10_false : ∀ (D : Smale6AllMasses.Open34Closures.R48.P103Ival.P103AlgData),
+  D.r ≤ 1 / 64 →
+    ∀ {ku kv : Fin 3},
+      ‖Smale6AllMasses.Open34Closures.R48.P103Ival.w3C ^ ↑ku * D.u2 - 1‖ ≤ 1 / 24 →
+        1 / 16 < ‖D.X‖ →
+          ‖Smale6AllMasses.Open34Closures.R48.P103Ival.w3C ^ ↑ku * D.u3 / (Smale6AllMasses.Open34Closures.R48.P103Ival.w3C ^ ↑ku * D.u1) + 1‖ ≤ 1 / 2 →
+            ‖Smale6AllMasses.Open34Closures.R48.P103Ival.w3C ^ ↑kv * D.v2 - 1‖ ≤ 1 / 24 → ‖D.Y‖ ≤ 1 / 16 → False
+
+NAMES FROM LEAN AND MATHLIB: [Norm.norm, False, Real.instLE, Real, instHDiv, HMul.hMul, Real.instZero, Real.instDivInvMonoid, Real.instSub, Nat.instAtLeastTwoHAddOfNat, HSub.hSub, Complex.instZero, Real.instLT, Complex.instDivInvMonoid, Complex.instMul, Complex.instNorm, HDiv.hDiv, instOfNatNat, LE.le, Complex.instNatCast, Fin.val, Complex.ofReal, NPow.toPow, Real.instAdd, Real.instOne, Real.instMonoid, instHAdd, instHSub, HPow.hPow, HAdd.hAdd, Nat.instNeZeroSucc, Nat, Real.instMul, LT.lt, Real.instNeg, Semiring.toMonoid, DivInvMonoid.toDiv, One.toOfNat1, instAddNat, Real.sqrt, Zero.toOfNat0, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, OfNat.ofNat, Fin, Eq, instOfNatAtLeastTwo, Complex.mk, Not, Complex.instOne, Monoid.toNPow, Complex.instNeg, Neg.neg, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Complex.I, Real.instNatCast]
+MODULES THAT HOLD THESE DEFINITIONS: [ZariskiLockP103P11_v1, ZariskiLockP103Alg_v1, ZariskiLockP103Enc_v1, ZariskiLockP103Tail0O2M_P10_v1]

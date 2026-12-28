@@ -1,0 +1,3 @@
+list:names/lifts.txt.zst	90	texts	HVRKM	-DElab.async=false -Dlinter.all=false	for one or several lifts of stored certificates: every end of a curve of solutions whose point belongs to this lift, anywhere over the box of its certificate, satisfies GBR9.Red9At or is one of three kinds that other files treat (theorem kill: RG.RestBoxKillAll of CellDF)
+list:names/shared.txt.zst	80	texts	the files of the same lift	-DElab.async=false -Dlinter.all=false	the centres of a long lift with their test (..B) and the first facts on its box (..C), shared by its parts
+list:names/parts.txt.zst	441	texts	the file of the same name without P..	-DElab.async=false -Dlinter.all=false	parts of the box of one lift, closed on finer certificates (theorems .._ok), for the file that joins them

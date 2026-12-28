@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/mass-boxes-in-twelve-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/C143CH3.tar.zst	1597814	9223e88d414b08fa60fd66cc7eb7da1aa4b153278f8a6efd4bfd507b048b8c8e	tables.10309.tar
+data/C143E4HU.tar.zst	7160831	32e84ec08ce350d8edd62e1abb42a963c80239912140d5075d427ff977c958a8	tables.10309.tar
+data/T26G5H.tar.zst	887395	d4be30f189c8ffddbba1fa4322999219f40d133e5aa1b6e2056bc57a9b93496d	tables.10309.tar
+data/T26G5I.tar.zst	2707402	b6fc8c59708bd0c409ce7411dfce4774239e890aa18a0e5457150730618d511e	tables.10309.tar
+data/trees.tsv.zst	878139	c64ca5ae235cde9adda52c990a0bd6f5d913be2745e0313f37dd50b449fe49ee	tables.10309.tar

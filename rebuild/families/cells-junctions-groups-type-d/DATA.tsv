@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-junctions-groups-type-d`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/b0.book.zst	84478273	bf9c468d7f82c8070f98676f74b498791fbbd838cca51004016c17e5b2093f05	tables.7701.tar
+data/b1.book.zst	86308981	90e1a94433f2e886547236bb0215376af48df8e4b2fcb81a88f9f7959be2b8d7	tables.7701.tar
+data/b2.book.zst	36366268	711773e3980a59b5d91f291d78123c0e570ce0613b13f642fa8e524c1e1ac837	tables.7701.tar
+data/b3.book.zst	13544340	038322bd2d6019adcd72688218e8475556f35d107cc8647b450a12b28e45d86c	tables.7701.tar
+data/b4.book.zst	71456864	4d312f606daed1c72df895b11d6c8915806afb510a649da8f856b74936525b5c	tables.7701.tar
+data/b5.book.zst	122079837	c9a02b51ceecf125921d73b11cf4da215ece709a72da772a87a1ff23e679afb5	tables.7701.tar
+data/b6.book.zst	113800811	d9d388eac99baa1f91813abf976353c2551ee4a1089f5687bf4196cc8c04660f	tables.7701.tar
+data/b7.book.zst	120941950	287910bd03a25521195eea71d577d76dd8614d14a3f822b54101afe6f2fefdcb	tables.7701.tar
+data/index.tsv.zst	2954319	45155dbec0bcff77ea0158329de7e35763bdb2b67929e6178c1d26dfee1a1445	tables.7701.tar
+data/new_sums.tsv	313401	b4f650668c57acd3b8c057f6ed8e13bb93eeebd8032c81ab17663811b8762c70	tables.7701.tar

@@ -1,0 +1,228 @@
+[
+ {
+  "by": "y2Toff1 gen_partsE_v7.py, from e1Lead2 gen_parts_e1_v3.py, 2026-12-23",
+  "head": "y2Toff1 gen_partsE_v7.py, from e1Lead2 gen_parts_e1_v3.py",
+  "lib": [
+   "Y2SF.SideV2"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE Y2SF",
+  "rf": "rfSE",
+  "leaf": "leafSN",
+  "flag": "",
+  "part": "part_okN",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "CLS",
+  "mc": "C127SL"
+ },
+ {
+  "by": "crnTwo1 gen_partsW_v1.py, from y2Toff1 gen_partsE_v7.py, 2026-12-23",
+  "head": "y2Toff1 gen_partsE_v7.py, from e1Lead2 gen_parts_e1_v3.py",
+  "lib": [
+   "Y2SS.SideGV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE Y2SF Y2SS",
+  "rf": "rfGW false",
+  "leaf": "leafGW",
+  "flag": "false ",
+  "part": "part_okW",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "CLW",
+  "mc": "C127SW"
+ },
+ {
+  "by": "y2Toff1 gen_partsE_v7.py, from e1Lead2 gen_parts_e1_v3.py, 2026-12-23",
+  "head": "y2Toff1 gen_partsE_v7.py, from e1Lead2 gen_parts_e1_v3.py",
+  "lib": [
+   "Y2SF.SideV2"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE Y2SF",
+  "rf": "rfSE",
+  "leaf": "leafSN",
+  "flag": "",
+  "part": "part_okN",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "Y9",
+  "mc": "Y2SQ"
+ },
+ {
+  "by": "y2Toff1 gen_partsG_v11.py, from e1Lead2 gen_parts_e1_v3.py, 2026-12-23",
+  "head": "y2Toff1 gen_partsG_v11.py, from e1Lead2 gen_parts_e1_v3.py",
+  "lib": [
+   "Y2SW.SideV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE Y2SF\nopen Y2SS (rfGW)\nopen Y2SW (leafGG part_okG)",
+  "rf": "rfGW false",
+  "leaf": "leafGG",
+  "flag": "false ",
+  "part": "part_okG",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "CGL",
+  "mc": "C127GL"
+ },
+ {
+  "by": "e1Lead2 gen_parts_e1_v1.py, 2026-12-23",
+  "head": "e1Lead2 gen_parts_e1_v1.py",
+  "lib": [
+   "E1L2.SeamS.PartV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS",
+  "rf": "rfSS",
+  "leaf": "leafSS",
+  "flag": "",
+  "part": "part_ok",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "P8",
+  "mc": "E1L2SP"
+ },
+ {
+  "by": "e1Lead2 gen_parts_e1_v5.py, 2026-12-23",
+  "head": "e1Lead2 gen_parts_e1_v5.py",
+  "lib": [
+   "Y2SE.SideV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE",
+  "rf": "rfSE",
+  "leaf": "leafSE",
+  "flag": "",
+  "part": "part_okE",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "P3",
+  "mc": "E1L2SH"
+ },
+ {
+  "by": "e1Lead2 gen_parts_e1_v5.py, 2026-12-23",
+  "head": "e1Lead2 gen_parts_e1_v5.py",
+  "lib": [
+   "Y2SE.SideV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE",
+  "rf": "rfSE",
+  "leaf": "leafSE",
+  "flag": "",
+  "part": "part_okE",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "P4",
+  "mc": "E1L2SQ"
+ },
+ {
+  "by": "e1Lead2 gen_parts_e1_v5.py, 2026-12-23; wide kit K6W in the leaf tests put in by vq3port2",
+  "head": null,
+  "lib": [
+   "Y2SE.SideV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE",
+  "rf": "rfSE",
+  "leaf": "leafSE",
+  "flag": "",
+  "part": "part_okE",
+  "cut": 6,
+  "show": 1,
+  "whole": 0,
+  "prefix": "P2",
+  "mc": "E1L2SR"
+ },
+ {
+  "by": "y2Toff1 gen_partsE_v5.py, from e1Lead2 gen_parts_e1_v3.py, 2026-12-23",
+  "head": "y2Toff1 gen_partsE_v5.py, from e1Lead2 gen_parts_e1_v3.py",
+  "lib": [
+   "Y2SE.SideV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE",
+  "rf": "rfSE",
+  "leaf": "leafSE",
+  "flag": "",
+  "part": "part_okE",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "Y8",
+  "mc": "Y2SP"
+ },
+ {
+  "head": "e1Lead2 gen_parts_e1_v5.py",
+  "prefix": "P2"
+ },
+ {
+  "by": "e1Lead2 gen_parts_e1_v4.py, 2026-12-23",
+  "head": "e1Lead2 gen_parts_e1_v4.py",
+  "lib": [
+   "E1L2.SeamS.PartV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS",
+  "rf": "rfSS",
+  "leaf": "leafSS",
+  "flag": "",
+  "part": "part_ok",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "P9",
+  "mc": "E1L2SN"
+ },
+ {
+  "by": "y2Toff1 gen_partsG_v11.py, from e1Lead2 gen_parts_e1_v3.py, 2026-12-23",
+  "head": "y2Toff1 gen_partsG_v11.py, from e1Lead2 gen_parts_e1_v3.py",
+  "lib": [
+   "Y2SX.SideV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE Y2SF\nopen Y2SS (rfGW)\nopen Y2SX (leafGG part_okG)",
+  "rf": "rfGW false",
+  "leaf": "leafGG",
+  "flag": "false ",
+  "part": "part_okG",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "CGX",
+  "mc": "C127GX"
+ },
+ {
+  "by": "y2Toff1 gen_partsG_v11.py, from e1Lead2 gen_parts_e1_v3.py, 2026-12-23",
+  "head": "y2Toff1 gen_partsG_v11.py, from e1Lead2 gen_parts_e1_v3.py",
+  "lib": [
+   "VQGY.SideV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE Y2SF\nopen Y2SS (rfGW)\nopen VQGY (leafGG part_okG)",
+  "rf": "rfGW false",
+  "leaf": "leafGG",
+  "flag": "false ",
+  "part": "part_okG",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "CGY",
+  "mc": "C127GY"
+ },
+ {
+  "by": "y2Toff1 gen_partsG_v11.py, from e1Lead2 gen_parts_e1_v3.py, 2026-12-23",
+  "head": "y2Toff1 gen_partsG_v11.py, from e1Lead2 gen_parts_e1_v3.py",
+  "lib": [
+   "VQGY.SideV1"
+  ],
+  "open": "open SXC MixHoTM.V0 MixTM5 MixTMS MixTMKitsW192 PK2 EKSL.TC E1L2.SeamS Y2SE Y2SF\nopen Y2SS (rfGW)\nopen VQGY (leafGG part_okG)",
+  "rf": "rfGW false",
+  "leaf": "leafGG",
+  "flag": "false ",
+  "part": "part_okG",
+  "cut": 6,
+  "show": 1,
+  "whole": 1,
+  "prefix": "CGY",
+  "mc": "C127GV",
+  "name": "CGV"
+ }
+]

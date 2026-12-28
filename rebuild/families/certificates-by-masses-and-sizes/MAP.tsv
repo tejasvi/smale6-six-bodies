@@ -1,0 +1,4 @@
+EKPK\.(?!(WTM\.B000[0-7]|WQ3tab\.B0000)$)[A-Za-z0-9]+\.B[0-9]+	112558	program	CoreTopFinalV41 in input 3, by way of EKPL.*	-DElab.async=false ?	up to 20 certificates each: on every small box of the tube one of two rules (masses, sizes) excludes a solution with positive masses, for both signs of a square root (chk r t = true)
+EKPW\.(?!(WWG20\.B0009|WWGC2\.B0000)$)WW[A-Za-z0-9]+\.B[0-9]+	8998	program	CoreTopFinalV41 in input 3, by way of EKPV.*	-DElab.async=false ?	the same for solutions whose two mass ratios lie in given windows (chkW w r t bo1 = true, holesW t bo1 = [])
+EKPK\.(WTM\.B000[0-7]|WQ3tab\.B0000)	9	texts	CoreTopFinalV41 in input 3	-DElab.async=false ?	as in the first line; not all of their tubes are recorded in a table
+EKPW\.(BH1\.B[0-9]+|LinkW1|WallV1|WWG20\.B0009|WWGC2\.B0000)	11	texts	CoreTopFinalV41 in input 3	-DElab.async=false ?	as in the second line; LinkW1 and WallV1 are library modules

@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-on-trees-of-tiles`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/CTKE.tsv.zst	46288522	1f610514acc3fb21f7e923d7b2ffc4694b096627749c568283ba61ace521438c	tables.6501.tar
+data/CTKE_more.tar.zst	13050145	0a2fa26975709d0e8bbdd958ce69cfcd310850016bb224ba2950d45d609766fa	tables.6501.tar
+data/CTKE_sums.tsv.zst	1641374	6e6b59a8b6e43d972567a9f69e4bf83f502e38f29e68685575378efeac9216e8	tables.6501.tar
+data/OH2R15.tsv.zst	19251262	7963ebee9c00f833865be07fc35ef7a6528d20ba95b3a681ba5eaa994d5e205e	tables.6501.tar
+data/OH2R15_more.tar.zst	4162597	c36f16782bc1459865e6c2a7872115cd41073243c048ec4c563e66a975d3c526	tables.6501.tar
+data/OH2R15_sums.tsv.zst	356421	374522401c97345d2bf6453fff9ddeabddf7bc4ffe5a1db686a5bf2b1c964fef	tables.6501.tar

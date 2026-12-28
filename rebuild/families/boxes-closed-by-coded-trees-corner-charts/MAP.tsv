@@ -1,0 +1,5 @@
+# names	files	way	used by	options	what such a file says
+^G4HCL\.G[01][A-Za-z0-9]+\.P[0-9]+_[0-9]+$	37355	program	CaseIpB2SliceFinalTop_v14	-	closes some 20 to 60 boxes of one chart: for each box the kernel evaluates a coded tree of halvings with certificates
+^G4HCL\.G[01][A-Za-z0-9]+\.M[0-9A-Za-z_]+$	5067	program	CaseIpB2SliceFinalTop_v14	-	glues the boxes of the pieces together to larger boxes of the chart
+list:names/definitions-and-links.txt.xz	306	program	CaseIpB2SliceFinalTop_v14	-	definitions of the charts, regions covered by boxes, the bridge from the numbers to the equations, the conclusions; the program takes them out of its tables as they are
+list:names/definitions-with-another-comment.txt.xz	14	program	CaseIpB2SliceFinalTop_v14	- ; stored head changed	definitions of the charts, regions covered by boxes, the bridge from the numbers to the equations, the conclusions; the program takes them out of its tables as they are

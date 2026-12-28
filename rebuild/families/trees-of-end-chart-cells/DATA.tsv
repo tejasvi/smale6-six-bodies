@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-of-end-chart-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.jsonl.xz	11824516	8cc5a581600c60d34043c986cf293b8a34580c5c15e716368d4a03bc294c27c0	tables.10309.tar
+data/recorded_Z1401B7BC.jsonl.xz	2071020	0a96f1f041f8f7ac4fa1148b99cb1369f5efa0515d2878e27350cb00303bb736	tables.10309.tar

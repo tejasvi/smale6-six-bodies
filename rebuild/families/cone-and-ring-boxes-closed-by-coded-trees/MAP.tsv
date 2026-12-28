@@ -1,0 +1,2 @@
+# names	files	way	used by	options	what such a file says
+^G2CertK_.*$	10003	program	CaseIpB2SliceFinalTop_v14	-	closes some boxes of one chart: for each box there is a tree of halvings for which the test of the chart answers yes (BoxClosed_<chart>); the tree stands in the text as one long whole number and the kernel evaluates the test

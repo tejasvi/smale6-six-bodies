@@ -1,0 +1,11 @@
+GBQ1E1C\.(C5|C5S710|C6|C7|C8)\.(LP|LPC)\..+	105320	program	GBQ1E1C.<series>.Rt.<cell>.<chart> and GBQ1E1C.C8.RC.<cell>.<chart>, below RCSA1.E1OfDiagV1 (input 3)	--threads=1 -DElab.async=false ?	the checks of one leaf file, a part of its leaves in each file: the kernel computes the leaf test and it answers yes
+GBQ1E1C\.(C5|C5S710|C6|C7|C8|C9|C9F21|C9W12|C9R17)\.(Rt|RC)\..+	27214	program	the half plane files H, HC and the tiles TX of the same cell, below RCSA1.E1OfDiagV1 (input 3)	--threads=1 -DElab.async=false ?	for every root of one chart over one cell the statement RootEx3W
+GBQ1E1C\.(C5|C5S710|C6|C8|C9)\.(H|HC|HCL|H2)(\..+)?	14586	program	the tiles TX of the same cell, below RCSA1.E1OfDiagV1 (input 3)	--threads=1 -DElab.async=false ?	RootEx3W for the paired roots of one chart over one cell together with their half plane
+GBQ1E1C\.C5\.TX[A-Z]\..+	3604	program	GBQ1E1C.T and GBQ1E1C.TC of the same cell, below RCSA1.E1OfDiagV1 (input 3)	--threads=1 -DElab.async=false ?	the tile of one cell and chart: the sets of all its roots together
+GBQ1E1C\.(C5|C6|C7)\.KZ7\..+	657	program	the tiles TX of the same cell	--threads=1 -DElab.async=false ?	checks on the leaves of the roots of one chart over one cell: the kernel computes the test posTc and it answers yes
+GBQ1E1C\.C5\.Cell\..+	327	program	all files of the same cell	--threads=1 -DElab.async=false ?	the box of one cell, and that the cell lies in it
+GBQ1E1C\.C5\.mx[123]\..+	738	program	the files Rt, H and HL of the same chart	--threads=1 -DElab.async=false ?	the equations of one chart and its rows (rows_ok)
+GBQ1E1C\.C9\.(Prog|N6)\..+	48	program	the files C9.HL and C9.Rt	--threads=1 -DElab.async=false ?	the straight program of one chart, and the definitions of the leaf test
+GBQ1E1C\.TC?\..+	941	program	the assembly of the window below RCSA1.E1OfDiagV1 (input 3)	--threads=1 -DElab.async=false ?	the tiles of one cell put together
+GBQ1E1C\.(C6|C7|C8)\.L\..+	13	program	the files LP and Rt of the same cell	--threads=1 -DElab.async=false ?	the numbers of the leaves of one chart over one cell
+GBQ1E1C\.(C9\.)?[A-Za-z0-9]+	30	program	the files of this package	--threads=1 -DElab.async=false ?	definitions and lemmas of the package

@@ -1,0 +1,141 @@
+"""write_lean.py MODULE OUT: writes the Lean file of one module of certificates.
+
+MODULE is PACKAGE.C<nnn> (certificates of version 1) or PACKAGE.V<nnn> (version 2).  The table data/files.tsv says for every file: edition of the text (2 or 3), table of its
+records, number of its first record, number of certificates.  certificate.c computes the numbers from the records, this program packs them (one natural number for a list) and
+writes the text.  Standard library only; the compiled program and an unpacked copy of the records are kept in OUT/.small-tube-certificates"""
+import os, re, struct, subprocess, sys
+
+SIZE, OUT = 440, 2520          # bytes of a record, numbers that certificate.c writes for it
+WORK = '.small-tube-certificates'     # folder in OUT for the compiled program and the unpacked tables
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WIDTH = [96] * 4 + [80] * 80   # bits of the 84 coefficients of a polynomial of degree 6
+
+
+def packed(numbers):
+    """a list of natural numbers as one number, fields of equal width"""
+    w = max(1, max(x.bit_length() for x in numbers)); n = 0
+    for i, x in enumerate(numbers): n |= x << (w * i)
+    return 'HPB1NK.unL %d %d (nat_lit 0x%x)' % (w, len(numbers), n)
+
+
+def packed_signed(numbers):
+    """the same for whole numbers, shifted so that the smallest one is 0"""
+    o = max(0, -min(numbers)); m = [x + o for x in numbers]; w = max(1, max(x.bit_length() for x in m)); n = 0
+    for i, x in enumerate(m): n |= x << (w * i)
+    return 'HPB1NK.unI %d %d %d (nat_lit 0x%x)' % (w, o, len(m), n)
+
+
+def fields(values, widths):
+    """signed fields: twice the size, the lowest bit is the sign"""
+    n = off = 0
+    for v, w in zip(values, widths): v = int(v); n |= ((-2 * v + 1) if v < 0 else 2 * v) << off; off += w
+    return n
+
+
+def radii(record):
+    """the 10 radii of the test and the 10 of the uniqueness: 64 bits each, and one bit more for the few that are larger than 1"""
+    more = int.from_bytes(record[4:7], 'little'); r = [x + ((more >> i & 1) << 64) for i, x in enumerate(struct.unpack_from('<20Q', record, 280))]; return r[:10], r[10:]
+
+
+def whole_numbers(b):
+    """a list of whole numbers out of bytes: seven bits a byte, the highest bit says that another byte follows; the lowest bit of a number is its sign"""
+    v, z, shift = [], 0, 0
+    for x in b:
+        z |= (x & 127) << shift; shift += 7
+        if x < 128: v.append(-((z + 1) >> 1) if z & 1 else z >> 1); z = shift = 0
+    return v
+
+
+def differences(text):
+    """the file <table>.fix: for every certificate whose zero is known only nearly one line, its number and (right number - computed number) of its 2,519 numbers, still as hexadecimal text"""
+    return {int(i): h for i, h in (l.split() for l in text.split('\n') if l)}
+
+
+def certificate(name, version, form, record, o, fix=None):
+    if fix: o = [int(x) + d for x, d in zip(o, whole_numbers(bytes.fromhex(fix)))]
+    G = struct.unpack_from('9b', record, 8); E = struct.unpack_from('30b', record, 17); rd, ell = radii(record)
+    whole = [int(x) for x in o[:39]]; rho, mid, half, ucr, uci, lam, kp = whole[0:3], whole[3:6], whole[6:9], whole[9:19], whole[19:29], whole[29:33], whole[33:39]
+    wide = 1 << record[7] if record[7] else 4 if record[0] == 0 else 0; half = [x + wide for x in half]      # the searches made every box a little wider
+    curve = [fields(o[39 + 84 * i:39 + 84 * (i + 1)], WIDTH) for i in range(20)]; ys = [fields(o[1719 + 4 * i:1723 + 4 * i], (64,) * 4) for i in range(200)]
+    t = ['namespace %s\n\nnoncomputable def cert : %s where\n' % (name, 'NKCert' if version == 1 else 'NKDSharp.V2.NKCert2')]
+    for key, text in (('G', packed_signed(G)), ('E', packed_signed(E)), ('rhoC', packed(rho)), ('ucR', packed_signed(ucr)), ('ucI', packed_signed(uci)), ('xA', packed(mid)), ('xB', packed(half)), ('lam', packed(lam)),
+                      ('rd', packed(rd)), ('ell', packed(ell)), ('uPolys', packed(curve)), ('ys', packed(ys))): t.append('  %s := %s\n' % (key, text))
+    t.append('  degUsed := 6\n'); check = 'checkNK' if version == 1 else 'NKDSharp.V2.checkNK2'
+    if version == 2: t.append('  kP := %s\n' % packed(kp))
+    proof = 'by decide +kernel' if form == 2 else '%s cert (by decide +kernel)' % ('FGCE2.NK1.V1.ok_of_fast2' if version == 1 else 'FGCE2.NK1.V2.ok_of_fast2_v2')
+    t.append('\ntheorem cert_ok : %s cert = true := %s\n\nend %s\n\n' % (check, proof, name)); return ''.join(t)
+
+
+def module(name, version, form, records, numbers, fix={}, first=0):
+    """the whole text; records: bytes, numbers: the doubles of certificate.c, fix: see differences(), first: number of the first record"""
+    n = len(records) // SIZE; names = ['%s.T%d' % (name, k) for k in range(n)]; fast = '' if form == 2 else 'import %s\n' % ('FGCE2.NK1.CheckNKF2' if version == 1 else 'FGCE2.NK1.RowsG2')
+    t = ['import NKDSharp.CheckV%d\n%simport HPB1NK.PackV1\n\nset_option autoImplicit false\n\n' % (version, fast),
+         "/-! %s (p9sharp1, generated by %s): %d certificates of nkdSharp1's check version %d, packed (hpB1), one namespace each (cert, cert_ok). -/\n\n" % (name, 'py/mk_cert_packed_v2.py' if form == 2 else 'mk_cert_packed_v3.py', n, version),
+         'open NKDSharp.V1\n\n']
+    for k in range(n):
+        o = struct.unpack_from('<%dd' % OUT, numbers, 8 * OUT * k)
+        if o[-1] != -1: raise SystemExit('the numbers of certificate %d are not complete' % k)
+        t.append(certificate(names[k], version, form, records[SIZE * k:SIZE * (k + 1)], o, fix.get(first + k)))
+    t.append(''.join('#print axioms %s.cert_ok\n' % s for s in names[:1] + names[-1:])); return ''.join(t)
+
+
+def compute(program, path, first, count):
+    r = subprocess.run([program, path, str(first), str(count)], stdout=subprocess.PIPE)
+    if r.returncode or len(r.stdout) != 8 * OUT * count: raise SystemExit('certificate ended with a fault (%d)' % r.returncode)
+    return r.stdout
+
+
+def records_of(c):
+    """the records out of a table: the number n of records; then byte 1 of all records, byte 2 of all records, .., without their highest bit (128 is added to every
+    byte, so that no word stands in the table by accident); then the highest bits of these 440 columns, each as one hexadecimal number behind a leading 1"""
+    head = c.index(b'\n'); n = int(c[:head]); low = head + 1; high = c[low + SIZE * n:].split(b'\n'); r = bytearray(SIZE * n); clear = bytes(i & 127 for i in range(256)); lift = bytes(128 if i == 49 else 0 for i in range(256))
+    for j in range(SIZE):
+        bits = bin(int(high[j], 16))[3:].encode().translate(lift); column = c[low + j * n:low + (j + 1) * n].translate(clear)
+        r[j::SIZE] = (int.from_bytes(bits, 'big') | int.from_bytes(column, 'big')).to_bytes(n, 'big')
+    return bytes(r)
+
+
+def table(file, out):
+    """the records of data/<file>.zst as a plain file in OUT/.small-tube-certificates, and its differences"""
+    work = os.path.join(out, WORK); path = os.path.join(work, file); fix = HERE + '/data/' + file + '.fix.zst'; unpack = lambda f: subprocess.run(['zstd', '-q', '-d', '-c', '--long=27', f], check=True, stdout=subprocess.PIPE).stdout
+    if not os.path.exists(path):
+        os.makedirs(work, exist_ok=True); r = records_of(unpack(HERE + '/data/' + file + '.zst')); new = '%s.new%d' % (path, os.getpid())
+        with open(new, 'wb') as f: f.write(r)
+        os.replace(new, path)
+    return path, differences(unpack(fix).decode()) if os.path.exists(fix) else {}
+
+
+def compiled(out):
+    """certificate.c compiled into OUT/.small-tube-certificates; it ends here with code 3 when exp, log, pow, .. of this system give other last digits than the published texts have, because Lean refuses many of such certificates"""
+    work = os.path.join(out, WORK); program = os.path.join(work, 'certificate')
+    if not os.path.exists(program):
+        os.makedirs(work, exist_ok=True); new = '%s.new%d' % (program, os.getpid()); subprocess.run([os.environ.get('CC', 'cc'), '-O2', '-ffp-contract=off', '-w', '-o', new, HERE + '/program/certificate.c', '-lm'], check=True); os.replace(new, program)
+    if subprocess.run([program, 'test']).returncode and not os.environ.get('OTHER_DIGITS'): print('NOTHING WRITTEN: exp, log, pow, .. of this system round otherwise than those of the published files, and Lean refuses many certificates with other last digits. A system that gives the right ones: Debian 13 on an x86-64 processor with FMA (README.md, last digits).', file=sys.stderr); sys.exit(3)
+    return program
+
+
+def file_line(name):
+    """the line of a file in data/files.tsv"""
+    with open(HERE + '/data/files.tsv') as f: row = next((l.rstrip('\n').split('\t') for l in f if l.startswith(name + '\t')), None)
+    if row is None: raise SystemExit('this module is not in data/files.tsv: ' + name)
+    return row
+
+
+def save(name, out, text):
+    """the text at OUT/<path of the module>.lean, first under another name, so that several calls may run side by side"""
+    target = os.path.join(out, *name.split('.')) + '.lean'; os.makedirs(os.path.dirname(target), exist_ok=True); new = '%s.new%d' % (target, os.getpid())
+    with open(new, 'w') as f: f.write(text)
+    os.replace(new, target)
+
+
+def text(name, out):
+    """the whole text of a module"""
+    _, form, file, first, count = file_line(name); first, count, version = int(first), int(count), 1 if name.split('.')[1][0] == 'C' else 2; path, fix = table(file, out); program = compiled(out)
+    with open(path, 'rb') as f: f.seek(first * SIZE); records = f.read(count * SIZE)
+    return module(name, version, int(form), records, compute(program, path, first, count), fix, first)
+
+
+def main(): name, out = sys.argv[1], sys.argv[2]; save(name, out, text(name, out))
+
+
+if __name__ == '__main__': main()

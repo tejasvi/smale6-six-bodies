@@ -1,0 +1,15 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/lift-kills-of-the-older-waves`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+blocks_b_1.tar	993003520	6ded60a3c63ae7884ee6968dec22db78a06b9e947bf59440f080612b177a420a	lift-kills-of-the-older-waves.blocks_b_1.tar
+blocks_c_1.tar	151347200	793214fa3a4b2b8642655ddc1fda570eedbf6fde79b7516b49413ef41f6317ac	lift-kills-of-the-older-waves.blocks_c_1.tar
+blocks_cfr_1.tar	367319040	a5c0e1df082707740da1399e41d72f7a79de87bda152dba143a9ec20b02604ae	lift-kills-of-the-older-waves.blocks_cfr_1.tar
+blocks_f_1.tar	209950720	dbd005de2f38c357c3d8109460d67f2d6fa43882167e74f71479a886531bbf85	lift-kills-of-the-older-waves.blocks_f_1.tar
+blocks_hl_1.tar	566312960	14ab10c64e54b7fe4971b9ab655fac080ae7accfdb1674f1fa9ccb0f1f035a9e	lift-kills-of-the-older-waves.blocks_hl_1.tar
+blocks_hs_1.tar	13066240	846b75ace9579b008b59a4cee005d76bbebf0a0c9dee65557853403c2ceee41a	lift-kills-of-the-older-waves.blocks_hs_1.tar
+blocks_lnb_1.tar	978718720	717152efbaf4d8ffe2ac47b51ebcb805f48b3d566aaf32c157dab0de3a681fe6	lift-kills-of-the-older-waves.blocks_lnb_1.tar
+blocks_mg_1.tar	699330560	d5506b754a759de1469e66355a6c0bb5fe1a59f625f8f57e9d92ac6ad05ddff4	lift-kills-of-the-older-waves.blocks_mg_1.tar
+data/c0012.xz	773436	d9d48eeb4901dd4d2386ee8d93c3ac0e008753cc8f61f6a802137dbd93e80a73	tables.10206.tar
+data/f0039.xz	530512	6adee46608ef73d9fb50c2b64d6590ac55446b3b81ed90f7146a614a31018fd0	tables.10206.tar
+data/index.tsv.xz	19501908	1ba4a7de6adbd06a861ef3d4fc7c972cb4b9da758cdca4f47f29ab6cf1254c5f	tables.10206.tar
+data/lnb0338.xz	451796	c329598203b902a543a26933b7ae2447edae793170e39d4bdcf80b2c2dd217f1	tables.10206.tar
+data/nc0001.xz	663928	d706a18809c0b9a42b61ad6d79aef0c90c7e93b607eb13c1fe928e50ce5e54d6	tables.10206.tar

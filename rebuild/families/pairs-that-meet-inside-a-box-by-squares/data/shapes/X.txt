@@ -1,0 +1,71 @@
+import NPNP.Pair12V1
+import NPNP.KitsV1
+import PKL.CertFS
+import MixTMKitLok192V1
+import NPNP.TubesS
+import NPNP.TstV1
+import KT4S.SplitPKL
+import KT4Y.RecA1
+import NPTL1.PieceTailV2
+import GBC146C1.NPAK.KindsV1
+import NPRLMP2.KeyFS6MPLV1
+import {N}ChH
+import {N}ChJ_ok
+import {N}E
+import {N}Q
+import {N}R
+{imports}
+
+set_option autoImplicit false
+set_option linter.all false
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+
+namespace {N}X
+open MixTM5 MixTMS MixTMKitsW192 MixHoTM.Sem MixHoTM.KG MixHoTM.Chk
+
+theorem htube0 : ∀ u : ℕ → ℝ, ∃ y : ℕ → ℂ,
+    (∀ i < 12, PK2.chartRow 12 {N}Ch.body {N}Ch.outB (PK2.Xv1 12 (PK2.tenv1 K{LR} 96 (monos {deg}) (monos {degY}) {N}Q.C0.pcs {N}Q.C0.parSt {N}Q.C0.lamSt 12 u y)) (PK2.tenv1 K{LR} 96 (monos {deg}) (monos {degY}) {N}Q.C0.pcs {N}Q.C0.parSt {N}Q.C0.lamSt 12 u y) i = 0) ∧
+    (∀ a < 2 * 12, |zr (progSys (12 + 3) 12 (PK2.buildProg1 12 {N}Ch.body) (PK2.buildOut1 12 {N}Ch.outB) (PK2.parV2 K{LR} 96 (monos {deg}) (monos {degY}) {N}Q.C0.pcs {N}Q.C0.parSt {N}Q.C0.lamSt u)) y a - zr (progSys (12 + 3) 12 (PK2.buildProg1 12 {N}Ch.body) (PK2.buildOut1 12 {N}Ch.outB) (PK2.parV2 K{LR} 96 (monos {deg}) (monos {degY}) {N}Q.C0.pcs {N}Q.C0.parSt {N}Q.C0.lamSt u)) (PK2.cenV K{LR} 96 (monos {deg}) {N}Q.C0.cenSt u) a| ≤ ({N}Q.C0.rinN.getD a 0 : ℝ) / 2 ^ K{LR}.S) :=
+  PKL.cert_htube K{LR}_lok K{LM}_lok rfl rfl {N}ChH.hwf {N}ChH.hout (PKL.Fast.certOK_of_F PKL.Fast.kitF_K{LR} NPNP.kitF_K{LM} {N}ChJ.cse {N}Q.C0.ok)
+
+noncomputable def recL : List KT4L.Rec := {r}
+noncomputable def rcL : List ℕ := {b}
+noncomputable def stL : List (List (List (Nat × Nat))) := {st}
+noncomputable def rdL : List (List Nat) := {rd}
+noncomputable def kcL : List ℕ := {kc}
+noncomputable def rec : Fin {k} → KT4L.Rec := fun i => recL.getD i.val {N}T0.T0.r
+noncomputable def stF : Fin {k} → List (List (Nat × Nat)) := fun i => stL.getD i.val []
+noncomputable def rdF : Fin {k} → List Nat := fun i => rdL.getD i.val []
+noncomputable def kcF : Fin {k} → ℕ := fun i => kcL.getD i.val 0
+noncomputable def esF : Fin {k} → List KT4L.LE := fun i => [KT4X.kill NPRLMP2.LKeyFS6MP.k9 (kcF i)]
+
+theorem tkA : ∀ i : Fin {k}, NPNP.tubeOK {deg} 96 {N}Q.C0.cenSt {N}Q.C0.rinN {N}R.W.B ({N}R.W.sq.getD i.val (0, 0, 0)) (stF i) (rdF i) = true :=
+  fun i => match i with
+{tk}
+  | ⟨n + {k}, h⟩ => absurd h (by omega)
+
+theorem cvA : ∀ i : Fin {k}, PKL.convOK K{LR} {deg} 96 {N}Q.C0.pcs (List.replicate 7 []) (stF i) (rdF i) (rec i) = true :=
+  fun i => match i with
+{cv}
+  | ⟨n + {k}, h⟩ => absurd h (by omega)
+
+theorem TA : ∀ i : Fin {k}, PKL.Tst NPRLMP2.LKeyFS6MP.k9 (rec i) (esF i) (rcL.getD i.val 0) :=
+  fun i => match i with
+{ts}
+  | ⟨n + {k}, h⟩ => absurd h (by omega)
+
+/-- **at every parameter point of the box a pair of the light key whose zeros lie in the tubes** -/
+theorem hpair : ∀ x : ℕ → ℝ, (∀ i : Fin {k}, HA1.GK.qOK (KT4B.toD NPRLMP2.LKeyFS6MP.k9 (rec i)).k (KT4B.toD NPRLMP2.LKeyFS6MP.k9 (rec i)).h (NPNP.qX NPRLMP2.LKeyFS6MP.k9 (rec i) x)) → ∃ X : ℕ → ℂ, NPNP.PairAtX NPRLMP2.LKeyFS6MP.k9 rec x X :=
+  NPNP.tubes_pair NPRLMP2.LKeyFS6MP.k9 K{LR}_lok rfl {N}E.rows12 htube0 {N}R.W.fm {N}R.W.sz {N}R.W.rg rfl ⟨0, by decide⟩ stF rdF (List.replicate 7 []) rec tkA cvA
+
+theorem kOKA : ∀ i : Fin {k}, NPRLMP2.KeyFS6MPLV1.kOK ⟨9, by decide⟩ (kcF i) = true := by decide +kernel
+
+theorem hl : rcL.length = {k} := by decide +kernel
+
+theorem kcLt : ∀ i : Fin {k}, kcF i < 13 := by decide +kernel
+
+/-- self-separation of the square rectangles under the flip signs (npaRLMP2 W2SqLightPMV2 hs) -/
+theorem hs : rcL.all (fun x => rcL.all (fun y => (List.range 7).any (fun c => NPTL1.PT2.sepC (KT4Y.rcZ x) (KT4Y.rcZ y) c (GBC146C1.NPAK.sgC c)))) = true := by decide +kernel
+
+end {N}X

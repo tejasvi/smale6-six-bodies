@@ -1,0 +1,253 @@
+/* linear.c: inverse and solution of small complex linear systems, written out in a fixed order.  The last digits of such a computation depend on the order of the additions, and the matrix
+   library that the records were made with has one order for processors with AVX-512 (form 0) and another one for processors with AVX2 (form 1).  Both stand here, so the digits do not depend
+   on the processor any more.  mad() is the fused multiply-add: a * b + c with one rounding, the same on every machine.  Compile WITHOUT contraction of a * b + c:
+   cc -O3 -ffp-contract=off -march=native -shared -fPIC -o linear.so linear.c -lm      (-march=native: speed, not digits)
+
+   inverse     inverses of complex matrices       solutions   complex linear systems with one right side       newton   Newton's method at many points
+   Sources: the order of the operations is that of OpenBLAS 0.3.34 and of numpy 2.5.3 (both BSD-3-Clause), found by comparing results number by number; no line of their code stands here. */
+#include <math.h>
+#include <stdint.h>
+#include <stdlib.h>
+#include <string.h>
+/* a * b + c with one rounding: the processor's instruction, or, on a processor without it, the exact steps (product and sums with their errors, the last but one rounded to odd),
+   because the C library's own version for such processors can round a tie to the wrong side */
+#if defined(__FMA__) || defined(__aarch64__) || defined(__FP_FAST_FMA)
+#define mad __builtin_fma
+#else
+static inline double sum2(double a, double b, double *e) { const double s = a + b, t = s - a; *e = (a - (s - t)) + (b - t); return s; }
+static inline double mad(double a, double b, double c)
+{
+    const double p = a * b, ca = 134217729. * a, cb = 134217729. * b, ah = ca - (ca - a), bh = cb - (cb - b), al = a - ah, bl = b - bh;
+    if (p == 0 || c == 0 || !(fabs(p) > 0x1p-900) || !(fabs(p) < 0x1p900) || !(fabs(c) > 0x1p-900) || !(fabs(c) < 0x1p900) || !(fabs(a) < 0x1p900) || !(fabs(b) < 0x1p900)) return fma(a, b, c);
+    double q = ((ah * bh - p) + ah * bl + al * bh) + al * bl, u, v, w, r;
+    const double th = sum2(c, q, &u), vh = sum2(p, th, &v);
+    w = sum2(u, v, &r);
+    if (r != 0) { union { double d; int64_t i; } k = {w}; if (!(k.i & 1)) k.i += (r > 0) == (w > 0) ? 1 : -1; w = k.d; }
+    return vh + w;
+}
+#endif
+typedef struct { double r, i; } C;
+
+/* ------------------------------------------------------------------ complex linear systems, at most 16 rows; matrices by columns with step ld
+   f = 1: the products of a sum of two are fused (form 0), f = 0: every product is rounded */
+static inline double pm(double a, double b, double c, double d, int f) { return f ? mad(a, b, -(c * d)) : a * b - c * d; }
+static inline double pp(double a, double b, double c, double d, int f) { return f ? mad(a, b, c * d) : a * b + c * d; }
+static void axpy(int n, C d, const C *x, C *y, int f)
+{
+    for (int i = 0; i < n; i++) { const double u = pm(d.r, x[i].r, d.i, x[i].i, f), v = pp(d.r, x[i].i, d.i, x[i].r, f); y[i].r += u; y[i].i += v; }
+}
+static C reciprocal(C z, int f)
+{
+    double q, d;
+    if (fabs(z.r) >= fabs(z.i)) { q = z.i / z.r; d = 1. / (z.r * (f ? mad(q, q, 1.) : 1. + q * q)); return (C){d, -q * d}; }
+    q = z.r / z.i; d = 1. / (z.i * (f ? mad(q, q, 1.) : 1. + q * q));
+    return (C){q * d, -d};
+}
+static void swap(C *a, C *b) { const C t = *a; *a = *b; *b = t; }
+
+/* y -= A x; rows in fours: the columns by 4, 2, 1 with four sums side by side */
+static void minus_vector(int m, int n, const C *a, int ld, const C *x, C *y, int f)
+{
+    const int m1 = m - m % 4;
+    if (n < 1) return;
+    for (int i = 0; i < m; i++) {
+        C s = {0, 0};
+        if (i < m1)
+            for (int j = 0; j < n;) {
+                const int g = n - j >= 4 ? 4 : n - j >= 2 ? 2 : 1;
+                const C z = a[i + j * ld];
+                double rr = z.r * x[j].r, ir = z.i * x[j].r, ri = z.r * x[j].i, ii = z.i * x[j].i;
+                for (int k = j + 1; k < j + g; k++) { const C w = a[i + k * ld]; rr = mad(w.r, x[k].r, rr); ir = mad(w.i, x[k].r, ir); ri = mad(w.r, x[k].i, ri); ii = mad(w.i, x[k].i, ii); }
+                s.r += rr - ii; s.i += ir + ri; j += g;
+            }
+        else for (int j = 0; j < n; j++) { const C z = a[i + j * ld]; s.r += pm(z.r, x[j].r, z.i, x[j].i, f); s.i += pp(z.r, x[j].i, z.i, x[j].r, f); }
+        y[i].r -= s.r; y[i].i -= s.i;
+    }
+}
+/* c -= sum over k of a(., k) b(k) for a block of M = 4, 2 or 1 rows; wide: one of four and more columns done together */
+static void minus_block(int M, int K, const C *a, int ld, const C *b, C *c, int form, int wide)
+{
+    for (int i = 0; i < M; i++) {
+        double pr = 0, pi = 0;
+        if (form && M == 4 && wide)
+            for (int k = 0; k < K; k++) { const C z = a[i + k * ld]; pr = mad(-z.i, b[k].i, mad(z.r, b[k].r, pr)); pi = mad(z.r, b[k].i, mad(z.i, b[k].r, pi)); }
+        else if (form || M == 4) {
+            double rr = 0, ri = 0, ir = 0, ii = 0;
+            for (int k = 0; k < K; k++) { const C z = a[i + k * ld]; rr = mad(z.r, b[k].r, rr); ri = mad(z.r, b[k].i, ri); ir = mad(z.i, b[k].r, ir); ii = mad(z.i, b[k].i, ii); }
+            pr = rr - ii; pi = ri + ir;
+        } else
+            for (int k = 0; k < K; k++) { const C z = a[i + k * ld]; const double t = mad(z.i, b[k].i, -pr), s = mad(z.r, b[k].i, pi); pr = mad(z.r, b[k].r, -t); pi = mad(z.i, b[k].r, s); }
+        c[i].r -= pr; c[i].i -= pi;
+    }
+}
+static void minus_scaled(const C u, const C z, C *c, int f) { const double p = pm(u.r, z.r, u.i, z.i, f), q = pp(u.r, z.i, u.i, z.r, f); c->r -= p; c->i -= q; }
+
+/* elimination with row exchanges, column by column */
+static void eliminate(int m, int n, C *a, int ld, int *piv, int form)
+{
+    for (int j = 0; j < n; j++) {
+        C *b = a + j * ld;
+        const int len = j < m ? j : m;
+        for (int i = 0; i < len; i++) if (piv[i] != i) swap(b + i, b + piv[i]);
+        for (int i = 0; i < len - 1; i++) axpy(len - i - 1, (C){-b[i].r, -b[i].i}, a + i + 1 + i * ld, b + i + 1, !form);
+        if (j >= m) continue;
+        minus_vector(m - j, j, a + j, ld, b, b + j, !form);
+        int p = j;
+        double best = -1;
+        for (int i = j; i < m; i++) { const double q = fabs(b[i].r) + fabs(b[i].i); if (q > best) { best = q; p = i; } }
+        piv[j] = p;
+        if (b[p].r == 0 && b[p].i == 0) continue;
+        const C t = reciprocal(b[p], 0);
+        if (p != j) for (int k = 0; k <= j; k++) swap(a + j + k * ld, a + p + k * ld);
+        for (int i = j + 1; i < m; i++) { const double u = t.r * b[i].r - t.i * b[i].i, v = t.r * b[i].i + t.i * b[i].r; b[i].r = u; b[i].i = v; }
+    }
+}
+/* one right side under the lower triangle with ones on the diagonal */
+static void lower(int m, const C *a, int ld, C *c, int form)
+{
+    for (int r = 0; r < m;) {
+        const int M = m - r >= 4 ? 4 : m - r >= 2 ? 2 : 1;
+        if (r) minus_block(M, r, a + r, ld, c, c + r, form, 0);
+        for (int i = r; i < r + M; i++) for (int k = i + 1; k < r + M; k++) minus_scaled(c[i], a[k + i * ld], c + k, !form);
+        r += M;
+    }
+}
+/* one right side under the upper triangle; d: reciprocals of the diagonal */
+static void upper(int m, const C *a, int ld, const C *d, C *c, int form)
+{
+    int done = m;
+    for (int s = 0; done > 0; s++) {
+        if ((s == 0 && !(m & 1)) || (s == 1 && !(m & 2))) continue;
+        const int M = s == 0 ? 1 : s == 1 ? 2 : 4, r = done - M;
+        if (done < m) minus_block(M, m - done, a + r + done * ld, ld, c + done, c + r, form, 0);
+        for (int i = done - 1; i >= r; i--) {
+            c[i] = (C){pm(d[i].r, c[i].r, d[i].i, c[i].i, !form), pp(d[i].r, c[i].i, d[i].i, c[i].r, !form)};
+            for (int k = r; k < i; k++) minus_scaled(c[i], a[k + i * ld], c + k, !form);
+        }
+        done = r;
+    }
+}
+/* elimination in blocks of columns for ten and more rows */
+static void factors(int m, int n, C *a, int ld, int *piv, int form)
+{
+    const int mn = m < n ? m : n, bl = (mn / 2 + 1) / 2 * 2;
+    if (bl <= 4) { eliminate(m, n, a, ld, piv, form); return; }
+    for (int j = 0; j < mn; j += bl) {
+        const int jb = mn - j < bl ? mn - j : bl, q = n - j - jb, wide = q > 0 ? q / 6 * 6 + (q % 6 >= 4 ? 4 : 0) : 0;
+        factors(m - j, jb, a + j + j * ld, ld, piv + j, form);
+        for (int i = j; i < j + jb; i++) piv[i] += j;
+        for (int k = j + jb; k < n; k++) {
+            C *c = a + k * ld;
+            for (int i = j; i < j + jb; i++) if (piv[i] != i) swap(c + i, c + piv[i]);
+            lower(jb, a + j + j * ld, ld, c + j, form);
+            for (int r = j + jb; r < m;) { const int M = m - r >= 4 ? 4 : m - r >= 2 ? 2 : 1; minus_block(M, jb, a + r + j * ld, ld, c + j, c + r, form, k - j - jb < wide); r += M; }
+        }
+    }
+    for (int j = 0; j < mn; j += bl) {
+        const int jb = mn - j < bl ? mn - j : bl;
+        for (int k = j; k < j + jb; k++) for (int i = j + jb; i < mn; i++) if (piv[i] != i) swap(a + k * ld + i, a + k * ld + piv[i]);
+    }
+}
+/* inverses of cnt matrices of N rows, stored by rows */
+int inverse(int cnt, int N, const double *A, double *out, int form)
+{
+    C a[256], c[16], d[16];
+    int piv[16];
+    if (N > 16) return 1;
+    for (int q = 0; q < cnt; q++) {
+        const C *s = (const C *)A + (size_t)q * N * N;
+        C *o = (C *)out + (size_t)q * N * N;
+        for (int i = 0; i < N; i++) for (int j = 0; j < N; j++) a[i + j * N] = s[i * N + j];
+        factors(N, N, a, N, piv, form);
+        for (int i = 0; i < N; i++) d[i] = reciprocal(a[i + i * N], !form);
+        for (int j = 0; j < N; j++) {
+            for (int i = 0; i < N; i++) c[i] = (C){i == j, 0};
+            for (int i = 0; i < N; i++) if (piv[i] != i) swap(c + i, c + piv[i]);
+            lower(N, a, N, c, form);
+            upper(N, a, N, d, c, form);
+            for (int i = 0; i < N; i++) o[i * N + j] = c[i];
+        }
+    }
+    return 0;
+}
+/* A x = b with one right side: x in place of b */
+static void solve_one(int N, const C *A, C *b, int form)
+{
+    C a[256], d[16];
+    int piv[16];
+    for (int i = 0; i < N; i++) for (int j = 0; j < N; j++) a[i + j * N] = A[i * N + j];
+    factors(N, N, a, N, piv, form);
+    for (int i = 0; i < N; i++) d[i] = reciprocal(a[i + i * N], !form);
+    for (int i = 0; i < N; i++) if (piv[i] != i) swap(b + i, b + piv[i]);
+    lower(N, a, N, b, form);
+    upper(N, a, N, d, b, form);
+}
+/* the solutions of cnt systems A x = b of N rows, matrices stored by rows */
+int solutions(int cnt, int N, const double *A, const double *b, double *x, int form)
+{
+    if (N > 16) return 1;
+    memcpy(x, b, sizeof(double) * 2 * cnt * N);
+    for (int q = 0; q < cnt; q++) solve_one(N, (const C *)A + (size_t)q * N * N, (C *)x + (size_t)q * N, form);
+    return 0;
+}
+
+/* Newton's method at B points side by side: a straight-line program for the m equations and their m x m derivatives, W points at a time; the same operations in the same order as numpy takes on whole
+   arrays: complex product  re = mad(ar, br, -(ai bi)),  im = mad(ar, bi, ai br).
+   A step has four numbers: op (0 unknown x, 1 parameter x, 2 sum, 3 difference, 4 negative, 5 product of the registers x and y) and the register for its value; k: the first nk registers, constants.
+   out: the registers of the equations, then of the derivatives by rows.  X: B x m unknowns, changed in place; P: B x np parameters; D: B x m, the last change */
+enum { W = 8 };
+typedef struct { double r[W], i[W]; } Z;
+typedef struct { int n, nk, nreg; const int *step; const double *k; } Steps;
+static void product(Z *restrict o, const Z *restrict a, const Z *restrict b)
+{
+    for (int q = 0; q < W; q++) {
+        const double x = a->i[q] * b->i[q], y = a->i[q] * b->r[q];
+        o->r[q] = mad(a->r[q], b->r[q], -x);
+        o->i[q] = mad(a->r[q], b->i[q], y);
+    }
+}
+static void run(const Steps *s, Z *v, const Z *x, const Z *p)
+{
+    for (int t = 0; t < s->n; t++) {
+        const int *c = s->step + 4 * t;
+        Z *restrict o = v + c[3];
+        const Z *a = v + c[1], *b = v + c[2];
+        switch (c[0]) {
+        case 0: *o = x[c[1]]; break;
+        case 1: *o = p[c[1]]; break;
+        case 2: for (int q = 0; q < W; q++) { o->r[q] = a->r[q] + b->r[q]; o->i[q] = a->i[q] + b->i[q]; } break;
+        case 3: for (int q = 0; q < W; q++) { o->r[q] = a->r[q] - b->r[q]; o->i[q] = a->i[q] - b->i[q]; } break;
+        case 4: for (int q = 0; q < W; q++) { o->r[q] = -a->r[q]; o->i[q] = -a->i[q]; } break;
+        case 5: product(o, a, b);
+        }
+    }
+}
+static Z *registers(const Steps *s)
+{
+    Z *v = aligned_alloc(64, sizeof(Z) * (s->nreg + 1));
+    if (v) for (int i = 0; i < s->nk; i++) for (int q = 0; q < W; q++) { v[i].r[q] = s->k[2 * i]; v[i].i[q] = s->k[2 * i + 1]; }
+    return v;
+}
+int newton(int m, int B, int np, double *X, const double *P, double *D, int its, int form, int steps, int nk, int nreg, const int *step, const double *constants, const int *out)
+{
+    const Steps S = {steps, nk, nreg, step, constants};
+    Z *v = registers(&S), x[16], p[16];
+    if (!v || m > 16 || np > 16) { free(v); return 1; }
+    for (int s = 0; s < B; s += W) {
+        const int n = B - s < W ? B - s : W;
+        for (int k = 0; k < np; k++) for (int q = 0; q < W; q++) { const double *c = P + 2 * ((size_t)(s + (q < n ? q : 0)) * np + k); p[k].r[q] = c[0]; p[k].i[q] = c[1]; }
+        for (int it = 0; it < its; it++) {
+            for (int k = 0; k < m; k++) for (int q = 0; q < W; q++) { const double *c = X + 2 * ((size_t)(s + (q < n ? q : 0)) * m + k); x[k].r[q] = c[0]; x[k].i[q] = c[1]; }
+            run(&S, v, x, p);
+            for (int q = 0; q < n; q++) {
+                C a[256], *d = (C *)D + (size_t)(s + q) * m, *y = (C *)X + (size_t)(s + q) * m;
+                for (int i = 0; i < m; i++) d[i] = (C){v[out[i]].r[q], v[out[i]].i[q]};
+                for (int i = 0; i < m * m; i++) a[i] = (C){v[out[m + i]].r[q], v[out[m + i]].i[q]};
+                solve_one(m, a, d, form);
+                for (int i = 0; i < m; i++) { y[i].r -= d[i].r; y[i].i -= d[i].i; }
+            }
+        }
+    }
+    free(v);
+    return 0;
+}

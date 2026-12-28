@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-over-discs-of-one-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/differences.bin.zst	87264139	2f030ac1c2f9bdb7f65706dc1fd0cfdd104d55536ae07efc7b003931b9f3d551	tables.9604.tar
+data/discs.tsv.zst	4020279	36075b01cd623c8f26a12dcf819fcc78436aa51c919e32d59ed7c3786fcefc3d	tables.9604.tar
+data/new_sums.tsv	9859696	5f8e32d18521815242b673fe765ff082c4220654507b509dd90f950a5b5e8b6d	tables.9604.tar

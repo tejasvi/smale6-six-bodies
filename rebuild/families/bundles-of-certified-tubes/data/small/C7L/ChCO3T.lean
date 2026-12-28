@@ -1,0 +1,15 @@
+import MixHoTM.V0Core
+
+set_option autoImplicit false
+set_option maxRecDepth 1000000
+
+/-! # C7L.ChCO3T: body and outB of PK2.ChCO3TV1, light copy -/
+
+namespace C7L.ChCO3T
+open MixHoTM.V0
+
+noncomputable def body : List Ins := [.mul 7 7, .mul 10 8, .mul 10 9, .cst (1) (0), .add 13 11, .add 13 12, .kmul 10 (0) (1), .add 13 16, .mul 14 0, .add 13 18, .sub 13 16, .mul 19 20, .mul 0 0, .add 22 0, .add 23 13, .mul 7 1, .sub 24 25, .mul 1 1, .neg 10, .mul 8 8, .mul 28 29, .kmul 8 (0) (-2), .cst (2) (0), .sub 31 32, .mul 8 33, .add 30 34, .mul 10 35, .cst (0) (4), .sub 8 37, .mul 8 38, .add 36 39, .sub 40 13, .mul 10 41, .kmul 8 (2) (0), .add 42 43, .cst (0) (2), .sub 44 45, .mul 46 0, .kmul 10 (-2) (0), .mul 48 8, .kmul 8 (0) (4), .sub 49 50, .sub 51 32, .mul 10 52, .kmul 8 (2) (0), .add 53 54, .sub 55 37, .add 47 56, .mul 57 0, .mul 8 8, .mul 59 8, .neg 60, .mul 9 9, .mul 62 9, .sub 61 63, .mul 10 64, .mul 8 8, .kmul 8 (0) (-2), .cst (3) (0), .sub 67 68, .mul 66 69, .add 65 70, .mul 9 9, .kmul 9 (0) (2), .sub 73 68, .mul 72 74, .add 71 75, .mul 10 76, .cst (0) (6), .sub 8 78, .mul 8 79, .sub 80 68, .mul 8 81, .add 77 82, .add 9 78, .mul 9 84, .sub 85 68, .mul 9 86, .add 83 87, .mul 10 88, .kmul 8 (3) (0), .sub 90 78, .mul 8 91, .add 89 92, .kmul 9 (3) (0), .add 94 78, .mul 9 95, .add 93 96, .sub 97 68, .mul 10 98, .kmul 8 (3) (0), .add 99 100, .kmul 9 (3) (0), .add 101 102, .sub 103 45, .add 58 104, .mul 105 0, .kmul 10 (-2) (0), .mul 8 8, .mul 107 108, .kmul 8 (0) (-4), .cst (4) (0), .sub 110 111, .mul 8 112, .add 109 113, .mul 10 114, .kmul 8 (2) (0), .cst (0) (8), .sub 116 117, .mul 8 118, .add 115 119, .sub 120 32, .mul 10 121, .kmul 8 (4) (0), .add 122 123, .sub 124 37, .add 106 125, .mul 126 0, .add 27 127, .neg 10, .mul 129 8, .kmul 8 (0) (2), .sub 130 131, .sub 132 13, .mul 10 133, .add 134 8, .sub 135 45, .add 128 136, .mul 21 21, .mul 138 138, .mul 15 17, .mul 140 140, .mul 141 141, .mul 22 22, .mul 10 2, .add 13 144, .mul 10 3, .add 13 146, .mul 145 145, .mul 147 147, .mul 4 4, .mul 5 5, .mul 6 6, .mul 17 14, .mul 153 0, .mul 2 2, .mul 3 3, .mul 14 0, .add 13 157, .kmul 158 (0) (-2), .mul 21 3, .mul 154 2, .sub 160 161, .kmul 162 (3) (0), .add 159 163, .kmul 10 (3) (0), .mul 21 156, .mul 154 155, .sub 166 167, .mul 165 168, .add 164 169, .mul 10 10, .mul 21 156, .mul 172 3, .mul 154 155, .mul 174 2, .sub 173 175, .mul 171 176, .add 170 177, .sub 22 13, .mul 150 179, .mul 180 2, .mul 10 2, .add 32 182, .mul 181 183, .mul 22 148, .sub 184 185, .sub 138 141, .mul 151 187, .mul 188 3, .mul 10 3, .add 32 190, .mul 189 191, .mul 138 149, .sub 192 193, .mul 22 141, .sub 138 195, .mul 152 196, .sub 3 2, .mul 197 198, .add 3 2, .mul 10 200, .add 32 201, .mul 199 202, .mul 22 138, .mul 204 148, .mul 205 149, .sub 203 206, .mul 141 149, .mul 150 4, .mul 208 209, .sub 148 22, .mul 210 211, .mul 151 5, .mul 141 149, .sub 214 138, .mul 213 215, .mul 216 148, .sub 212 217, .mul 152 6, .mul 138 148, .mul 22 141, .mul 221 149, .sub 220 222, .mul 219 223, .sub 218 224]
+
+noncomputable def outB : List Nat := [26, 137, 178, 186, 194, 207, 225]
+
+end C7L.ChCO3T

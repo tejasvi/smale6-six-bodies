@@ -1,0 +1,6 @@
+list:names/cut-1.txt.zst	663	texts	the other files of the same tile	-DElab.async=false ?	the constants of one tile (the box of the two masses, the disc of s with its complex centre), and for every class of solutions a record of discs that the other files share
+list:names/cut-2.txt.zst	9945	texts	the closing file of the same tile	-DElab.async=false ?	a few classes of solutions on the tile: integer tests that each stays in its disc and is excluded (theorems c_..)
+list:names/cut-3.txt.zst	663	texts	MMC_cm04, MMC_cm26, MMC_cm34 and 31 other closing files of the rows, through MBX files	-DElab.async=false ?	a finished tile with a complex centre: no solution with these masses, T and values of the first unknown is a configuration that the theorem has to exclude (theorem closed)
+MmsT_.*_base	7061	texts	the other files of the same tile	-DElab.async=false ?	the constants of one tile and the sizes that its other files share
+MmsT_.*_x[0-9]+	30569	texts	the closing file of the same tile	-DElab.async=false ?	a few classes on the tile: integer tests of their tubes (theorems c_t..)
+MmsT_(?!.*_(base|x[0-9]+)$).*	21770	texts	MMC_cm02, MMC_cm01, MMC_cm03 and 41 other closing files of the rows, through MBX files	-DElab.async=false ?	the classes of one tile together: a certified disc and the reason why each class is excluded (theorems cls, closed)

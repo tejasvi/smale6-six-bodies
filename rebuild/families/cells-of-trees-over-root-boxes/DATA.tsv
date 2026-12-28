@@ -1,0 +1,15 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-of-trees-over-root-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells_0.xz	1898158376	cf28a654ca6005845387d63279d8dc09147bbca27e22e933374d59598f576027	cells-of-trees-over-root-boxes.cells_0.xz
+data/cells_1.xz	1898481948	ad20e95b9f41146238a13d45bf8542007a515f879cc073dfe5ad952425a7352c	cells-of-trees-over-root-boxes.cells_1.xz
+data/cells_2.xz	1897758280	38887d8f0b00f87b2cc6401c34b0cd6c13177876f55d3bc00a7f86813bc348c3	cells-of-trees-over-root-boxes.cells_2.xz
+data/cells_3.xz	1899952676	196e2c6ca242f2861a03598061c785a618b1a74ecf5642099b668d1a86cf2717	cells-of-trees-over-root-boxes.cells_3.xz
+data/cells_4.xz	1899419712	e52f247e4afdfc2e05f5d5c2c49b43a63072598437a14e9d4e2e30600b1cfed8	cells-of-trees-over-root-boxes.cells_4.xz
+data/cells_5.xz	1899923104	96e175d8676f5f88e86f715f722ba11e41729ae8320316a5c9c49cb6c65472dd	cells-of-trees-over-root-boxes.cells_5.xz
+data/cells_6.xz	1899101612	a713359a2e9829c740a1833a36abfb8ab3e00c26f98b93f7dc815d8cafc6b31c	cells-of-trees-over-root-boxes.cells_6.xz
+data/cells_7.xz	977156996	6608d1810148a89550e1a6049e4597f7c0948946f25bd435d696a14488a7354c	cells-of-trees-over-root-boxes.cells_7.xz
+data/charts.txt	4654592	d8f05ff7f4af0ebebde0bb5039f0dd2adbcacf078290c9e29aa9db17d43040b1	tables.9604.tar
+data/fit_ab.txt	1806309	4a45a7bc9ce58e893121b1eeb97f7c11dbee484cdd29a4be71daba754123f57e	tables.9604.tar
+data/fit_c.txt	1806401	65dfb7c5120daaa52439fa6fbb3f0514a17b3fd2ab72767222a50cfe62f40125	tables.9604.tar
+data/index.tsv.xz	380740	ea43cacbd14f796958bbb87dd9a9f54b155a57fd6f2741cf134ef09c4c6f248e	tables.9604.tar
+data/nodes_6_3.txt	1646375	8b9d4b8f2fd09f534a49eb08ff9170973bbb665d7b2aee494ee4b1a05864a99e	tables.9604.tar

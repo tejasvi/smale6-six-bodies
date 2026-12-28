@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/strip-of-the-neck-regions`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves/NS1CR/l36a/Rl36aL22.lean	392283	b3516a900c47827655c126d6a2141114631e5849aee657f4b7bc0e71e25f694f	tables.10309.tar
+data/leaves/NS1CR/l36a/Rl36aL23.lean	388316	b2285f900e8d0d7593401bc2e4f02c076dd632ae54ffd773289b626b7b51c26c	tables.10309.tar
+data/leaves/NS1SE/S01VM08.lean	677413	44af3d05435869fc827fe8cab0dc7332f6814e6a67ba0fdcdc2d1e9420d0fd77	tables.10309.tar
+data/leaves/PKQ/NB01vm15WWh.lean	1112309	6ad49a0327dbe340bf6d8f031cf113d7cd92ff6bdf26b4cbadb14e37d36a7540	tables.10309.tar
+data/leaves/PKQ/NB01vm15Ws0v0.lean	1109722	29b9b90ae33af1b334bd5912c00debe6b3aa7499d719f7cf653cd729d5dfd427	tables.10309.tar
+data/leaves/PKQ/NB01vm15Ws0v1.lean	1109672	271f20a947126cf8ba9b389b46f4c5e57a6613310d471904300ee86db9f71a98	tables.10309.tar
+data/leaves/PKQ/NB01vm15Ws1v0.lean	1110014	d1c2d8afb2a90c3d946dcf683fd1d906f7c79dd8df0f57b62d7dddae670b0247	tables.10309.tar
+data/leaves/PKQ/NB01vm15Ws1v1.lean	1109717	614d9b2deae4051dba2bd2251231a50349b968933af3daabf2f3f3c85138d831	tables.10309.tar

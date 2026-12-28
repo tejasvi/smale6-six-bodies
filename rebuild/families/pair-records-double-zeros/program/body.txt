@@ -1,0 +1,119 @@
+import NPMP1.PairRecV3
+import NPTL1.CertO43EV1
+import NPTL1.CEEqV1
+import HKD.P43.Row
+import HKD.P43C.KTE
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! # @@MOD@@ (npaMMPair1, py/npmp_pair_emit_v6.py): PRODUCTION MM PFe pair record, slot @@SLOT@@, cell @@CELL@@,
+pair @@A@@ / @@B@@ (pair table idx @@IDX@@); rows FLiftF2 (o3port1 liftPP); eta disc @@MODE@@ (rho @@RHO@@); member kills @@KP@@ / @@KM@@.
+Checks by decide +kernel on certO43E (canonical merge-once ellOK4E via HKD.P43C, posT43 / nzT43). -/
+
+namespace @@MOD@@
+
+open HA1.GK CHTail.GK NPTL1.PT2 NPMP1.PFeLift NPMP1.KillF
+
+noncomputable section
+
+@@QDEFS@@
+noncomputable def QL : List CE := [Q0, Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11]
+noncomputable def Qs : Nat → CE := fun j => QL.getD j (CE.cst 0 0)
+noncomputable def pcL : List Int := @@PC@@
+noncomputable def hL : List Int := @@H@@
+noncomputable def cRL : List Int := @@CR@@
+noncomputable def cIL : List Int := @@CI@@
+noncomputable def VL : List (List Int) := @@V@@
+noncomputable def rRL : List Int := @@RR@@
+noncomputable def rIL : List Int := @@RI@@
+noncomputable def YL : List (List Int) := @@Y@@
+noncomputable def Y1L : List (List (List Int)) := @@Y1@@
+
+noncomputable def FL : List CE := [@@ROWS@@]
+
+noncomputable def D : HA1.GK.TM2.KDataT :=
+  { k := 3, n := 12, F := fun r => FL.getD r (CE.cst 0 0),
+    pc := fun t => pcL.getD t 0, h := fun t => hL.getD t 0,
+    cR := fun j => cRL.getD j 0, cI := fun j => cIL.getD j 0,
+    V := fun a t => (VL.getD a []).getD t 0,
+    rR := fun j => rRL.getD j 0, rI := fun j => rIL.getD j 0,
+    Y := fun a c => (YL.getD a []).getD c 0,
+    Y1 := fun t a c => ((Y1L.getD t []).getD a []).getD c 0 }
+
+noncomputable def ellL : List Int := @@ELL@@
+noncomputable def ell : Nat → Int := fun a => ellL.getD a 0
+
+noncomputable def cR13L : List Int := @@CR13@@
+noncomputable def cI13L : List Int := @@CI13@@
+noncomputable def V13L : List (List Int) := @@V13@@
+noncomputable def rR13L : List Int := @@RR13@@
+noncomputable def rI13L : List Int := @@RI13@@
+noncomputable def D13 : HA1.GK.TM2.KDataT :=
+  { k := 3, n := 13, F := fun _ => CE.cst 0 0,
+    pc := fun t => pcL.getD t 0, h := fun t => hL.getD t 0,
+    cR := fun j => cR13L.getD j 0, cI := fun j => cI13L.getD j 0,
+    V := fun a t => (V13L.getD a []).getD t 0,
+    rR := fun j => rR13L.getD j 0, rI := fun j => rI13L.getD j 0,
+    Y := fun _ _ => 0, Y1 := fun _ _ _ => 0 }
+
+noncomputable def cT : CE := @@CT@@
+def rhoS : Int := @@RHOS@@
+def d2 : Int := @@D2@@
+def m2 : Int := @@M2@@
+def aC : Int := @@AC@@
+def bC : Int := @@BC@@
+def kcP : Nat := @@KP@@
+def kcM : Nat := @@KM@@
+noncomputable def RP : RectZ :=
+  ⟨fun c => decide (c < 7), fun c => @@RP0@@.getD c 0, fun c => @@RP1@@.getD c 0, fun c => @@RP2@@.getD c 0,
+   fun c => @@RP3@@.getD c 0⟩
+noncomputable def RM : RectZ :=
+  ⟨fun c => decide (c < 7), fun c => @@RM0@@.getD c 0, fun c => @@RM1@@.getD c 0, fun c => @@RM2@@.getD c 0,
+   fun c => @@RM3@@.getD c 0⟩
+
+theorem cok : ∃ e : Nat → Int, NPTL1.CO43E.certO43E.ok D e = true := by
+  refine ⟨ell, ?_⟩
+  rw [NPTL1.CO43E.certO43E_ok]
+  exact HKD.P43C.ellOK4E_of_ellOK4PPE D ell (by decide +kernel)
+
+theorem cTs : HRA1.RA.shapeOK D.toKDataA 3 D.pc D.h = true := by decide +kernel
+theorem cTs13 : HRA1.RA.shapeOK D13.toKDataA 3 D.pc D.h = true := by decide +kernel
+
+theorem cTF : ∀ r < D.n, D.F r = csubst (shF 3 12 3 Qs) (NPMP1.PFeLift2.FLiftF2 r) :=
+  NPTL1.CEQ.rows_eq_of_all 12 (fun r => D.F r) (fun r => csubst (shF 3 12 3 Qs) (NPMP1.PFeLift2.FLiftF2 r))
+    (by decide +kernel)
+
+theorem cTvb : cT.vb 3 = true := by decide +kernel
+theorem cDB : NPTL1.CO43E.certO43E.pos D (csubst (shF 3 12 3 Qs) (eDB cT d2)) = true := by decide +kernel
+theorem cD : (NPTL1.CO43E.certO43E.pos D (csubst (shF 3 12 3 Qs) (NPMP1.MemRec.eSep cT m2)) = true ∧ 0 ≤ rhoS ∧
+      d2 * L8B.F1.Iv.SC ^ 2 ≤ rhoS ^ 2 * m2) ∨ ((0 ≤ rhoS ∧ d2 * L8B.F1.Iv.SC ^ 3 ≤ rhoS ^ 4) ∨
+      (NPTL1.CO43E.certO43E.pos D (csubst (shF 3 12 3 Qs) (NPMP1.SepL.eSepL aC bC cT m2)) = true ∧ 0 ≤ m2 ∧
+        0 < aC ^ 2 + bC ^ 2 ∧ 0 ≤ rhoS ∧ d2 * L8B.F1.Iv.SC * (aC ^ 2 + bC ^ 2) ≤ rhoS ^ 2 * m2 ^ 2)) :=
+@@CD@@
+theorem cSub : subTubeB D.toKDataA D13.toKDataA 12 = true := by decide +kernel
+theorem cEta : etaOK D13.toKDataA 12 rhoS = true := by decide +kernel
+theorem cKP : NPTL1.CO43E.certO43E.pos D13 (csubst (shM 3 Qs cT) (csubst sigM (NPAMMF1.FFM.KPFe kcP))) = true := by
+  decide +kernel
+theorem cKM : NPTL1.CO43E.certO43E.pos D13 (csubst (shM 3 Qs (.neg cT)) (csubst sigM (NPAMMF1.FFM.KPFe kcM))) = true := by
+  decide +kernel
+theorem cnzP : NPTL1.CO43E.certO43E.nz D13 (csubst (shM 3 Qs cT) (csubst sigM (.var 5))) = true ∧
+    NPTL1.CO43E.certO43E.nz D13 (csubst (shM 3 Qs cT) (csubst sigM (.var 6))) = true := ⟨by decide +kernel, by decide +kernel⟩
+theorem cnzM : NPTL1.CO43E.certO43E.nz D13 (csubst (shM 3 Qs (.neg cT)) (csubst sigM (.var 5))) = true ∧
+    NPTL1.CO43E.certO43E.nz D13 (csubst (shM 3 Qs (.neg cT)) (csubst sigM (.var 6))) = true :=
+  ⟨by decide +kernel, by decide +kernel⟩
+theorem cRP : rectOKm NPTL1.CO43E.certO43E D13 (shM 3 Qs cT) RP = true := by decide +kernel
+theorem cRM : rectOKm NPTL1.CO43E.certO43E D13 (shM 3 Qs (.neg cT)) RM = true := by decide +kernel
+theorem cSelf : selfSepB RP RM = true := by decide +kernel
+
+/-- **the pair record** (production bundle) -/
+theorem rec : NPMP1.PR3.RecPair3 NPTL1.CO43E.certO43E 3 Qs D.pc D.h D D13 D13 cT rhoS d2 m2 aC bC kcP kcM RP RM :=
+  ⟨cok, le_refl 3, cTs, rfl, cTF, cTvb, cDB, cD, cTs13, cTs13, rfl, rfl, cSub, cSub, cEta, cEta, cKP, cKM, cnzP, cnzM,
+   cRP, cRM, cSelf⟩
+
+end
+
+end @@MOD@@
+
+#print axioms @@MOD@@.rec

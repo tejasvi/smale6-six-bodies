@@ -1,0 +1,4 @@
+HE2W\.RT[0-9]+_C[0-9]+	797	program	HE2W.RT<k>_Top, and through it H3ExtFinalV1 (input 35)	--threads=1 -DElab.async=false	the kernel computes the test checkTreeWith on 12 to 101 boxes of one slab, each cut further by a tree, and it answers yes; so none of these boxes holds a solution (KilledBZ) (stored text)
+HE2W\.RT[0-9]+_Root	13	program	HE2W.RT<k>_C<n> (input 35)	--threads=1 -DElab.async=false	the box that a slab in x2 begins with (stored text)
+HE2W\.RT[0-9]+_Top	13	program	HE2W.ACoverR123750V1 (input 35)	--threads=1 -DElab.async=false	the boxes of one slab put together again: the box that the slab begins with holds no solution (stored text)
+HE2W\.ACoverR123750V1	1	program	H3ExtFinalV1 (input 35)	--threads=1 -DElab.async=false	for x2 from 37 to 50, x3 from 37/36 x2 to 5 x2, |W3| below 17 and |W2| from half of x2 up to x2, outside the disc that another part treats, there is no solution: the 13 slabs put together (stored text)

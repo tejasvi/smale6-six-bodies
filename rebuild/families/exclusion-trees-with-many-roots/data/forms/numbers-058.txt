@@ -1,0 +1,48 @@
+/- {{name}}: {{roots}} trees of cuts in {{n}} portions (at most {{most}} leaves each), {{checks}} checks, {{leaves}} tree leaves.
+   The numbers of the trees and the functions that read them. -/
+
+import NSO2GZx0DFTreeG_v22
+import NSO2PackDefs_v2
+import HLQPackBox_v1
+import NSO2SlabK_v2
+import KDecide_v3
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option profiler true
+set_option profiler.threshold 100
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+
+noncomputable def tslab : Nat := 0x{{tslab}}
+noncomputable def bslab : Nat := 0x{{bslab}}
+noncomputable def oslab : Nat := 0x{{oslab}}
+noncomputable def aslab : Nat := 0x{{aslab}}
+noncomputable def kslab : Nat := 0x{{kslab}}
+noncomputable def koslab : Nat := 0x{{koslab}}
+noncomputable def rslab : Nat := 0x{{rslab}}
+noncomputable def NCH : Nat := {{n}}
+noncomputable def NR : Nat := {{roots}}
+
+noncomputable def offK (k : Nat) : Nat := (oslab >>> (32 * k)) % 4294967296
+noncomputable def aK (k : Nat) : Nat := (aslab >>> (8 * k)) % 256
+noncomputable def boxK (k : Nat) : Box := boxOf bslab k
+noncomputable def treeK (k : Nat) : NSTree := unpackT2 ((tslab >>> (4 * offK k)) % 2 ^ (4 * (offK (k + 1) - offK k)))
+noncomputable def kidsK (k : Nat) : List Nat :=
+  let st := (koslab >>> (32 * k)) % 4294967296
+  let cnt := (kslab >>> (32 * st)) % 4294967296
+  (List.range cnt).map (fun i => (kslab >>> (32 * (st + 1 + i))) % 4294967296)
+noncomputable def rK (i : Nat) : Nat := (rslab >>> (32 * i)) % 4294967296
+def rbslab : Nat := 0x{{rbslab}}
+def rootBoxR (i : Nat) : Box := boxOf rbslab i
+noncomputable def tcK (B : Box) (A : Nat) (t : NSTree) : Prod Bool (List (Prod Box Nat)) := Smale6AllMasses.CaseIpB2.NSWV.GZx0DF.ChkNFv22.treeCheckG 0 B A t
+noncomputable def okAt (k : Nat) : Bool := Smale6AllMasses.CaseIpB2.NSO2.SlabK.okAtG tcK boxK aK treeK kidsK NCH k
+noncomputable def okRoot (i : Nat) : Bool := Smale6AllMasses.CaseIpB2.NSO2.SlabK.okRootG boxK aK rK rootBoxR NCH NR i
+
+{{lines}}
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}

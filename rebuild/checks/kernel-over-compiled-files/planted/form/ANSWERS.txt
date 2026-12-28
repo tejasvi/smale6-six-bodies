@@ -1,0 +1,78 @@
+written
+-- the full kernel: right files ok, every wrong one refused
+as expected   full LB                            ok
+as expected   full G1                            ok
+as expected   full G2                            ok
+as expected   full G3                            ok
+as expected   full G4                            ok
+as expected   full G5                            ok
+as expected   full G6                            ok
+as expected   full Y4                            ok
+as expected   full D1                            ok
+as expected   full W1                            REFUSED while replaying declaration 'w1': (kernel) application type mismatch   chkQ 11 (Eq.refl Bool.true) arg
+as expected   full W2                            REFUSED while replaying declaration 'w2': (kernel) declaration type mismatch, 'w2' has type   Eq Bool.true Boo
+as expected   full W3                            REFUSED while replaying declaration 'w3': (kernel) application type mismatch   of_decide_eq_true (Eq.refl Bool
+as expected   full X1                            REFUSED while replaying declaration 'x1': (kernel) application type mismatch   of12 (Eq.refl Bool.true) argume
+as expected   full X2                            REFUSED while replaying declaration 'x2': (kernel) declaration type mismatch, 'x2' has type   True but it is e
+as expected   full X3                            REFUSED while replaying declaration 'x3': (kernel) type of theorem 'x3' is not a proposition   Empty
+as expected   full X4                            REFUSED while replaying declaration 'x4': (kernel) declaration type mismatch, 'x4' has type   Eq Bool.true Boo
+as expected   full X5                            REFUSED while replaying declaration 'x5': (kernel) declaration type mismatch, 'x5' has type   ∀ (n : Nat), Eq 
+as expected   full X6                            REFUSED while replaying declaration 'x6': (kernel) application type mismatch   chkQ n (Eq.refl Bool.true) argu
+as expected   full X7                            REFUSED while replaying declaration 'x7': (kernel) declaration type mismatch, 'x7' has type   Eq Bool.true Boo
+as expected   full Y1                            REFUSED while replaying declaration 'y1': (kernel) application type mismatch   Pt.mk 11 ⋯ argument has type   
+as expected   full Y2                            REFUSED while replaying declaration 'y2': (kernel) application type mismatch   Q2 11 ⋯ argument has type   Eq 
+as expected   full Y3                            REFUSED while replaying declaration 'y3': (kernel) application type mismatch   chkQ 11 (Eq.refl (chk 11)) argu
+as expected   full Y5                            REFUSED while replaying declaration 'y5': (kernel) declaration type mismatch, 'y5' has type   Q 5 but it is ex
+-- LOGIC=1: wrong logic refused; a wrong computation passes and stands in the list (W1 W2 W3 Y3)
+as expected   logic LB                           LOGIC ok, left 2 computations of 32 constants, sum ba82608d120d3251
+as expected   logic G1                           LOGIC ok, left 1 computations of 1 constants, sum 339420246b899d63
+as expected   logic G2                           LOGIC ok, left 1 computations of 1 constants, sum 339420246b899d63
+as expected   logic G3                           LOGIC ok, left 1 computations of 1 constants, sum 01ed1a2676847667
+as expected   logic G4                           LOGIC ok, left 1 computations of 1 constants, sum ea988e606309b489
+as expected   logic G5                           LOGIC ok, left 1 computations of 1 constants, sum 339420246b899d63
+as expected   logic G6                           LOGIC ok, left 1 computations of 1 constants, sum 0cf8995ce05971dc
+as expected   logic W1                           LOGIC ok, left 1 computations of 1 constants, sum 3127a5e14f3a2f86
+as expected   logic W2                           LOGIC ok, left 1 computations of 1 constants, sum 3127a5e14f3a2f86
+as expected   logic W3                           LOGIC ok, left 1 computations of 1 constants, sum 650a1677c0ace0c7
+as expected   logic Y3                           LOGIC ok, left 1 computations of 1 constants, sum 3127a5e14f3a2f86
+as expected   logic Y4                           LOGIC ok, left 1 computations of 1 constants, sum 339420246b899d63
+as expected   logic D1                           LOGIC ok, left 1 computations of 2 constants, sum 339420246b899d63
+as expected   logic X1                           REFUSED while replaying declaration 'x1': (kernel) application type mismatch   of12 (Eq.refl Bool.true) argume
+as expected   logic X2                           REFUSED while replaying declaration 'x2': (kernel) declaration type mismatch, 'x2' has type   True but it is e
+as expected   logic X3                           REFUSED while replaying declaration 'x3': (kernel) type of theorem 'x3' is not a proposition   Empty
+as expected   logic X4                           REFUSED while replaying declaration 'x4': (kernel) declaration type mismatch, 'x4' has type   Eq Bool.true Boo
+as expected   logic X5                           REFUSED while replaying declaration 'x5': (kernel) declaration type mismatch, 'x5' has type   ∀ (n : Nat), Eq 
+as expected   logic X6                           REFUSED while replaying declaration 'x6': (kernel) application type mismatch   chkQ n (Eq.refl Bool.true) argu
+as expected   logic X7                           REFUSED while replaying declaration 'x7': (kernel) declaration type mismatch, 'x7' has type   Eq Bool.true Boo
+as expected   logic Y1                           REFUSED while replaying declaration 'y1': (kernel) application type mismatch   Pt.mk 11 ⋯ argument has type   
+as expected   logic Y2                           REFUSED while replaying declaration 'y2': (kernel) application type mismatch   Q2 11 ⋯ argument has type   Eq 
+as expected   logic Y5                           REFUSED while replaying declaration 'y5': (kernel) declaration type mismatch, 'y5' has type   Q 5 but it is ex
+-- a leaf over a CHANGED CHECKER of the same type: the full kernel refuses it, LOGIC=1 passes it and leaves the equation, which is false now
+as expected   full G1, changed checker           REFUSED while replaying declaration 'g1': (kernel) application type mismatch   chkQ 5 (Eq.refl Bool.true) argu
+as expected   logic G1, changed checker          LOGIC ok, left 1 computations of 1 constants, sum 339420246b899d63
+as expected   same sum as over the old checker   339420246b899d63
+-- a leaf over a checker of ANOTHER TYPE: refused in both ways where the statement names it (G3)
+as expected   full G3, checker of another type   REFUSED while replaying declaration 'g3': (kernel) application type mismatch   Eq (@chk 7) argument has type  
+as expected   logic G3, checker of another type  REFUSED while replaying declaration 'g3': (kernel) application type mismatch   Eq (@chk 7) argument has type  
+-- the LIST of the equations: its sum made again by a second program; one statement exchanged gives another sum
+as expected   sum of the list of G1 again        339420246b899d63
+as expected   sum of the list of W1 again        3127a5e14f3a2f86
+as expected   sum of the list of W3 again        650a1677c0ace0c7
+as expected   sum of the list of LB again        ba82608d120d3251
+as expected   the list of W1 with the statement of G1 in its place: sum 339420246b899d63, the line says 3127a5e14f3a2f86
+-- what is left, in words
+D1.olean	COMPUTATION	same5.cut.0 : Eq.{1} Bool (chk 5) Bool.true
+G1.olean	COMPUTATION	g1.cut.0 : Eq.{1} Bool (chk 5) Bool.true
+G2.olean	COMPUTATION	g2.cut.0 : Eq.{1} Bool (chk 5) Bool.true
+G3.olean	COMPUTATION	g3.cut.0 : Eq.{1} Bool (chk 7) Bool.true
+G4.olean	COMPUTATION	g4.cut.0 : Eq.{1} Bool (Decidable.decide True instDecidableTrue) Bool.true
+G5.olean	COMPUTATION	g5.cut.0 : Eq.{1} Bool (chk 5) Bool.true
+G6.olean	COMPUTATION	g6.cut.0 : Eq.{1} Bool (Decidable.decide (Nat.le 3 5) (Nat.decLe 3 5)) Bool.true
+LB.olean	COMPUTATION	same5.cut.0 : Eq.{1} Bool (chk (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) Bool.true
+LB.olean	COMPUTATION	of12.cut.0 : Eq.{1} Bool (Decidable.decide (Not (Eq.{1} Nat (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) (O
+W1.olean	COMPUTATION	w1.cut.0 : Eq.{1} Bool (chk 11) Bool.true
+W2.olean	COMPUTATION	w2.cut.0 : Eq.{1} Bool (chk 11) Bool.true
+W3.olean	COMPUTATION	w3.cut.0 : Eq.{1} Bool (Decidable.decide (Nat.le 5 3) (Nat.decLe 5 3)) Bool.true
+Y3.olean	COMPUTATION	y3.cut.0 : Eq.{1} Bool (chk 11) Bool.true
+Y4.olean	COMPUTATION	y4.cut.0 : Eq.{1} Bool (chk 5) Bool.true
+ALL 56 AS EXPECTED

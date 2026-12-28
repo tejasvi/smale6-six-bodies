@@ -1,0 +1,45 @@
+import C143CR.MD04_7_20P0
+import C143CR.MD04_7_20P1
+
+set_option Elab.async false
+set_option maxRecDepth 20000
+
+namespace C143CR.D04_7_20.Q1
+
+open Smale6AllMasses.C143NonReal.FastCheckV2
+open Smale6AllMasses.C143NonReal.TM2CheckV1
+open Smale6AllMasses.C143NonReal.CollarC.TreeG
+
+private theorem checkSheetTreeG_split_of_ok (LC : Int -> Int -> Int -> Int -> TM2LeafCert -> Bool)
+    (m2c h2 m3c h3 : Int) (sw se nw ne : SheetTree)
+    (hh : (h2 % 2 == 0 && h3 % 2 == 0 && 0 < h2 && 0 < h3) = true)
+    (hsw : checkSheetTreeG LC (m2c - h2 / 2) (h2 / 2) (m3c - h3 / 2) (h3 / 2) sw = true)
+    (hse : checkSheetTreeG LC (m2c + h2 / 2) (h2 / 2) (m3c - h3 / 2) (h3 / 2) se = true)
+    (hnw : checkSheetTreeG LC (m2c - h2 / 2) (h2 / 2) (m3c + h3 / 2) (h3 / 2) nw = true)
+    (hne : checkSheetTreeG LC (m2c + h2 / 2) (h2 / 2) (m3c + h3 / 2) (h3 / 2) ne = true)
+    (he : (checkTreeEdgeCompat sw se false && checkTreeEdgeCompat nw ne false &&
+           checkTreeEdgeCompat sw nw true && checkTreeEdgeCompat se ne true) = true) :
+    checkSheetTreeG LC m2c h2 m3c h3 (SheetTree.split sw se nw ne) = true := by
+  unfold checkSheetTreeG
+  simp only [hh, Bool.not_true, Bool.false_eq_true, ite_false]
+  simp only [Bool.and_eq_true] at he; simp only [Bool.and_eq_true]
+  exact And.intro (And.intro (And.intro (And.intro (And.intro (And.intro (And.intro hsw hse) hnw) hne) he.1.1.1) he.1.1.2) he.1.2) he.2
+
+private theorem allG_cons_ok {a : Type} (f : a -> Bool) (x : a) (xs : List a)
+    (hx : f x = true) (hxs : xs.all f = true) : (x :: xs).all f = true := by simp [hx, hxs]
+
+private theorem allG_append_ok {a : Type} (f : a -> Bool) (xs ys : List a)
+    (hx : xs.all f = true) (hy : ys.all f = true) : (xs ++ ys).all f = true := by
+  simp [List.all_append, hx, hy]
+
+noncomputable def s001_r : SheetTree := SheetTree.split C143CR.D04_7_20.P0.s001_r0 C143CR.D04_7_20.P0.s001_r1 C143CR.D04_7_20.P1.s001_r2 C143CR.D04_7_20.P1.s001_r3
+theorem s001_r_ok : checkSheetTreeG Smale6AllMasses.C143NonReal.CollarC.Box.LC7 297237575406452736 9007199254740992 9007199254740992 9007199254740992 s001_r = true :=
+  checkSheetTreeG_split_of_ok Smale6AllMasses.C143NonReal.CollarC.Box.LC7 297237575406452736 9007199254740992 9007199254740992 9007199254740992 C143CR.D04_7_20.P0.s001_r0 C143CR.D04_7_20.P0.s001_r1 C143CR.D04_7_20.P1.s001_r2 C143CR.D04_7_20.P1.s001_r3 (by decide +kernel)
+    C143CR.D04_7_20.P0.s001_r0_ok C143CR.D04_7_20.P0.s001_r1_ok C143CR.D04_7_20.P1.s001_r2_ok C143CR.D04_7_20.P1.s001_r3_ok (by decide +kernel)
+noncomputable def b001 : List SheetTree := [s001_r]
+theorem b001_ok : (b001).all (checkSheetTreeG Smale6AllMasses.C143NonReal.CollarC.Box.LC7 297237575406452736 9007199254740992 9007199254740992 9007199254740992) = true :=
+  allG_cons_ok _ _ _ s001_r_ok rfl
+
+#print axioms C143CR.D04_7_20.Q1.b001_ok
+
+end C143CR.D04_7_20.Q1

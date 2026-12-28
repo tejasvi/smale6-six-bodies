@@ -1,0 +1,104 @@
+FIELD hP77Short OF ResidualAllMassesV18N
+definition Smale6AllMasses.Open34Closures.U9P77.P77ShortClosed
+module J13.P77ShortRedV1
+diagrams 7 and 11 of Chang and Chen: the equations of type (B) of the paper, in four real numbers and one complex number, have no solution (the paper excludes this type by hand)
+
+KIND of the first, printed by Lean out of the compiled file; its value stands below among the definitions:
+  Prop
+
+OWN DEFINITIONS THAT IT USES: 25; NAMES FROM LEAN AND MATHLIB: 49
+
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.P77ShortClosed : Prop
+   := ¬Smale6AllMasses.Open34Closures.U9P77.P77ShortSys
+## J13.P77ShortRedV1 | inductive | Smale6AllMasses.Open34Closures.U9P77.P77ShortData : Type
+## J13.P77ShortRedV1 | constructor | Smale6AllMasses.Open34Closures.U9P77.P77ShortData.mk : (vr y tau E m4 : ℝ) →
+  (u kap A1 B1 A4 B4 eps1 eps4 delta : ℂ) →
+    ¬vr = 0 →
+      0 < y →
+        ¬y = 1 →
+          0 < tau →
+            0 < E →
+              E ^ 2 = 1 + tau ^ 2 →
+                0 < m4 →
+                  ¬kap = 0 →
+                    ¬A1 = 0 →
+                      ¬B1 = 0 →
+                        ¬A4 = 0 →
+                          ¬B4 = 0 →
+                            kap ^ 2 = u →
+                              A1 ^ 2 = 1 + u →
+                                B1 ^ 2 = ↑y ^ 2 - u →
+                                  A4 ^ 2 = 1 - u / ↑vr ^ 2 →
+                                    B4 ^ 2 = ↑y ^ 2 + u / ↑vr ^ 2 →
+                                      eps1 ^ 2 = 1 →
+                                        eps4 ^ 2 = 1 →
+                                          delta ^ 2 = 1 →
+                                            Smale6AllMasses.Open34Closures.U9P77.shortF14 (↑vr) (↑y) (↑tau) A1 B1 A4 B4 eps1 eps4 = 0 →
+                                              Smale6AllMasses.Open34Closures.U9P77.shortF23 (↑vr) (↑y) (↑tau) (↑E) (↑m4) kap A1 B1 A4 B4 delta = 0 →
+                                                Smale6AllMasses.Open34Closures.U9P77.shortG2 (↑vr) (↑y) (↑tau) (↑E) (↑m4) kap A1 B1 A4 B4 eps1 eps4 delta = 0 →
+                                                  Smale6AllMasses.Open34Closures.U9P77.shortG3 (↑vr) (↑y) (↑tau) (↑E) (↑m4) kap A1 B1 eps1 eps4 delta = 0 ∨
+                                                      Smale6AllMasses.Open34Closures.U9P77.shortH (↑vr) (↑y) A1 B1 A4 B4 = 0 →
+                                                    Smale6AllMasses.Open34Closures.U9P77.P77ShortData
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.P77ShortData.u : Smale6AllMasses.Open34Closures.U9P77.P77ShortData → ℂ
+   := fun self ↦ self.6
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.P77ShortData.vr : Smale6AllMasses.Open34Closures.U9P77.P77ShortData → ℝ
+   := fun self ↦ self.1
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.P77ShortData.y : Smale6AllMasses.Open34Closures.U9P77.P77ShortData → ℝ
+   := fun self ↦ self.2
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.P77ShortSys : Prop
+   := ∃ d, |d.vr| ≤ 1 ∧ d.y < 1 ∧ 0 ≤ d.u.im
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortAlpha : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau E m4 kap A1 B1 eps1 eps4 delta ↦ tau ^ 4 / E ^ 4 * Smale6AllMasses.Open34Closures.U9P77.shortY vr y tau E m4 kap A1 B1 eps1 eps4 delta
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortB0 : ℂ → ℂ → ℂ
+   := fun y delta ↦ 1 + delta * Complex.I * y ^ 3
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortBeta : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau m4 kap A1 B1 A4 B4 eps1 eps4 ↦
+  -vr ^ 2 * m4 * kap ^ 3 *
+      (eps1 * Smale6AllMasses.Open34Closures.U9P77.shortT y tau * tau ^ 2 - Smale6AllMasses.Open34Closures.U9P77.shortP y A1 B1 -
+        Complex.I / vr * (eps4 * Smale6AllMasses.Open34Closures.U9P77.shortT y tau * tau ^ 2 - Smale6AllMasses.Open34Closures.U9P77.shortP y A4 B4)) /
+    (1 + vr ^ 2) ^ 2
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortC0 : ℂ → ℂ → ℂ → ℂ
+   := fun vr eps1 eps4 ↦ Complex.I * eps1 * vr ^ 2 - eps4 / vr
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortF0w : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau E m4 kap eps1 eps4 delta ↦
+  -tau ^ 3 * (m4 * kap * Smale6AllMasses.Open34Closures.U9P77.shortC0 vr eps1 eps4 + Smale6AllMasses.Open34Closures.U9P77.shortB0 y delta / E ^ 3)
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortF0z : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau E m4 kap eps1 eps4 delta ↦ Complex.I * tau * m4 * kap ^ 3 * (eps1 * vr ^ 2 - Complex.I * eps4 / vr ^ 3) - tau / E * (1 - delta * Complex.I * y ^ 5)
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortF14 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau A1 B1 A4 B4 eps1 eps4 ↦
+  vr ^ 3 * (eps1 * Smale6AllMasses.Open34Closures.U9P77.shortT y tau + Smale6AllMasses.Open34Closures.U9P77.shortG y A1 B1) +
+    Complex.I * (eps4 * Smale6AllMasses.Open34Closures.U9P77.shortT y tau + Smale6AllMasses.Open34Closures.U9P77.shortG y A4 B4)
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortF1z : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun y tau kap A1 B1 eps1 ↦ -kap ^ 3 * (eps1 * Smale6AllMasses.Open34Closures.U9P77.shortT y tau + Smale6AllMasses.Open34Closures.U9P77.shortG y A1 B1)
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortF23 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau E m4 kap A1 B1 A4 B4 delta ↦
+  Smale6AllMasses.Open34Closures.U9P77.shortSp y * tau ^ 3 * Smale6AllMasses.Open34Closures.U9P77.shortB0 y delta -
+    m4 * E * kap ^ 3 * (vr ^ 2 * (y ^ 3 / B1 ^ 3 - 1 / A1 ^ 3) - Complex.I / vr ^ 3 * (y ^ 3 / B4 ^ 3 - 1 / A4 ^ 3))
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortG : ℂ → ℂ → ℂ → ℂ
+   := fun y A B ↦ 1 / A ^ 3 + y ^ 5 / B ^ 3 + Smale6AllMasses.Open34Closures.U9P77.shortM5 y
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortG2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau E m4 kap A1 B1 A4 B4 eps1 eps4 delta ↦
+  Smale6AllMasses.Open34Closures.U9P77.shortM5 y ^ 2 * E ^ 4 * Smale6AllMasses.Open34Closures.U9P77.shortAlpha vr y tau E m4 kap A1 B1 eps1 eps4 delta ^ 3 +
+    m4 ^ 2 * (1 + vr ^ 2) ^ 2 * Smale6AllMasses.Open34Closures.U9P77.shortBeta vr y tau m4 kap A1 B1 A4 B4 eps1 eps4 ^ 3
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortG3 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau E m4 kap A1 B1 eps1 eps4 delta ↦
+  (Smale6AllMasses.Open34Closures.U9P77.shortSp y * E ^ 2 + m4 * (1 + vr ^ 2)) * Smale6AllMasses.Open34Closures.U9P77.shortF0w vr y tau E m4 kap eps1 eps4 delta *
+      Smale6AllMasses.Open34Closures.U9P77.shortF1z y tau kap A1 B1 eps1 +
+    Smale6AllMasses.Open34Closures.U9P77.shortM5 y ^ 2 * (1 + y ^ 2) * (1 - y ^ 2) ^ 2
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortH : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y A1 B1 A4 B4 ↦ vr ^ 5 * (y ^ 5 / B1 ^ 5 - 1 / A1 ^ 5) + Complex.I * (1 / A4 ^ 5 - y ^ 5 / B4 ^ 5)
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortM5 : ℂ → ℂ
+   := fun y ↦ y ^ 3 / (1 + y ^ 2) ^ 2
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortP : ℂ → ℂ → ℂ → ℂ
+   := fun y A B ↦ 1 / A + y ^ 3 / B + Smale6AllMasses.Open34Closures.U9P77.shortM5 y
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortSp : ℂ → ℂ
+   := fun y ↦ 1 + y ^ 2 + Smale6AllMasses.Open34Closures.U9P77.shortM5 y
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortT : ℂ → ℂ → ℂ
+   := fun y tau ↦ Complex.I * Smale6AllMasses.Open34Closures.U9P77.shortSp y * tau ^ 3
+## J13.P77ShortRedV1 | def | Smale6AllMasses.Open34Closures.U9P77.shortY : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun vr y tau E m4 kap A1 B1 eps1 eps4 delta ↦
+  -(Smale6AllMasses.Open34Closures.U9P77.shortSp y * E ^ 2 * Smale6AllMasses.Open34Closures.U9P77.shortF0z vr y tau E m4 kap eps1 eps4 delta +
+      m4 * (1 + vr ^ 2) * Smale6AllMasses.Open34Closures.U9P77.shortF1z y tau kap A1 B1 eps1)
+
+NAMES FROM LEAN AND MATHLIB: [Real.instLE, Real, instHDiv, HMul.hMul, Real.lattice, Real.instZero, abs, Complex.im, HSub.hSub, Complex.instZero, Real.instLT, Complex.instDivInvMonoid, Exists, Complex.instMul, HDiv.hDiv, Real.instAddGroup, instOfNatNat, LE.le, Complex.ofReal, NPow.toPow, Real.instAdd, Real.instOne, Real.instMonoid, instHAdd, And, instHSub, HPow.hPow, HAdd.hAdd, Nat, LT.lt, Semiring.toMonoid, DivInvMonoid.toDiv, One.toOfNat1, Zero.toOfNat0, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, OfNat.ofNat, Eq, Not, Complex.instOne, Monoid.toNPow, Complex.instNeg, Neg.neg, Complex.instSemiring, instHMul, Complex.I]
+MODULES THAT HOLD THESE DEFINITIONS: [J13.P77ShortRedV1]

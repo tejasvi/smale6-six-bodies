@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/solution-sheets-in-six-corner-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv.xz	728436	bc9c3c55ed24840b4aa1dd85825d506686b9f70990911631851e2d03263c92ac	tables.10309.tar
+data/radii.xz	15582872	3db3ef51a3fc43316e70c6412d69153000e38d3f846eb7fe0b919f4cf510256f	tables.10309.tar
+samples/C143CKIT/PatchData/S8200872_b00_r.lean	336151	f30e8f22b78ca34d2aaa8aeb70a45f1dc3066872202d8227250043529d3e5315	tables.10309.tar

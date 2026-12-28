@@ -1,0 +1,27 @@
+/- {{name}}: the statement about the box of the tree,
+   from the statement about the smaller trees that fill the same box. -/
+import NSO2O1g3NS3WH_v1
+{{imports}}import {{refined}}Top
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSO2.Iface
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.P3H3
+open Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm
+
+theorem root_{{name}} (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, ((norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p) <= 3 \/ 3 / 10 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.muOf false p)) \/ 3 / 10 ≤ Smale6AllMasses.CaseIpB2.NSO2.P3H3.thOf p) -> Reg p) :
+    KillOKW0b 6 (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.FibO false) Reg (boxK 0) := by
+  have hb : boxK 0 = {{box}} := by decide
+  rw [hb]
+  exact Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{refined}}Top.root_{{refined}} Reg hReg
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.root_{{name}}

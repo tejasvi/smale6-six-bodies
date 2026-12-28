@@ -1,0 +1,43 @@
+// file.h: all numbers of one file through the coder, the same steps for writing and reading. false = this file cannot be kept in this form.
+#pragma once
+#include "texts.h"
+static int64_t sized(Coder& c, int64_t v, double& like) { int k = c.wr ? len((u128)v) : 0; k = (int)c.gauss(k, like, 1.2); if (k < 0 || k > 62) return -1; like = k; if (k < 2) return k; uint64_t top = (uint64_t)1 << (k - 1); return (int64_t)(top | c.raw((uint64_t)v & (top - 1), k - 1)); }
+static cd whole(i128 a, i128 b) { return {exact(a), exact(b)}; }
+static void smooth(Coder& c, std::vector<i128>& v, const std::vector<i128>& p, double s) { v.resize(p.size()); for (size_t t = 0; t < p.size(); t++) { int64_t e = c.gauss(c.wr ? (int64_t)(v[t] - p[t]) : 0, 0, s); v[t] = p[t] + e; s = 0.75 * s + 0.3 * (double)(e < 0 ? -e : e) + 1; } }      // near p, the spread learned on the way
+static bool fits(const std::vector<i128>& v, const std::vector<i128>& p) { for (size_t t = 0; t < v.size(); t++) if (absu(v[t] - p[t]) >> 60) return false; return true; }
+// way 0: the common errors are learned with the own noise that each record shows; way 1: with the usual own noise, and with a first size of the errors of u2, u3
+// that is tried on the first record (better where these errors are large). late: how large the own noise still is in the second half of the records
+static bool numbers(Coder& c, Text& T, const Basis& B6, const Basis& B, int way = 0, double* late = nullptr) {
+    File& F = T.f; int n = B.n; const bool w = c.wr; way = (int)c.raw(way, 1); int N = (int)c.raw(F.rec.size(), 12); if (!w) F.rec.resize(N); T.own = c.raw(T.own, 1); if (!w) F.box.assign(6, 0);
+    for (auto& b : F.box) { bool g = b < 0; u128 a = absu(b); int z = 0; if (w) while (a && !(a & 1)) a >>= 1, z++; g = c.raw(g, 1); z = (int)c.raw(z, 6); int k = (int)c.raw(w ? len(a) : 0, 6); a = c.raw((uint64_t)a, k); if (!w) { b = (i128)(a << z); if (g) b = -b; } }
+    // the root values u2, u3: a rough start, then the distance of the kept polynomials from the exact ones
+    std::vector<i128>* U = T.own ? T.U6 : T.U; int64_t* ur = T.own ? T.ur6 : T.ur; const Basis& Bu = T.own ? B6 : B; i128 a[4]; for (int i = 0; i < 4; i++) { int64_t v = w ? (int64_t)(U[i][0] >> 30) : 0; v = c.gauss(v, 0, 5e8); a[i] = (i128)v << 30; }
+    Model M(B, F.box, whole(a[0], a[1]), whole(a[2], a[3]), 1.0); if (!M.ok) return false; M.z.learn = way; std::vector<i128> p[4]; for (int i = 0; i < 4; i++) for (int t = 0; t < Bu.n; t++) p[i].push_back(unit(i & 1 ? M.pin[3 + i / 2][t].i : M.pin[3 + i / 2][t].r));
+    for (int i = 0; i < 4; i++) { if (w && !fits(U[i], p[i])) return false; smooth(c, U[i], p[i], T.own ? 300 : 1e5); } double like = 40; for (int i = 0; i < 2; i++) ur[i] = sized(c, ur[i], like);
+    if (T.own) {                                    // an own root of degree 6 with its inverse; the polynomials of the file are the same, filled up with zeros
+        static const Prog R = own_root_system(); std::vector<S> pin(3), u, y; for (int i = 0; i < 3; i++) pin[i].assign(M.pin[i].begin(), M.pin[i].begin() + B6.n); std::vector<cd> A; if (!solve(R, B6, 6, {whole(a[0], a[1]), whole(a[2], a[3])}, pin, u, A)) return false; int g = 0; if (w) for (auto& q : T.Y6) for (int t = 0; t < B6.n; t++) if (q[t] != 0) g = std::max(g, B6.deg[t]); g = (int)c.raw(g, 3); inverse_series(R, B6, g, u, pin, A, y);
+        for (int i = 0; i < 8; i++) { std::vector<i128> q, v; for (int t = 0; t < B6.cnt[g]; t++) q.push_back(unit(i & 1 ? y[i / 2][t].i : y[i / 2][t].r)); if (w) { v.assign(T.Y6[i].begin(), T.Y6[i].begin() + B6.cnt[g]); if (!fits(v, q)) return false; } smooth(c, v, q, 3000); if (!w) { T.Y6[i] = v; T.Y6[i].resize(B6.n, 0); } }
+        if (w) { for (int i = 0; i < 4; i++) for (int t = 0; t < n; t++) if (T.U[i][t] != (t < B6.n ? T.U6[i][t] : (i128)0)) return false; if (T.ur[0] != T.ur6[0] || T.ur[1] != T.ur6[1]) return false; } else { for (int i = 0; i < 4; i++) { T.U[i] = T.U6[i]; T.U[i].resize(n, 0); } T.ur[0] = T.ur6[0]; T.ur[1] = T.ur6[1]; }
+    }
+    std::vector<Model::One> O(N); std::vector<double> G(N); double me[10], md = 2, mr = 41; for (int i = 0; i < 10; i++) me[i] = i < 5 ? 2 : 0; int gi = 8; double sum = 0; static const int Q[8] = {8, 12, 16, 20, 25, 31, 40, 58};
+    for (int k = 0; k < N; k++) {
+        Rec& r = F.rec[k]; for (int i = 0; i < 10; i++) { int& e = i < 5 ? r.re[i] : r.ce[i - 5]; e = (int)c.gauss(e, me[i], k ? 1.3 : 3); if (e < -60 || e > 200) return false; me[i] = e; } r.dY = (int)c.gauss(r.dY, md, 0.4); if (r.dY < 0 || r.dY > B.d) return false; md = r.dY; if (w) { r.dbl = true; for (auto& x : r.X) r.dbl = r.dbl && grains(x); for (auto& y : r.Y) r.dbl = r.dbl && grains(y); } r.dbl = c.raw(r.dbl, 1); if (!w) { for (auto& x : r.X) x.assign(n, 0); for (auto& y : r.Y) y.assign(n, 0); }
+        // rough zero: as few digits as Newton's method needs to come back to the same zero
+        std::vector<cd> x0(5); int q = 0; int64_t v[10]; if (w) { Prog P = class_system(r.re, r.ce); for (;; q++) { if (q == 8) return false; int sh = 60 - Q[q]; for (int i = 0; i < 10; i++) { v[i] = (int64_t)((r.X[i][0] + ((i128)1 << (sh - 1))) >> sh); } for (int i = 0; i < 5; i++) x0[i] = whole((i128)v[2 * i] << sh, (i128)v[2 * i + 1] << sh); std::vector<S> x; std::vector<cd> A; if (!solve(P, B, 0, x0, M.pin, x, A, 7)) continue; bool ok = true; for (int i = 0; i < 5; i++) if (absu(r.X[2 * i][0] - unit(x[i][0].r)) >> 34 || absu(r.X[2 * i + 1][0] - unit(x[i][0].i)) >> 34) ok = false; if (ok) break; } }
+        q = (int)c.raw(q, 3); { int sh = 60 - Q[q]; for (int i = 0; i < 10; i++) v[i] = c.gauss(v[i], 0, std::ldexp(0.7, Q[q])); for (int i = 0; i < 5; i++) x0[i] = whole((i128)v[2 * i] << sh, (i128)v[2 * i + 1] << sh); }
+        if (!M.start(O[k], r, x0)) return false; O[k].E0.assign(5, VC(n)); if (w) for (int i = 0; i < 5; i++) for (int t = 0; t < n; t++) if (absu(r.X[2 * i][t] - unit(O[k].x[i][t].r)) >> 50 || absu(r.X[2 * i + 1][t] - unit(O[k].x[i][t].i)) >> 50) return false;
+        if (k == 0 && way) { int best = 0; if (w) { double b = 1e300; for (int q = 0; q < 8; q++) { M.rootsize = std::ldexp(1.0, 2 * q - 4); M.PP.clear(); Model::One o2; if (!M.start(o2, r, x0)) return false; o2.E0 = O[k].E0; for (int g = 8; g < 13; g += 4) { Coder t(true); t.dry = true; double s = Model::scale(g); M.centres(t, o2, r, s * s, M.mu, true, false); if (t.cost < b) b = t.cost, best = q; } } } best = (int)c.raw(best, 3); M.rootsize = std::ldexp(1.0, 2 * best - 4); M.PP.clear(); if (!M.start(O[k], r, x0)) return false; O[k].E0.assign(5, VC(n)); }
+        MC link = M.mu; if (w) { auto price = [&](int g) { Coder t(true); t.dry = true; double s = Model::scale(g); M.centres(t, O[k], r, s * s, link, true, false); return t.cost; }; double b = price(gi); for (int s = -1; s <= 1; s += 2) { bool mv = false; while (gi + s >= 0 && gi + s < 32) { double u = price(gi + s); if (u >= b) break; b = u; gi += s; mv = true; } if (mv) break; } }
+        gi = (int)c.raw(gi, 5); if (2 * k >= N) sum += gi; G[k] = Model::scale(gi) * Model::scale(gi); M.centres(c, O[k], r, G[k], link, true, true); for (int i = 0; i < 5; i++) { r.rad[i] = sized(c, r.rad[i], mr); if (r.rad[i] < 0) return false; }
+    }
+    if (late) *late = N ? sum / (N / 2 + 1) : 0;
+    MC link = M.mu; M.PP = M.PP0; for (auto& m : M.mu) for (auto& x : m) x = {0, 0}; for (int k = 0; k < N; k++) M.centres(c, O[k], F.rec[k], G[k], link, false, true);      // once more over all finished centres
+    for (int k = 0; k < N; k++) { Rec& r = F.rec[k]; if (w) for (auto& y : r.Y) for (int t = B.cnt[r.dY]; t < n; t++) if (y[t] != 0) return false; if (!M.inverses(c, O[k], r)) return false; }
+    std::vector<int> W = witness(F.rec); int bad = 0; if (w) for (size_t i = 0; i < W.size(); i++) bad += W[i] != T.wit[i]; bad = (int)c.raw(bad, 14); if (!w) T.wit = W; for (size_t i = 0; bad > 0 && i < W.size(); i++) if (c.raw(w && W[i] != T.wit[i], 1)) { T.wit[i] = (int)c.raw(w ? T.wit[i] : 0, 4); bad--; }
+    return true;
+}
+// the bytes of one block, the shorter of the two ways; the second is tried only when the first leaves much unexplained
+static bool packed(Text& T, const Basis& B6, const Basis& B, std::string& out) {
+    double late = 0; Coder a(true); if (!numbers(a, T, B6, B, 0, &late)) return false; a.end(); out.assign(a.b.begin(), a.b.end()); if (T.f.rec.size() > 7 && late > 10) { Coder b(true); if (numbers(b, T, B6, B, 1)) { b.end(); if (b.b.size() < out.size()) out.assign(b.b.begin(), b.b.end()); } } return true;
+}
+static bool unpacked(const std::string& s, Text& T, const Basis& B6, const Basis& B) { Coder r((const uint8_t*)s.data(), s.size()); return numbers(r, T, B6, B); }

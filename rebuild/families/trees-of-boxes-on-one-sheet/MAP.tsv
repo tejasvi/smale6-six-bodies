@@ -1,0 +1,1 @@
+CaseIpB2SheetSPk_.+	29379	program	CaseIpB2SheetSFinalSingle_v4	--threads=1	up to 120 boxes of one chart of the sheet: the kernel evaluates the test of the chart on a tree of cuts, the answer yes says that no state of the sheet lies in the box

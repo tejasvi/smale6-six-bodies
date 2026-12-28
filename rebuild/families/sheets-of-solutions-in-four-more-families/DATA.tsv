@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/sheets-of-solutions-in-four-more-families`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/000_tiles.xz	938616	f0eabe321d77264cd4b973f2fb6cbfbe224d6a10cb4ddaf91d2f16205a15d23b	tables.10104.tar
+data/001_tiles.xz	865012	260d03dac5977d199759e389273568144ddd36aeaa2d629ea98772ef931d1521	tables.10104.tar
+data/002_tiles.xz	1510448	a2e33a925e8d606283dbcf2588a58fa1fb4be0180f316105515e25ca762c4219	tables.10104.tar
+data/003_tiles.xz	1938892	9cc90dcf4fae0137dbeb8545ab1b0e078c256cb1b894743075f75df2f2ad032c	tables.10104.tar
+data/004_tiles.xz	1732664	fdf95363db7528f712bfef29ae5844d522ab9bd5253a3c2a8fa3a9d959c442e3	tables.10104.tar
+data/005_folds.xz	1124596	60b3768145ede45cc3ba44bc83eeb482f0563819beff7831417b56dde997438b	tables.10104.tar
+data/005_tiles.xz	870412	0e87c72c9e27d584e1595224a94e05236a04372633fd73e1917382167c24f35a	tables.10104.tar
+data/006_folds.xz	3831216	ca696e9d338f26e1f3971480973cb6a411a6a19d731a22bd4018084075cb8d76	tables.10104.tar
+data/006_tiles.xz	3221244	513767d9bcb94aae5f7ea780d3f9f8608eb08bdadbb8ae3a571e7216f9a3f14c	tables.10104.tar

@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-on-the-collar`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes-1.xz	30483104	edd6720c4527d5f95a792f5dd7ba6d3755fce22cb324264271a165e28ea74d3e	tables.10206.tar
+data/boxes-2.xz	2406168	89e500e970ddf323ace60cadb0c3a6f4267b0a6bff327d8121e0832c364e2e32	tables.10206.tar
+data/charts.json	381253	8405ef0127f7109ebf179ccb31e9b96417f0850b5d0c0b2a48122db9d8e15057	tables.10206.tar

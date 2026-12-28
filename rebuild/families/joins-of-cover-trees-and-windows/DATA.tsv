@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/joins-of-cover-trees-and-windows`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/codes.xz	112114340	a8d096fe1cd8ca6a092cd70ff051fec557967c3e797ff4d48c36c222954654e5	tables.10903.tar
+data/forms.json	10357994	fd225e19f482004d0502ec76d6c4560b4a892d27f332509b55cde73af2d20cde	tables.10903.tar
+data/new_sums.tsv.xz	22213032	6693549336855090ff63e7237ab39d1ccb8d9dd6e6c286990904580d7816f360	tables.10903.tar
+data/plans.json	3296321	840d0023f6634423680841d86773eb59e41e24980a4ec5b9abb60eceb00c677e	tables.10903.tar
+data/rows.xz	25075504	f6df2918118884716673af6b10e041e816af27f05f1c0cd1d67626fef4975779	tables.10903.tar
+data/trees.tsv	39061028	10c2c5dacad9b850033807a5ffafc1f04c7a049ab90cc78df6eea727418d806a	tables.10903.tar

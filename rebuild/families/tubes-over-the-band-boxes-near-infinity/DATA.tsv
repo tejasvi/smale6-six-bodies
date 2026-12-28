@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-over-the-band-boxes-near-infinity`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/pieces.tsv.zst	37859882	2a7edf0e40a069e0d0c80a1c50512a0c39f389ad35f4da68e170f4e010b1a301	tables.10903.tar
+data/texts.tar.zst	7745876	ae10b36362145ca26b7818c074e1260ae8b6b04005b0bd1f1d6ee615d52f728d	tables.10903.tar
+samples/C143CF/B10/Kill/BMX_H11_K561/KN.lean	330877	b93689c89de6f49ad90cc281600431224d5ebd2e015d56edda4aea18992afc54	tables.10903.tar
+samples/C143CF/B10/Kill/BMX_H11_K563/L.lean	348341	7de8ccd8d72208cb06d70058baaf40989ea028f92d367086fa1f7cca3e940658	tables.10903.tar
+samples/C143CF/B10/Mix/B10_H13_K2794_UP/L.lean	1051601	54b660dd0c44d24cf76fc60ffe6eea3f04c6d792520f43246e68d8d0df4318c5	tables.10903.tar
+samples/C143CF/B10/MixF/B10_H13_K2792/L.lean	1226363	a6efb26fd50d5033840e1d6553b9ca99b6ec72e02a8461361cc4fd1e7880da8f	tables.10903.tar

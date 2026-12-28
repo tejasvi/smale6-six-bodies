@@ -1,0 +1,5 @@
+# names	files	way	used by	options	what such a file says
+list:names/pieces.xz	42366	program	CaseIpB2SliceFinalTop_v14	-DElab.async=false ?	pieces of a box of four real parameters in one chart of a slice, each closed: a coded tree of cuts whose leaves are excluded by interval tests in whole numbers (theorems q<unit>_<piece>)
+list:names/units.xz	6166	program	CaseIpB2SliceFinalTop_v14	-DElab.async=false ?	a whole unit of a chart, or a block of it, put together from its pieces along the cuts (theorem units_<unit>)
+list:names/charts-and-joins.xz	227	program	CaseIpB2SliceFinalTop_v14	-DElab.async=false ?	the charts of the slices: the test of a box, the theorem that a passed test leaves no solution where the chart is used, the lists of the large boxes, the regions they cover, and the joins of the charts
+list:names/charts-with-another-comment.xz	8	program	CaseIpB2SliceFinalTop_v14	-DElab.async=false ? ; stored head changed	the charts of the slices: the test of a box, the theorem that a passed test leaves no solution where the chart is used, the lists of the large boxes, the regions they cover, and the joins of the charts

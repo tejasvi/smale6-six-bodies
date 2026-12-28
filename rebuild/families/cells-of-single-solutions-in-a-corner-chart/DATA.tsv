@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-of-single-solutions-in-a-corner-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.xz	1894752	6caf86ce9f75a0068028f12b07f5b25494ab541fea4b8a472040392f61e53e5a	tables.10309.tar
+data/fit.xz	2072644	baf7cf70df2ce63f48150a152d7d6d9d6f77c13888d9958ee8f5aaaff2df5355	tables.10309.tar
+data/sums.xz	363296	fc36c73586ca5cd4e9f3ce8639edb582ec9b34b48d03a5810dc02b82df2d6f87	tables.10309.tar

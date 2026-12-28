@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/sides-of-collapse-tubes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.json.xz	324124	a22cd6e1d4a13913be5c968ffbf662a6d5c4717cc44ad82e4d8f64c25e96eb85	tables.10309.tar
+data/fit_matrices.txt.xz	2924104	14597e1b11b97fae4eaca69d20eb48d066d36a5c9f71a828619060f13dcc73cd	tables.10309.tar
+data/sources-of-the-samples/SMT/C2F8/J004.lean.xz	310036	1a5d4a6cf1c23d1903313b51611453acdd3a82f32e140a9c2cacc0e0fbb5b871	tables.10309.tar
+data/sums.xz	558160	22291d5f95fef11bc5e287d482866e619b50353b3db6af056fbc966901201f0d	tables.10309.tar
+data/texts.json.xz	1515796	e31f27ae9f2f6d4d7b5609628ab19d70e77ad33dae1d1de69e2336b4a4aa4e96	tables.10309.tar

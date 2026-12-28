@@ -1,0 +1,2 @@
+NPGHS6?\.HSC\..*|NPGHS3\.HSC\..*	313255	program	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14	-DElab.async=false ?	for all parameters of a box whose image lies in a router cell and every point of the tube around one root, the first unknown divided by a factor of the parameters lies in the disc that the router gives for that cell
+NPGHS3?\.HS\..*	59719	program	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14	-DElab.async=false ?	the same for all parameters of the box at once

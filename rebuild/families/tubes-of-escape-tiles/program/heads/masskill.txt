@@ -1,0 +1,40 @@
+import WXD_%NAME%_rp
+import WXD_%NAME%_rm
+import WXD_%NAME%_ip
+import WXD_%NAME%_im
+import WallTubeE1XKillChk_p1hE1f1_v1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+set_option Elab.async false
+
+/-! WXK_%NAME% (p1hE1f1, py/emit_xkill_v1.py): M3 mass kill of the X-variant E1 tube column %TABLE% row %ROW% (all tile certificates
+of the arms rp rm ip im): `tilesCol` and `kill_all : forall T in tilesCol, WallTubeE1XK.chkKillM3X T = true`. -/
+
+namespace WXK_%NAME%
+open WallTube WallTubeE1XK
+
+noncomputable def tiles_rp : List TTile := [%RP%]
+noncomputable def tiles_rm : List TTile := [%RM%]
+noncomputable def tiles_ip : List TTile := [%IP%]
+noncomputable def tiles_im : List TTile := [%IM%]
+noncomputable def tilesCol : List TTile := tiles_rp ++ tiles_rm ++ tiles_ip ++ tiles_im
+
+theorem kill_rp : tiles_rp.all chkKillM3X = true := by decide +kernel
+theorem kill_rm : tiles_rm.all chkKillM3X = true := by decide +kernel
+theorem kill_ip : tiles_ip.all chkKillM3X = true := by decide +kernel
+theorem kill_im : tiles_im.all chkKillM3X = true := by decide +kernel
+
+theorem kill_all : ∀ T ∈ tilesCol, chkKillM3X T = true := by
+  intro T hT
+  simp only [tilesCol, List.mem_append] at hT
+  rcases hT with (((h0 | h1) | h2) | h3)
+  · exact List.all_eq_true.mp kill_rp T h0
+  · exact List.all_eq_true.mp kill_rm T h1
+  · exact List.all_eq_true.mp kill_ip T h2
+  · exact List.all_eq_true.mp kill_im T h3
+
+end WXK_%NAME%
+
+#print axioms WXK_%NAME%.kill_all

@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""program text"""
+import hashlib, importlib.util, os, sys
+_d = os.path.dirname(os.path.abspath(__file__))
+def _load(fn, sha, name):
+    p = os.path.join(_d, fn)
+    with open(p, "rb") as fh: h = hashlib.sha256(fh.read()).hexdigest()[:16]
+    if h != sha: sys.exit("REFUSED: %s sha256 prefix %s, expected %s" % (p, h, sha))
+    s = importlib.util.spec_from_file_location(name, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
+_B = _load("c41_gen_v4follow_cl2_v1.py", "4e8b6d14821a9ec0", "c41_gen_base")      # installs the follower, holds the pair rule
+_C = _B._C; sign_pair = _B.sign_pair; N = _B.N; ND = dict(direct_squares=0, direct_leaves=0, sign_squares=0, sign_leaves=0)
+_orig_cell, _orig_fbr, _orig_ll, _orig_make = _C.cell_try, _C.fbr, _C.leaf_lean, _C.make_cl2
+
+def sign_kills(Kv, D, D0, bm, s, v, a, b, c):
+    """mirror of C41T1.C2S.checkSgn for both global signs: kinds (kp, km) or None"""
+    G, TK = _C.G, _C.TK; P = G.P; dr = lambda f: TK.tk_dropTo(P, D, f, 0); cb = lambda f: TK.tk_toCB(P, D0, f); mul = lambda x, y: TK.tk_mul(P, Kv, D0, x, y); out = []
+    s0, v0 = dr(s), dr(v); n3 = G.eval_N3h(Kv, D0, bm, s0, v0)
+    def hold(x, y, w):
+        n5 = G.eval_N5h(Kv, D0, bm, s0, v0, x, y, w); Rh = G.tk_normSq(Kv, D0, n3); Sh = G.tk_normSq(Kv, D0, n5); Qh = G.tk_re(mul(n5, G.tk_conj(n3))); e3re = G.tk_re(G.eval_E3dDF(Kv, D0, bm, s0, v0, x, y, w))
+        s12 = G.tk_sq(Kv, D0, G.tk_cube(Kv, D0, G.tk_normSq(Kv, D0, s0))); add, sub = TK.tk_add, TK.tk_sub; uM = add(add(mul(bm["w1"], bm["w2"]), mul(bm["w1"], bm["w3"])), mul(bm["w2"], bm["w3"])); c9 = TK.tk_cst(P, False, 9); c24 = TK.tk_cst(P, False, 24)
+        w3Q = mul(bm["w3"], Qh); w32S = mul(G.tk_sq(Kv, D0, bm["w3"]), Sh); lhs = mul(e3re, add(Rh, mul(c9, w3Q))); rb = add(add(mul(uM, Rh), mul(c9, w3Q)), mul(c24, w32S)); return sub(lhs, mul(s12, G.tk_cube(Kv, D0, rb)))
+    for sg in (1, -1):
+        x, y, w = (dr(t if sg > 0 else TK.tk_neg(t)) for t in (a, b, c))
+        if G.cb_reNeg(cb(mul(G.eval_N5h(Kv, D0, bm, s0, v0, x, y, w), G.tk_conj(n3)))): out.append("reNeg")
+        elif G.cb_notNonnegReal(cb(G.eval_E3dDF(Kv, D0, bm, s0, v0, x, y, w))): out.append("e3")
+        elif G.cb_reNeg(cb(hold(x, y, w))): out.append("hol")
+        else: return None
+    return tuple(out)
+
+def cell_try(Kv, D0, bmC, org, z, h, vguess):
+    r = _orig_cell(Kv, D0, bmC, org, z, h, vguess)
+    if r[0] is not None: return r
+    if not str(r[1]).startswith("branch") or not str(r[1]).endswith("u 111"): return r
+    #
+    G, TK, mp = _C.G, _C.TK, _C.mp; add, sub, neg = _C.add, _C.sub, _C.neg; tcb, nz, imnz, up, lo2 = _C.tcb, _C.cb_nz, _C.cb_imNz, _C.cb_up, _C.cb_lo2
+    P = G.P; D = _C.cell_dev(D0, h); o = _C.Ops(Kv, D); mul, sq, cu = o.mul, o.sq, o.cu; s = add(org, TK.tk_ofPt(z)); s = add(s, ([], [(1 << P, 0, 0, 0)], 0)); val = lambda f: _C.ptv(TK.cen(f))
+    def rs(T):
+        w = val(T)
+        if w == 0: return None, None
+        c = G.make_rsqrt_cand(Kv, T, 1 / mp.sqrt(w)); return c, G.cert_rsqrt(Kv, D, T, c)
+    rho = G.eval_rhoS(Kv, D, bmC, s); w = val(rho)
+    if w == 0: return None, "v0"
+    c0 = mp.cbrt(w); c0 = min([c0 * G.W1C ** k for k in range(3)], key=lambda x: abs(x - vguess)); vC = G.make_cbrt_cand(Kv, rho, c0); v0 = G.cert_cbrt(Kv, D, rho, vC)
+    if v0 is None: return None, "v"
+    A2, A3, a2, a3 = bmC["A2"], bmC["A3"], bmC["a2"], bmC["a3"]; A22 = sq(A2); A32 = sq(A3); s2 = sq(s); T23 = G.eval_T23(Kv, D, bmC, s); c23, u23 = rs(T23)
+    if u23 is None: c23 = None
+    e0A = mul(s, sub(A32, mul(A22, s2))); A = mul(e0A, cu(u23)) if u23 is not None else None; brs = []; st = []; nd = 0; ns = 0
+    def big(a, b, p, T):
+        ss = up(tcb(D, a)) + up(tcb(D, b)); t = up(tcb(D, T)); return ss * ss * (t * (t * t)) < lo2(tcb(D, p)) << (3 * P)
+    for m, om in enumerate((None, G.tk_omg(), G.tk_omg2())):
+        v = v0 if om is None else mul(om, v0); v2 = sq(v); T12 = G.eval_T12(Kv, D, bmC, s, v); T13 = G.eval_T13(Kv, D, bmC, v); (c12, u12), (c13, u13) = rs(T12), rs(T13)
+        e0B = mul(mul(a3, mul(v, s)), sub(mul(A22, s2), v2)); e0C = mul(mul(a2, v), sub(A32, v2))
+        B = mul(e0B, cu(u12)) if u12 is not None else None; C = mul(e0C, cu(u13)) if u13 is not None else None
+        if u23 is not None and u12 is not None and u13 is not None:
+            n3 = G.eval_N3h(Kv, D, bmC, s, v); den = mul(mul(a2, sub(A32, v2)), n3); fac = mul(mul(s, mul(A2, A3)), G.eval_DeltaNh(Kv, D, bmC, s, v)); v3 = cu(v); xc = mul(cu(a3), cu(u23)); done = False
+            for kind, q in (("im", den), ("sg", n3), ("ss", n3)):
+                w3 = val(q); c3 = ([[(0, 0, 0, 0)]], [], 0); i3 = None
+                if w3 != 0: c3 = G.make_inv_cand(Kv, D, q); i3 = G.cert_inv(Kv, D, q, c3)
+                ks = []
+                for t12, t13 in ((1, 1), (1, -1), (-1, 1), (-1, -1)):
+                    e = add(A, B) if t12 > 0 else sub(A, B); e = sub(e, C) if t13 > 0 else add(e, C)
+                    if nz(tcb(D, e)): ks.append("ew"); continue
+                    ua, ub = (u12 if t12 > 0 else neg(u12)), (u13 if t13 > 0 else neg(u13))
+                    if i3 is not None and kind == "im" and imnz(tcb(D, mul(mul(fac, sub(mul(v3, cu(ua)), xc)), i3))): ks.append("im"); continue
+                    if i3 is not None and kind in ("sg", "ss") and imnz(tcb(D, mul(G.eval_N5h(Kv, D, bmC, s, v, ua, ub, u23), i3))): ks.append("sg"); continue
+                    if kind == "ss":
+                        kk = sign_kills(Kv, D, D0, bmC, s, v, ua, ub, u23)
+                        if kk is not None: ks.append(kk); continue
+                    ks = None; break
+                if ks is not None:
+                    brs.append(("pats", c12, c13, c3, ks)); st.append("".join(k[0] for k in ks)); done = True; nd += "sg" in ks; ns += any(isinstance(k, tuple) for k in ks); break
+            if done: continue
+        if u12 is not None and u13 is not None and big(B, C, e0A, T23): brs.append(("big23", c12, c13)); st.append("b23"); continue
+        if u23 is not None and u13 is not None and big(A, C, e0B, T12): brs.append(("big12", c13)); st.append("b12"); continue
+        if u23 is not None and u12 is not None and big(A, B, e0C, T13): brs.append(("big13", c12)); st.append("b13"); continue
+        return None, "branch %d u %s (direct kill tried)" % (m, "".join("01"[x is not None] for x in (u12, u13, u23)))
+    ND["direct_squares"] += 1 if nd else 0; ND["sign_squares"] += 1 if ns else 0
+    return dict(vC=vC, c23=c23, br=brs, st=st), None
+
+_SG = "(TTRFar1.CL2.PatKill.sg TTRFar1.CL2.SgKill.e3 TTRFar1.CL2.SgKill.e3)"
+_SS = "(TTRFar1.CL2.PatKill.sg (TTRFar1.CL2.SgKill.%s) (TTRFar1.CL2.SgKill.%s))"      # brackets: tells a sign-specific kill from the marker of the direct test
+def fbr(b):
+    if b[0] == "pats" and any(k == "sg" or isinstance(k, tuple) for k in b[4]):
+        return "(TTRFar1.CL2.BrCert.pats %s %s %s %s)" % (_C.ftk(b[1]), _C.ftk(b[2]), _C.ftk(b[3]), " ".join(_SG if k == "sg" else (_SS % k if isinstance(k, tuple) else "TTRFar1.CL2.PatKill." + k) for k in b[4]))
+    return _orig_fbr(b)
+
+_last = dict(d=False, s=False)
+def leaf_lean(L, nid, nm, rows=5):
+    T = _orig_ll(L, nid, nm, rows); _last["d"] = any("PatKill.sg" in x for x in T["defs"]); _last["s"] = any("PatKill.sg (" in x for x in T["defs"])
+    if _last["d"]:
+        n0 = sum(c[1].count("TTRRow5.C2.checkC2Tree ") for c in T["checks"]); assert n0 >= 1 and T["term"].count("TTRRow5.C2.disc_of2 ") == n0, "text anchors of ttrRow5a's leaf changed"
+        T["checks"] = [(a, b.replace("TTRRow5.C2.checkC2Tree ", "C41T1.C2S.checkC2TreeS " if _last["s"] else "C41T1.C2D.checkC2TreeD "), c) for a, b, c in T["checks"]]; T["term"] = T["term"].replace("TTRRow5.C2.disc_of2 ", "C41T1.C2S.disc_of2S " if _last["s"] else "C41T1.C2D.disc_of2D ")
+    return T
+
+XD = 2
+def cell_tree(Kv, D0, bmC, org, R, z, h, vguess, depth, maxd):
+    """text of _C.cell_tree with XD more levels"""
+    dx, dy = z[0] - z[1], z[2] - z[3]; ax, ay = max(abs(dx) - h, 0), max(abs(dy) - h, 0)
+    if ax * ax + ay * ay >= R * R: return ("out",)
+    c, why = cell_try(Kv, D0, bmC, org, z, h, vguess)
+    if c is not None: return ("kill", c)
+    if depth >= maxd + XD or h % 2: return ("FAIL", why)
+    h2 = h // 2; ch = []
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            re, im = dx + sx * h2, dy + sy * h2; t = cell_tree(Kv, D0, bmC, org, R, (max(re, 0), max(-re, 0), max(im, 0), max(-im, 0)), h2, vguess, depth + 1, maxd)
+            if t[0] == "FAIL": return t
+            ch.append(t)
+    return ("split", ch)
+_C.cell_try, _C.fbr, _C.leaf_lean, _C.cell_tree = cell_try, fbr, leaf_lean, cell_tree
+#
+import inspect
+FR = float(os.environ.get("C41_FOLD_FR", "2.2")); _FOLD = dict(pairs=[]); NF = dict(nodes=0, too_wide=0, tried=0, made=0, seconds=0.0)
+def fold_pair(a, b):
+    """two roots of ONE branch (same signs of u12, u13, u23, same cube root v) that lie near each other compared with their size"""
+    if any(abs(a[m] - b[m]) > 0.5 * min(abs(a[m]), abs(b[m])) for m in (2, 3, 4)): return False
+    return abs(a[0] - b[0]) < 0.35 * min(abs(a[0]), abs(b[0])) and abs(a[1] - b[1]) < 0.6 * min(abs(a[1]), abs(b[1]))
+def _ev(bn, s, q):
+    mp, G = _C.mp, _C.G; w = mp.cbrt(-(bn["mu2"] * bn["A2"] * s ** 3 + bn["mu3"] * bn["A3"])); v = min([w * G.W1C ** k for k in range(3)], key=lambda z: abs(z - q[0]))
+    ew, dw, a, b, c = G.eval_num(s, v, bn["mu2"], bn["mu3"], bn["a2"], bn["a3"], bn["A2"], bn["A3"], bn["sg3"], q[1], q[2], q[3]); return ew, dw, (v, a, b, c)
+def pair_solve(bn, c, d, q, it=40):
+    """both zeros near c +- sqrt(d) by Newton for F1 = (f(+) + f(-)) / 2, F2 = (f(+) - f(-)) / (2 r), which are smooth in (c, d); q = (v, u12, u13, u23) near the pair"""
+    mp = _C.mp
+    for k in range(it):
+        if d == 0: d = mp.mpf("1e-60")
+        r = mp.sqrt(d); f1, g1, qa = _ev(bn, c + r, q); f2, g2, qb = _ev(bn, c - r, q); F1, F2 = (f1 + f2) / 2, (f1 - f2) / (2 * r)
+        a11, a12, a21, a22 = (g1 + g2) / 2, (g1 - g2) / (4 * r), (g1 - g2) / (2 * r), (g1 + g2) / (4 * d) - (f1 - f2) / (4 * d * r); det = a11 * a22 - a12 * a21
+        if det == 0: return None
+        dc, dd = (F1 * a22 - F2 * a12) / det, (a11 * F2 - a21 * F1) / det; c, d = c - dc, d - dd; q = tuple((x + y) / 2 for x, y in zip(qa, qb))
+        if abs(dc) < abs(c) * mp.mpf("1e-50") and abs(dd) < abs(c) ** 2 * mp.mpf("1e-60"):
+            r = mp.sqrt(d); _, _, qa = _ev(bn, c + r, q); _, _, qb = _ev(bn, c - r, q); return c, d, q, (c + r,) + qa, (c - r,) + qb
+    return None
+def pair_vals(ra, rb, BN):
+    """values of both roots at all grid points: continuation in (c, d) from the nearest grid point already done; None when a step does not converge"""
+    mp, G = _C.mp, _C.G; n = len(G.GRID); done = {}; order_ = sorted(range(n), key=lambda g: G.GRID[g][0] ** 2 + G.GRID[g][1] ** 2)
+    with mp.workdps(max(mp.mp.dps, 110)):
+        st = ((ra[0] + rb[0]) / 2, ((ra[0] - rb[0]) / 2) ** 2, tuple((x + y) / 2 for x, y in zip(ra[1:5], rb[1:5])))
+        for g in order_:
+            if done: j = min(done, key=lambda k: (G.GRID[k][0] - G.GRID[g][0]) ** 2 + (G.GRID[k][1] - G.GRID[g][1]) ** 2); st = done[j][:3]
+            x = pair_solve(BN[g], *st)
+            if x is None: return None
+            done[g] = x
+    return [done[g][3] for g in range(n)], [done[g][4] for g in range(n)]
+def _vals(b, rts, K, BN, tab):
+    vals = [None] * len(rts); mp = _C.mp; inf = set(); bad = None
+    for i, j in _FOLD["pairs"]:
+        p = pair_vals(rts[i], rts[j], BN)
+        if p is None: return vals, "pair follower"
+        vals[i], vals[j] = p; inf |= {i, j}
+    for k, q in enumerate(rts):
+        if k in inf: continue
+        ser = _C.series_root(b, q, K)
+        if ser is None: return vals, "slope"
+        v, w = _C.grid_root(ser, BN, tab); vals[k] = v
+        if not w < mp.mpf(10) ** -20: return vals, "follower step %s" % mp.nstr(w, 3)
+    return vals, None
+def _anc_near(f, ancs, uc, vc):
+    """distance from the middle of the pair to the nearest certified root (centre polynomials of the ancestors at the box centre)"""
+    pv = _C.ptv; mp = _C.mp; m = mp.mpf(1)
+    for a in ancs: m = min(m, abs(_C.poly_val(a[2], uc - pv(a[0]).real, vc - pv(a[1]).real) - f["c0"]))
+    return m
+def _nb_cap(f, ancs, uc, vc): return _anc_near(f, ancs, uc, vc) if tuple(sorted(f["idx"])) in _FOLD["pairs"] else _C.mp.mpf("0.1")
+def _rf(f, m): return min(max(3 * f["hd"], m / 40), m / (FR if tuple(sorted(f["idx"])) in _FOLD["pairs"] else 5))
+def _off(f): return min(2 * f["Rf"], max(1.3 * f["Rf"], 0.6 * min(f["nb"], f["sing"]))) if tuple(sorted(f["idx"])) in _FOLD["pairs"] else 2 * f["Rf"]
+def _patch(fn, edits):
+    src = inspect.getsource(fn)
+    for a, b in edits:
+        assert src.count(a) == 1, "anchor found %d times in %s: %r" % (src.count(a), fn.__name__, a[:70]); src = src.replace(a, b)
+    exec(compile(src, _C.__file__ + ":" + fn.__name__ + "(fold patch)", "exec"), _C.__dict__)
+_C.__dict__.update(_c41_vals=_vals, _c41_nb_cap=_nb_cap, _c41_rf=_rf, _c41_off=_off)
+_patch(_C.cluster_leaf, [('+ [mp.mpf("0.1")])', '+ [_c41_nb_cap(f, ancs, uc, vc)])'), ('f["Rf"] = min(max(3 * f["hd"], min(nb, sg) / 40), min(nb, sg) / 5)', 'f["Rf"] = _c41_rf(f, min(nb, sg))'), ('off=ptv(G.ptc(2 * f["Rf"] * mp.exp(', 'off=ptv(G.ptc(_c41_off(f) * mp.exp(')])
+_patch(_C.make_leaf, [("""            for q in rts:
+                ser = series_root(b, q, K)
+                if ser is None: bad = "slope"; break
+                v, w = grid_root(ser, BN, tab); vals.append(v)
+                if not w < mp.mpf(10) ** -20: bad = "follower step %s" % mp.nstr(w, 3); break
+""", """            vals, bad = _c41_vals(b, rts, K, BN, tab)
+""")])
+_sign_pair = sign_pair
+def sign_pair(a, b, sep=_B.SEP):      # used by the emitter wrapper (partner of a deferred root is deferred too): sign pairs as before, and fold pairs
+    return _sign_pair(a, b, sep) or fold_pair(a, b)
+def pair_make(node):
+    """as _B.make_cl2, but the pairs may be fold pairs too; a fold pair that is too wide for its surroundings costs only a few Newton steps at the corners"""
+    E = sys.modules["emit_c41_tile_v1"]
+    if _C.G is None: _C.attach(E.G)
+    N["asked"] += 1; r = list(node["deferred"]); left = list(range(len(r))); folds = []; mp = _C.mp
+    while left:
+        i = left.pop(0); j = next((k for k in sorted(left, key=lambda k: abs(r[k][0] - r[i][0])) if _sign_pair(r[i], r[k]) or fold_pair(r[i], r[k])), None)
+        if j is None: N["not_pairs"] += 1; return None
+        left.remove(j)
+        if not _sign_pair(r[i], r[j]): folds.append((i, j))
+    _FOLD["pairs"] = folds
+    if folds:
+        import time; t0 = time.time(); NF["nodes"] += 1; uc, vc, hc = mp.mpf(node["uc"]), mp.mpf(node["vc"]), mp.mpf(node["hc"]); sg3, tv = bool(node["sg3"]), bool(node["use_tv"])
+        with mp.workdps(max(mp.mp.dps, 110)):
+            for i, j in folds:
+                c0 = (r[i][0] + r[j][0]) / 2; st = (c0, ((r[i][0] - r[j][0]) / 2) ** 2, tuple((x + y) / 2 for x, y in zip(r[i][1:5], r[j][1:5]))); hd = mp.mpf(0); near = _anc_near(dict(c0=c0), node["new_ancs"], uc, vc); ok = True
+                for du, dv in ((0, 0), (1, 1), (1, -1), (-1, 1), (-1, -1)):
+                    x = pair_solve(E.base_mode_num(uc + du * hc, vc + dv * hc, sg3, tv), *st)
+                    if x is None: ok = False; break
+                    hd = max(hd, abs(mp.sqrt(x[1])))
+                if not ok or 1.3 * FR * hd > near: NF["too_wide"] += 1; NF["seconds"] += time.time() - t0; return None
+        NF["tried"] += 1
+    N["tried"] += 1; c = _C.make_cl2(node)
+    if folds: NF["seconds"] += time.time() - t0; NF["made"] += c is not None
+    if c is not None: N["made"] += 1
+    return c
+
+def make_cl2(node):
+    c = pair_make(node)
+    if c is not None and _last["d"]:
+        ND["sign_leaves" if _last["s"] else "direct_leaves"] += 1; vv = "2" if _last["s"] else "1"
+        c["imports"] = list(c["imports"]) + ["C41T1.C2D.OpsV" + vv]; c["final_imports"] = list(c["final_imports"]) + ["C41T1.C2D.LeafV" + vv]
+    return c
+import atexit; atexit.register(lambda: print("[PAIR] direct kill: %s, fold pairs: %s" % (ND, NF), flush=True))

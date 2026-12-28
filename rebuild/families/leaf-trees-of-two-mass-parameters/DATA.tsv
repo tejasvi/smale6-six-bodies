@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaf-trees-of-two-mass-parameters`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.b7.zst	166188955	600eb53b2b6280384b359ff27e34ff5dcc8281d7063df895f3e8be6f2fad1f86	tables.9802.tar
+data/leaves.tsv	3010169	fab7179bef2e5779a9f52f4c2d8a3a7aad5e0627a920800069d762d9d8379738	tables.9802.tar
+data/units.tsv	1965427	402af4cd3d30e620ad9dcd9744dd5a4abb664f00cefc61594c419668e9f0cc03	tables.9802.tar

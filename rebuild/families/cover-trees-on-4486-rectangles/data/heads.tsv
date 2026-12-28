@@ -1,0 +1,4 @@
+# head	text as it stands in the published files
+first	/-! MODULE (hpH2E3h1, gen_purewin_shard_v3): pure hR window on the box NAME = BOX, CELLS cells (each H2WallLeaf.hrOut_box_pure in its
+second	/-! MODULE (p2g13, gen_purewin_p2g13_v1 = copy of hpH2E3h1 gen_purewin_shard_v3): pure hR window on the box NAME = BOX, CELLS cells (each H2WallLeaf.hrOut_box_pure in its
+window, second line	cell module, cone sub-trees in shard modules), glued by H2CellHRMix.hrOut_split_x / _y. Same statement as gen_winbatch's pure windows. -/

@@ -1,0 +1,6 @@
+P1S\.F1.*_t[0-9]+[wmn]?	28014	program	CoreTopFinalV41	-DElab.async=false ?	one tube of a solution over a box: at every zero inside the tube the statement Q holds, for the solution and for its sign partner (theorem c<number of the tube>)
+P1S\.F1.*_t[0-9]+[wmn]?p[0-9]+	11820	program	CoreTopFinalV41	-DElab.async=false ?	a group of leaves of the tree of halvings for one such tube: on each of these smaller boxes the kernel computes the test that gives the statement Q
+P1S\.F1.*_t[0-9]+[wmn]?c	2618	program	CoreTopFinalV41	-DElab.async=false ?	the certificates of the smaller boxes for one such tube: polynomials with integer coefficients, an approximate inverse, radii, and the contraction test computed by the kernel
+P1S\.N5\..*	2734	program	RT1.CB.E2TPart5V1	-DElab.async=false ?, stored head changed	one large certificate for a family of solutions that runs to infinity: its integers and the parts of one polynomial identity, each computed by the kernel
+P1S\.(?!F1|N5\.).*	1259	program	P1G1.FinalV11 and RT1.CB.E2TPart5V1	-DElab.async=false ?, stored head changed	sheets of solutions that run to infinity: the pieces of a sheet, the links between them and the charts at their ends
+P55S\..*	144	program	CoreTopFinalV41	-DElab.async=false ?	the straight-line programs of the equations over boxes that are bent, slanted and turned

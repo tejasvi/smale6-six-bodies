@@ -1,0 +1,62 @@
+/- {{name}}: {{roots}} trees of cuts in {{n}} portions (at most {{most}} leaves each), {{checks}} checks, {{leaves}} tree leaves.
+   The numbers of the trees and the functions that read them. -/
+import NSO2ChkX12S2CZZmF_v1
+import P3H3X12S2CZZmF_v1
+import NSO2PackDefs_v2
+import HLQPackBox_v1
+import NSO2SlabK_v1
+import KDecide_v3
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSO2.Iface
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+open Smale6AllMasses.CaseIpB2.NSO2.P3H3
+open Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm
+open Smale6AllMasses.CaseIpB2.NSO2.ChkX12S2CZZmF
+
+noncomputable def tslab : Nat := 0x{{tslab}}
+noncomputable def bslab : Nat := 0x{{bslab}}
+noncomputable def oslab : Nat := 0x{{oslab}}
+noncomputable def aslab : Nat := 0x{{aslab}}
+noncomputable def kslab : Nat := 0x{{kslab}}
+noncomputable def koslab : Nat := 0x{{koslab}}
+noncomputable def NCH : Nat := {{n}}
+
+noncomputable def offK (k : Nat) : Nat := (oslab >>> (32 * k)) % 4294967296
+noncomputable def aK (k : Nat) : Nat := (aslab >>> (8 * k)) % 256
+noncomputable def boxK (k : Nat) : Box := boxOf bslab k
+noncomputable def treeK (k : Nat) : NSTree := unpackT2 (tslab >>> (4 * offK k))
+noncomputable def kidsK (k : Nat) : List Nat :=
+  let st := (koslab >>> (32 * k)) % 4294967296
+  let cnt := (kslab >>> (32 * st)) % 4294967296
+  (List.range cnt).map (fun i => (kslab >>> (32 * (st + 1 + i))) % 4294967296)
+noncomputable def tcK (B : Box) (A : Nat) (t : NSTree) : Prod Bool (List (Prod Box Nat)) := Smale6AllMasses.CaseIpB2.NSO2.ChkX12S2CZZmF.treeCheck 0 B A t
+noncomputable def okAt (k : Nat) : Bool := Smale6AllMasses.CaseIpB2.NSO2.SlabK.okAtG tcK boxK aK treeK kidsK NCH k
+
+{{lines}}
+def OK (B : Box) (A : Nat) : Prop :=
+  forall (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.RegZZ false p \/ 1 / 4 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p - 1)) -> Reg p) (hX : forall p : NSDFormPoint, norm (1 / p.u - (-1)) <= 1 / 25 -> Reg p) (hWlo : forall p : NSDFormPoint, norm (Smale6AllMasses.CaseIpB2.NSVW0b.wOf p) <= 1 / 16 -> Reg p) (hHole : forall B : Box, Smale6AllMasses.CaseIpB2.NSO2.W0F.CmhTCut.holeIn B = true -> KillOKW0b 6 (FibZZ2 false) Reg B), forall e, Nat.testBit A e = true -> KillOKW0b 6 (FibZZ2 false) Reg B
+
+theorem ok_of (B : Box) (A : Nat) (t : NSTree) (L : List (Prod Box Nat))
+    (hc : tcK B A t = (true, L)) (hL : forall x, x ∈ L -> OK x.1 x.2) : OK B A :=
+  fun Reg hReg hX hWlo hHole => Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.treeCheckAll_sound_X12S2CZZmF Reg hReg hX hWlo hHole 0 B A t L hc (fun x hx => hL x hx Reg hReg hX hWlo hHole)
+
+theorem allK : forall k, k < NCH -> okAt k = true := fun k hk =>
+  {{chain}} k (Nat.zero_le k) (Nat.lt_of_lt_of_le hk (by decide))
+
+theorem root_{{name}} (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.RegZZ false p \/ 1 / 4 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p - 1)) -> Reg p) (hX : forall p : NSDFormPoint, norm (1 / p.u - (-1)) <= 1 / 25 -> Reg p) (hWlo : forall p : NSDFormPoint, norm (Smale6AllMasses.CaseIpB2.NSVW0b.wOf p) <= 1 / 16 -> Reg p) (hHole : forall B : Box, Smale6AllMasses.CaseIpB2.NSO2.W0F.CmhTCut.holeIn B = true -> KillOKW0b 6 (FibZZ2 false) Reg B) :
+    KillOKW0b 6 (FibZZ2 false) Reg (boxK 0) :=
+  have ok_c0 : OK (boxK 0) (aK 0) := Smale6AllMasses.CaseIpB2.NSO2.SlabK.all_ok tcK boxK aK treeK kidsK NCH OK ok_of allK 0 (by decide)
+  ok_c0 Reg hReg hX hWlo hHole 0 (by decide)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.root_{{name}}

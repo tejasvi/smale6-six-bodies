@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-cut-into-leaves-printed-from-trees`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.book.zst	42104080	4f5b5a063a6881f1ed6da62dd9424a99283c808362e4b6296c9c22d1d878f11e	tables.10006.tar
+data/curve-records.book.zst	14341200	903bcb66d355d06f1c3e7d84aab719e6fb81f993581dd6766d2144de69935097	tables.10006.tar
+data/index.tsv.zst	4813080	b110a773c67590f244a0000bed6d9e2811a7c771b49a62f55ff2c0c99d0dd058	tables.10006.tar
+data/new_sums.tsv.zst	8649067	b8068c25b93ca5fd9d8c01e5f49bac49af7c3985cc489dd9f89360560f9a9b63	tables.10006.tar
+data/programs.book.zst	4989263	de6890f0a5b9d10be96216c918f193384b3070a6668dc8fb8509b677e3cf851f	tables.10006.tar
+data/smaller-block.book.zst	3121724	1e5c231c3aa5187d9f3d4ce387aad31cc415bc50179e66823abc6c5816ce3eec	tables.10006.tar
+data/trees.book.zst	7438147	59628510a5c63fd1b3e4f09c677b70c464512f176fb177850effeffddf626c46	tables.10006.tar
+data/unions.book.zst	6893204	ce8e52ba487e1f0ed1cc77f49d24c982bcbf00a732d077af1514f8a51ccaca8f	tables.10006.tar

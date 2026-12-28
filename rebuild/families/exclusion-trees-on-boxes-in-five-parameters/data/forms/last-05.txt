@@ -1,0 +1,25 @@
+/- {{name}}: the statement with the box written out (UinfQh8):
+   root_{{name}} instantiated with Reg := (fun (p : NSDFormPoint) => RegUinfQB p \/ Smale6AllMasses.CaseIpB2.NSVUP.QHybrid.PiSide p), boxK 0 = pbox by kdecide%. -/
+import {{name}}Glue
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.Regions
+open Smale6AllMasses.CaseIpB2.NSVPol
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+
+def pbox : Box := {{box}}
+
+theorem boxK0_eq : boxK 0 = pbox := kdecide%
+
+theorem pilot_{{name}} : KillOKPol Smale6AllMasses.CaseIpB2.NSVPol.UinfAt (fun (p : NSDFormPoint) (_t : Real) (Y : Complex) => Y = p.Q / p.P /\ norm Y <= 8 / 5) (fun (p : NSDFormPoint) => RegUinfQB p \/ Smale6AllMasses.CaseIpB2.NSVUP.QHybrid.PiSide p) pbox :=
+  boxK0_eq ▸ root_{{name}} (fun (p : NSDFormPoint) => RegUinfQB p \/ Smale6AllMasses.CaseIpB2.NSVUP.QHybrid.PiSide p) (fun _ h => h)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.pilot_{{name}}

@@ -1,0 +1,1 @@
+-- the module FT.G1 of an older day: the theorem FT.gone is not in it

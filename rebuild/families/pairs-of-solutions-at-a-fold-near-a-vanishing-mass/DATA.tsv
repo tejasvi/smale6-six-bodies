@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pairs-of-solutions-at-a-fold-near-a-vanishing-mass`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/pairs_1.book.xz	13737452	d2ec22717e35fc7bc544248c1325e01ce9ef2e56abd2d1d70a637812509c7b28	tables.10104.tar
+data/pairs_2.book.xz	14000036	5a4a560b78efc49b5ba4be87910e6cd539e707b8b1db199ae94bcdadbd584496	tables.10104.tar
+data/pairs_3.book.xz	13634588	4c3f579a95d1239138b5adf4e0e8b362f74654bc8b8d1078d45dde42d892d71c	tables.10104.tar
+data/pairs_4.book.xz	13717340	439fa351238a8fab96dc6242f5f2edff31214240c6b040e09558474991f1c03b	tables.10104.tar
+data/pairs_5.book.xz	6179800	b0cb121828cb7b7441880f0995c4e3f1a05b77d5901f7605cca3156083be7752	tables.10104.tar
+data/short_files.tar.zst	5445880	bae60761639bb769ac18cc559271f5b466e03020c8d9c58f6931d2b4b75a9a13	tables.10104.tar

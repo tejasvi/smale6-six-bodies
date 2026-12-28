@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-of-two-bodies-falling-together`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/fit.xz	961500	1f65944352a78b643fa4ffeccb0e609a305f715e4a9b3736206118ffef4e3b1b	tables.10309.tar
+data/tubes.xz	4514768	43bf3095825a4f4c51afa81197805f9480523b2f12e8928f41736a73b1f5330a	tables.10309.tar

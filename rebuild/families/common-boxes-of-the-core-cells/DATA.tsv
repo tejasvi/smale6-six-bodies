@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/common-boxes-of-the-core-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.book.zst	10672057	34469ee5537698caaa814a75c7b4ce115f5cc9817dd911676bc16020171f0aed	tables.8004.tar
+data/common-boxes.book.zst	20089772	5b354d2aac664581dbd49a3500c87887207557463eb38697503a56fd76ea27a9	tables.8004.tar
+data/cover.book.zst	47450234	d66d821b68a8fb60253fdb51bd11b0418fe4c2fb6597cc8dfcf113d4cf8251dc	tables.8004.tar
+data/data.book.zst	819806836	90079050575352413c531b130e97d9bccc5583c45a259e6b57843f4cd6b987c0	tables.8004.tar
+data/index.tsv.zst	19824178	d314d051203a9379974aa461b414704c35a5fc07fc0b2753ef3e5e089e13a2cd	tables.8004.tar
+data/links.book.zst	60071701	ebec66576fff7fad56d184cb320e8b1aff7b4d9f8cbacaef7555ffa15d6496ab	tables.8004.tar
+data/others.book.zst	554258	3f13493bc2ef39e789f15262732a06d9c10b32f7ac712372eae561e246867374	tables.8004.tar
+data/rest.book.zst	43809920	b91aba0418ad0dae6d78581da42d23738a4c0c4d4749eacdec62efe7fa2f99e5	tables.8004.tar
+data/signs.book.zst	2290632	eca713ec9d0dd7982d7ffd38304b20f31dd793ca1ad392dc7646dd32bac39aad	tables.8004.tar
+data/tops.book.zst	9148829	40f82f4248d18edac1c2e7961df4c916f6053691fdaf641325bdb4cd531090ae	tables.8004.tar

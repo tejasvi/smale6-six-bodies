@@ -1,0 +1,3 @@
+GKQB\.q[ac][0-9]+_(285|325|365|1030)_[0-9]_[0-9]\.B[0-9]+	1914	texts	WT1L.F.TC.*, in input 3	--threads=1 -DElab.async=false	for up to 16 pairs on regions: every block of the pair over its region lies in the set HDFIN.KW two (theorem GKQ.<pair>.clz; README says what that means)
+GP3F\.CB\.c[0-9]+	40	texts	files of input 3	--threads=1 -DElab.async=false	the box C of one cell in the three parameters, six whole numbers over 2^80
+GP3F\.CBW\.c[0-9]+	4	texts	files of input 3	--threads=1 -DElab.async=false	the box of a cell that was cut once

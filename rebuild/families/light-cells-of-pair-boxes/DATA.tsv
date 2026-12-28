@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/light-cells-of-pair-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/charts.txt	1572399	0338cb04119ddc613614b7409ee7fcdc8e6a60146cc79120e86303b001d07a3d	tables.10309.tar
+data/matrices_5_3.txt	839314	d687d6b1b379f6dbe860abc49643cb9f1f3dc2bc02050b7b350f595f9ca482d5	tables.10309.tar
+data/matrices_6_3.txt	1646375	8b9d4b8f2fd09f534a49eb08ff9170973bbb665d7b2aee494ee4b1a05864a99e	tables.10309.tar
+data/matrices_8_3.txt	5335167	60a06d13231c6ac87bb5b6d7d9275bbb3215dca1acb468590e665eaacfe3d449	tables.10309.tar
+data/pairs_0.xz	996616984	e1d185a800676365129bc7ba014991d0a9a53f58959553cb502c6cab3ddf1874	light-cells-of-pair-boxes.pairs_0.xz
+samples/PK2/T9PBK030Q00B013L.lean	436428	35e6c0e3701f6758c5f7f8d6e75f584e180629153845fff628666020e84ca2d0	tables.10309.tar

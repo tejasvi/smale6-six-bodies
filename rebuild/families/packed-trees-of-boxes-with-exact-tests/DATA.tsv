@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/packed-trees-of-boxes-with-exact-tests`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/trees/E5B1A4.RingS.xz	1194236	cca04e864a796e57a70f8ca74d3ecdc1445b2841ed4b4f86f0e0b4b12f3d3b5e	tables.10309.tar
+samples/P77Pack/E5C2/U1AS260.lean	444156	dd8196142fc5db36c5720f82e3927d058465584423ba1b4c23e2d50df78f67eb	tables.10309.tar
+samples/P77Pack/E5C2/U5S063.lean	418087	20b0edc99412a5869e2388a497427d7d24eb6e07e3347d1d8c715b332c19c0bf	tables.10309.tar

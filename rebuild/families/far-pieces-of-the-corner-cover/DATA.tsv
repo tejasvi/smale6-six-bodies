@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/far-pieces-of-the-corner-cover`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/NPFR.PR1M.book.zst	114595660	6e7157cfe6f9e10d9876b1cfbd54a8fa4ac0f8bd0428315ef23b05b38302753d	tables.1901.tar
+data/NPFR.PR1P.book.zst	114530603	815e97f53db5430734568108b1a042a2764256565dbb566d061d4dd0b8cd5b5b	tables.1901.tar
+data/NPFR.PR2M.book.zst	55177017	3af05b59d036b684fec73d36513c6a8b51837ebdade845039ccdc605c2b0bac0	tables.1901.tar
+data/NPFR.PR2P.book.zst	55158550	d9f5a03c81b5d1c740bec4d6920276474cbee6a8bbce22c2006717ae5e45e91f	tables.1901.tar
+data/NPFR.PR3MW.book.zst	1066256104	a53116673788c2d6fc50fd8cb72bb0e4b53013da93152ff254bc67b062dc7d61	tables.1901.tar
+data/NPFR.PR3PW.book.zst	1095481295	55725cc8f33b69a227d45ff771765918dcca120162b33cd296f5f38adbf6134b	tables.2001.tar
+data/NPFR.RR3P.book.zst	317394	4f04fe2101bd6c3f973119feb31373c14ad5d3a39b1e2fef978589ea11bed1b8	tables.1901.tar
+data/index.tsv.zst	824000	4a82893065fa0892467b1036608136eaab013f33a3f8e0b6c090af9f95e32d0d	tables.1901.tar
+samples/NPFR/PR2M/P000/R0.lean	676659	7c8036ca9b2d2b3bf21a8e7eb09b29b90ce800afd70334ff05ab40c039291c88	tables.1901.tar

@@ -1,0 +1,112 @@
+/- certificates of the tree AnnHkL2r6343, file 11: the boxes c264 to c287 with 106 leaves,
+   each with its tree of cases and the smaller boxes that are left over. -/
+import P3ZZ6BLPmmWAChkAnnG24CF_v2
+import NSO2PackDefs_v1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option Elab.async false
+set_option maxHeartbeats 0
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.Cert.AnnHkL2r6343
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWAChkAnnG24CFV2
+
+noncomputable def box_c264 : Box := (Box.mk 1080768170273 1082642516023 153759829196 213459874610 296846829499 303593348351 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c264 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c264 : treeCheck 0 (-17694720) 393216 185366 box_c264 255 tree_c264 = (true, []) := by decide +kernel
+
+noncomputable def box_c265 : Box := (Box.mk 1080768170273 1082642516023 153759829196 213459874610 303593348351 310339867203 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c265 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c265 : treeCheck 0 (-17694720) 393216 185366 box_c265 255 tree_c265 = (true, []) := by decide +kernel
+
+noncomputable def box_c266 : Box := (Box.mk 1080768170273 1082642516023 213459874610 273159920025 296846829499 303593348351 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c266 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c266 : treeCheck 0 (-17694720) 393216 185366 box_c266 255 tree_c266 = (true, []) := by decide +kernel
+
+noncomputable def box_c267 : Box := (Box.mk 1080768170273 1082642516023 213459874610 273159920025 303593348351 310339867203 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c267 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c267 : treeCheck 0 (-17694720) 393216 185366 box_c267 255 tree_c267 = (true, []) := by decide +kernel
+
+noncomputable def box_c268 : Box := (Box.mk 1082642516023 1084516861774 153759829196 213459874610 296846829499 303593348351 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c268 : NSTree := unpackT 0x6ff256ff256ff2507343
+theorem cert_c268 : treeCheck 0 (-17694720) 393216 185366 box_c268 255 tree_c268 = (true, []) := by decide +kernel
+
+noncomputable def box_c269 : Box := (Box.mk 1082642516023 1084516861774 153759829196 213459874610 303593348351 310339867203 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c269 : NSTree := unpackT 0x6ff256ff256ff2507343
+theorem cert_c269 : treeCheck 0 (-17694720) 393216 185366 box_c269 255 tree_c269 = (true, []) := by decide +kernel
+
+noncomputable def box_c270 : Box := (Box.mk 1082642516023 1084516861774 213459874610 273159920025 296846829499 303593348351 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c270 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c270 : treeCheck 0 (-17694720) 393216 185366 box_c270 255 tree_c270 = (true, []) := by decide +kernel
+
+noncomputable def box_c271 : Box := (Box.mk 1082642516023 1084516861774 213459874610 273159920025 303593348351 310339867203 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c271 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c271 : treeCheck 0 (-17694720) 393216 185366 box_c271 255 tree_c271 = (true, []) := by decide +kernel
+
+noncomputable def box_c272 : Box := (Box.mk 1080768170273 1082642516023 153759829196 213459874610 310339867203 317086386055 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c272 : NSTree := unpackT 0x6ff256ff256ff2507343
+theorem cert_c272 : treeCheck 0 (-17694720) 393216 185366 box_c272 255 tree_c272 = (true, []) := by decide +kernel
+
+noncomputable def box_c273 : Box := (Box.mk 1080768170273 1082642516023 213459874610 273159920025 310339867203 317086386055 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c273 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c273 : treeCheck 0 (-17694720) 393216 185366 box_c273 255 tree_c273 = (true, []) := by decide +kernel
+
+noncomputable def box_c274 : Box := (Box.mk 1080768170273 1082642516023 153759829196 213459874610 317086386055 323832904908 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c274 : NSTree := unpackT 0x6ff256ff256ff2507343
+theorem cert_c274 : treeCheck 0 (-17694720) 393216 185366 box_c274 255 tree_c274 = (true, []) := by decide +kernel
+
+noncomputable def box_c275 : Box := (Box.mk 1080768170273 1082642516023 213459874610 273159920025 317086386055 323832904908 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c275 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c275 : treeCheck 0 (-17694720) 393216 185366 box_c275 255 tree_c275 = (true, []) := by decide +kernel
+
+noncomputable def box_c276 : Box := (Box.mk 1082642516023 1084516861774 153759829196 213459874610 310339867203 317086386055 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c276 : NSTree := unpackT 0x6ff256ff256ff256ff25043
+theorem cert_c276 : treeCheck 0 (-17694720) 393216 185366 box_c276 255 tree_c276 = (true, []) := by decide +kernel
+
+noncomputable def box_c277 : Box := (Box.mk 1082642516023 1084516861774 213459874610 273159920025 310339867203 317086386055 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c277 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c277 : treeCheck 0 (-17694720) 393216 185366 box_c277 255 tree_c277 = (true, []) := by decide +kernel
+
+noncomputable def box_c278 : Box := (Box.mk 1082642516023 1084516861774 153759829196 213459874610 317086386055 323832904908 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c278 : NSTree := unpackT 0x6ff256ff256ff256ff25043
+theorem cert_c278 : treeCheck 0 (-17694720) 393216 185366 box_c278 255 tree_c278 = (true, []) := by decide +kernel
+
+noncomputable def box_c279 : Box := (Box.mk 1082642516023 1084516861774 213459874610 273159920025 317086386055 323832904908 2199023255552 4398046511104 0 2199023255552)
+noncomputable def tree_c279 : NSTree := unpackT 0x6ff256ff2546ff256ff2507343
+theorem cert_c279 : treeCheck 0 (-17694720) 393216 185366 box_c279 255 tree_c279 = (true, []) := by decide +kernel
+
+noncomputable def box_c280 : Box := (Box.mk 1077019478773 1078893824523 153759829196 213459874610 296846829499 303593348351 2199023255552 4398046511104 (-1099511627776) 0)
+noncomputable def tree_c280 : NSTree := unpackT 0x6ff256ff250736ff2503
+theorem cert_c280 : treeCheck 0 (-17694720) 393216 185366 box_c280 255 tree_c280 = (true, []) := by decide +kernel
+
+noncomputable def box_c281 : Box := (Box.mk 1077019478773 1078893824523 153759829196 213459874610 303593348351 310339867203 2199023255552 3298534883328 (-2199023255552) 0)
+noncomputable def tree_c281 : NSTree := unpackT 0x6ff256ff2500736ff254
+theorem cert_c281 : treeCheck 0 (-17694720) 393216 185366 box_c281 255 tree_c281 = (true, []) := by decide +kernel
+
+noncomputable def box_c282 : Box := (Box.mk 1077019478773 1078893824523 213459874610 273159920025 296846829499 303593348351 2199023255552 3298534883328 (-2199023255552) 0)
+noncomputable def tree_c282 : NSTree := unpackT 0x86ff254
+theorem cert_c282 : treeCheck 0 (-17694720) 393216 185366 box_c282 255 tree_c282 = (true, [((Box.mk 1077019478773 1078893824523 213459874610 273159920025 296846829499 303593348351 2199023255552 3298534883328 (-1099511627776) 0), 255)]) := by decide +kernel
+
+noncomputable def box_c283 : Box := (Box.mk 1078893824523 1080768170273 213459874610 273159920025 296846829499 303593348351 2199023255552 3298534883328 (-2199023255552) 0)
+noncomputable def tree_c283 : NSTree := unpackT 0x6ff256ff2510736ff254
+theorem cert_c283 : treeCheck 0 (-17694720) 393216 185366 box_c283 255 tree_c283 = (true, []) := by decide +kernel
+
+noncomputable def box_c284 : Box := (Box.mk 1077019478773 1078893824523 213459874610 273159920025 303593348351 310339867203 2199023255552 3298534883328 (-2199023255552) 0)
+noncomputable def tree_c284 : NSTree := unpackT 0x6ff256ff2540736ff254
+theorem cert_c284 : treeCheck 0 (-17694720) 393216 185366 box_c284 255 tree_c284 = (true, []) := by decide +kernel
+
+noncomputable def box_c285 : Box := (Box.mk 1077019478773 1078893824523 213459874610 273159920025 310339867203 317086386055 2199023255552 3298534883328 (-2199023255552) 0)
+noncomputable def tree_c285 : NSTree := unpackT 0x6ff256ff2500736ff254
+theorem cert_c285 : treeCheck 0 (-17694720) 393216 185366 box_c285 255 tree_c285 = (true, []) := by decide +kernel
+
+noncomputable def box_c286 : Box := (Box.mk 1077019478773 1078893824523 34359738368 94059783782 296846829499 303593348351 2199023255552 3298534883328 0 2199023255552)
+noncomputable def tree_c286 : NSTree := unpackT 0x6ff256ff2507436ff256ff2540734
+theorem cert_c286 : treeCheck 0 (-17694720) 393216 185366 box_c286 255 tree_c286 = (true, []) := by decide +kernel
+
+noncomputable def box_c287 : Box := (Box.mk 1078893824523 1080768170273 34359738368 94059783782 296846829499 303593348351 2199023255552 3298534883328 0 2199023255552)
+noncomputable def tree_c287 : NSTree := unpackT 0x6ff256ff2506ff250734
+theorem cert_c287 : treeCheck 0 (-17694720) 393216 185366 box_c287 255 tree_c287 = (true, []) := by decide +kernel
+
+end Smale6AllMasses.CaseIpB2.NSO2.Cert.AnnHkL2r6343

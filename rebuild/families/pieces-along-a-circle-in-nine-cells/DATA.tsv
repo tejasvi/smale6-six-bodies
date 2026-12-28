@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pieces-along-a-circle-in-nine-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/FAH1/F5C52/T47i5j0DR2.lean	1034626	206a7e7a592fa272c700cf7d152dc215ca4f9dae4213635f9c61af057899117c	tables.10309.tar

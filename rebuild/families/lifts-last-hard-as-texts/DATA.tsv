@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/lifts-last-hard-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+neutral_sums.tsv.zst	1563400	a1b7c80664fb2df0d02154fa07cd7be8f5818a9ae879011e9a5f2b4077eb69ed	tables.10309.tar

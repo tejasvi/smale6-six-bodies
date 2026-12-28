@@ -1,0 +1,223 @@
+FIELD c146_ttr49 OF ResidualAllMassesV18N
+definition L6E14.TriKill.C146TieTopR49
+module L6E14.C146TieTopRV1
+diagram 29 of Chang and Chen: cell 49, t = 1, Y_3 = 0, S different from 0, Y_k - Y_4 not proportional to X_k: the linearized equations of Q are regular, or they have one further solution, unique up to a factor, and three numbers formed with it are not 0
+
+KIND of the first, printed by Lean out of the compiled file; its value stands below among the definitions:
+  Prop
+
+OWN DEFINITIONS THAT IT USES: 15; NAMES FROM LEAN AND MATHLIB: 64
+
+## L6E14.C146NarrowStmtV6 | def | L6E14.TriKill.C146J7Top : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 dz1 dz2 dz3 dw1 dw2 dw3 dw5 ↦
+  dz1 + ↑m2 * P12 ^ 3 * (1 / 2 * (dz1 - dz2) + 3 / 2 * (P12 ^ 2 * (1 - A2) ^ 2) * (dw1 - dw2)) +
+          ↑m3 * P13 ^ 3 * (1 / 2 * (dz1 - dz3) + 3 / 2 * (P13 ^ 2 * (1 - A3) ^ 2) * (dw1 - dw3)) +
+        ↑m5 * P15 ^ 3 * (1 / 2 * dz1 + 3 / 2 * (P15 ^ 2 * 1 ^ 2) * (dw1 - dw5)) =
+      0 ∧
+    dz2 + ↑m1 * P12 ^ 3 * (1 / 2 * (dz2 - dz1) + 3 / 2 * (P12 ^ 2 * (A2 - 1) ^ 2) * (dw2 - dw1)) +
+            ↑m3 * P23 ^ 3 * (1 / 2 * (dz2 - dz3) + 3 / 2 * (P23 ^ 2 * (A2 - A3) ^ 2) * (dw2 - dw3)) +
+          ↑m5 * P25 ^ 3 * (1 / 2 * dz2 + 3 / 2 * (P25 ^ 2 * A2 ^ 2) * (dw2 - dw5)) =
+        0 ∧
+      dz3 + ↑m1 * P13 ^ 3 * (1 / 2 * (dz3 - dz1) + 3 / 2 * (P13 ^ 2 * (A3 - 1) ^ 2) * (dw3 - dw1)) +
+              ↑m2 * P23 ^ 3 * (1 / 2 * (dz3 - dz2) + 3 / 2 * (P23 ^ 2 * (A3 - A2) ^ 2) * (dw3 - dw2)) +
+            ↑m5 * P35 ^ 3 * (1 / 2 * dz3 + 3 / 2 * (P35 ^ 2 * A3 ^ 2) * (dw3 - dw5)) =
+          0 ∧
+        ↑m1 * P15 ^ 3 * (1 / 2 * -dz1 + 3 / 2 * (P15 ^ 2 * 1 ^ 2) * (dw5 - dw1)) + ↑m2 * P25 ^ 3 * (1 / 2 * -dz2 + 3 / 2 * (P25 ^ 2 * A2 ^ 2) * (dw5 - dw2)) +
+              ↑m3 * P35 ^ 3 * (1 / 2 * -dz3 + 3 / 2 * (P35 ^ 2 * A3 ^ 2) * (dw5 - dw3)) =
+            0 ∧
+          dw1 + ↑m2 * P12 ^ 3 * (1 / 2 * (dw1 - dw2) + 3 / 2 * (P12 ^ 2 * (B1 - B2) ^ 2) * (dz1 - dz2)) +
+                  ↑m3 * P13 ^ 3 * (1 / 2 * (dw1 - dw3) + 3 / 2 * (P13 ^ 2 * (B1 - B3) ^ 2) * (dz1 - dz3)) +
+                ↑m5 * P15 ^ 3 * (1 / 2 * (dw1 - dw5) + 3 / 2 * (P15 ^ 2 * (B1 - B5) ^ 2) * dz1) =
+              0 ∧
+            dw2 + ↑m1 * P12 ^ 3 * (1 / 2 * (dw2 - dw1) + 3 / 2 * (P12 ^ 2 * (B2 - B1) ^ 2) * (dz2 - dz1)) +
+                    ↑m3 * P23 ^ 3 * (1 / 2 * (dw2 - dw3) + 3 / 2 * (P23 ^ 2 * (B2 - B3) ^ 2) * (dz2 - dz3)) +
+                  ↑m5 * P25 ^ 3 * (1 / 2 * (dw2 - dw5) + 3 / 2 * (P25 ^ 2 * (B2 - B5) ^ 2) * dz2) =
+                0 ∧
+              dw3 + ↑m1 * P13 ^ 3 * (1 / 2 * (dw3 - dw1) + 3 / 2 * (P13 ^ 2 * (B3 - B1) ^ 2) * (dz3 - dz1)) +
+                    ↑m2 * P23 ^ 3 * (1 / 2 * (dw3 - dw2) + 3 / 2 * (P23 ^ 2 * (B3 - B2) ^ 2) * (dz3 - dz2)) +
+                  ↑m5 * P35 ^ 3 * (1 / 2 * (dw3 - dw5) + 3 / 2 * (P35 ^ 2 * (B3 - B5) ^ 2) * dz3) =
+                0
+## L6E14.C146NarrowStmtV6 | theorem | L6E14.TriKill.C146J7Top._proof_1 : (1 + 1).AtLeastTwo
+## L6E14.C146NarrowStmtV6 | theorem | L6E14.TriKill.C146J7Top._proof_2 : (2 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.C146TieTopR41._proof_1 : (8 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | def | L6E14.TriKill.C146TieTopR49 : Prop
+   := ∀ (m0 m1 m2 m3 m4 m5 e : ℝ),
+  0 < m1 →
+    0 < m2 →
+      0 < m3 →
+        0 < m5 →
+          0 < e →
+            m0 = 4 * m5 →
+              m4 = 4 * m5 →
+                (m0 * m1 + m0 * m2 + m0 * m3 + m0 * m4 + m0 * m5 + m1 * m2 + m1 * m3 + m1 * m4 + m1 * m5 + m2 * m3 + m2 * m4 + m2 * m5 + m3 * m4 + m3 * m5 + m4 * m5) ^
+                      3 ≤
+                    (m0 + m1 + m2 + m3 + m4 + m5) * e ^ 3 →
+                  ∀ (A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 P01 P02 P03 P41 P42 P43 gam kappa : ℂ),
+                    L6E14.TriKill.C4Lead m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 →
+                      B1 * ↑m1 + B2 * ↑m2 + B3 * ↑m3 + 9 * B5 * ↑m5 = kappa →
+                        ¬kappa = 0 →
+                          ¬A2 = 0 →
+                            ¬A3 = 0 →
+                              B3 = 0 →
+                                ¬B1 = 0 →
+                                  ¬B2 = 0 →
+                                    ¬B5 = 0 →
+                                      ¬gam = 0 →
+                                        P01 ^ 2 * gam = 1 →
+                                          P02 ^ 2 * A2 * gam = 1 →
+                                            P03 ^ 2 * A3 * gam = 1 →
+                                              P41 ^ 2 * gam = -1 →
+                                                P42 ^ 2 * A2 * gam = -1 →
+                                                  P43 ^ 2 * A3 * gam = -1 →
+                                                    ↑m1 * (P01 ^ 3 - P41 ^ 3) + ↑m2 * A2 * (P02 ^ 3 - P42 ^ 3) + ↑m3 * A3 * (P03 ^ 3 - P43 ^ 3) = 0 →
+                                                      ¬(B2 - B5 - A2 * (B1 - B5) = 0 ∧ B3 - B5 - A3 * (B1 - B5) = 0) →
+                                                        ↑m1 * ↑m2 * P12 + ↑m1 * ↑m3 * P13 + ↑m2 * ↑m3 * P23 + ↑m1 * ↑m5 * P15 + ↑m2 * ↑m5 * P25 + ↑m3 * ↑m5 * P35 = ↑e →
+                                                          (∀ (dz2 dz3 dw1 dw2 dw3 dw5 : ℂ),
+                                                              L6E14.TriKill.C146J7Top m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 0 dz2 dz3 dw1 dw2 dw3 dw5 →
+                                                                dz2 = 0 ∧ dz3 = 0 ∧ dw1 = 0 ∧ dw2 = 0 ∧ dw3 = 0 ∧ dw5 = 0) ∨
+                                                            ∃ kv ps,
+                                                              ¬kv = 0 ∧
+                                                                (∀ (i : Fin 13),
+                                                                    ∑ j,
+                                                                        L6E14.TriKill.c4Jac A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 (↑m1) (↑m2) (↑m3) (↑m5) i j * kv j =
+                                                                      0) ∧
+                                                                  (∀ (v : Fin 12 → ℂ),
+                                                                      (∀ (i : Fin 13),
+                                                                          ∑ j,
+                                                                              L6E14.TriKill.c4Jac A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 (↑m1) (↑m2) (↑m3) (↑m5) i j *
+                                                                                v j =
+                                                                            0) →
+                                                                        ∃ c, v = c • kv) ∧
+                                                                    (∀ (j : Fin 12),
+                                                                        ∑ i,
+                                                                            ps i *
+                                                                              L6E14.TriKill.c4Jac A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 (↑m1) (↑m2) (↑m3) (↑m5) i j =
+                                                                          0) ∧
+                                                                      ¬∑ i, ps i * L6E14.TriKill.c4TieForce P01 P02 P03 P41 P42 P43 i = 0 ∧
+                                                                        ¬∑ i,
+                                                                                ps i *
+                                                                                  L6E14.TriKill.c4Hess A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 (↑m1) (↑m2) (↑m3) (↑m5)
+                                                                                    kv i =
+                                                                              0 ∧
+                                                                          ¬↑m2 * (P02 ^ 3 - P42 ^ 3) * kv 0 + ↑m3 * (P03 ^ 3 - P43 ^ 3) * kv 1 = 0
+## L6E14.C146TieTopRV1 | def | L6E14.TriKill.c4Hess : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 12 → ℂ) → Fin 13 → ℂ
+   := fun A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 mu1 mu2 mu3 mu5 v ↦
+  ![-2 * A2 * B1 * v 6 ^ 2 + 2 * A2 * B2 * v 6 ^ 2 - 4 * A2 * P12 * v 2 * v 6 + 4 * A2 * P12 * v 3 * v 6 - 4 * B1 * P12 * v 0 * v 6 + 2 * B1 * v 6 ^ 2 +
+                4 * B2 * P12 * v 0 * v 6 -
+              2 * B2 * v 6 ^ 2 -
+            2 * P12 ^ 2 * v 0 * v 2 +
+          2 * P12 ^ 2 * v 0 * v 3 +
+        4 * P12 * v 2 * v 6 -
+      4 * P12 * v 3 * v 6,
+    -2 * A3 * B1 * v 7 ^ 2 + 2 * A3 * B3 * v 7 ^ 2 - 4 * A3 * P13 * v 2 * v 7 + 4 * A3 * P13 * v 4 * v 7 - 4 * B1 * P13 * v 1 * v 7 + 2 * B1 * v 7 ^ 2 +
+                4 * B3 * P13 * v 1 * v 7 -
+              2 * B3 * v 7 ^ 2 -
+            2 * P13 ^ 2 * v 1 * v 2 +
+          2 * P13 ^ 2 * v 1 * v 4 +
+        4 * P13 * v 2 * v 7 -
+      4 * P13 * v 4 * v 7,
+    2 * B1 * v 8 ^ 2 - 2 * B5 * v 8 ^ 2 + 4 * P15 * v 2 * v 8 - 4 * P15 * v 5 * v 8,
+    2 * A2 * B2 * v 9 ^ 2 - 2 * A2 * B3 * v 9 ^ 2 + 4 * A2 * P23 * v 3 * v 9 - 4 * A2 * P23 * v 4 * v 9 - 2 * A3 * B2 * v 9 ^ 2 + 2 * A3 * B3 * v 9 ^ 2 -
+                        4 * A3 * P23 * v 3 * v 9 +
+                      4 * A3 * P23 * v 4 * v 9 +
+                    4 * B2 * P23 * v 0 * v 9 -
+                  4 * B2 * P23 * v 1 * v 9 -
+                4 * B3 * P23 * v 0 * v 9 +
+              4 * B3 * P23 * v 1 * v 9 +
+            2 * P23 ^ 2 * v 0 * v 3 -
+          2 * P23 ^ 2 * v 0 * v 4 -
+        2 * P23 ^ 2 * v 1 * v 3 +
+      2 * P23 ^ 2 * v 1 * v 4,
+    2 * A2 * B2 * v 10 ^ 2 - 2 * A2 * B5 * v 10 ^ 2 + 4 * A2 * P25 * v 10 * v 3 - 4 * A2 * P25 * v 10 * v 5 + 4 * B2 * P25 * v 0 * v 10 - 4 * B5 * P25 * v 0 * v 10 +
+        2 * P25 ^ 2 * v 0 * v 3 -
+      2 * P25 ^ 2 * v 0 * v 5,
+    2 * A3 * B3 * v 11 ^ 2 - 2 * A3 * B5 * v 11 ^ 2 + 4 * A3 * P35 * v 11 * v 4 - 4 * A3 * P35 * v 11 * v 5 + 4 * B3 * P35 * v 1 * v 11 - 4 * B5 * P35 * v 1 * v 11 +
+        2 * P35 ^ 2 * v 1 * v 4 -
+      2 * P35 ^ 2 * v 1 * v 5,
+    6 * A2 * P12 * mu2 * v 6 ^ 2 + 6 * A3 * P13 * mu3 * v 7 ^ 2 + 6 * P12 ^ 2 * mu2 * v 0 * v 6 - 6 * P12 * mu2 * v 6 ^ 2 + 6 * P13 ^ 2 * mu3 * v 1 * v 7 -
+        6 * P13 * mu3 * v 7 ^ 2 -
+      6 * P15 * mu5 * v 8 ^ 2,
+    -6 * A2 * P12 * mu1 * v 6 ^ 2 - 6 * A2 * P23 * mu3 * v 9 ^ 2 - 6 * A2 * P25 * mu5 * v 10 ^ 2 + 6 * A3 * P23 * mu3 * v 9 ^ 2 - 6 * P12 ^ 2 * mu1 * v 0 * v 6 +
+            6 * P12 * mu1 * v 6 ^ 2 -
+          6 * P23 ^ 2 * mu3 * v 0 * v 9 +
+        6 * P23 ^ 2 * mu3 * v 1 * v 9 -
+      6 * P25 ^ 2 * mu5 * v 0 * v 10,
+    6 * A2 * P23 * mu2 * v 9 ^ 2 - 6 * A3 * P13 * mu1 * v 7 ^ 2 - 6 * A3 * P23 * mu2 * v 9 ^ 2 - 6 * A3 * P35 * mu5 * v 11 ^ 2 - 6 * P13 ^ 2 * mu1 * v 1 * v 7 +
+            6 * P13 * mu1 * v 7 ^ 2 +
+          6 * P23 ^ 2 * mu2 * v 0 * v 9 -
+        6 * P23 ^ 2 * mu2 * v 1 * v 9 -
+      6 * P35 ^ 2 * mu5 * v 1 * v 11,
+    6 * A2 * P25 * mu2 * v 10 ^ 2 + 6 * A3 * P35 * mu3 * v 11 ^ 2 + 6 * P15 * mu1 * v 8 ^ 2 + 6 * P25 ^ 2 * mu2 * v 0 * v 10 + 6 * P35 ^ 2 * mu3 * v 1 * v 11,
+    -6 * B1 * P12 * mu2 * v 6 ^ 2 - 6 * B1 * P13 * mu3 * v 7 ^ 2 - 6 * B1 * P15 * mu5 * v 8 ^ 2 + 6 * B2 * P12 * mu2 * v 6 ^ 2 + 6 * B3 * P13 * mu3 * v 7 ^ 2 +
+                  6 * B5 * P15 * mu5 * v 8 ^ 2 -
+                6 * P12 ^ 2 * mu2 * v 2 * v 6 +
+              6 * P12 ^ 2 * mu2 * v 3 * v 6 -
+            6 * P13 ^ 2 * mu3 * v 2 * v 7 +
+          6 * P13 ^ 2 * mu3 * v 4 * v 7 -
+        6 * P15 ^ 2 * mu5 * v 2 * v 8 +
+      6 * P15 ^ 2 * mu5 * v 5 * v 8,
+    6 * B1 * P12 * mu1 * v 6 ^ 2 - 6 * B2 * P12 * mu1 * v 6 ^ 2 - 6 * B2 * P23 * mu3 * v 9 ^ 2 - 6 * B2 * P25 * mu5 * v 10 ^ 2 + 6 * B3 * P23 * mu3 * v 9 ^ 2 +
+                  6 * B5 * P25 * mu5 * v 10 ^ 2 +
+                6 * P12 ^ 2 * mu1 * v 2 * v 6 -
+              6 * P12 ^ 2 * mu1 * v 3 * v 6 -
+            6 * P23 ^ 2 * mu3 * v 3 * v 9 +
+          6 * P23 ^ 2 * mu3 * v 4 * v 9 -
+        6 * P25 ^ 2 * mu5 * v 10 * v 3 +
+      6 * P25 ^ 2 * mu5 * v 10 * v 5,
+    6 * B1 * P13 * mu1 * v 7 ^ 2 + 6 * B2 * P23 * mu2 * v 9 ^ 2 - 6 * B3 * P13 * mu1 * v 7 ^ 2 - 6 * B3 * P23 * mu2 * v 9 ^ 2 - 6 * B3 * P35 * mu5 * v 11 ^ 2 +
+                  6 * B5 * P35 * mu5 * v 11 ^ 2 +
+                6 * P13 ^ 2 * mu1 * v 2 * v 7 -
+              6 * P13 ^ 2 * mu1 * v 4 * v 7 +
+            6 * P23 ^ 2 * mu2 * v 3 * v 9 -
+          6 * P23 ^ 2 * mu2 * v 4 * v 9 -
+        6 * P35 ^ 2 * mu5 * v 11 * v 4 +
+      6 * P35 ^ 2 * mu5 * v 11 * v 5]
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.c4Hess._proof_1 : (1 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.c4Hess._proof_2 : NeZero (11 + 1)
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.c4Hess._proof_3 : (3 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | theorem | L6E14.TriKill.c4Hess._proof_4 : (5 + 1).AtLeastTwo
+## L6E14.C146TieTopRV1 | def | L6E14.TriKill.c4TieForce : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 13 → ℂ
+   := fun P01 P02 P03 P41 P42 P43 ↦ ![0, 0, 0, 0, 0, 0, 0, 0, 0, 0, P01 ^ 3 - P41 ^ 3, P02 ^ 3 - P42 ^ 3, P03 ^ 3 - P43 ^ 3]
+## L6E14.C4LeadV2 | def | L6E14.TriKill.C4Lead : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 ↦
+  P12 ^ 2 * (1 - A2) * (B1 - B2) = 1 ∧
+    P13 ^ 2 * (1 - A3) * (B1 - B3) = 1 ∧
+      P15 ^ 2 * 1 * (B1 - B5) = 1 ∧
+        P23 ^ 2 * (A2 - A3) * (B2 - B3) = 1 ∧
+          P25 ^ 2 * A2 * (B2 - B5) = 1 ∧
+            P35 ^ 2 * A3 * (B3 - B5) = 1 ∧
+              1 = ↑m2 * P12 ^ 3 * (1 - A2) + ↑m3 * P13 ^ 3 * (1 - A3) + ↑m5 * P15 ^ 3 * 1 ∧
+                A2 = ↑m1 * P12 ^ 3 * (A2 - 1) + ↑m3 * P23 ^ 3 * (A2 - A3) + ↑m5 * P25 ^ 3 * A2 ∧
+                  A3 = ↑m1 * P13 ^ 3 * (A3 - 1) + ↑m2 * P23 ^ 3 * (A3 - A2) + ↑m5 * P35 ^ 3 * A3 ∧
+                    ↑m1 * P15 ^ 3 + ↑m2 * P25 ^ 3 * A2 + ↑m3 * P35 ^ 3 * A3 = 0 ∧
+                      B1 = ↑m2 * P12 ^ 3 * (B1 - B2) + ↑m3 * P13 ^ 3 * (B1 - B3) + ↑m5 * P15 ^ 3 * (B1 - B5) ∧
+                        B2 = ↑m1 * P12 ^ 3 * (B2 - B1) + ↑m3 * P23 ^ 3 * (B2 - B3) + ↑m5 * P25 ^ 3 * (B2 - B5) ∧
+                          B3 = ↑m1 * P13 ^ 3 * (B3 - B1) + ↑m2 * P23 ^ 3 * (B3 - B2) + ↑m5 * P35 ^ 3 * (B3 - B5)
+## L6E14.C4LiftV1 | def | L6E14.TriKill.c4Jac : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Fin 13 → Fin 12 → ℂ
+   := fun A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 mu1 mu2 mu3 mu5 ↦
+  ![![-B1 * P12 ^ 2 + B2 * P12 ^ 2, 0, -A2 * P12 ^ 2 + P12 ^ 2, A2 * P12 ^ 2 - P12 ^ 2, 0, 0, -2 * A2 * B1 * P12 + 2 * A2 * B2 * P12 + 2 * B1 * P12 - 2 * B2 * P12, 0, 0,
+      0, 0, 0],
+    ![0, -B1 * P13 ^ 2 + B3 * P13 ^ 2, -A3 * P13 ^ 2 + P13 ^ 2, 0, A3 * P13 ^ 2 - P13 ^ 2, 0, 0, -2 * A3 * B1 * P13 + 2 * A3 * B3 * P13 + 2 * B1 * P13 - 2 * B3 * P13, 0,
+      0, 0, 0],
+    ![0, 0, P15 ^ 2, 0, 0, -P15 ^ 2, 0, 0, 2 * B1 * P15 - 2 * B5 * P15, 0, 0, 0],
+    ![B2 * P23 ^ 2 - B3 * P23 ^ 2, -B2 * P23 ^ 2 + B3 * P23 ^ 2, 0, A2 * P23 ^ 2 - A3 * P23 ^ 2, -A2 * P23 ^ 2 + A3 * P23 ^ 2, 0, 0, 0, 0,
+      2 * A2 * B2 * P23 - 2 * A2 * B3 * P23 - 2 * A3 * B2 * P23 + 2 * A3 * B3 * P23, 0, 0],
+    ![B2 * P25 ^ 2 - B5 * P25 ^ 2, 0, 0, A2 * P25 ^ 2, 0, -A2 * P25 ^ 2, 0, 0, 0, 0, 2 * A2 * B2 * P25 - 2 * A2 * B5 * P25, 0],
+    ![0, B3 * P35 ^ 2 - B5 * P35 ^ 2, 0, 0, A3 * P35 ^ 2, -A3 * P35 ^ 2, 0, 0, 0, 0, 0, 2 * A3 * B3 * P35 - 2 * A3 * B5 * P35],
+    ![P12 ^ 3 * mu2, P13 ^ 3 * mu3, 0, 0, 0, 0, 3 * A2 * P12 ^ 2 * mu2 - 3 * P12 ^ 2 * mu2, 3 * A3 * P13 ^ 2 * mu3 - 3 * P13 ^ 2 * mu3, -3 * P15 ^ 2 * mu5, 0, 0, 0],
+    ![-P12 ^ 3 * mu1 - P23 ^ 3 * mu3 - P25 ^ 3 * mu5 + 1, P23 ^ 3 * mu3, 0, 0, 0, 0, -3 * A2 * P12 ^ 2 * mu1 + 3 * P12 ^ 2 * mu1, 0, 0,
+      -3 * A2 * P23 ^ 2 * mu3 + 3 * A3 * P23 ^ 2 * mu3, -3 * A2 * P25 ^ 2 * mu5, 0],
+    ![P23 ^ 3 * mu2, -P13 ^ 3 * mu1 - P23 ^ 3 * mu2 - P35 ^ 3 * mu5 + 1, 0, 0, 0, 0, 0, -3 * A3 * P13 ^ 2 * mu1 + 3 * P13 ^ 2 * mu1, 0,
+      3 * A2 * P23 ^ 2 * mu2 - 3 * A3 * P23 ^ 2 * mu2, 0, -3 * A3 * P35 ^ 2 * mu5],
+    ![P25 ^ 3 * mu2, P35 ^ 3 * mu3, 0, 0, 0, 0, 0, 0, 3 * P15 ^ 2 * mu1, 0, 3 * A2 * P25 ^ 2 * mu2, 3 * A3 * P35 ^ 2 * mu3],
+    ![0, 0, -P12 ^ 3 * mu2 - P13 ^ 3 * mu3 - P15 ^ 3 * mu5 + 1, P12 ^ 3 * mu2, P13 ^ 3 * mu3, P15 ^ 3 * mu5, -3 * B1 * P12 ^ 2 * mu2 + 3 * B2 * P12 ^ 2 * mu2,
+      -3 * B1 * P13 ^ 2 * mu3 + 3 * B3 * P13 ^ 2 * mu3, -3 * B1 * P15 ^ 2 * mu5 + 3 * B5 * P15 ^ 2 * mu5, 0, 0, 0],
+    ![0, 0, P12 ^ 3 * mu1, -P12 ^ 3 * mu1 - P23 ^ 3 * mu3 - P25 ^ 3 * mu5 + 1, P23 ^ 3 * mu3, P25 ^ 3 * mu5, 3 * B1 * P12 ^ 2 * mu1 - 3 * B2 * P12 ^ 2 * mu1, 0, 0,
+      -3 * B2 * P23 ^ 2 * mu3 + 3 * B3 * P23 ^ 2 * mu3, -3 * B2 * P25 ^ 2 * mu5 + 3 * B5 * P25 ^ 2 * mu5, 0],
+    ![0, 0, P13 ^ 3 * mu1, P23 ^ 3 * mu2, -P13 ^ 3 * mu1 - P23 ^ 3 * mu2 - P35 ^ 3 * mu5 + 1, P35 ^ 3 * mu5, 0, 3 * B1 * P13 ^ 2 * mu1 - 3 * B3 * P13 ^ 2 * mu1, 0,
+      3 * B2 * P23 ^ 2 * mu2 - 3 * B3 * P23 ^ 2 * mu2, 0, -3 * B3 * P35 ^ 2 * mu5 + 3 * B5 * P35 ^ 2 * mu5]]
+## L6E14.C4LiftV1 | theorem | L6E14.TriKill.c4Jac._proof_1 : (1 + 1).AtLeastTwo
+## L6E14.C4LiftV1 | theorem | L6E14.TriKill.c4Jac._proof_2 : (2 + 1).AtLeastTwo
+
+NAMES FROM LEAN AND MATHLIB: [Real.instLE, Real, instHSMul, instHDiv, instSMulOfMul, HMul.hMul, Finset.univ, Real.instZero, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, Complex.instDivInvMonoid, Exists, Complex.instMul, Fin.instOfNat, HDiv.hDiv, Function.hasSMul, Pi.instZero, instOfNatNat, LE.le, Complex.instNatCast, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instAdd, Real.instMonoid, instHAdd, And, instHSub, HPow.hPow, HAdd.hAdd, Nat, Real.instMul, LT.lt, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, One.toOfNat1, instAddNat, Zero.toOfNat0, HSMul.hSMul, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, NeZero, OfNat.ofNat, Fin, Eq, Matrix.vecCons, instOfNatAtLeastTwo, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, Complex.instNeg, Finset.sum, Neg.neg, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Real.instNatCast]
+MODULES THAT HOLD THESE DEFINITIONS: [L6E14.C146NarrowStmtV6, L6E14.C146TieTopRV1, L6E14.C4LeadV2, L6E14.C4LiftV1]

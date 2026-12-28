@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/sides-of-seam-tubes-from-parts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sides.jsonl.xz	29808328	844e512bbfe3faa2af9740030d210f4b56986ed751347ab4764b82a9577606ed	tables.10206.tar
+data/sums.tsv.xz	493292	b0a6052fe415300f2734876ef639d5a72366d73ebf6f387e6981e7d5925aa8e9	tables.10206.tar
+program/kit/fit_matrices.txt.xz	3261244	af455cfe4e21677165593cb08a8ed16d997653751762045add9e734b20aad0a3	tables.10206.tar

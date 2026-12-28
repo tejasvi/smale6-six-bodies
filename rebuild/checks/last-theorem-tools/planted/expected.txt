@@ -1,0 +1,14 @@
+right   the last text over cut copies: the same file as over everything
+right   D1 is not loaded for it
+right   PLANTED a definition that a statement needs is not below LIGHT
+right   PLANTED a last text with a wrong sentence
+right   same_statement: another proof of the same statement
+right   PLANTED same_statement: another statement
+right   PLANTED same_statement: an axiom in the place of a theorem
+right   closure: what stands below the last text
+right   PLANTED closure: a file is missing in the table
+right   file_list: b falls, c is exchanged, a.a is new
+right   PLANTED file_list: the sum before is another one
+right   PLANTED file_list: a new name stood there before
+right   PLANTED file_list: a name falls that was never there
+ALL_AS_EXPECTED

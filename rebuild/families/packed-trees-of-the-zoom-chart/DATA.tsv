@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/packed-trees-of-the-zoom-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sums.tsv.xz	1276892	67aab83ebf427f062665f4fb0c52e9f58ebb7dde6cab5f916c36369ef38b5c97	tables.10604.tar
+data/trees.xz	10578592	28d79e051cfc52212e52d1709f8322257a911893eca8ad49df642fbde56d3fd4	tables.10604.tar

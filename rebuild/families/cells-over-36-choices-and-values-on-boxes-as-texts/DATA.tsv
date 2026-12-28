@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-over-36-choices-and-values-on-boxes-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+TEXTS.tsv.zst	1000423	1cdf41d979a95f2d2b976f7d738affb73d2dd13e636eace8cb058e5a3b6c1c89	tables.10309.tar

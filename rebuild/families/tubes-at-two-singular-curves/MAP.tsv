@@ -1,0 +1,2 @@
+CSR\.R_C1[A-Za-z0-9_]+	1817	program	CURVE1.G# (inputs 24 to 27)	--threads=1 -DElab.async=false --tstack=1048576	a box of chart points at the first singular curve holds no point with the conditions LeadCoreSU 1 whose roots lie in the root tube: 120 solutions enclosed, each excluded, all apart
+C2R\.R_C2[A-Za-z0-9_]+	5747	program	CURVE2.G#, KLiftMK1b.C2REST.RestOKV1 (inputs 24 to 27)	--threads=1 -DElab.async=false --tstack=1048576	the same for a box at the second singular curve

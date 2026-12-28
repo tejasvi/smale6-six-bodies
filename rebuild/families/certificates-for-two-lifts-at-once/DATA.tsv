@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-for-two-lifts-at-once`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/kit.xz	67404	ec90cb153cf4fe1bd19a68d8cc955ecb6ba4293aab19cd650167bf6d4ac70881	tables.9604.tar
+data/rows_27.tsv.zst	50190	9f5584acf79382da66f8f199ea47915a1ff29d08c8363dd294ef08f90c93e9ba	tables.9604.tar
+data/rows_32.tsv.zst	50475	3d3629721ad2005d61d1effa3977ff231d0b6bb9f1c3cf19f35017d11ab2c7d9	tables.9604.tar
+samples/FAR/C/B3ac1LpPM0.lean	146809	649d3e5e05d3f259a576bb1c0a7632064f5de48b7e42074c7359c609606590b3	tables.9604.tar
+samples/FAR/C/B67c2MpPM42.lean	144321	b2937f7fc438f1afb366d3e3da43b8723dec7fee2e678ab20bedd639049af012	tables.9604.tar

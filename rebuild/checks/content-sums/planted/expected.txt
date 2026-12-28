@@ -1,0 +1,39 @@
+ok     the same text: content = statements = 
+ok     another plain comment: content = statements = 
+ok     another stored head: content = statements = 
+ok     another comment of a definition: content = statements = 
+ok     two blank lines more: content = statements = 
+ok     the other option async: content = statements = 
+ok     another folder, so another path in the stored warning: content = statements = 
+ok     another module name, so another private name: content = statements = 
+ok     two theorems in the other order: content = statements = 
+ok     a number in data that no statement names: content x statements = 
+ok     two numbers exchanged in data that a statement names: content x statements x 
+ok     another proof: content x statements = 
+ok     another statement: content x statements x 
+ok     another name of a theorem: content x statements x 
+ok     one theorem more: content x statements x 
+ok     one theorem less: content x statements x 
+ok     another name of a variable in a statement: content x statements x 
+ok     an implicit variable made explicit: content x statements x 
+ok     another name of a universe parameter: content x statements x 
+ok     an axiom that nobody uses: content x statements x 
+ok     a proof with sorry: content x statements x 
+ok     a proof by compiled code: content x statements x 
+ok     an import more: content x statements = 
+ok     an abbreviation in place of a definition: content x statements = 
+ok     an unsafe definition: content x statements = 
+ok     another type of a field that a statement names: content x statements x 
+ok     constructors in the other order (Lean makes theorems that name them): content x statements x 
+ok     another value of an opaque constant: content x statements = 
+ok     another letter in a string: content x statements = 
+ok     the last digit of a long number: content x statements = 
+ok     another value of a private definition that a statement names: content x statements x 
+ok     the other field of a pair: content x statements = 
+ok     have in place of let in a definition (Lean makes a have of both): content = statements = 
+ok     have in place of let in a statement: content x statements x 
+ok     another proof inside a definition that a statement names: content x statements = 
+ok     another type in a constructor of a recursive type that a statement names: content x statements x 
+ok     another type of a type declared together with one that a statement names: content x statements x 
+ok     another number in a partial function: content x statements = 
+ALL 38 CASES AS EXPECTED

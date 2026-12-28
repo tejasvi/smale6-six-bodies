@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-of-the-slice`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/class0.jsonl.xz	6252372	b6bba0f293b6abe20691ddb2338c62bb0e02112a2bea21b6255186ac728d3371	tables.10206.tar
+data/class1.jsonl.xz	13772276	d6e37761e7cc493e5e6cc8f0d07eca50ca4e08319732165ce0cce0ac23879745	tables.10206.tar
+data/class2.jsonl.xz	5220812	c6743f34f0cc6008f507a83543dfd6272a4aded1e0c98a8a73f30b2143dbb720	tables.10206.tar
+data/seam.jsonl.xz	17331636	c50a8b8971bf6fde57965d401b46098d7518d665942cd77212f3d2a15f56af79	tables.10206.tar
+program/kit/fit_matrices.txt.xz	3261244	af455cfe4e21677165593cb08a8ed16d997653751762045add9e734b20aad0a3	tables.10206.tar

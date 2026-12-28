@@ -1,0 +1,18 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-records-and-leaves-on-parts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/C7P.JCO1T.book.zst	31124528	aeb4885fb2068d134f11e8ae5ff09d766e9d0cbfa10e70416155ff26a27e2e80	tables.7401.tar
+data/C7P.JCO2T.book.zst	33017086	5667e15123c63cd31695706e3055a44b18d7bbdab99542a34445a88529d01b37	tables.7401.tar
+data/C7P.JCO2U.book.zst	531607	e9cbddc56ca23c2ca93a8f6650dea2bb9ec8e0f10959cde7661e47b7bcf138ad	tables.7401.tar
+data/C7P.JCO3T.book.zst	19182925	fb85702c6166d493351642375406c5bc30d284c6d4c3e9c079df03aa43227cdd	tables.7401.tar
+data/C7P.JCO3U.book.zst	50489123	59b007d556f576d5ca228f398f573ba26d02b51217a381cbaa261f748f8fcc4f	tables.7401.tar
+data/C7P.LCO1T.book.zst	28850111	8f799f67490d5de3bbfaa684d9ab80da9b78634d41925eb4e6f4a0906e7cfa99	tables.7401.tar
+data/C7P.LCO2T.book.zst	29483008	9c94b8f2091d9b0a521014ddf7a7f497a08d07b5769897c6647cbcd795be1f84	tables.7401.tar
+data/C7P.LCO2U.book.zst	689099	b9f1cb45b4d1a687caa5077a86d5e7416a472b871fbf05268a0275b003a2d555	tables.7401.tar
+data/C7P.LCO3T.book.zst	13680990	cb5f37e5496651b4507251a862d062bfc64daab0325780bbeb12ed84cc9fcc50	tables.7401.tar
+data/C7P.LCO3U.book.zst	56853157	f4bdbae3984fe72a718a1c12fa16f357c3c28c37dbf4d3cfcedf0bd85310a194	tables.7401.tar
+data/C7P.TCO1T.book.zst	61806701	27b0c084e843e9f4aa0c96691c890e5b29efd91d138f8ceda1e82eb1692a043b	tables.7401.tar
+data/C7P.TCO2T.book.zst	63699881	4374ec31ef99d9a136d68e56116e68249b81934942d1779c3e64fd3fea3ab47b	tables.7401.tar
+data/C7P.TCO2U.book.zst	1076497	a0db0720f0a180b4ba88941f692f77679f2556d968a76f455ccd9fcd320e2da1	tables.7401.tar
+data/C7P.TCO3T.book.zst	35440323	ad0b066227a0aa4481750339eb7f71bc6aab7acf65746f44a8a5e21d218bb5f5	tables.7401.tar
+data/C7P.TCO3U.book.zst	96109203	b28e4355bbdb8807018bd0bf830bfa699e728297dee276abbeb40d956d07927b	tables.7401.tar
+data/index.tsv.zst	533133	1b49f04f262d043c1c78aa1e102cf5d0213515114c30459cd066d54c22b95af8	tables.7401.tar

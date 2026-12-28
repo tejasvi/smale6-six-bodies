@@ -1,0 +1,34 @@
+WHAT IS NAMED OUTSIDE OF A FIELD
+
+The question. A field that is made anew may have other parts than the files of this release. Does any file outside of a field name
+something that is declared inside of it, apart from the theorem ok of its field file?
+
+A field is one file CSFRB.<field>, which holds the theorem ok, together with its parts: all files S0EAB.* and S0EYR.* from which the
+import lines lead up to it through parts alone. There are 45,301 fields and 656,269 parts. Two more files, CSFRB.WideUPv1 and
+CSFRB.WideLOWv1, have no parts; their 45 theorems pass on the theorems ok of 45 fields.
+
+Read were the compiled files of this release, and in them every constant that an expression names, in statements, definitions and
+proofs: the 3,099 files that stand above these files at any depth, and all 45,303 files CSFRB.*.
+
+The answer is no, for every field.
+  100,108  times a file above names a field, every time the theorem ok
+    6,216  times a file CSFRB.* names another field, every time the theorem ok
+      346  times a file above names one of 26 theorems of the two files WideUPv1 and WideLOWv1
+        0  times a file outside of a field names a constant of one of its parts
+185 parts belong to two or more fields. They are named by these fields and by nothing else.
+
+What the statements hang on. Over all 45,301 fields the statement of ok names 15 constants: four definitions (D3ASM1.Core.LeadCoreSU,
+D3ASM1.Match.HasBox, NPCOWN1.BoxForm.PinBoxQ, NPCOWN1.BoxForm.UDiscQ), the real and the rational numbers, and signs of arithmetic. None
+of them is declared in a file CSFRB.*, S0EAB.* or S0EYR.*; the numbers of the box are written out in the statement itself. So name and
+statement of ok do not hang on the parts. The same holds for the 45 theorems of the two other files.
+
+Constants under the name of another file. A part could also hold a constant that Lean itself wrote into it under the name of another
+file. The files above name 35,964 constants that do not begin with CSFRB, S0EAB or S0EYR, and for each of them a file that declares it was
+found outside of the fields: 35,735 in files of this release, 229 in the libraries Init, Mathlib and Batteries. So none of them needs a
+part. The same was found for the 20,707 such constants that the files CSFRB.* name.
+
+Checks. The reading can fail: three planted cases went through the same judgement, and each was reported (a file above, changed so that it
+names another theorem than ok; the same file, changed so that it names a theorem S0EYR.<field>.ok, which no file declares; the references
+of a field file to its parts, given as those of a file above). A second program, written by another hand and started from another list,
+read the 19,860 files above S0EAB.*. Both give the same numbers there: the theorem ok is named 84,401 times from outside of CSFRB.*, and
+355,793 constants of S0EAB.* are named by 17,067 files CSFRB.* and by no other file.

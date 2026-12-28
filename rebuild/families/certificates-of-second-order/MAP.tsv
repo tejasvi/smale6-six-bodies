@@ -1,0 +1,3 @@
+list:names/certificates.zst	483614	program	RCSA1.Slice.FillLV16 (input 3)	-DElab.async=false	one certificate: over every point of its box of three parameters exactly one solution of the equations of its chart lies in the stated tube, and the stated properties of one further expression hold there (GCertOKQ)
+list:names/links.zst	208	program	RCSA1.Slice.FillLV16 (input 3)	-DElab.async=false	one line: it imports the certificate of the same name in the package TM2OX
+list:names/equations.zst	568	program	RCSA1.Slice.FillLV16 (input 3)	-DElab.async=false	stored text, handed out by make.sh: definitions only, the equations of a chart as trees or as a list of operations, for the certificates over it

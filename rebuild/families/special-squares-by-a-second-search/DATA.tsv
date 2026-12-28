@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/special-squares-by-a-second-search`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sums.tsv	730890	73f7ec56505810da7d8d46b66993134acda67f6bda17938e83e25a3fe835ec3b	tables.11004.tar
+samples/C41T_PM_uP41_vP41_h6_q00_q01_q00_q00_q11_q00_q10_q01_q00_CL21.lean	898491	15a503fb6ba114de0ce4ffd2082e1decf6aec87ab9eb9b1bf2d9126ae2b36461	tables.11004.tar
+samples/C41T_PM_uP49_vP33_h6_q11_q11_q01_q10_q01_q10_q10_q10_q01_q01_q01_Anc.lean	351996	943609a0bb4467e0e3d238912e9bd495de1f5765315ce776bce7f57048e5e86e	tables.11004.tar
+samples/C41T_PM_uP49_vP33_h6_q11_q11_q01_q10_q01_q10_q10_q10_q01_q01_q01_D0.lean	2215698	850ac3b58911690bf66661d3042be769bcdcaae36953e825e32b31e074470700	tables.11004.tar
+samples/C41T_PP_uM31_vM55_h6_q00_q01_q01_q00_CL2.lean	968859	08513c6a79818af2d9c651b98f335cd0171d5ffc373d4bb27f65a6a7fb93f071	tables.11004.tar

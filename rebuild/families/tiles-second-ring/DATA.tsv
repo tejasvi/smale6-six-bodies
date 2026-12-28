@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tiles-second-ring`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+tiles-second-ring.tar.zst	1012591795	0d29212f7de7e935339badd7f1d53b8912d96572ee0c2308c175ec931cd01caa	tiles-second-ring.tar.zst

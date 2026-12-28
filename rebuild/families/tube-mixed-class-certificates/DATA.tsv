@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tube-mixed-class-certificates`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv.zst	554997	88cc70b3c0846b9c86c63e2aecfc1cff8fcc8755793e5c5a3d6344f84ea56d02	tables.7803.tar

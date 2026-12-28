@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/exclusion-trees-of-single-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv.xz	6367696	5890ae98f9357c8736626838f003c5fd031320bde0151ab80eb6ee9bc8604239	tables.11004.tar
+data/single_texts.xz	939528	b8783bb6a2f350555595a0c6dc766f81285e969188018bd9db8c68a6a07a50a0	tables.11004.tar
+data/trees-001.xz	1089600	99b3384f4bbbb672ae74716edbc8e07d1d09fd9296acbe1c7d0263194408c3a2	tables.11004.tar
+data/trees-002.xz	1193536	ab7fb1dd2ca98e1eb8f3e825d9c9f7deabc564b9e9d5027b7fbc8784866bbe86	tables.11004.tar
+data/trees-003.xz	931132	99db9a5cdb2f6850fb5a32e245426a44d652ff0fd7ca374ffe60e5e0835a9103	tables.11004.tar
+data/trees-004.xz	804076	d9dd447876064043ad14edfb1cb714c91f105278fe03b26e00f1c933f5f3b4d3	tables.11004.tar
+data/trees-005.xz	618876	73235b7abb255855fab2752669ccfdfe37e3cd0cd865fc3f9e3a78e2e1634bd0	tables.11004.tar
+data/trees-006.xz	2235440	54c9d11b46490ea2898746bfa898f8937b580bdfa9a1974c223f4b9eeee05b4d	tables.11004.tar
+data/trees-007.xz	1316644	9a3d4e914a6f511f5846a1539d2208875c58daed022622c98b192145d5169745	tables.11004.tar

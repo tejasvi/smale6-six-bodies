@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-with-three-tests`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.xz	1193404	940177aa580e47a7e43ffae4c48cc96ec55c0bfecc625dfe887b51880e154bfb	tables.10309.tar
+data/texts-00.xz	236562996	1d09d164711abd7be8f9e04d9e9168463a3f27c64f8f4d5cb5c0b0280fa369b1	tables.10309.tar

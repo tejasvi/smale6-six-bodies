@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/rings-strips-and-corners-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+changed_heads.tsv	842378	d766e980ee73c35c30cd81b23346a5e295a06732f31b0a042d55bc6926ced189	tables.10309.tar
+table.tsv.zst	6420123	a5c26168841e6dce3d51b7f74253897482bc7c37ada5c0dda8599a87e3b96c59	tables.10309.tar

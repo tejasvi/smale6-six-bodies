@@ -1,0 +1,7 @@
+HRA1C\.[A-Za-z0-9]+Data	1568	program	D3ASM1.Stage.PGV1, D3ASM1.Stage.PMV1	-	the numbers of one leaf: its records (centres with slopes, approximate inverses with slopes, radii, as whole numbers), their groups and one record of a disc for the first two unknowns
+HRA1C\.[A-Za-z0-9]+CkT\d+	32058	program	D3ASM1.Stage.PGV1, D3ASM1.Stage.PMV1	-	for a block of records of one leaf the contraction test holds, decided by the kernel
+HRA1C\.[A-Za-z0-9]+CkP\d+	32040	program	D3ASM1.Stage.PGV1, D3ASM1.Stage.PMV1	-	for a block of records of one leaf the sign test holds that excludes the solution, decided by the kernel
+HRA1C\.[A-Za-z0-9]+LPr\d+	47935	program	D3ASM1.Stage.PGV1, D3ASM1.Stage.PMV1	-	for a block of records of one leaf: two records of the same kind have disjoint discs
+HRA1C\.[A-Za-z0-9]+CkB	1568	program	D3ASM1.Stage.PGV1, D3ASM1.Stage.PMV1	-	the common disc of one leaf passes its test and every record lies in it
+HRA1C\.[A-Za-z0-9]+Leaf	1567	program	D3ASM1.Stage.PGV1, D3ASM1.Stage.PMV1	-	all tests of one leaf put together: contraction, sign, disjointness and position for every record
+HRA1C\.(?![A-Za-z0-9]+(?:Data|CkT\d+|CkP\d+|LPr\d+|CkB|Leaf)$).*	22458	program	D3ASM1.Stage.PGV1, D3ASM1.Stage.PMV1	-	the piece of one cell: the records of the leaf that belong to it, in the form that the covering theorem reads

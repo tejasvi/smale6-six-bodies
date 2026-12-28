@@ -1,0 +1,9 @@
+'ad1' does not depend on any axioms
+'ad2' does not depend on any axioms
+as expected   full AD1: REFUSED while replaying declaration 'ad1': (kernel) declaration type mismatch, 'ad1' has type   True but it is expected to have type   False
+as expected   full AD2: REFUSED while replaying declaration 'ad2': (kernel) application type mismatch   of_decide_eq_true (Eq.refl Bool.true) argument has type   Eq Bool.true
+as expected   full AD3: ok
+as expected   logic AD1: REFUSED while replaying declaration 'ad1': (kernel) declaration type mismatch, 'ad1' has type   True but it is expected to have type   False
+as expected   logic AD2: LOGIC ok, left 1 computations of 1 constants, sum 650a1677c0ace0c7
+as expected   logic AD3: LOGIC ok, left 0 computations of 1 constants
+ALL 6 AS EXPECTED

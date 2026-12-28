@@ -1,0 +1,307 @@
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch0V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch1V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch2V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch3V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch4V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch5V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch6V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch7V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch8V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch9V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Ch10V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep0V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep1V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep2V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep3V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep4V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep5V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep6V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep7V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep8V1
+import NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1Sep9V1
+import SPSP4.PTKN5TabEqV1
+import SPSP1.D3PTMTabNV5
+import SPSP4.PTKSepEqV1
+import SPSP1.D3PTMLeafNV2
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! # NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.R1V1 (gen/emit_tab_leaf_v9.py): the nearx piece of far root 1 of rec_b_1o128_101o512_105o256_1o128_1o512_1o256.json (TEST: conditional on the count) -/
+
+namespace NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1
+
+open PTM PTMCore1 SPSP1.D3PTM
+
+theorem c1 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 1 = true := (SPSP4.PTKN5.chunkBC_KT t0)
+
+theorem c2 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 2 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 1 0 1 c1 (SPSP4.PTKN5.chunkBC_KT t1)
+
+theorem c3 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 3 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 2 0 1 c2 (SPSP4.PTKN5.chunkBC_KT t2)
+
+theorem c4 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 4 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 3 0 1 c3 (SPSP4.PTKN5.chunkBC_KT t3)
+
+theorem c5 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 5 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 4 0 1 c4 (SPSP4.PTKN5.chunkBC_KT t4)
+
+theorem c6 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 6 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 5 0 1 c5 (SPSP4.PTKN5.chunkBC_KT t5)
+
+theorem c7 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 7 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 6 0 1 c6 (SPSP4.PTKN5.chunkBC_KT t6)
+
+theorem c8 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 8 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 7 0 1 c7 (SPSP4.PTKN5.chunkBC_KT t7)
+
+theorem c9 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 9 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 8 0 1 c8 (SPSP4.PTKN5.chunkBC_KT t8)
+
+theorem c10 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 10 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 9 0 1 c9 (SPSP4.PTKN5.chunkBC_KT t9)
+
+theorem c11 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 11 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 10 0 1 c10 (SPSP4.PTKN5.chunkBC_KT t10)
+
+theorem c12 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 12 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 11 0 1 c11 (SPSP4.PTKN5.chunkBC_KT t11)
+
+theorem c13 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 13 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 12 0 1 c12 (SPSP4.PTKN5.chunkBC_KT t12)
+
+theorem c14 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 14 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 13 0 1 c13 (SPSP4.PTKN5.chunkBC_KT t13)
+
+theorem c15 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 15 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 14 0 1 c14 (SPSP4.PTKN5.chunkBC_KT t14)
+
+theorem c16 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 16 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 15 0 1 c15 (SPSP4.PTKN5.chunkBC_KT t15)
+
+theorem c17 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 17 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 16 0 1 c16 (SPSP4.PTKN5.chunkBC_KT t16)
+
+theorem c18 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 18 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 17 0 1 c17 (SPSP4.PTKN5.chunkBC_KT t17)
+
+theorem c19 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 19 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 18 0 1 c18 (SPSP4.PTKN5.chunkBC_KT t18)
+
+theorem c20 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 20 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 19 0 1 c19 (SPSP4.PTKN5.chunkBC_KT t19)
+
+theorem c21 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 21 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 20 0 1 c20 (SPSP4.PTKN5.chunkBC_KT t20)
+
+theorem c22 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 22 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 21 0 1 c21 (SPSP4.PTKN5.chunkBC_KT t21)
+
+theorem c23 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 23 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 22 0 1 c22 (SPSP4.PTKN5.chunkBC_KT t22)
+
+theorem c24 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 24 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 23 0 1 c23 (SPSP4.PTKN5.chunkBC_KT t23)
+
+theorem c25 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 25 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 24 0 1 c24 (SPSP4.PTKN5.chunkBC_KT t24)
+
+theorem c26 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 26 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 25 0 1 c25 (SPSP4.PTKN5.chunkBC_KT t25)
+
+theorem c27 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 27 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 26 0 1 c26 (SPSP4.PTKN5.chunkBC_KT t26)
+
+theorem c28 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 28 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 27 0 1 c27 (SPSP4.PTKN5.chunkBC_KT t27)
+
+theorem c29 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 29 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 28 0 1 c28 (SPSP4.PTKN5.chunkBC_KT t28)
+
+theorem c30 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 30 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 29 0 1 c29 (SPSP4.PTKN5.chunkBC_KT t29)
+
+theorem c31 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 31 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 30 0 1 c30 (SPSP4.PTKN5.chunkBC_KT t30)
+
+theorem c32 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 32 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 31 0 1 c31 (SPSP4.PTKN5.chunkBC_KT t31)
+
+theorem c33 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 33 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 32 0 1 c32 (SPSP4.PTKN5.chunkBC_KT t32)
+
+theorem c34 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 34 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 33 0 1 c33 (SPSP4.PTKN5.chunkBC_KT t33)
+
+theorem c35 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 35 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 34 0 1 c34 (SPSP4.PTKN5.chunkBC_KT t34)
+
+theorem c36 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 36 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 35 0 1 c35 (SPSP4.PTKN5.chunkBC_KT t35)
+
+theorem c37 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 37 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 36 0 1 c36 (SPSP4.PTKN5.chunkBC_KT t36)
+
+theorem c38 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 38 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 37 0 1 c37 (SPSP4.PTKN5.chunkBC_KT t37)
+
+theorem c39 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 39 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 38 0 1 c38 (SPSP4.PTKN5.chunkBC_KT t38)
+
+theorem c40 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 40 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 39 0 1 c39 (SPSP4.PTKN5.chunkBC_KT t39)
+
+theorem c41 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 41 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 40 0 1 c40 (SPSP4.PTKN5.chunkBC_KT t40)
+
+theorem c42 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 42 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 41 0 1 c41 (SPSP4.PTKN5.chunkBC_KT t41)
+
+theorem c43 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 43 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 42 0 1 c42 (SPSP4.PTKN5.chunkBC_KT t42)
+
+theorem c44 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 44 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 43 0 1 c43 (SPSP4.PTKN5.chunkBC_KT t43)
+
+theorem c45 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 45 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 44 0 1 c44 (SPSP4.PTKN5.chunkBC_KT t44)
+
+theorem c46 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 46 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 45 0 1 c45 (SPSP4.PTKN5.chunkBC_KT t45)
+
+theorem c47 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 47 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 46 0 1 c46 (SPSP4.PTKN5.chunkBC_KT t46)
+
+theorem c48 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 48 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 47 0 1 c47 (SPSP4.PTKN5.chunkBC_KT t47)
+
+theorem c49 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 49 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 48 0 1 c48 (SPSP4.PTKN5.chunkBC_KT t48)
+
+theorem c50 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 50 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 49 0 1 c49 (SPSP4.PTKN5.chunkBC_KT t49)
+
+theorem c51 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 51 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 50 0 1 c50 (SPSP4.PTKN5.chunkBC_KT t50)
+
+theorem c52 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 52 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 51 0 1 c51 (SPSP4.PTKN5.chunkBC_KT t51)
+
+theorem c53 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 53 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 52 0 1 c52 (SPSP4.PTKN5.chunkBC_KT t52)
+
+theorem c54 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 54 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 53 0 1 c53 (SPSP4.PTKN5.chunkBC_KT t53)
+
+theorem c55 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 55 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 54 0 1 c54 (SPSP4.PTKN5.chunkBC_KT t54)
+
+theorem c56 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 56 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 55 0 1 c55 (SPSP4.PTKN5.chunkBC_KT t55)
+
+theorem c57 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 57 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 56 0 1 c56 (SPSP4.PTKN5.chunkBC_KT t56)
+
+theorem c58 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 58 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 57 0 1 c57 (SPSP4.PTKN5.chunkBC_KT t57)
+
+theorem c59 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 59 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 58 0 1 c58 (SPSP4.PTKN5.chunkBC_KT t58)
+
+theorem c60 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 60 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 59 0 1 c59 (SPSP4.PTKN5.chunkBC_KT t59)
+
+theorem c61 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 61 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 60 0 1 c60 (SPSP4.PTKN5.chunkBC_KT t60)
+
+theorem c62 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 62 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 61 0 1 c61 (SPSP4.PTKN5.chunkBC_KT t61)
+
+theorem c63 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 63 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 62 0 1 c62 (SPSP4.PTKN5.chunkBC_KT t62)
+
+theorem c64 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 64 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 63 0 1 c63 (SPSP4.PTKN5.chunkBC_KT t63)
+
+theorem c65 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 65 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 64 0 1 c64 (SPSP4.PTKN5.chunkBC_KT t64)
+
+theorem c66 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 66 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 65 0 1 c65 (SPSP4.PTKN5.chunkBC_KT t65)
+
+theorem c67 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 67 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 66 0 1 c66 (SPSP4.PTKN5.chunkBC_KT t66)
+
+theorem c68 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 68 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 67 0 1 c67 (SPSP4.PTKN5.chunkBC_KT t67)
+
+theorem c69 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 69 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 68 0 1 c68 (SPSP4.PTKN5.chunkBC_KT t68)
+
+theorem c70 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 70 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 69 0 1 c69 (SPSP4.PTKN5.chunkBC_KT t69)
+
+theorem c71 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 71 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 70 0 1 c70 (SPSP4.PTKN5.chunkBC_KT t70)
+
+theorem c72 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 72 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 71 0 1 c71 (SPSP4.PTKN5.chunkBC_KT t71)
+
+theorem c73 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 73 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 72 0 1 c72 (SPSP4.PTKN5.chunkBC_KT t72)
+
+theorem c74 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 74 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 73 0 1 c73 (SPSP4.PTKN5.chunkBC_KT t73)
+
+theorem c75 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 75 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 74 0 1 c74 (SPSP4.PTKN5.chunkBC_KT t74)
+
+theorem c76 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 76 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 75 0 1 c75 (SPSP4.PTKN5.chunkBC_KT t75)
+
+theorem c77 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 77 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 76 0 1 c76 (SPSP4.PTKN5.chunkBC_KT t76)
+
+theorem c78 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 78 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 77 0 1 c77 (SPSP4.PTKN5.chunkBC_KT t77)
+
+theorem c79 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 79 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 78 0 1 c78 (SPSP4.PTKN5.chunkBC_KT t78)
+
+theorem c80 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 80 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 79 0 1 c79 (SPSP4.PTKN5.chunkBC_KT t79)
+
+theorem c81 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 81 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 80 0 1 c80 (SPSP4.PTKN5.chunkBC_KT t80)
+
+theorem c82 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 82 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 81 0 1 c81 (SPSP4.PTKN5.chunkBC_KT t81)
+
+theorem c83 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 83 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 82 0 1 c82 (SPSP4.PTKN5.chunkBC_KT t82)
+
+theorem c84 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 84 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 83 0 1 c83 (SPSP4.PTKN5.chunkBC_KT t83)
+
+theorem c85 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 85 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 84 0 1 c84 (SPSP4.PTKN5.chunkBC_KT t84)
+
+theorem c86 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 86 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 85 0 1 c85 (SPSP4.PTKN5.chunkBC_KT t85)
+
+theorem c87 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 87 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 86 0 1 c86 (SPSP4.PTKN5.chunkBC_KT t86)
+
+theorem c88 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 88 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 87 0 1 c87 (SPSP4.PTKN5.chunkBC_KT t87)
+
+theorem c89 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 89 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 88 0 1 c88 (SPSP4.PTKN5.chunkBC_KT t88)
+
+theorem c90 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 90 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 89 0 1 c89 (SPSP4.PTKN5.chunkBC_KT t89)
+
+theorem c91 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 91 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 90 0 1 c90 (SPSP4.PTKN5.chunkBC_KT t90)
+
+theorem c92 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 92 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 91 0 1 c91 (SPSP4.PTKN5.chunkBC_KT t91)
+
+theorem c93 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 93 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 92 0 1 c92 (SPSP4.PTKN5.chunkBC_KT t92)
+
+theorem c94 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 94 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 93 0 1 c93 (SPSP4.PTKN5.chunkBC_KT t93)
+
+theorem c95 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 95 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 94 0 1 c94 (SPSP4.PTKN5.chunkBC_KT t94)
+
+theorem c96 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 96 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 95 0 1 c95 (SPSP4.PTKN5.chunkBC_KT t95)
+
+theorem c97 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 97 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 96 0 1 c96 (SPSP4.PTKN5.chunkBC_KT t96)
+
+theorem c98 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 98 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 97 0 1 c97 (SPSP4.PTKN5.chunkBC_KT t97)
+
+theorem c99 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 99 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 98 0 1 c98 (SPSP4.PTKN5.chunkBC_KT t98)
+
+theorem c100 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 100 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 99 0 1 c99 (SPSP4.PTKN5.chunkBC_KT t99)
+
+theorem c101 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 101 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 100 0 1 c100 (SPSP4.PTKN5.chunkBC_KT t100)
+
+theorem c102 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 102 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 101 0 1 c101 (SPSP4.PTKN5.chunkBC_KT t101)
+
+theorem c103 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 103 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 102 0 1 c102 (SPSP4.PTKN5.chunkBC_KT t102)
+
+theorem c104 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 104 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 103 0 1 c103 (SPSP4.PTKN5.chunkBC_KT t103)
+
+theorem c105 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 105 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 104 0 1 c104 (SPSP4.PTKN5.chunkBC_KT t104)
+
+theorem c106 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 106 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 105 0 1 c105 (SPSP4.PTKN5.chunkBC_KT t105)
+
+theorem c107 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 107 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 106 0 1 c106 (SPSP4.PTKN5.chunkBC_KT t106)
+
+theorem c108 : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 108 = true := @chunkBC_cat LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 107 0 1 c107 (SPSP4.PTKN5.chunkBC_KT t107)
+
+theorem hlen : R.length = 108 := by decide +kernel
+
+theorem chunk_all : chunkBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) R 0 R.length = true := by
+  rw [hlen]
+  exact c108
+
+theorem tubeU_ok : tubeBC LAY_n3d8s184 SPSP1.D3PTML.D3PTMTabNV5.KT (pins LAY_n3d8s184 CS HS) RU = true := by decide +kernel
+
+theorem side_ok : sideB SPSP1.D3PTML.D3PTMTabNV5.tab_n3d8.nK (fun _ => []) R RU = true := by decide +kernel
+
+theorem menu_ok : menuSideB SPSP1.D3PTML.D3PTMTabNV5.tab_n3d8.specM R = true := by decide +kernel
+
+theorem r0 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 6 = true := (SPSP4.PTK.sepRB_of_c s0)
+
+theorem r1 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 13 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 6 0 7 r0 (SPSP4.PTK.sepRB_of_c s1)
+
+theorem r2 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 20 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 13 0 7 r1 (SPSP4.PTK.sepRB_of_c s2)
+
+theorem r3 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 28 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 20 0 8 r2 (SPSP4.PTK.sepRB_of_c s3)
+
+theorem r4 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 36 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 28 0 8 r3 (SPSP4.PTK.sepRB_of_c s4)
+
+theorem r5 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 45 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 36 0 9 r4 (SPSP4.PTK.sepRB_of_c s5)
+
+theorem r6 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 56 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 45 0 11 r5 (SPSP4.PTK.sepRB_of_c s6)
+
+theorem r7 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 70 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 56 0 14 r6 (SPSP4.PTK.sepRB_of_c s7)
+
+theorem r8 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 94 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 70 0 24 r7 (SPSP4.PTK.sepRB_of_c s8)
+
+theorem r9 : sepRB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 0 108 = true := @sepRB_cat LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) 108 KSM 94 0 14 r8 (SPSP4.PTK.sepRB_of_c s9)
+
+theorem sep_ok : sepB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) (pairsOf R.length KSM) = true := by
+  rw [hlen]
+  exact sepB_pairsOf_of_rows r9
+
+theorem sepS_ok : sepSB LAY_n3d8s184 (keysOfC LAY_n3d8s184 R) (quadsOf R.length KNM SGM) = true := by decide +kernel
+
+theorem hks_ok : hksBNX R KSM KNM SGM SPSP1.D3PTML.D3PTMTabNV5.tab_n3d8.xdT = true := by decide +kernel
+
+theorem lay_ok : LayOK LAY_n3d8s184 := ⟨LAY_n3d8s184_ok, by decide, by decide⟩
+
+/-- TEST: the piece, conditional on the count -/
+noncomputable def piece (hK : 120 ≤ R.length) : RGK1.D3G.PieceC (CHTail.LC.LeadCoreS 1) :=
+  pieceOfTabNX SPSP1.D3PTML.D3PTMTabNV5.tab_n3d8 lay_ok rfl box_ok rfl R RU side_ok menu_ok chunk_all tubeU_ok rfl KSM KNM SGM sep_ok sepS_ok hks_ok hK
+
+end NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1
+
+#print axioms NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1.chunk_all
+#print axioms NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1.tubeU_ok
+#print axioms NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1.side_ok
+#print axioms NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1.sep_ok
+#print axioms NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1.sepS_ok
+#print axioms NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1.hks_ok
+#print axioms NRL1.NP05S.B1o128x101o512x105o256x1o128x1o512x1o256.D3PTMT.R1.piece

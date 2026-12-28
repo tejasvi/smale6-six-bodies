@@ -1,0 +1,14 @@
+#!/bin/bash
+# HGMS40/chartF4.bin: planner of the FIRST chart for the command chart_box13; program hgmS8 beside this file (with the leaf "no light mass at all" with one letter missing for the squares beside a near collision), then another part program ../HGMV40/hgmU4 only when the first one did not end by its budget; the cheapest finished plan comes out, 900 s by the clock in all (the kernel checks whatever plan comes)
+# a box that needs more than about 300 quiet s ends OPEN soon and is cut into 16 pieces: that is quicker than one core that checks it for half an hour
+d=$(dirname "$(readlink -f "$0")"); a=("$@"); best=""; bq=999999999; first=""; U="$d/../HGMV40/hgmU4"; cut=""
+[ "${a[0]}" = inner ] || exec "$d/hgmS8" "$@"
+# run PROGRAM BUDGET(quiet s) SETTINGS DEPTH
+run() { local p q b=$2; [ -x "$1" ] || return; [ -n "$best" ] && [ $((bq / 1000 + 1)) -lt "$b" ] && b=$((bq / 1000 + 1)); p=$(timeout $((SECONDS < 895 ? 900 - SECONDS : 1)) "$1" "${a[@]:0:20}" $b $4 "${a[22]}" $3 1 4 2>/dev/null)
+  q=$(printf '%s\n' "$p" | awk '/^# INNER/ {for (i = 1; i <= NF; i++) {if ($i == "closed") c = $(i+1); if ($i == "quiet_ms") q = $(i+1)}} END {if (c == "true") print q}')
+  cut=$(printf '%s\n' "$p" | awk '/^# INNER/ {for (i = 1; i <= NF; i++) if ($i == "cut") c = $(i+1)} END {print (c == "" ? "true" : c)}')
+  [ -z "$first" ] && first=$p
+  if [ -n "$q" ] && [ "$q" -lt "$bq" ]; then best=$p; bq=$q; fi; }
+run "$d/hgmS8" 400 "6 3000 0 0 1302" 26
+if [ -z "$best" ] && [ "$cut" = false ]; then run "$U" 300 "6 600 0 0 2" 20; fi
+printf '%s\n' "${best:-$first}"

@@ -1,0 +1,4 @@
+SMT\.C0F[0-9A-Z]+\.[A-Z][0-9A-Za-z]*	6987	program	RCSA1.Slice.FillLV16 in input 3	--threads=1 -DElab.async=false	up to ten certified tubes of the cells on the face of the slice, class 0: at every point of a box in three parameters exactly one solution of the six chart equations lies within the stated half widths of six centre polynomials (theorem tube), and it lies within smaller ones too (theorem loc)
+SMT\.C1F[0-9A-Z]+\.[A-Z][0-9A-Za-z]*	15225	program	RCSA1.Slice.FillLV16 in input 3	--threads=1 -DElab.async=false	the same for the cells of class 1
+SMT\.C2F[0-9A-Z]+\.[A-Z][0-9A-Za-z]*	5907	program	RCSA1.Slice.FillLV16 in input 3	--threads=1 -DElab.async=false	the same for the cells of class 2
+SMT\.c[0-9][A-Z]\.[0-9a-z_]+	4292	program	RCSA1.Slice.FillLV16 in input 3	--threads=1 -DElab.async=false	the same for the cells at the seam of the slice, up to 64 tubes in a file

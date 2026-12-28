@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-of-cover-trees-and-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/codes.xz	33867516	89a604c4a17a2bea1b20bc7ab3c6bd600976aeec803c22f9a35ff47050c39ade	tables.10803.tar
+data/plans.xz	383556	edf32f97efc6f5b8755318b5e1ad349ecb053111618679bc1fc6b9e28666cf10	tables.10803.tar
+data/sums.tsv.xz	20877128	3752a522cae9636dcd9a4c1c7e79b36071e00cf780110b1b908052e73d18252f	tables.10803.tar
+data/trees.tsv	4730076	fdaa3e6e05b74cf697e41baf2775dc7063dd765e334791fc5fa813332d96f369	tables.10803.tar

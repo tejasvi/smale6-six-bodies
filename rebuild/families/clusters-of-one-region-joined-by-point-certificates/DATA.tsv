@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/clusters-of-one-region-joined-by-point-certificates`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/texts_000.xz	1671800	1beacfdf4d5b85feefb33ef1bd5e61e59a004dc9314cb3df625eb9e088715a3d	tables.8201.tar
+data/texts_001.xz	1908868	1bf409eae733bcfd77a9d2cf671325177ff3486e7b73ad52b1a6264c1d73fc46	tables.8201.tar
+data/texts_002.xz	1858832	d3cb0827c125faf0950ffa7f0da7a4dc57f4b49c5e89a517020f1f8978bcbaa7	tables.8201.tar
+data/texts_003.xz	1582388	3e693e7ccf79496d146913fab08901c6f1076670d3780d039a1ee55e739b6447	tables.8201.tar
+data/texts_004.xz	2028096	f64878c22fe39eebf106e1434364ea7c13cf9eadd2bffaed0ae76bb4f207ae20	tables.8201.tar
+data/texts_005.xz	1944388	cd7b9086f1fc44c1deb6395dab069cd1e51137eb298b494462faadf7a87ceae5	tables.8201.tar

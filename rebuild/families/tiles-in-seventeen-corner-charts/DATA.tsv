@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tiles-in-seventeen-corner-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves/M1ms111111111.zst	498581	2081aea3bacb0ca1306998439968ff3ef3d67f326acef1c281fcec8c2e252d58	tables.10309.tar
+data/leaves/M2Nms111111111.zst	442499	eb06dd00c47020733143da36a4c862da355d9fe4a3ac884aba6eadd2c3c907a8	tables.10309.tar
+data/leaves/M2Nps111111111.zst	483564	685ff8480782640e85ff2d42e4d2599ea5ed27683f43062d099268fe7b783109	tables.10309.tar
+data/leaves/M2uEmpms1111111111.zst	334215	e3e5fef9a1997aaeed212246aa6db23e68c978b80c4b0a31ab4dad550ca133fa	tables.10309.tar
+data/leaves/M2uEppms1111111111.zst	386496	7e18546760320b04dbccfeb4098477fdb7a40bca1053bfb19a9d254f9104b614	tables.10309.tar
+data/leaves/M2ups111111111.zst	468428	a1b0c545228ea9f3c2c18476a2822219ef26de18cbfb7e09c0c32296ba8b39fb	tables.10309.tar
+data/leaves/V3Rs111111111.zst	2827280	5e4dac7a481e237f743f99cf746b9f03f9b43f8a50b9c1483ce1072d5ea8ce9f	tables.10309.tar
+data/leaves/V3uEpms1111111111.zst	1218153	1c56019564a47d06f887fd0da46d983aa366a31ca658e7607981e160bae3d205	tables.10309.tar
+data/leaves/V3uEpps1111111111.zst	326389	fdc13514b49ad02777499f59571eb5452160319763266be0cb6002d92a7d8fd1	tables.10309.tar
+data/leaves/V3uRs111111111.zst	370689	6f4fc092352b49c5e008ab9a06ce09f54d117cfca9d1eaa71c144aa0e6b0612c	tables.10309.tar

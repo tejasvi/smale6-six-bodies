@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pair-boxes-tubes-and-stitches`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/SUMS.tsv.zst	711914	db5ecd30d06e0454511aebc64cf1a5e14d6beb5ca2acbc52175fd7f7eac30fb4	tables.9604.tar
+data/cells_00.zst	150045299	9a28dc5e9804125d89b6d07b57c620aa6a8cce1b6fba0cd52f65f18db2c6f398	tables.9604.tar
+data/texts_00.tar.zst	48786745	f60afb6fc9bc2cb219ddbfa186938210b00aba7c1e470e8497d342dced111f83	tables.9604.tar
+data/texts_01.tar.zst	26176898	a8b34338caca0567f8819054dc2c541afbb6d9f202709822b9df0ed22f088d09	tables.9604.tar
+data/texts_02.tar.zst	11609837	0a9464f9b711c4bf39361f1151639aff1a81cbcc895c300be5ccd31099b11db9	tables.9604.tar
+data/texts_03.tar.zst	2657504	6b3d793743f0d719234fa194d10a4041719d016bc1b9f3d05738b2e0777cd98f	tables.9604.tar

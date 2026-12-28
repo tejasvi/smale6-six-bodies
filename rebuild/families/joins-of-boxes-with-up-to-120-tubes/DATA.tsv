@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/joins-of-boxes-with-up-to-120-tubes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/NPBS3C.xz	1893892	ef5629ce99305b4b817c35c3c3162e72c1342b26ddcb3964dacd245ba62aa43f	tables.10206.tar
+data/NRL1.KW29b1.xz	5961884	23c24dcc4eb8cf8841f1bdcaf38f37e97efc0f83a5f702991e575b7b7628369b	tables.10206.tar
+data/NRL1.KW29b2.xz	22219624	d1538414ab90c19e163f5428f0019ce22d18c8185f93a4da81bacc86a325b53e	tables.10206.tar
+data/NRL1.KWX5.xz	6724016	fcb43e9152095b6c3140a1c14a7d6c49bd42b6294c6f7d3a53880a4e82b8196d	tables.10206.tar
+data/NRL1.KWXN.xz	3124364	bd28369e49a0a39bcbdc2751c69b5528caf700c9c01b2b8d6e6f314ff29ce4e5	tables.10206.tar

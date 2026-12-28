@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-of-small-tubes-by-pairs-of-signs`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates/BKXE0167P030C/V000.lean	371251	d41e3ba4cb5dffae9341e36e08135b4b0cf795f889732e996fd75861d7430f5f	tables.8401.tar
+data/certificates/BKXE0175P000C/C000.lean	463778	ea3b56ed4b978bf863ee010c5a2683f13e50727a73c9659222cb5a2a99fba23c	tables.8401.tar
+data/certificates/BKXE0214P003C/V000.lean	370780	36925312abff06c21d4a80a5d86b43054108ace8346d852346097a2f0acab53c	tables.8401.tar

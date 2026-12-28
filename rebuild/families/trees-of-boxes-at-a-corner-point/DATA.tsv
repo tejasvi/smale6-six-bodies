@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-of-boxes-at-a-corner-point`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sheet0.txt.xz	1411172	6c811f257bc0312402b50d16c23a7e9e5442b568ea9028a76ef4e90deb61248d	tables.10705.tar
+data/sheet1.txt.xz	2581348	b00d472c380c5ba38165593b1b7549ecd84b403eb7025c30df23eaef32e9d9da	tables.10705.tar
+data/sheet2.txt.xz	2643608	8fe6d01f6e4c24f0dfbb761d6e5637de8a732a277c0f8f4d38db5c275631f1f3	tables.10705.tar
+data/sheet3.txt.xz	3959200	57fe09f440c95727b02e8fd842bf411eab359284984cbe20f612a16a59409df6	tables.10705.tar
+data/sheet4.txt.xz	2895912	500f6fd398d9572fcced0f1e54c8e8452b31b996f24a7a121e1e3c887e7ece47	tables.10705.tar
+data/sums.tsv.xz	568812	e65504649947d0723d14ac5b2b9485fbee9fec854cbb6e27f51e3b568119fedd	tables.10705.tar

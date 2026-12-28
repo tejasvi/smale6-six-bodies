@@ -1,0 +1,17 @@
+R0J\.[A-Za-z0-9]+\.(?:J|Top)	185	texts	FarOuter1.Z4.K298AnsV3, R0C31.ChainV3, EPJI.R2BR.J_NB, EPJI.R3R35.J_QT, R0QF.T2.J_QT, R0UZ3.J and others	-DElab.async=false	THE STATEMENT OF A ROW: at every common mass of two unions of cells, outside the pairs that are named, every solution of the first union is one of the second (in some rows both ways)
+R0J\.[A-Za-z0-9]+\.Def	156	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the two unions of the row as families of polytopes (definitions)
+R0J\.[A-Za-z0-9]+\.V(?:[UWD]_)?[0-9]+	5579	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	some 32 parts of the first union against all parts of the second one: every pair has no common mass or stands in the list of pairs
+R0J\.[A-Za-z0-9]+\.W[0-9]+	435	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the same for groups of parts that one direction separates; two files hold the empty mass
+R0J\.[A-Za-z0-9]+\.P(?:T|S[0-9]+)	289	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the list of the pairs of parts with a common mass: key, key of the parent, level, a mass common to both pairs
+R0J\.[A-Za-z0-9]+\.C(?:[UWD]_)?[0-9]+	2248	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the walk from the tested pairs to all other pairs of the list, exact checks
+(?!R0J\.HF\.)R0J\.[A-Za-z0-9]+\.[RQGY][0-9]+	4622	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the tested mass of one connected piece of the common masses: a small disc around a solution in each of the two parts shows that both hold the same one; in the rows KL5, KK, KG and their like rows of the list of pairs
+R0J\.[A-Za-z0-9]+\.H[0-9]+	147	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the tested masses of a row together, one in each connected piece
+R0J\.[A-Za-z0-9]+\.EX	45	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the excepted pairs: parts with a common mass that hold different solutions there; they are named in the statement
+R0J\.[A-Za-z0-9]+\.[LT][AB][0-9]+	2732	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	boxes and rows of one union written out as numbers
+R0J\.[A-Za-z0-9]+\.O[ABS][0-9]+	2819	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the numbers written out are those of the tables of the union
+R0J\.[A-Za-z0-9]+\.[LB]S[0-9]+	275	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	subtrees of the tree of bounding boxes of a union
+R0J\.[A-Za-z0-9]+\.S(?:[AB]?[0-9]+|X)	720	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	centres and half axes of the parts of a union, checked against its rows, and their trees
+R0J\.[A-Za-z0-9]+\.TrL?	275	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	the search trees of both unions and the keys of the tested pairs
+(?!R0J\.HF\.)R0J\.[A-Za-z0-9]+\.(?:T[UWD]?|R[UWD]?(?:_[0-9]+)?|RA|[DP][0-9]+)	75	texts	R0J.<row>.J, the statement of the same row	-DElab.async=false	tables of the parts that meet, and the theorem that all their rows are good
+R0J\.HF\.[AB]	2	texts	joins of single cells into a band	-DElab.async=false; stored head changed	one cell and one box of a band hold the same solution at one mass
+R0J\.(?!(?:IC|TE|TI)$)[A-Za-z0-9]+	13	texts	the rows of this package	-DElab.async=false	small kits of the rows: parts with slanted walls, covers, direct tests (three more, IC, TE and TI, stand in the library)

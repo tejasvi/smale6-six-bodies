@@ -1,0 +1,5 @@
+P1H3K35L\.L[0-9A-Za-z]+	7376	program	the module of the same name with H in place of L	-DElab.async=false ?	the numbers of one cell and the fast test of its certificate (ok): 6,903 cells with twenty unknowns (two zeros followed together), 473 with ten (one zero; the names that end in A or B)
+P1H3K35L\.H[0-9A-Za-z]+	7376	program	the package P1H2SK; closing theorem D3ASM1.LastThmR23 (input 33)	-DElab.async=false ?	the same cell in the form that the files above read: over every point of its box the tube has exactly one zero of the equations of its chart, twenty or ten (tube), and it lies in the inner box (loc)
+P1H3K35L\.Cse[0-9A-Za-z]+_ok	240	program	the modules P1H3K35L.H..	-DElab.async=false ?	the shorter program of a chart computes the same rows as the chart
+P1H3K35L\.Cse[0-9A-Za-z]+	240	program	the modules P1H3K35L.L..	-DElab.async=false ?	the equations of a chart as a straight-line program with common parts taken out
+P1H3K35L\.Ch[0-9A-Za-z]+	240	program	P1H3K35L.Cse.._ok	-DElab.async=false ?	the equations of a chart as a straight-line program

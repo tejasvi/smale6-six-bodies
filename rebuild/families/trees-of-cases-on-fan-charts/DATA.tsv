@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-of-cases-on-fan-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/codes.xz	107507772	efe32d81e5149b1ff27e359b6b6c8ec51ff45b8e64a7a0893362f5021ade5598	tables.8302.tar
+data/joins.xz	1723860	37df72f509f88d40ca1a761da6418975e71248158fba303178c81ae3434d407d	tables.8302.tar
+data/plans.xz	2394292	2f814647b406ab61b412454671d58ac94dd3b12dff414e3f94325d36969decc5	tables.8302.tar
+data/sums.tsv.xz	37531944	6ce1ea346009fbb421d8ae80cdd289108bdd6cdba1ffccbfdaefcc5bc9e031ec	tables.8302.tar

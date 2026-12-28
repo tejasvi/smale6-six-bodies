@@ -1,0 +1,6 @@
+# names	files	way	used by	options	what such a file says
+HAL1L1\.C14\.W[23]_[mp]+_[A-Za-z0-9_]+_k[0-9]+_P[0-9]+	3464	program	the file of the same cell; HAL1L1.FinalLagDiagV1 in input 35	- ?	split trees of some tiles of a cell: at every point of every small rectangle one of the tests of the template holds; one theorem c<number> for each leaf, evaluated by the kernel (checkTreeP)
+HAL1L1\.C14\.W[23]_[mp]+_[A-Za-z0-9_]+_k[0-9]+_D	1149	program	the parts and the file of the same cell; HAL1L1.FinalLagDiagV1 in input 35	- ?	the constants and the programs of the tiles of a cell
+HAL1L1\.C14\.W[23]_[mp]+_[A-Za-z0-9]+(_[mp])?_k[0-9]+	1520	program	HAL1L1.CV14.*; HAL1L1.FinalLagDiagV1 in input 35	- ?	one cell (a rectangle of W2 or W3, an octave of x3, signs of four square roots): for every kite in it that meets the conditions, |W2| < 1/4 and |W3| < 1/4 (theorem cellOK)
+HAL1L1\.T1(4|5m)\.W[23]_[mp]+_(pp|rp)	68	program	HAL1L1.C14.*; HAL1L1.FinalLagDiagV1 in input 35	- ?	a template: the program P0 for one choice of signs, its tests, and what the tests mean for a kite; written as it is
+HAL1L1\.CV14\.[A-Za-z0-9_]+	20	program	HAL1L1.FinalLagDiagV1 in input 35	- ?	the cells of one rectangle put together, and the cover of the upper half of the disc |W| <= 8 by the rectangles; written as it is

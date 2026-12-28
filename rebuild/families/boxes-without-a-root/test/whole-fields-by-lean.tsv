@@ -1,0 +1,37 @@
+# module	result	axioms	seconds of the processor	KB of memory	CONTENT	STATEMENTS
+S0EAB.x240c4_b	accepted	propext, Classical.choice, Quot.sound	23.75	7061392		
+S0EAB.x240c3_b	accepted	propext, Classical.choice, Quot.sound	24.47	7076268		
+S0EAB.x240c1	accepted	propext, Classical.choice, Quot.sound	371.00	7599660		
+S0EAB.x240c2	accepted	propext, Classical.choice, Quot.sound	392.34	7617544		
+S0EAB.x240c4_r2	accepted	propext, Classical.choice, Quot.sound	79.44	7527040		
+S0EAB.x240c3_r2	accepted	propext, Classical.choice, Quot.sound	101.66	7445624		
+S0EAB.x240c4_r1	accepted	propext, Classical.choice, Quot.sound	552.07	7503200		
+S0EAB.x240c3_r1	accepted	propext, Classical.choice, Quot.sound	620.90	7483708		
+S0EAB.x240c4	accepted	propext, Classical.choice, Quot.sound	29.68	7365656		
+S0EAB.x240c3	accepted	propext, Classical.choice, Quot.sound	30.10	7354780		
+CSFRB.b_C12_N3C12_s109o512_r1_010_s109o512_r1_g00980	accepted	propext, Classical.choice, Quot.sound	5.62	7306852	4ef10b7704419e84	b6a82710475f8e15
+S0EAB.x17341c4	accepted	propext, Classical.choice, Quot.sound	182.55	7684092		
+S0EAB.x17341c3	accepted	propext, Classical.choice, Quot.sound	341.16	8175044		
+S0EAB.x17341c5	accepted	propext, Classical.choice, Quot.sound	193.74	7843884		
+S0EAB.x17341c1	accepted	propext, Classical.choice, Quot.sound	502.81	8010284		
+S0EAB.x17341c6	accepted	propext, Classical.choice, Quot.sound	183.18	7776636		
+S0EAB.x17341c7	accepted	propext, Classical.choice, Quot.sound	161.67	7764096		
+S0EAB.x17341c2	accepted	propext, Classical.choice, Quot.sound	581.26	8444808		
+S0EAB.x17341c8	accepted	propext, Classical.choice, Quot.sound	165.14	7714796		
+S0EAB.x17341c9	accepted	propext, Classical.choice, Quot.sound	189.55	7840716		
+CSFRB.b_UP_N3_s109o512_r3_000_s109o512_r3_b00218	accepted	propext, Classical.choice, Quot.sound	4.87	7309188	fa159ccadea8a56c	d03553ac5046b212
+S0EAB.x1165c4	accepted	propext, Classical.choice, Quot.sound	479.63	7835100		
+S0EAB.x1165c1	accepted	propext, Classical.choice, Quot.sound	480.36	7852348		
+S0EAB.x1165c3	accepted	propext, Classical.choice, Quot.sound	476.70	7821768		
+S0EAB.x1165c2	accepted	propext, Classical.choice, Quot.sound	477.98	7845640		
+S0EAB.x1165c8	accepted	propext, Classical.choice, Quot.sound	279.84	7564160		
+S0EAB.x1165c5	accepted	propext, Classical.choice, Quot.sound	563.42	7920296		
+S0EAB.x1165c7	accepted	propext, Classical.choice, Quot.sound	574.30	7931040		
+S0EAB.x1165c9	accepted	propext, Classical.choice, Quot.sound	312.34	7612480		
+S0EAB.x1165c6	accepted	propext, Classical.choice, Quot.sound	630.33	7934900		
+CSFRB.b_C12_N3C12_s129o512_r1_004_s129o512_r1_g00464_t	accepted	propext, Classical.choice, Quot.sound	19.52	8026492	5196232eda702122	1e75e637cb94e12e
+S0EYR.b_RB_g_s5_a16_t3_r3_p1	accepted	propext, Classical.choice, Quot.sound	235.05	7603880		
+S0EYR.b_RB_g_s5_a16_t3_r3_p0	accepted	propext, Classical.choice, Quot.sound	327.59	9679048		
+S0EYR.b_RB_g_s5_a16_t3_r3_p2	accepted	propext, Classical.choice, Quot.sound	329.08	9268720		
+S0EYR.b_RB_g_s5_a16_t3_r3_p3	accepted	propext, Classical.choice, Quot.sound	163.80	7807732		
+CSFRB.b_RB_g_s5_a16_t3_r3	accepted	propext, Classical.choice, Quot.sound	3.49	7034056	9a10d1ff3b1a6f29	f863cfec10ccfa10

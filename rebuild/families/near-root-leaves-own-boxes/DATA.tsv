@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/near-root-leaves-own-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/pairs/pair/PB.tsv	979546	a21e562970b5fab3c7ee3899e4ec56475a714d701b60e844dc48fec8a6078729	tables.3601.tar
+data/pairs/pair/PBINFO.json.gz	1406595	2a49771f3dad8c948d4a4946a77874d2c522cecb740d4d9d84b097ea09c09cf7	tables.3601.tar
+data/records.index.tsv	2601176	e3103bab1de32218b3158eef1844fc189e155268bf6f9ceb30970b363c8a1416	tables.3601.tar
+data/records.xz	706002860	d2664f3c0e93390c113478831f1a2075da299eddb279df96f8bca99067b27044	tables.3601.tar
+data/sums.tsv.xz	3761176	ca4f88bcc1d7751dd0df6c8977466fb0989997f49607f592e79964fae611e55b	tables.3601.tar
+data/tables_numbers.gz	904559877	583ce90949a246d66baa83bd250cfa1cd588def832925b341a3e58eb8e6a2710	tables.3601.tar
+data/tables_text.xz	346760820	0cc4d634537a3f7ce13b964231ac5526bbbbb59b73749b88fa90c058ac37ad55	tables.3701.tar
+samples/NPGPML/MPmrB1729o8192x63969o131072x4035o4096x1o8192x1o131072x1o4096r1Ob0Ch0V1.lean	461322	658f60238e38402798ccce47a7286e61e0b6673e3acc11e321cff9dab276acdf	tables.3601.tar

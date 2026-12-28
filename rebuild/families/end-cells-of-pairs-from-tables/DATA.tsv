@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/end-cells-of-pairs-from-tables`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.zst	1855968	bec9d697cddc68dc052f5c2f6478b7de4f6acde7e835ae668809d3f385f5219f	tables.10309.tar
+data/pairs-00.book.zst	1133010795	afc1bec6230d5557a74d630e982e69cfc38bc2cadeb8eef6b819f18ffef6de87	end-cells-of-pairs-from-tables.pairs-00.book.zst
+data/pairs-01.book.zst	1144598354	72c876876b0d31d14e78c0e029c41b23d568167ceddc4b7b665ecf9a259a47b8	end-cells-of-pairs-from-tables.pairs-01.book.zst
+data/pairs-02.book.zst	1079697947	276e929e0db6d29c577d43741022b899600d51f058c906fda387652492347845	end-cells-of-pairs-from-tables.pairs-02.book.zst
+data/pairs-03.book.zst	978223121	dd1c151c6f6a88013bdb3cc182054dba17f22611f1949dcf55d813d877798a93	end-cells-of-pairs-from-tables.pairs-03.book.zst
+data/pairs-04.book.zst	1043807570	233c2e8547bcc7496dd0c025286c949266d74b322c40d92a9cdb9ee8c6aff962	end-cells-of-pairs-from-tables.pairs-04.book.zst
+data/samples.book.zst	16641760	36cf1db198d1a2f0c89d27966cf699528fc35b83449038346e7b6f3c96cabcee	tables.10309.tar
+samples/MmPair/EndCell_m07m15_3_qmp2.lean	361666	c55d2eee794b5c3b9acd6917648173ac7f4b4e0955e6c31c47fd3c7cdb647af3	tables.10309.tar
+samples/MmPair/EndCell_xam16p11_0_z401aabaaabapp.lean	524130	b156a1f530237d1d1335e2cc28b80fdadda528f6e2f8040849ca19c6b776ab65	tables.10309.tar

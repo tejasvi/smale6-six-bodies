@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/one-zero-cells-on-six-charts-part-two`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tsv.xz	677276	8c4f304332584a7cfee14c1f408656c9653dcdae4e9fc026a406006462dcbd90	tables.10309.tar
+data/fit.xz	409268	7787ecd9345cb10da38453fe40d05c7f87696664b3498e93e815a7c09c73ef08	tables.10309.tar

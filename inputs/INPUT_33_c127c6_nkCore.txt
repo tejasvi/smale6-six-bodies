@@ -1,0 +1,295 @@
+INPUT 33
+theorem B4S2.nonkiteCoreTH3_final
+module B4S2.EndFinal
+class 127 of the files, diagram 88 of Chang and Chen: Q complex, X no kite, not on two real null axes, Y no multiple of the conjugate of X: no end
+
+STATEMENT, printed by Lean out of the compiled file:
+  GBC127A1.TH3.NonkiteCoreTH3
+
+OWN DEFINITIONS THAT IT USES: 76; NAMES FROM LEAN AND MATHLIB: 82
+
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.AugInjCore : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → Prop
+   := fun m4 Z W P b ↦
+  ∀ (dz dw : Fin 4 → ℂ),
+    dz 0 = 0 →
+      (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowZ m4 Z W P dz dw i = 0) →
+        (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowW m4 Z W P dz dw i = 0) →
+          b 0 * dz 0 + b 1 * dz 1 + b 2 * dz 2 + b 3 * dz 3 = 0 → ∀ (i : Fin 4), dz i = 0 ∧ dw i = 0
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.ComplexCaseC : (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → ℂ → Prop
+   := fun Z W P P05 ↦ ¬P05.im = 0 ∧ ¬C127Asm.RealPC P ∨ P05.im = 0 ∧ (¬∃ c, C127Asm.RConjC Z W c) ∧ ¬(C127Asm.MinkC Z W ∧ C127Asm.RealPC P)
+## C127AsmCoreD2_c116L_v1 | inductive | C127Asm.GermCore127 : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → ℂ → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Prop
+## C127AsmCoreD2_c116L_v1 | constructor | C127Asm.GermCore127.mk : ∀ {m0 m5 : ℝ} {m4 : Fin 4 → ℝ} {Z W : Fin 4 → ℂ} {P : Fin 4 → Fin 4 → ℂ} {W0 W5 : ℂ} {D0 D5 : Fin 4 → ℂ},
+  0 < m0 →
+    0 < m5 →
+      Smale6AllMasses.Class127Dziobek.Complex4BodyCore m4 Z W P →
+        ∑ k, ↑(m4 k) * Z k = 0 →
+          ↑m0 * W0 + ↑m5 * W5 = 0 →
+            (∀ (k : Fin 4), D0 k ^ 2 * (-Z k * W0) = 1) →
+              (∀ (k : Fin 4), D5 k ^ 2 * (-Z k * W5) = 1) →
+                ∑ k, ↑(m4 k) * (↑m0 * D0 k + ↑m5 * D5 k) = 0 →
+                  (C127Asm.AugInjCore m4 Z W P (C127Asm.bBr m0 m5 m4 Z D0 D5) → C127Asm.HCore m4 Z W P (C127Asm.bBr m0 m5 m4 Z D0 D5)) →
+                    C127Asm.GermCore127 m0 m5 m4 Z W P W0 W5 D0 D5
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.HCore : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → Prop
+   := fun m4 Z W P b ↦
+  ∃ dz dw,
+    dz 0 = 0 ∧
+      (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowZ m4 Z W P dz dw i = 0) ∧
+        (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowW m4 Z W P dz dw i = b i) ∧ b 0 * dz 0 + b 1 * dz 1 + b 2 * dz 2 + b 3 * dz 3 = 0
+## C127AsmCoreD2_c116L_v1 | theorem | C127Asm.HCore._proof_1 : NeZero (3 + 1)
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.HoldC : (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℂ) → Prop
+   := fun m4 P ↦
+  0 < (Smale6AllMasses.Class127Dziobek.k4CoreEnergy m4 P).re ∧
+    (m4 0 * m4 1 + m4 0 * m4 2 + m4 0 * m4 3 + m4 1 * m4 2 + m4 1 * m4 3 + m4 2 * m4 3) ^ 3 <
+      (m4 0 + m4 1 + m4 2 + m4 3) * (Smale6AllMasses.Class127Dziobek.k4CoreEnergy m4 P).re ^ 3
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.KiteC : (Fin 4 → ℝ) → (Fin 4 → ℂ) → Prop
+   := fun m4 Z ↦ ∃ σ lam, lam ≠ 0 ∧ C127Asm.KiteCore (fun k ↦ m4 (σ k)) fun k ↦ lam * Z (σ k)
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.MinkC : (Fin 4 → ℂ) → (Fin 4 → ℂ) → Prop
+   := fun Z W ↦ ∃ a b, a ≠ 0 ∧ b ≠ 0 ∧ ∀ (k : Fin 4), (a * Z k).im = 0 ∧ (b * W k).im = 0
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.RConjC : (Fin 4 → ℂ) → (Fin 4 → ℂ) → ℂ → Prop
+   := fun Z W c ↦ ∀ (k : Fin 4), W k = c * (starRingEnd ℂ) (Z k)
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.RealPC : (Fin 4 → Fin 4 → ℂ) → Prop
+   := fun P ↦ (P 0 1).im = 0 ∧ (P 0 2).im = 0 ∧ (P 0 3).im = 0 ∧ (P 1 2).im = 0 ∧ (P 1 3).im = 0 ∧ (P 2 3).im = 0
+## C127AsmCoreD2_c116L_v1 | def | C127Asm.bBr : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m0 m5 m4 Z D0 D5 i ↦ ↑(m4 i) * (↑m0 * D0 i + ↑m5 * D5 i) / Z i
+## C127AsmCxKite_c116L_v1 | def | C127Asm.KiteCore : (Fin 4 → ℝ) → (Fin 4 → ℂ) → Prop
+   := fun mv Z ↦ mv 0 = mv 1 ∧ Z 1 = (starRingEnd ℂ) (Z 0) ∧ (Z 0).im ≠ 0 ∧ 0 < (Z 2).re ∧ (Z 2).im = 0 ∧ 0 < (Z 3).re ∧ (Z 3).im = 0
+## C127AsmCxKite_c116L_v1 | theorem | C127Asm.KiteCore._proof_1 : NeZero (3 + 1)
+## C127AsmMinkT1_race31a_v1 | def | C127Asm.T1Poly : (Fin 4 → ℝ) → (Fin 4 → ℝ) → Prop
+   := fun m A ↦
+  m 0 / √|A 0 - C127Asm.mBarA m A| ≤ m 1 / √|A 1 - C127Asm.mBarA m A| + m 2 / √|A 2 - C127Asm.mBarA m A| + m 3 / √|A 3 - C127Asm.mBarA m A| ∧
+    m 1 / √|A 1 - C127Asm.mBarA m A| ≤ m 0 / √|A 0 - C127Asm.mBarA m A| + m 2 / √|A 2 - C127Asm.mBarA m A| + m 3 / √|A 3 - C127Asm.mBarA m A| ∧
+      m 2 / √|A 2 - C127Asm.mBarA m A| ≤ m 0 / √|A 0 - C127Asm.mBarA m A| + m 1 / √|A 1 - C127Asm.mBarA m A| + m 3 / √|A 3 - C127Asm.mBarA m A| ∧
+        m 3 / √|A 3 - C127Asm.mBarA m A| ≤ m 0 / √|A 0 - C127Asm.mBarA m A| + m 1 / √|A 1 - C127Asm.mBarA m A| + m 2 / √|A 2 - C127Asm.mBarA m A|
+## C127AsmMinkT1_race31a_v1 | def | C127Asm.mBarA : (Fin 4 → ℝ) → (Fin 4 → ℝ) → ℝ
+   := fun m A ↦ (m 0 * A 0 + m 1 * A 1 + m 2 * A 2 + m 3 * A 3) / (m 0 + m 1 + m 2 + m 3)
+## C127AsmMinkT1_race31a_v1 | theorem | C127Asm.mBarA._proof_1 : NeZero (3 + 1)
+## C127AsmMinkTH_c116L_v1 | def | C127Asm.T1PolyC : (Fin 4 → ℝ) → (Fin 4 → ℂ) → Prop
+   := fun m4 Z ↦ ∀ (a : ℂ), a ≠ 0 → (∀ (k : Fin 4), (a * Z k).im = 0) → C127Asm.T1Poly m4 fun k ↦ (a * Z k).re
+## C127T3.CoreV2 | def | C127T3.c6A : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 W D0 D5 ↦
+  -(3 / 2) *
+    (m0 * m1 * D0 1 * W 1 / W 0 + m5 * m1 * D5 1 * W 1 / W 5 + (m0 * m2 * D0 2 * W 2 / W 0 + m5 * m2 * D5 2 * W 2 / W 5) +
+        (m0 * m3 * D0 3 * W 3 / W 0 + m5 * m3 * D5 3 * W 3 / W 5) +
+      (m0 * m4 * D0 4 * W 4 / W 0 + m5 * m4 * D5 4 * W 4 / W 5))
+## C127T3.CoreV2 | theorem | C127T3.c6A._proof_1 : (2 + 1).AtLeastTwo
+## C127T3.CoreV2 | theorem | C127T3.c6A._proof_2 : NeZero (5 + 1)
+## C127T3.CoreV2 | def | C127T3.c6C : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z D0 D5 ↦
+  -(3 / 2) *
+    (m0 * m1 * D0 1 * Z 0 / Z 1 + m5 * m1 * D5 1 * Z 5 / Z 1 + (m0 * m2 * D0 2 * Z 0 / Z 2 + m5 * m2 * D5 2 * Z 5 / Z 2) +
+        (m0 * m3 * D0 3 * Z 0 / Z 3 + m5 * m3 * D5 3 * Z 5 / Z 3) +
+      (m0 * m4 * D0 4 * Z 0 / Z 4 + m5 * m4 * D5 4 * Z 5 / Z 4))
+## C127T3.CoreV2 | theorem | C127T3.d3uPair._proof_4 : (1 + 1).AtLeastTwo
+## Class127AllPSubleadingKernelTorque_v1 | def | Smale6AllMasses.Class127Dziobek.K4LinRowW : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m Z W P dz dw i ↦
+  ↑(m i) * dw i -
+    ∑ j,
+      if j = i then 0 else ↑(m i) * ↑(m j) * (P i j ^ 3 * (dw i - dw j) - 3 / 2 * P i j ^ 5 * ((dz i - dz j) * (W i - W j) + (Z i - Z j) * (dw i - dw j)) * (W i - W j))
+## Class127AllPSubleadingKernelTorque_v1 | def | Smale6AllMasses.Class127Dziobek.K4LinRowZ : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m Z W P dz dw i ↦
+  ↑(m i) * dz i -
+    ∑ j,
+      if j = i then 0 else ↑(m i) * ↑(m j) * (P i j ^ 3 * (dz i - dz j) - 3 / 2 * P i j ^ 5 * ((dz i - dz j) * (W i - W j) + (Z i - Z j) * (dw i - dw j)) * (Z i - Z j))
+## Class127AllPSubleadingKernelTorque_v1 | theorem | Smale6AllMasses.Class127Dziobek.K4LinRowZ._proof_1 : (2 + 1).AtLeastTwo
+## Class127AllPSubleadingKernelTorque_v1 | theorem | Smale6AllMasses.Class127Dziobek.K4LinRowZ._proof_2 : (1 + 1).AtLeastTwo
+## Class127ComplexDziobek_v1 | inductive | Smale6AllMasses.Class127Dziobek.Complex4BodyCore : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → Prop
+## Class127ComplexDziobek_v1 | constructor | Smale6AllMasses.Class127Dziobek.Complex4BodyCore.mk : ∀ {m : Fin 4 → ℝ} {Z W : Fin 4 → ℂ} {P : Fin 4 → Fin 4 → ℂ},
+  (∀ (k : Fin 4), 0 < m k) →
+    (∀ (i j : Fin 4), P i j = P j i) →
+      (∀ (i j : Fin 4), ¬i = j → P i j ^ 2 * (Z i - Z j) * (W i - W j) = 1) →
+        (∀ (i : Fin 4), (↑(m i) * Z i - ∑ j, if j = i then 0 else ↑(m i) * ↑(m j) * P i j ^ 3 * (Z i - Z j)) = 0) →
+          (∀ (i : Fin 4), (↑(m i) * W i - ∑ j, if j = i then 0 else ↑(m i) * ↑(m j) * P i j ^ 3 * (W i - W j)) = 0) →
+            Smale6AllMasses.Class127Dziobek.Complex4BodyCore m Z W P
+## Class127ComplexDziobek_v1 | theorem | Smale6AllMasses.Class127Dziobek.dzDC._proof_1 : NeZero (3 + 1)
+## Class127ComplexDziobek_v1 | def | Smale6AllMasses.Class127Dziobek.k4CoreEnergy : (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℂ) → ℂ
+   := fun m P ↦ ↑(m 0 * m 1) * P 0 1 + ↑(m 0 * m 2) * P 0 2 + ↑(m 0 * m 3) * P 0 3 + ↑(m 1 * m 2) * P 1 2 + ↑(m 1 * m 3) * P 1 3 + ↑(m 2 * m 3) * P 2 3
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | def | Smale6AllMasses.Class127Dziobek.k4CoreT3K : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → ℂ
+   := fun m Z W dz dw b P ↦
+  -(1 / 2) *
+      (↑(m 0 * m 1) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 0 - Z 1) (W 0 - W 1) (P 0 1) (dz 0 - dz 1) (dw 0 - dw 1) +
+                ↑(m 0 * m 2) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 0 - Z 2) (W 0 - W 2) (P 0 2) (dz 0 - dz 2) (dw 0 - dw 2) +
+              ↑(m 0 * m 3) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 0 - Z 3) (W 0 - W 3) (P 0 3) (dz 0 - dz 3) (dw 0 - dw 3) +
+            ↑(m 1 * m 2) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (dz 1 - dz 2) (dw 1 - dw 2) +
+          ↑(m 1 * m 3) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (dz 1 - dz 3) (dw 1 - dw 3) +
+        ↑(m 2 * m 3) * Smale6AllMasses.Class127Dziobek.k4D3UPair (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (dz 2 - dz 3) (dw 2 - dw 3)) -
+    9 / 8 * (b 0 * dz 0 ^ 2 / Z 0 + b 1 * dz 1 ^ 2 / Z 1 + b 2 * dz 2 ^ 2 / Z 2 + b 3 * dz 3 ^ 2 / Z 3)
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4CoreT3K._proof_1 : NeZero (3 + 1)
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | def | Smale6AllMasses.Class127Dziobek.k4D3UPair : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P a c ↦ -(15 / 8) * P ^ 7 * (a * W + c * Z) ^ 3 + 9 / 2 * P ^ 5 * a * c * (a * W + c * Z)
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4D3UPair._proof_1 : (14 + 1).AtLeastTwo
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4D3UPair._proof_2 : (7 + 1).AtLeastTwo
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4D3UPair._proof_3 : (8 + 1).AtLeastTwo
+## Class127ComplexKiteAntiphaseOOAndRealityChain_v1 | theorem | Smale6AllMasses.Class127Dziobek.k4D3UPair._proof_4 : (1 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | def | Smale6AllMasses.Class127Asym.dzPairQuadW2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 ↦ P ^ 3 * W * (15 / 8 * (dz1 / Z) ^ 2 + 3 / 4 * (dz1 / Z) * (dw1 / W) + 3 / 8 * (dw1 / W) ^ 2)
+## Class127DziobekOrder4Alg_v1 | def | Smale6AllMasses.Class127Asym.dzPairQuadZ2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 ↦ P ^ 3 * Z * (3 / 8 * (dz1 / Z) ^ 2 + 3 / 4 * (dz1 / Z) * (dw1 / W) + 15 / 8 * (dw1 / W) ^ 2)
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuadZ2._proof_1 : (2 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuadZ2._proof_2 : (7 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuadZ2._proof_3 : (3 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuadZ2._proof_4 : (14 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | def | Smale6AllMasses.Class127Asym.dzPairQuarticT4 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 dz2 dw2 ↦
+  have a1 := dz1 / Z;
+  have b1 := dw1 / W;
+  have a2 := dz2 / Z;
+  have b2 := dw2 / W;
+  P *
+    (3 / 4 * ((5 * a1 ^ 2 + 2 * a1 * b1 + b1 ^ 2) * a2 + (a1 ^ 2 + 2 * a1 * b1 + 5 * b1 ^ 2) * b2) -
+      1 / 16 * (35 * a1 ^ 4 + 20 * a1 ^ 3 * b1 + 18 * a1 ^ 2 * b1 ^ 2 + 20 * a1 * b1 ^ 3 + 35 * b1 ^ 4))
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuarticT4._proof_1 : (4 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuarticT4._proof_2 : (1 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuarticT4._proof_3 : (15 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuarticT4._proof_4 : (34 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuarticT4._proof_5 : (19 + 1).AtLeastTwo
+## Class127DziobekOrder4Alg_v1 | theorem | Smale6AllMasses.Class127Asym.dzPairQuarticT4._proof_6 : (17 + 1).AtLeastTwo
+## Class127DziobekOrder4Elim_v1 | def | Smale6AllMasses.Class127Asym.Universal4BodyLinSysGen : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m4 Z1 Z2 Z3 Z4 W1 W2 W3 W4 d12 d13 d14 d23 d24 d34 rz1 rz2 rz3 rz4 rw1 rw2 rw3 rw4 dz1 dz2 dz3 dz4 dw1 dw2 dw3 dw4 ↦
+  ↑m1 * dz1 + Smale6AllMasses.Class127Asym.univPairZ m1 m2 d12 (Z1 - Z2) dz1 dz2 dw1 dw2 + Smale6AllMasses.Class127Asym.univPairZ m1 m3 d13 (Z1 - Z3) dz1 dz3 dw1 dw3 +
+        Smale6AllMasses.Class127Asym.univPairZ m1 m4 d14 (Z1 - Z4) dz1 dz4 dw1 dw4 =
+      rz1 ∧
+    ↑m2 * dz2 + Smale6AllMasses.Class127Asym.univPairZ m2 m1 d12 (Z2 - Z1) dz2 dz1 dw2 dw1 + Smale6AllMasses.Class127Asym.univPairZ m2 m3 d23 (Z2 - Z3) dz2 dz3 dw2 dw3 +
+          Smale6AllMasses.Class127Asym.univPairZ m2 m4 d24 (Z2 - Z4) dz2 dz4 dw2 dw4 =
+        rz2 ∧
+      ↑m3 * dz3 + Smale6AllMasses.Class127Asym.univPairZ m3 m1 d13 (Z3 - Z1) dz3 dz1 dw3 dw1 +
+              Smale6AllMasses.Class127Asym.univPairZ m3 m2 d23 (Z3 - Z2) dz3 dz2 dw3 dw2 +
+            Smale6AllMasses.Class127Asym.univPairZ m3 m4 d34 (Z3 - Z4) dz3 dz4 dw3 dw4 =
+          rz3 ∧
+        ↑m4 * dz4 + Smale6AllMasses.Class127Asym.univPairZ m4 m1 d14 (Z4 - Z1) dz4 dz1 dw4 dw1 +
+                Smale6AllMasses.Class127Asym.univPairZ m4 m2 d24 (Z4 - Z2) dz4 dz2 dw4 dw2 +
+              Smale6AllMasses.Class127Asym.univPairZ m4 m3 d34 (Z4 - Z3) dz4 dz3 dw4 dw3 =
+            rz4 ∧
+          ↑m1 * dw1 + Smale6AllMasses.Class127Asym.univPairW m1 m2 d12 (W1 - W2) dz1 dz2 dw1 dw2 +
+                  Smale6AllMasses.Class127Asym.univPairW m1 m3 d13 (W1 - W3) dz1 dz3 dw1 dw3 +
+                Smale6AllMasses.Class127Asym.univPairW m1 m4 d14 (W1 - W4) dz1 dz4 dw1 dw4 =
+              rw1 ∧
+            ↑m2 * dw2 + Smale6AllMasses.Class127Asym.univPairW m2 m1 d12 (W2 - W1) dz2 dz1 dw2 dw1 +
+                    Smale6AllMasses.Class127Asym.univPairW m2 m3 d23 (W2 - W3) dz2 dz3 dw2 dw3 +
+                  Smale6AllMasses.Class127Asym.univPairW m2 m4 d24 (W2 - W4) dz2 dz4 dw2 dw4 =
+                rw2 ∧
+              ↑m3 * dw3 + Smale6AllMasses.Class127Asym.univPairW m3 m1 d13 (W3 - W1) dz3 dz1 dw3 dw1 +
+                      Smale6AllMasses.Class127Asym.univPairW m3 m2 d23 (W3 - W2) dz3 dz2 dw3 dw2 +
+                    Smale6AllMasses.Class127Asym.univPairW m3 m4 d34 (W3 - W4) dz3 dz4 dw3 dw4 =
+                  rw3 ∧
+                ↑m4 * dw4 + Smale6AllMasses.Class127Asym.univPairW m4 m1 d14 (W4 - W1) dz4 dz1 dw4 dw1 +
+                      Smale6AllMasses.Class127Asym.univPairW m4 m2 d24 (W4 - W2) dz4 dz2 dw4 dw2 +
+                    Smale6AllMasses.Class127Asym.univPairW m4 m3 d34 (W4 - W3) dz4 dz3 dw4 dw3 =
+                  rw4
+## Class127UniversalOrderPDef_nc1 | def | Smale6AllMasses.Class127Asym.univPairW : ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun mi mj P Y dzi dzj dwi dwj ↦ ↑mi * ↑mj * (3 / 2 * P ^ 5 * Y ^ 2 * (dzi - dzj) + 1 / 2 * P ^ 3 * (dwi - dwj))
+## Class127UniversalOrderPDef_nc1 | def | Smale6AllMasses.Class127Asym.univPairZ : ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun mi mj P X dzi dzj dwi dwj ↦ ↑mi * ↑mj * (1 / 2 * P ^ 3 * (dzi - dzj) + 3 / 2 * P ^ 5 * X ^ 2 * (dwi - dwj))
+## Class127UniversalOrderPDef_nc1 | theorem | Smale6AllMasses.Class127Asym.univPairZ._proof_1 : (1 + 1).AtLeastTwo
+## Class127UniversalOrderPDef_nc1 | theorem | Smale6AllMasses.Class127Asym.univPairZ._proof_2 : (2 + 1).AtLeastTwo
+## GBC127A1.MinkTH2V1 | def | GBC127A1.TH2.coreT3 : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → ℂ → ℂ → ℂ → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → ℂ
+   := fun m0 m5 m4 Z W P W0 W5 Z0 Z5 D0 D5 dz dw ↦
+  C127T3.c6A ↑m0 ↑(m4 0) ↑(m4 1) ↑(m4 2) ↑(m4 3) ↑m5 ![W0, W 0, W 1, W 2, W 3, W5] ![0, D0 0, D0 1, D0 2, D0 3, 0] ![0, D5 0, D5 1, D5 2, D5 3, 0] +
+      C127T3.c6C ↑m0 ↑(m4 0) ↑(m4 1) ↑(m4 2) ↑(m4 3) ↑m5 ![Z0, Z 0, Z 1, Z 2, Z 3, Z5] ![0, D0 0, D0 1, D0 2, D0 3, 0] ![0, D5 0, D5 1, D5 2, D5 3, 0] +
+    Smale6AllMasses.Class127Dziobek.k4CoreT3K m4 Z W dz dw (C127Asm.bBr m0 m5 m4 Z D0 D5) P
+## GBC127A1.MinkTH2V1 | theorem | GBC127A1.TH2.coreT3._proof_1 : NeZero (3 + 1)
+## GBC127A1.MinkTH3V1 | def | GBC127A1.TH2.cA : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m0 m5 m4 D0 D5 k ↦ ↑(m4 k) * (↑m0 * D0 k + ↑m5 * D5 k)
+## GBC127A1.MinkTH3V1 | def | GBC127A1.TH2.cBw : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m0 m5 m4 D0 D5 k ↦ ↑(m4 k) * (↑m0 * D0 k - ↑m5 ^ 2 / ↑m0 * D5 k)
+## GBC127A1.MinkTH3V1 | def | GBC127A1.TH2.cBz : ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → ℂ
+   := fun m0 m4 D0 D5 k ↦ ↑(m4 k) * (↑m0 * D0 k - ↑m0 * D5 k)
+## GBC127A1.MinkTH3V1 | def | GBC127A1.TH2.cG64 : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → ℂ
+   := fun m4 Z W P dz1 dw1 dz2t dw2t ↦
+  ↑(m4 0) * ↑(m4 1) * Smale6AllMasses.Class127Asym.dzPairQuarticT4 (Z 0 - Z 1) (W 0 - W 1) (P 0 1) (dz1 0 - dz1 1) (dw1 0 - dw1 1) (dz2t 0 - dz2t 1) (dw2t 0 - dw2t 1) +
+            ↑(m4 0) * ↑(m4 2) *
+              Smale6AllMasses.Class127Asym.dzPairQuarticT4 (Z 0 - Z 2) (W 0 - W 2) (P 0 2) (dz1 0 - dz1 2) (dw1 0 - dw1 2) (dz2t 0 - dz2t 2) (dw2t 0 - dw2t 2) +
+          ↑(m4 0) * ↑(m4 3) *
+            Smale6AllMasses.Class127Asym.dzPairQuarticT4 (Z 0 - Z 3) (W 0 - W 3) (P 0 3) (dz1 0 - dz1 3) (dw1 0 - dw1 3) (dz2t 0 - dz2t 3) (dw2t 0 - dw2t 3) +
+        ↑(m4 1) * ↑(m4 2) *
+          Smale6AllMasses.Class127Asym.dzPairQuarticT4 (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (dz1 1 - dz1 2) (dw1 1 - dw1 2) (dz2t 1 - dz2t 2) (dw2t 1 - dw2t 2) +
+      ↑(m4 1) * ↑(m4 3) *
+        Smale6AllMasses.Class127Asym.dzPairQuarticT4 (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (dz1 1 - dz1 3) (dw1 1 - dw1 3) (dz2t 1 - dz2t 3) (dw2t 1 - dw2t 3) +
+    ↑(m4 2) * ↑(m4 3) * Smale6AllMasses.Class127Asym.dzPairQuarticT4 (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (dz1 2 - dz1 3) (dw1 2 - dw1 3) (dz2t 2 - dz2t 3) (dw2t 2 - dw2t 3)
+## GBC127A1.MinkTH3V1 | theorem | GBC127A1.TH2.cG64._proof_1 : NeZero (3 + 1)
+## GBC127A1.MinkTH3V1 | def | GBC127A1.TH2.coreT4 : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → ℂ → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → ℂ
+   := fun m0 m5 m4 Z W P Z0 W0 D0 D5 dz1 dw1 dz2t dw2t ↦
+  3 / 2 *
+                (GBC127A1.TH2.cA m0 m5 m4 D0 D5 0 * (dz1 0 / Z 0) * (dz2t 0 / Z 0) + GBC127A1.TH2.cA m0 m5 m4 D0 D5 1 * (dz1 1 / Z 1) * (dz2t 1 / Z 1) +
+                    GBC127A1.TH2.cA m0 m5 m4 D0 D5 2 * (dz1 2 / Z 2) * (dz2t 2 / Z 2) +
+                  GBC127A1.TH2.cA m0 m5 m4 D0 D5 3 * (dz1 3 / Z 3) * (dz2t 3 / Z 3)) -
+              5 / 4 *
+                (GBC127A1.TH2.cA m0 m5 m4 D0 D5 0 * (dz1 0 / Z 0) ^ 3 + GBC127A1.TH2.cA m0 m5 m4 D0 D5 1 * (dz1 1 / Z 1) ^ 3 +
+                    GBC127A1.TH2.cA m0 m5 m4 D0 D5 2 * (dz1 2 / Z 2) ^ 3 +
+                  GBC127A1.TH2.cA m0 m5 m4 D0 D5 3 * (dz1 3 / Z 3) ^ 3) -
+            3 *
+              (GBC127A1.TH2.cBz m0 m4 D0 D5 0 * (dz1 0 / Z 0) * (Z0 / Z 0) + GBC127A1.TH2.cBz m0 m4 D0 D5 1 * (dz1 1 / Z 1) * (Z0 / Z 1) +
+                  GBC127A1.TH2.cBz m0 m4 D0 D5 2 * (dz1 2 / Z 2) * (Z0 / Z 2) +
+                GBC127A1.TH2.cBz m0 m4 D0 D5 3 * (dz1 3 / Z 3) * (Z0 / Z 3)) -
+          (GBC127A1.TH2.cBw m0 m5 m4 D0 D5 0 * (dz1 0 / Z 0) * (W 0 / W0) + GBC127A1.TH2.cBw m0 m5 m4 D0 D5 1 * (dz1 1 / Z 1) * (W 1 / W0) +
+              GBC127A1.TH2.cBw m0 m5 m4 D0 D5 2 * (dz1 2 / Z 2) * (W 2 / W0) +
+            GBC127A1.TH2.cBw m0 m5 m4 D0 D5 3 * (dz1 3 / Z 3) * (W 3 / W0)) +
+        2 *
+          (GBC127A1.TH2.cBw m0 m5 m4 D0 D5 0 * (dw1 0 / W0) + GBC127A1.TH2.cBw m0 m5 m4 D0 D5 1 * (dw1 1 / W0) + GBC127A1.TH2.cBw m0 m5 m4 D0 D5 2 * (dw1 2 / W0) +
+            GBC127A1.TH2.cBw m0 m5 m4 D0 D5 3 * (dw1 3 / W0)) +
+      2 * ((↑(m4 0) * D0 0 + ↑(m4 1) * D0 1 + ↑(m4 2) * D0 2 + ↑(m4 3) * D0 3) / W0) *
+        (GBC127A1.TH2.cA m0 m5 m4 D0 D5 0 / Z 0 + GBC127A1.TH2.cA m0 m5 m4 D0 D5 1 / Z 1 + GBC127A1.TH2.cA m0 m5 m4 D0 D5 2 / Z 2 +
+          GBC127A1.TH2.cA m0 m5 m4 D0 D5 3 / Z 3) -
+    1 / 2 * GBC127A1.TH2.cG64 m4 Z W P dz1 dw1 dz2t dw2t
+## GBC127A1.MinkTH3V1 | theorem | GBC127A1.TH2.coreT4._proof_1 : (2 + 1).AtLeastTwo
+## GBC127A1.MinkTH3V1 | theorem | GBC127A1.TH2.coreT4._proof_2 : (1 + 1).AtLeastTwo
+## GBC127A1.MinkTH3V1 | theorem | GBC127A1.TH2.coreT4._proof_3 : (4 + 1).AtLeastTwo
+## GBC127A1.MinkTH3V1 | theorem | GBC127A1.TH2.coreT4._proof_4 : (3 + 1).AtLeastTwo
+## GBC127A1.MinkTH3V1 | def | GBC127A1.TH2.cqw : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → Fin 4 → ℂ
+   := fun m4 Z W P dz1 dw1 a b ↦ ↑(m4 a) * ↑(m4 b) * Smale6AllMasses.Class127Asym.dzPairQuadW2 (Z a - Z b) (W a - W b) (P a b) (dz1 a - dz1 b) (dw1 a - dw1 b)
+## GBC127A1.MinkTH3V1 | def | GBC127A1.TH2.cqz : (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → Fin 4 → ℂ
+   := fun m4 Z W P dz1 dw1 a b ↦ ↑(m4 a) * ↑(m4 b) * Smale6AllMasses.Class127Asym.dzPairQuadZ2 (Z a - Z b) (W a - W b) (P a b) (dz1 a - dz1 b) (dw1 a - dw1 b)
+## GBC127A1.MinkTH3V1 | def | GBC127A1.TH2.ord2Sys : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Prop
+   := fun m0 m5 m4 Z W P D0 D5 dz1 dw1 dz2t dw2t ↦
+  Smale6AllMasses.Class127Asym.Universal4BodyLinSysGen (m4 0) (m4 1) (m4 2) (m4 3) (Z 0) (Z 1) (Z 2) (Z 3) (W 0) (W 1) (W 2) (W 3) (P 0 1) (P 0 2) (P 0 3) (P 1 2) (P 1 3)
+    (P 2 3) (GBC127A1.TH2.cqz m4 Z W P dz1 dw1 0 1 + GBC127A1.TH2.cqz m4 Z W P dz1 dw1 0 2 + GBC127A1.TH2.cqz m4 Z W P dz1 dw1 0 3)
+    (GBC127A1.TH2.cqz m4 Z W P dz1 dw1 1 0 + GBC127A1.TH2.cqz m4 Z W P dz1 dw1 1 2 + GBC127A1.TH2.cqz m4 Z W P dz1 dw1 1 3)
+    (GBC127A1.TH2.cqz m4 Z W P dz1 dw1 2 0 + GBC127A1.TH2.cqz m4 Z W P dz1 dw1 2 1 + GBC127A1.TH2.cqz m4 Z W P dz1 dw1 2 3)
+    (GBC127A1.TH2.cqz m4 Z W P dz1 dw1 3 0 + GBC127A1.TH2.cqz m4 Z W P dz1 dw1 3 1 + GBC127A1.TH2.cqz m4 Z W P dz1 dw1 3 2)
+    (GBC127A1.TH2.cqw m4 Z W P dz1 dw1 0 1 + GBC127A1.TH2.cqw m4 Z W P dz1 dw1 0 2 + GBC127A1.TH2.cqw m4 Z W P dz1 dw1 0 3 -
+      3 / 2 * GBC127A1.TH2.cA m0 m5 m4 D0 D5 0 * (dz1 0 / Z 0 ^ 2))
+    (GBC127A1.TH2.cqw m4 Z W P dz1 dw1 1 0 + GBC127A1.TH2.cqw m4 Z W P dz1 dw1 1 2 + GBC127A1.TH2.cqw m4 Z W P dz1 dw1 1 3 -
+      3 / 2 * GBC127A1.TH2.cA m0 m5 m4 D0 D5 1 * (dz1 1 / Z 1 ^ 2))
+    (GBC127A1.TH2.cqw m4 Z W P dz1 dw1 2 0 + GBC127A1.TH2.cqw m4 Z W P dz1 dw1 2 1 + GBC127A1.TH2.cqw m4 Z W P dz1 dw1 2 3 -
+      3 / 2 * GBC127A1.TH2.cA m0 m5 m4 D0 D5 2 * (dz1 2 / Z 2 ^ 2))
+    (GBC127A1.TH2.cqw m4 Z W P dz1 dw1 3 0 + GBC127A1.TH2.cqw m4 Z W P dz1 dw1 3 1 + GBC127A1.TH2.cqw m4 Z W P dz1 dw1 3 2 -
+      3 / 2 * GBC127A1.TH2.cA m0 m5 m4 D0 D5 3 * (dz1 3 / Z 3 ^ 2))
+    (dz2t 0) (dz2t 1) (dz2t 2) (dz2t 3) (dw2t 0) (dw2t 1) (dw2t 2) (dw2t 3)
+## GBC127A1.MinkTH3V2 | inductive | GBC127A1.TH3.GermCore127F : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → ℂ → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → ℂ → ℂ → ℂ → ℝ → Prop
+## GBC127A1.MinkTH3V2 | constructor | GBC127A1.TH3.GermCore127F.mk : ∀ {m0 m5 : ℝ} {m4 : Fin 4 → ℝ} {Z W : Fin 4 → ℂ} {P : Fin 4 → Fin 4 → ℂ} {W0 W5 : ℂ} {D0 D5 : Fin 4 → ℂ} {Z0 Z5 P05 : ℂ} {e : ℝ},
+  C127Asm.GermCore127 m0 m5 m4 Z W P W0 W5 D0 D5 →
+    ↑(m0 + m5) * P05 ^ 3 = 1 →
+      P05 ^ 2 * (Z0 - Z5) * (W0 - W5) = 1 →
+        ↑m0 * Z0 + ↑m5 * Z5 = 0 →
+          (C127Asm.AugInjCore m4 Z W P (C127Asm.bBr m0 m5 m4 Z D0 D5) → ∀ (k0 : Fin 4), ∃ dz dw, GBC127A1.TH3.T3Data m0 m5 m4 Z W P W0 W5 Z0 Z5 D0 D5 k0 dz dw) →
+            0 < e →
+              ↑(m0 * m5) * P05 + Smale6AllMasses.Class127Dziobek.k4CoreEnergy m4 P = ↑e →
+                (m0 * m4 0 + m0 * m4 1 + m0 * m4 2 + m0 * m4 3 + m0 * m5 + m4 0 * m4 1 + m4 0 * m4 2 + m4 0 * m4 3 + m4 0 * m5 + m4 1 * m4 2 + m4 1 * m4 3 + m4 1 * m5 +
+                            m4 2 * m4 3 +
+                          m4 2 * m5 +
+                        m4 3 * m5) ^
+                      3 ≤
+                    (m0 + m4 0 + m4 1 + m4 2 + m4 3 + m5) * e ^ 3 →
+                  (C127Asm.AugInjCore m4 Z W P (C127Asm.bBr m0 m5 m4 Z D0 D5) →
+                      ∀ (k0 : Fin 4),
+                        ∃ dz1 dw1 dz2t dw2t,
+                          GBC127A1.TH3.T3Data m0 m5 m4 Z W P W0 W5 Z0 Z5 D0 D5 k0 dz1 dw1 ∧
+                            dz2t k0 = 0 ∧
+                              GBC127A1.TH2.ord2Sys m0 m5 m4 Z W P D0 D5 dz1 dw1 dz2t dw2t ∧ GBC127A1.TH2.coreT4 m0 m5 m4 Z W P Z0 W0 D0 D5 dz1 dw1 dz2t dw2t = 0) →
+                    GBC127A1.TH3.GermCore127F m0 m5 m4 Z W P W0 W5 D0 D5 Z0 Z5 P05 e
+## GBC127A1.MinkTH3V2 | def | GBC127A1.TH3.T3Data : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 4 → ℂ) → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℂ) → ℂ → ℂ → ℂ → ℂ → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Fin 4 → (Fin 4 → ℂ) → (Fin 4 → ℂ) → Prop
+   := fun m0 m5 m4 Z W P W0 W5 Z0 Z5 D0 D5 k0 dz dw ↦
+  dz k0 = 0 ∧
+    (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowZ m4 Z W P dz dw i = 0) ∧
+      (∀ (i : Fin 4), Smale6AllMasses.Class127Dziobek.K4LinRowW m4 Z W P dz dw i = C127Asm.bBr m0 m5 m4 Z D0 D5 i) ∧
+        C127Asm.bBr m0 m5 m4 Z D0 D5 0 * dz 0 + C127Asm.bBr m0 m5 m4 Z D0 D5 1 * dz 1 + C127Asm.bBr m0 m5 m4 Z D0 D5 2 * dz 2 + C127Asm.bBr m0 m5 m4 Z D0 D5 3 * dz 3 =
+            0 ∧
+          GBC127A1.TH2.coreT3 m0 m5 m4 Z W P W0 W5 Z0 Z5 D0 D5 dz dw = 0
+## GBC127A1.MinkTH3V2 | theorem | GBC127A1.TH3.T3Data._proof_1 : NeZero (3 + 1)
+## GBC127A1.NonkiteTH3V1 | def | GBC127A1.TH3.NonkiteCoreTH3 : Prop
+   := ∀ (m0 m5 : ℝ) (m4 : Fin 4 → ℝ) (Z W : Fin 4 → ℂ) (P : Fin 4 → Fin 4 → ℂ) (W0 W5 : ℂ) (D0 D5 : Fin 4 → ℂ) (Z0 Z5 P05 : ℂ) (e : ℝ),
+  (∀ (k : Fin 4), 0 < m4 k) →
+    GBC127A1.TH3.GermCore127F m0 m5 m4 Z W P W0 W5 D0 D5 Z0 Z5 P05 e →
+      C127Asm.HoldC m4 P → C127Asm.ComplexCaseC Z W P P05 → ¬C127Asm.KiteC m4 Z → ¬C127Asm.MinkC Z W → (¬∃ c, C127Asm.RConjC Z W c) → C127Asm.T1PolyC m4 Z → False
+
+NAMES FROM LEAN AND MATHLIB: [False, Real.instLE, Real, instHDiv, Equiv.instEquivLike, HMul.hMul, Real.lattice, Finset.univ, Real.instZero, abs, CommSemiring.toSemiring, Complex.im, Real.instDivInvMonoid, Real.instSub, instDecidableEqFin, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, RingHom, Complex.instDivInvMonoid, Exists, Complex.instMul, Fin.instOfNat, HDiv.hDiv, Real.instAddGroup, Ne, instOfNatNat, LE.le, Complex.instNatCast, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instAdd, Complex.re, Real.instMonoid, instHAdd, And, RingHom.instFunLike, instHSub, HPow.hPow, HAdd.hAdd, Nat.instNeZeroSucc, Equiv.Perm, Complex.instCommSemiring, Nat, Real.instMul, LT.lt, Complex.instStarRing, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, One.toOfNat1, instAddNat, Real.sqrt, Zero.toOfNat0, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, NeZero, starRingEnd, OfNat.ofNat, Fin, Semiring.toNonAssocSemiring, Eq, DFunLike.coe, Matrix.vecCons, instOfNatAtLeastTwo, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, Complex.instNeg, Finset.sum, Neg.neg, EquivLike.toFunLike, Nat.AtLeastTwo, Complex.instSemiring, instHMul, ite]
+MODULES THAT HOLD THESE DEFINITIONS: [Class127DziobekOrder4Elim_v1, Class127DziobekOrder4Alg_v1, C127AsmMinkTH_c116L_v1, GBC127A1.NonkiteTH3V1, Class127AllPSubleadingKernelTorque_v1, C127AsmCxKite_c116L_v1, GBC127A1.MinkTH3V2, C127AsmMinkT1_race31a_v1, Class127ComplexKiteAntiphaseOOAndRealityChain_v1, Class127UniversalOrderPDef_nc1, C127AsmCoreD2_c116L_v1, C127T3.CoreV2, GBC127A1.MinkTH3V1, Class127ComplexDziobek_v1, GBC127A1.MinkTH2V1]

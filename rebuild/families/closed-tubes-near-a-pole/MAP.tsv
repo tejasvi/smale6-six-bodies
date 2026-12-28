@@ -1,0 +1,9 @@
+P55(G|W[A-Z]?)\.S[0-9]+\.K[0-9]+	55341	program	P55X, then P1CG.. below CoreTopFinalV41 in input 3	-DElab.async=false	up to four tubes near a pole: the numbers of each, the tree of cuts of its box, and on every small box the kernel test that no curve of solutions with the signs of the core ends over it (theorems r<n>_rec, r<n>_tb)
+P55F\.S31\.K[0-9]+	968	program	P55L, P55X, then P1CG.. below CoreTopFinalV41 in input 3	-DElab.async=false	the same for tubes near the ends of the curve
+P55[HI]\.[A-Za-z0-9]+\.K[0-9]+	12835	program	P55X, then P1CG.. below CoreTopFinalV41 in input 3	-DElab.async=false	one large tube closed by smaller tubes inside: their numbers and tests, that each lies inside, and that their boxes cover the large box
+P55P\.[A-Za-z0-9]+\.K[0-9]+	5760	program	P55X, P55L, then P1CG.. below CoreTopFinalV41 in input 3	-DElab.async=false	the same, with finer tests on some of the small boxes
+P55Q(T2|m)\.[A-Za-z0-9_]+\.K[0-9]+	4894	program	P55X, then P1CG.. below CoreTopFinalV41 in input 3	-DElab.async=false	one of these smaller tubes in a file of its own
+P55QP\.[A-Za-z0-9]+\.R[0-9]+	2048	program	the L and Z files of the same number	-DElab.async=false	a tube on which one mass has a pole or goes through zero, or which reaches a wall of the region: its numbers, its tree of cuts and the certificates
+P55QP\.[A-Za-z0-9]+\.R[0-9]+L[0-9]+	10765	program	the Z file of the same number	-DElab.async=false	the kernel tests on up to eight small boxes of such a tube
+P55QP\.[A-Za-z0-9]+\.R[0-9]+Z	2048	program	P55X, then P1CG.. below CoreTopFinalV41 in input 3	-DElab.async=false	the whole tree of such a tube, put together from the L files
+P55X\.[A-Za-z0-9_]+\.[A-Z][0-9]+	6859	program	P1CG.., GAPJ, P1CJ.. below CoreTopFinalV41 in input 3	-DElab.async=false	links: the numbers tested in the other files of this folder are those of a tube record in P55E, P55L or P55N, therefore TubeKill or TubeKillZ holds for the tube

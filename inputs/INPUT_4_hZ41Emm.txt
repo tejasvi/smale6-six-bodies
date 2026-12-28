@@ -1,0 +1,103 @@
+INPUT 4
+theorem I6X.hZ41Emm
+module I6X.FinalV1
+class 146 of the files, diagram 29 of Chang and Chen: t = 1, S = 0, Y_4 different from 0, signs (-,-): no degenerate solution
+
+STATEMENT, printed by Lean out of a compiled file of an earlier, longer version of the proof, where another theorem has the same statement:
+  L6E14.TriKill.ZD41Excl (-1) (-1)
+
+OWN DEFINITIONS THAT IT USES: 16; NAMES FROM LEAN AND MATHLIB: 73
+
+## L6E14.C146ZD41BridgeV1 | def | L6E14.TriKill.ZD41Excl : ℂ → ℂ → Prop
+   := fun sg2 sg3 ↦
+  ∀ x ∈ L6E14.TriKill.ZD41 sg2 sg3,
+    ∀ (m1 m2 m3 e : ℝ), 0 < m1 → 0 < m2 → 0 < m3 → 0 < e → x 0 = ↑m1 → x 1 = ↑m2 → x 2 = ↑m3 → L6E14.TriKill.zdE x = ↑e → ¬L6E14.TriKill.zdHold m1 m2 m3 e
+## L6E14.C146ZD41BridgeV1 | def | L6E14.TriKill.zdE : (Fin 15 → ℂ) → ℂ
+   := fun x ↦ x 0 * x 1 * x 9 + x 0 * x 2 * x 10 + x 1 * x 2 * x 12 + x 0 * 1 * x 11 + x 1 * 1 * x 13 + x 2 * 1 * x 14
+## L6E14.C146ZD41BridgeV1 | theorem | L6E14.TriKill.zdE._proof_1 : NeZero (14 + 1)
+## L6E14.C146ZD41BridgeV1 | def | L6E14.TriKill.zdHold : ℝ → ℝ → ℝ → ℝ → Prop
+   := fun m1 m2 m3 e ↦
+  (4 * m1 + 4 * m2 + 4 * m3 + 4 * 4 + 4 * 1 + m1 * m2 + m1 * m3 + m1 * 4 + m1 * 1 + m2 * m3 + m2 * 4 + m2 * 1 + m3 * 4 + m3 * 1 + 4 * 1) ^ 3 ≤
+    (4 + m1 + m2 + m3 + 4 + 1) * e ^ 3
+## L6E14.C146ZD41BridgeV1 | theorem | L6E14.TriKill.zdHold._proof_1 : (3 + 1).AtLeastTwo
+## L6E14.C146ZD41DefsV1 | def | L6E14.TriKill.ZD41 : ℂ → ℂ → Set (Fin 15 → ℂ)
+   := fun sg2 sg3 ↦ {x | L6E14.TriKill.ZD41F sg2 sg3 x ∧ x 0 * x 1 * x 2 * x 8 ≠ 0 ∧ ∃ v, v ≠ 0 ∧ (L6E14.TriKill.ZD41J6 sg2 sg3 x).mulVec v = 0}
+## L6E14.C146ZD41DefsV1 | def | L6E14.TriKill.ZD41F : ℂ → ℂ → (Fin 15 → ℂ) → Prop
+   := fun sg2 sg3 x ↦
+  x 9 ^ 2 * (1 - sg2 * x 3 ^ 2) * (x 5 - x 6) = 1 ∧
+    x 10 ^ 2 * (1 - sg3 * x 4 ^ 2) * (x 5 - x 7) = 1 ∧
+      x 11 ^ 2 * 1 * (x 5 - x 8) = 1 ∧
+        x 12 ^ 2 * (sg2 * x 3 ^ 2 - sg3 * x 4 ^ 2) * (x 6 - x 7) = 1 ∧
+          x 13 ^ 2 * (sg2 * x 3 ^ 2) * (x 6 - x 8) = 1 ∧
+            x 14 ^ 2 * (sg3 * x 4 ^ 2) * (x 7 - x 8) = 1 ∧
+              1 = x 1 * x 9 ^ 3 * (1 - sg2 * x 3 ^ 2) + x 2 * x 10 ^ 3 * (1 - sg3 * x 4 ^ 2) + 1 * x 11 ^ 3 * 1 ∧
+                sg2 * x 3 ^ 2 = x 0 * x 9 ^ 3 * (sg2 * x 3 ^ 2 - 1) + x 2 * x 12 ^ 3 * (sg2 * x 3 ^ 2 - sg3 * x 4 ^ 2) + 1 * x 13 ^ 3 * (sg2 * x 3 ^ 2) ∧
+                  sg3 * x 4 ^ 2 = x 0 * x 10 ^ 3 * (sg3 * x 4 ^ 2 - 1) + x 1 * x 12 ^ 3 * (sg3 * x 4 ^ 2 - sg2 * x 3 ^ 2) + 1 * x 14 ^ 3 * (sg3 * x 4 ^ 2) ∧
+                    x 0 * x 11 ^ 3 + x 1 * x 13 ^ 3 * (sg2 * x 3 ^ 2) + x 2 * x 14 ^ 3 * (sg3 * x 4 ^ 2) = 0 ∧
+                      x 6 = x 0 * x 9 ^ 3 * (x 6 - x 5) + x 2 * x 12 ^ 3 * (x 6 - x 7) + 1 * x 13 ^ 3 * (x 6 - x 8) ∧
+                        x 7 = x 0 * x 10 ^ 3 * (x 7 - x 5) + x 1 * x 12 ^ 3 * (x 7 - x 6) + 1 * x 14 ^ 3 * (x 7 - x 8) ∧
+                          x 5 * x 0 + x 6 * x 1 + x 7 * x 2 + 9 * x 8 * 1 = 0 ∧ x 0 * x 3 * x 4 + x 1 * x 4 + x 2 * x 3 = 0
+## L6E14.C146ZD41DefsV1 | theorem | L6E14.TriKill.ZD41F._proof_1 : NeZero (14 + 1)
+## L6E14.C146ZD41DefsV1 | theorem | L6E14.TriKill.ZD41F._proof_2 : (8 + 1).AtLeastTwo
+## L6E14.C146ZD41DefsV1 | def | L6E14.TriKill.ZD41J6 : ℂ → ℂ → (Fin 15 → ℂ) → Matrix (Fin 6) (Fin 6) ℂ
+   := fun sg2 sg3 x ↦
+  Matrix.of fun i j ↦
+    -2 *
+      L6E14.TriKill.c146RC (x 0) (x 1) (x 2) 1 (sg2 * x 3 ^ 2) (sg3 * x 4 ^ 2) (x 5) (x 6) (x 7) (x 8) (x 9) (x 10) (x 11) (x 12) (x 13) (x 14) (L6E14.TriKill.zdRows i)
+        (L6E14.TriKill.zdCols j)
+## L6E14.C146ZD41DefsV1 | def | L6E14.TriKill.c146RC : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Matrix (Fin 7) (Fin 7) ℂ
+   := fun m1 m2 m3 m5 A2 A3 B1 B2 B3 B5 P12 P13 P15 P23 P25 P35 ↦
+  !![P12 ^ 3 * m2 / 2 + P13 ^ 3 * m3 / 2 + P15 ^ 3 * m5 / 2 + 1, -P12 ^ 3 * m2 / 2, -P13 ^ 3 * m3 / 2,
+      3 * A2 ^ 2 * P12 ^ 5 * m2 / 2 - 3 * A2 * P12 ^ 5 * m2 + 3 * A3 ^ 2 * P13 ^ 5 * m3 / 2 - 3 * A3 * P13 ^ 5 * m3 + 3 * P12 ^ 5 * m2 / 2 + 3 * P13 ^ 5 * m3 / 2 +
+        3 * P15 ^ 5 * m5 / 2,
+      -3 * A2 ^ 2 * P12 ^ 5 * m2 / 2 + 3 * A2 * P12 ^ 5 * m2 - 3 * P12 ^ 5 * m2 / 2, -3 * A3 ^ 2 * P13 ^ 5 * m3 / 2 + 3 * A3 * P13 ^ 5 * m3 - 3 * P13 ^ 5 * m3 / 2,
+      -3 * P15 ^ 5 * m5 / 2;
+    -P12 ^ 3 * m1 / 2, P12 ^ 3 * m1 / 2 + P23 ^ 3 * m3 / 2 + P25 ^ 3 * m5 / 2 + 1, -P23 ^ 3 * m3 / 2,
+      -3 * A2 ^ 2 * P12 ^ 5 * m1 / 2 + 3 * A2 * P12 ^ 5 * m1 - 3 * P12 ^ 5 * m1 / 2,
+      3 * A2 ^ 2 * P12 ^ 5 * m1 / 2 + 3 * A2 ^ 2 * P23 ^ 5 * m3 / 2 + 3 * A2 ^ 2 * P25 ^ 5 * m5 / 2 - 3 * A2 * A3 * P23 ^ 5 * m3 - 3 * A2 * P12 ^ 5 * m1 +
+          3 * A3 ^ 2 * P23 ^ 5 * m3 / 2 +
+        3 * P12 ^ 5 * m1 / 2,
+      -3 * A2 ^ 2 * P23 ^ 5 * m3 / 2 + 3 * A2 * A3 * P23 ^ 5 * m3 - 3 * A3 ^ 2 * P23 ^ 5 * m3 / 2, -3 * A2 ^ 2 * P25 ^ 5 * m5 / 2;
+    -P13 ^ 3 * m1 / 2, -P23 ^ 3 * m2 / 2, P13 ^ 3 * m1 / 2 + P23 ^ 3 * m2 / 2 + P35 ^ 3 * m5 / 2 + 1,
+      -3 * A3 ^ 2 * P13 ^ 5 * m1 / 2 + 3 * A3 * P13 ^ 5 * m1 - 3 * P13 ^ 5 * m1 / 2,
+      -3 * A2 ^ 2 * P23 ^ 5 * m2 / 2 + 3 * A2 * A3 * P23 ^ 5 * m2 - 3 * A3 ^ 2 * P23 ^ 5 * m2 / 2,
+      3 * A2 ^ 2 * P23 ^ 5 * m2 / 2 - 3 * A2 * A3 * P23 ^ 5 * m2 + 3 * A3 ^ 2 * P13 ^ 5 * m1 / 2 + 3 * A3 ^ 2 * P23 ^ 5 * m2 / 2 + 3 * A3 ^ 2 * P35 ^ 5 * m5 / 2 -
+          3 * A3 * P13 ^ 5 * m1 +
+        3 * P13 ^ 5 * m1 / 2,
+      -3 * A3 ^ 2 * P35 ^ 5 * m5 / 2;
+    -P15 ^ 3 * m1 / 2, -P25 ^ 3 * m2 / 2, -P35 ^ 3 * m3 / 2, -3 * P15 ^ 5 * m1 / 2, -3 * A2 ^ 2 * P25 ^ 5 * m2 / 2, -3 * A3 ^ 2 * P35 ^ 5 * m3 / 2,
+      3 * A2 ^ 2 * P25 ^ 5 * m2 / 2 + 3 * A3 ^ 2 * P35 ^ 5 * m3 / 2 + 3 * P15 ^ 5 * m1 / 2;
+    3 * B1 ^ 2 * P12 ^ 5 * m2 / 2 + 3 * B1 ^ 2 * P13 ^ 5 * m3 / 2 + 3 * B1 ^ 2 * P15 ^ 5 * m5 / 2 - 3 * B1 * B2 * P12 ^ 5 * m2 - 3 * B1 * B3 * P13 ^ 5 * m3 -
+              3 * B1 * B5 * P15 ^ 5 * m5 +
+            3 * B2 ^ 2 * P12 ^ 5 * m2 / 2 +
+          3 * B3 ^ 2 * P13 ^ 5 * m3 / 2 +
+        3 * B5 ^ 2 * P15 ^ 5 * m5 / 2,
+      -3 * B1 ^ 2 * P12 ^ 5 * m2 / 2 + 3 * B1 * B2 * P12 ^ 5 * m2 - 3 * B2 ^ 2 * P12 ^ 5 * m2 / 2,
+      -3 * B1 ^ 2 * P13 ^ 5 * m3 / 2 + 3 * B1 * B3 * P13 ^ 5 * m3 - 3 * B3 ^ 2 * P13 ^ 5 * m3 / 2, P12 ^ 3 * m2 / 2 + P13 ^ 3 * m3 / 2 + P15 ^ 3 * m5 / 2 + 1,
+      -P12 ^ 3 * m2 / 2, -P13 ^ 3 * m3 / 2, -P15 ^ 3 * m5 / 2;
+    -3 * B1 ^ 2 * P12 ^ 5 * m1 / 2 + 3 * B1 * B2 * P12 ^ 5 * m1 - 3 * B2 ^ 2 * P12 ^ 5 * m1 / 2,
+      3 * B1 ^ 2 * P12 ^ 5 * m1 / 2 - 3 * B1 * B2 * P12 ^ 5 * m1 + 3 * B2 ^ 2 * P12 ^ 5 * m1 / 2 + 3 * B2 ^ 2 * P23 ^ 5 * m3 / 2 + 3 * B2 ^ 2 * P25 ^ 5 * m5 / 2 -
+              3 * B2 * B3 * P23 ^ 5 * m3 -
+            3 * B2 * B5 * P25 ^ 5 * m5 +
+          3 * B3 ^ 2 * P23 ^ 5 * m3 / 2 +
+        3 * B5 ^ 2 * P25 ^ 5 * m5 / 2,
+      -3 * B2 ^ 2 * P23 ^ 5 * m3 / 2 + 3 * B2 * B3 * P23 ^ 5 * m3 - 3 * B3 ^ 2 * P23 ^ 5 * m3 / 2, -P12 ^ 3 * m1 / 2,
+      P12 ^ 3 * m1 / 2 + P23 ^ 3 * m3 / 2 + P25 ^ 3 * m5 / 2 + 1, -P23 ^ 3 * m3 / 2, -P25 ^ 3 * m5 / 2;
+    -3 * B1 ^ 2 * P13 ^ 5 * m1 / 2 + 3 * B1 * B3 * P13 ^ 5 * m1 - 3 * B3 ^ 2 * P13 ^ 5 * m1 / 2,
+      -3 * B2 ^ 2 * P23 ^ 5 * m2 / 2 + 3 * B2 * B3 * P23 ^ 5 * m2 - 3 * B3 ^ 2 * P23 ^ 5 * m2 / 2,
+      3 * B1 ^ 2 * P13 ^ 5 * m1 / 2 - 3 * B1 * B3 * P13 ^ 5 * m1 + 3 * B2 ^ 2 * P23 ^ 5 * m2 / 2 - 3 * B2 * B3 * P23 ^ 5 * m2 + 3 * B3 ^ 2 * P13 ^ 5 * m1 / 2 +
+              3 * B3 ^ 2 * P23 ^ 5 * m2 / 2 +
+            3 * B3 ^ 2 * P35 ^ 5 * m5 / 2 -
+          3 * B3 * B5 * P35 ^ 5 * m5 +
+        3 * B5 ^ 2 * P35 ^ 5 * m5 / 2,
+      -P13 ^ 3 * m1 / 2, -P23 ^ 3 * m2 / 2, P13 ^ 3 * m1 / 2 + P23 ^ 3 * m2 / 2 + P35 ^ 3 * m5 / 2 + 1, -P35 ^ 3 * m5 / 2]
+## L6E14.C146ZD41DefsV1 | theorem | L6E14.TriKill.c146RC._proof_1 : (1 + 1).AtLeastTwo
+## L6E14.C146ZD41DefsV1 | theorem | L6E14.TriKill.c146RC._proof_2 : (2 + 1).AtLeastTwo
+## L6E14.C146ZD41DefsV1 | def | L6E14.TriKill.zdCols : Fin 6 → Fin 7
+   := ![1, 2, 3, 4, 5, 6]
+## L6E14.C146ZD41DefsV1 | def | L6E14.TriKill.zdRows : Fin 6 → Fin 7
+   := ![0, 1, 2, 3, 5, 6]
+## L6E14.C146ZD41DefsV1 | theorem | L6E14.TriKill.zdRows._proof_1 : NeZero (6 + 1)
+
+NAMES FROM LEAN AND MATHLIB: [Real.instLE, Real, instHDiv, NonUnitalCommRing.toNonUnitalNonAssocCommRing, Equiv.instEquivLike, HMul.hMul, Real.instZero, Set.ofPred, Matrix, Matrix.of, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, Membership.mem, Complex.instDivInvMonoid, Exists, Complex.instMul, Fin.instOfNat, Equiv, HDiv.hDiv, NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring, Pi.instZero, Ne, instOfNatNat, LE.le, Complex.instNatCast, Complex.instNonUnitalCommRing, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instAdd, Real.instOne, Real.instMonoid, instHAdd, And, instHSub, HPow.hPow, HAdd.hAdd, Nat, Real.instMul, NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing, LT.lt, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, One.toOfNat1, instAddNat, Zero.toOfNat0, Complex.instSub, instHPow, Complex.instAdd, Complex, NeZero, OfNat.ofNat, Fin, Matrix.mulVec, Eq, Set.instMembership, DFunLike.coe, Matrix.vecCons, instOfNatAtLeastTwo, Not, Complex.instOne, Monoid.toNPow, Complex.instNeg, Neg.neg, EquivLike.toFunLike, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Real.instNatCast, Set]
+MODULES THAT HOLD THESE DEFINITIONS: [L6E14.C146ZD41DefsV1, L6E14.C146ZD41BridgeV1]

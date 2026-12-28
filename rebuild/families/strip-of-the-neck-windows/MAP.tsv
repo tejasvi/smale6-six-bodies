@@ -1,0 +1,11 @@
+list:names/cut-13.txt.zst	42	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	the two leading unknowns of one region: one certified disc for each, polynomials in the three parameters of the region, as integers
+list:names/cut-14.txt.zst	42	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	from the integers of U: over every point of the region the two leading equations have exactly one solution in these discs
+list:names/cut-15.txt.zst	42	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	the region itself (box CSR, HSR), its cut into slices, and on each slice a disc for the leading unknowns that all other files of the region use
+list:names/cut-16.txt.zst	185	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	integers of one leaf file (a solution over one box, proved elsewhere) turned into the centre and radius that the region needs
+list:names/cut-17.txt.zst	190	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	solutions of the corner charts over the boxes of the region, several records in one file: which class, which box, its discs, and the sign that excludes it
+list:names/cut-18.txt.zst	30	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	the same for the solutions of the chart W2
+list:names/cut-19.txt.zst	111	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	the same for classes of the chart NT, each on one block of the region, several classes in one file
+list:names/cut-20.txt.zst	17	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	the same for one class of the chart NT, all its blocks in one file
+list:names/cut-21.txt.zst	45	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	two neighbouring solutions held together as one record of weight two (chart NT)
+list:names/cut-22.txt.zst	32	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	the single solutions of such pairs on smaller boxes, parts of the certificate that the pairs lie apart from the others
+list:names/cut-23.txt.zst	42	texts	HBN1I.R12.HLV1	--threads=1 -DElab.async=false	the statement of the region (piece): over every point the records count 120 solutions, their classes lie apart from each other and each solution is excluded; so no point of the chart with the core conditions lies over the region with its two leading unknowns in the discs of UReg

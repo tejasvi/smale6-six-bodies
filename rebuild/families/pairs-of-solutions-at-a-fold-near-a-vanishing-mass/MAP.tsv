@@ -1,0 +1,3 @@
+^KLiftMK1b\.S0F\.R[0-9]x[0-9A-Za-z]+$	2941	program	input 25	--threads=1 -DElab.async=false ?	one box with a small first mass: a root of two equations, and above it two solutions that meet at a fold, held together by ten regular numbers; they count as one class of weight 2, all others weigh at most 120 less that, and both are excluded (sound)
+^KLiftMK1b\.LnHd\.S0S_[0-9A-Za-z_]+$	477	program	input 25	--threads=1 -DElab.async=false ?	one box beside these: its root, one to three single solutions, and for each a size test that excludes it (root_ok, c.._ok, k.._ok)
+^KLiftMK1b\.(C2H\.Hw3V1|L931\.CertV1_[0-9]|L931M?\.EdgeNodes[FK][0-3O])$	31	program	input 25	--threads=1 -DElab.async=false ?	short files: polynomial identities, and the steps of a few small programs

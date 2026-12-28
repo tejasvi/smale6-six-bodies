@@ -1,0 +1,79 @@
+/* the six equations of the second chart and their derivatives at the masses m2, m3 and the unknowns y, step by step in a fixed order */
+static void far_equations(double m2, double m3, const C *y, C *f)
+{
+    const C W3 = neg(prc(1.0, mrc(m2, y[2])));
+    const C OMW2 = qrc(1.0, y[2]);
+    const C OMW3 = qrc(m3, W3);
+    const C W23 = qcc(mrc(m3, y[2]), W3);
+    const C wr = qcc(W3, mcc(mrc(m3, power(y[1], 2)), y[2]));
+    f[0] = qcc(mcc(mcc(power(y[5], 2), wr), W23), mcc(mrc(m3, y[2]), W3));
+    f[1] = qcc(mcc(mcc(power(y[3], 2), qcc(y[2], power(y[0], 2))), OMW2), y[2]);
+    f[2] = qcc(mcc(mcc(power(y[4], 2), qcc(W3, mcc(mrc(m3, power(y[0], 2)), power(y[1], 2)))), OMW3), mrc(m3, W3));
+    f[3] = pcc(pcc(mcc(power(y[0], 3), power(y[1], 3)), mcc(mrc(m2, power(y[1], 3)), y[2])), W3);
+    f[4] = qcc(pcc(mcc(mcc(W23, power(y[1], 3)), power(y[5], 3)), mcc(mcc(W3, OMW2), power(y[3], 3))), mcc(mcc(mcc(y[2], OMW3), power(y[1], 3)), power(y[4], 3)));
+    f[5] = qcc(pcc(mcc(qcc(mcc(mrc(whole(m3, 2), power(y[2], 2)), power(y[1], 2)), power(W3, 2)), power(y[5], 3)), mcc(mcc(mcc(y[0], power(W3, 2)), qcc(power(y[0], 2), power(y[2], 2))), power(y[3], 3))), mcc(mcc(mcc(y[0], power(y[2], 2)), qcc(mcc(mrc(whole(m3, 2), power(y[0], 2)), power(y[1], 2)), power(W3, 2))), power(y[4], 3)));
+}
+static void far_derivatives(double m2, double m3, const C *y, C *J)
+{
+    const C W3 = neg(prc(1.0, mrc(m2, y[2])));
+    const double dW3 = (-m2);
+    const C OMW2 = qrc(1.0, y[2]);
+    const C OMW3 = qrc(m3, W3);
+    const C W23 = qcc(mrc(m3, y[2]), W3);
+    const double dW23 = (m3 + m2);
+    const C wr = qcc(W3, mcc(mrc(m3, power(y[1], 2)), y[2]));
+    const C t3 = qcc(y[2], power(y[0], 2));
+    const C t4 = qcc(W3, mcc(mrc(m3, power(y[0], 2)), power(y[1], 2)));
+    const double m3_2 = (m3 * m3);
+    const C W3_2 = mcc(W3, W3);
+    const C P2_2 = mcc(y[0], y[0]);
+    const C P2_3 = mcc(P2_2, y[0]);
+    const C rho_2 = mcc(y[1], y[1]);
+    const C rho_3 = mcc(rho_2, y[1]);
+    const C w2_2 = mcc(y[2], y[2]);
+    const C q12_2 = mcc(y[3], y[3]);
+    const C q13_2 = mcc(y[4], y[4]);
+    const C Q23_2 = mcc(y[5], y[5]);
+    const C q12_3 = mcc(q12_2, y[3]);
+    const C q13_3 = mcc(q13_2, y[4]);
+    const C Q23_3 = mcc(Q23_2, y[5]);
+    const C W3dW3 = mcr(W3, dW3);
+    const C P2mW2 = qcc(P2_2, w2_2);
+    const C m3P2rW = qcc(mcc(mrc(m3_2, P2_2), rho_2), W3_2);
+    J[0] = (C){0.0, 0};
+    J[1] = mcc(mcc(mcc(mrc(((-2.0) * m3), y[1]), y[2]), Q23_2), W23);
+    J[2] = qcc(mcc(Q23_2, pcc(mcc(qrc(dW3, mrc(m3, rho_2)), W23), mcr(wr, dW23))), mrc(m3, pcc(W3, mcr(y[2], dW3))));
+    J[3] = (C){0.0, 0};
+    J[4] = (C){0.0, 0};
+    J[5] = mcc(mcc(mrc(2.0, y[5]), wr), W23);
+    J[6] = mcc(mcc(mrc((-2.0), y[0]), q12_2), OMW2);
+    J[7] = (C){0.0, 0};
+    J[8] = qcr(mcc(q12_2, qcc(OMW2, t3)), 1.0);
+    J[9] = mcc(mcc(mrc(2.0, y[3]), t3), OMW2);
+    J[10] = (C){0.0, 0};
+    J[11] = (C){0.0, 0};
+    J[12] = mcc(mcc(mcc(mrc(((-2.0) * m3), y[0]), rho_2), q13_2), OMW3);
+    J[13] = mcc(mcc(mcc(mrc(((-2.0) * m3), P2_2), y[1]), q13_2), OMW3);
+    J[14] = qcr(mcc(q13_2, pcc(mrc(dW3, OMW3), mrc(m2, t4))), (m3 * dW3));
+    J[15] = (C){0.0, 0};
+    J[16] = mcc(mcc(mrc(2.0, y[4]), t4), OMW3);
+    J[17] = (C){0.0, 0};
+    J[18] = mcc(mrc(3.0, P2_2), rho_3);
+    J[19] = mcc(mrc(3.0, pcc(P2_3, mrc(m2, y[2]))), rho_2);
+    J[20] = mrc(m2, qcr(rho_3, 1.0));
+    J[21] = (C){0.0, 0};
+    J[22] = (C){0.0, 0};
+    J[23] = (C){0.0, 0};
+    J[24] = (C){0.0, 0};
+    J[25] = mcc(mrc(3.0, rho_2), qcc(mcc(W23, Q23_3), mcc(mcc(y[2], OMW3), q13_3)));
+    J[26] = qcc(pcc(mcc(mrc(dW23, rho_3), Q23_3), mcc(qcc(mrc(dW3, OMW2), W3), q12_3)), mcc(mcc(pcc(OMW3, mrc(m2, y[2])), rho_3), q13_3));
+    J[27] = mcc(mcc(mrc(3.0, W3), OMW2), q12_2);
+    J[28] = mcc(mcc(mcc(mrc((-3.0), y[2]), OMW3), rho_3), q13_2);
+    J[29] = mcc(mcc(mrc(3.0, W23), rho_3), Q23_2);
+    J[30] = qcc(mcc(mcc(qcc(mrc(3.0, P2_2), w2_2), W3_2), q12_3), mcc(mcc(qcc(mcc(mrc((3.0 * m3_2), P2_2), rho_2), W3_2), w2_2), q13_3));
+    J[31] = mcc(mcc(mrc((2.0 * m3_2), w2_2), y[1]), qcc(Q23_3, mcc(P2_3, q13_3)));
+    J[32] = qcc(pcc(mcc(mrc(2.0, qcc(mcc(mrc(m3_2, y[2]), rho_2), W3dW3)), Q23_3), mcc(mcc(mrc(2.0, y[0]), qcc(mcc(W3dW3, P2mW2), mcc(y[2], W3_2))), q12_3)), mcc(mcc(mrc(2.0, y[0]), qcc(mcc(y[2], m3P2rW), mcc(w2_2, W3dW3))), q13_3));
+    J[33] = mcc(mcc(mcc(mrc(3.0, y[0]), W3_2), P2mW2), q12_2);
+    J[34] = mcc(mcc(mcc(mrc((-3.0), y[0]), w2_2), m3P2rW), q13_2);
+    J[35] = mcc(mrc(3.0, qcc(mcc(mrc(m3_2, w2_2), rho_2), W3_2)), Q23_2);
+}

@@ -1,0 +1,11 @@
+# Certificates on boxes, one file each (texts)
+
+103 files E1L2KC.* of the same kind as those of the folder tilted-box-certificates, which its program does not write.
+
+**What such a file says.** Its theorem `kw` says for one certificate of a fold root that every block of it and its sign partners lie in `HDFIN.KW`, the set that the closing file of the row asks for. The theorem has one premise, `hEq`: the ends of one special kind (`GBRest.EqCubesReg`, equal cubes) are dealt with; other files prove that.
+
+**Why texts and no program.** With the programs of that folder these files came out with other last digits, or not within our limits of time.
+
+**What Lean reads while it compiles such a file.** Nothing but its imports.
+
+**Where they lie.** texts.list names the files; every one has its checksum in the list of Lean sources.

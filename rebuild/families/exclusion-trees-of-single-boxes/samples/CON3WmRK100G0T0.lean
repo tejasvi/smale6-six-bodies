@@ -1,0 +1,62 @@
+/- CON3WmRK100G0T0: from the statements about the boxes of the modules below it to the statement about the whole box; a small tree of cuts says how they fill it.
+   -/
+import CON3WmRK100G0G1Glue
+import CON3WmRK100G0G2Glue
+import CON3WmRK100G0G3Glue
+import CON3WmRK100G0G4Glue
+import CON3WmRK100G0G5Glue
+import CON3WmRK100G0G6Glue
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0T0
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.Iface
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.P3H3
+open Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm
+
+theorem nd0 (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, ((norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p) <= 3 \/ 3 / 10 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.muOf false p)) \/ 3 / 10 ≤ Smale6AllMasses.CaseIpB2.NSO2.P3H3.thOf p) -> Reg p) : KillOKW0b 6 (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.FibO false) Reg (Box.mk 0 34359738368 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) := by
+  refine Smale6AllMasses.CaseIpB2.NSO2.P3H3.killOKW0b_split 6 _ Reg (Box.mk 0 34359738368 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) 3 ?_ ?_
+  · rw [show Box.lower (Box.mk 0 34359738368 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) 3 = Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G2.boxK 0 by decide]
+    exact Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G2.root_CON3WmRK100G0G2 Reg hReg
+  · rw [show Box.upper (Box.mk 0 34359738368 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) 3 = Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G3.boxK 0 by decide]
+    exact Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G3.root_CON3WmRK100G0G3 Reg hReg
+
+theorem nd1 (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, ((norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p) <= 3 \/ 3 / 10 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.muOf false p)) \/ 3 / 10 ≤ Smale6AllMasses.CaseIpB2.NSO2.P3H3.thOf p) -> Reg p) : KillOKW0b 6 (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.FibO false) Reg (Box.mk 0 34359738368 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) := by
+  refine Smale6AllMasses.CaseIpB2.NSO2.P3H3.killOKW0b_split 6 _ Reg (Box.mk 0 34359738368 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 2 ?_ ?_
+  · rw [show Box.lower (Box.mk 0 34359738368 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 2 = Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G1.boxK 0 by decide]
+    exact Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G1.root_CON3WmRK100G0G1 Reg hReg
+  · rw [show Box.upper (Box.mk 0 34359738368 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 2 = (Box.mk 0 34359738368 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) by decide]
+    exact nd0 Reg hReg
+
+theorem nd2 (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, ((norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p) <= 3 \/ 3 / 10 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.muOf false p)) \/ 3 / 10 ≤ Smale6AllMasses.CaseIpB2.NSO2.P3H3.thOf p) -> Reg p) : KillOKW0b 6 (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.FibO false) Reg (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) := by
+  refine Smale6AllMasses.CaseIpB2.NSO2.P3H3.killOKW0b_split 6 _ Reg (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) 3 ?_ ?_
+  · rw [show Box.lower (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) 3 = Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G5.boxK 0 by decide]
+    exact Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G5.root_CON3WmRK100G0G5 Reg hReg
+  · rw [show Box.upper (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) 3 = Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G6.boxK 0 by decide]
+    exact Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G6.root_CON3WmRK100G0G6 Reg hReg
+
+theorem nd3 (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, ((norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p) <= 3 \/ 3 / 10 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.muOf false p)) \/ 3 / 10 ≤ Smale6AllMasses.CaseIpB2.NSO2.P3H3.thOf p) -> Reg p) : KillOKW0b 6 (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.FibO false) Reg (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) := by
+  refine Smale6AllMasses.CaseIpB2.NSO2.P3H3.killOKW0b_split 6 _ Reg (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 2 ?_ ?_
+  · rw [show Box.lower (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 2 = Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G4.boxK 0 by decide]
+    exact Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0G4.root_CON3WmRK100G0G4 Reg hReg
+  · rw [show Box.upper (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 2 = (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1086626725888 1133871366144 0 82463372083 0 82463372083) by decide]
+    exact nd2 Reg hReg
+
+theorem nd4 (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, ((norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p) <= 3 \/ 3 / 10 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.muOf false p)) \/ 3 / 10 ≤ Smale6AllMasses.CaseIpB2.NSO2.P3H3.thOf p) -> Reg p) : KillOKW0b 6 (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.FibO false) Reg (Box.mk 0 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) := by
+  refine Smale6AllMasses.CaseIpB2.NSO2.P3H3.killOKW0b_split 6 _ Reg (Box.mk 0 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 0 ?_ ?_
+  · rw [show Box.lower (Box.mk 0 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 0 = (Box.mk 0 34359738368 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) by decide]
+    exact nd1 Reg hReg
+  · rw [show Box.upper (Box.mk 0 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) 0 = (Box.mk 34359738368 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) by decide]
+    exact nd3 Reg hReg
+
+theorem root_CON3WmRK100G0T0 (Reg : NSDFormPoint -> Prop) (hReg : forall p : NSDFormPoint, ((norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.zetaOf false p) <= 3 \/ 3 / 10 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.muOf false p)) \/ 3 / 10 ≤ Smale6AllMasses.CaseIpB2.NSO2.P3H3.thOf p) -> Reg p) : KillOKW0b 6 (Smale6AllMasses.CaseIpB2.NSO2.P3H3.Asm.FibO false) Reg (Box.mk 0 68719476736 1099511627776 1109120423984 1039382085632 1133871366144 0 82463372083 0 82463372083) :=
+  nd4 Reg hReg
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.CON3WmRK100G0T0

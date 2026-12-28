@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/light-records-from-starting-points`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/MM18.json	339931	5c999110c05025d9dcb6a5c4a97a22ac8f83ae24564c701148895cf79aa72343	tables.10309.tar
+data/leaf_mm.json.zst	569939	27a85d225f7651c79c524d961c1cc3237c92e28c5fe6e63cc2fec51eea11eef9	tables.10309.tar
+data/lean6_MM.jl	3837901	c8f57b1680295d1019b2a3251933107b33852e28ce8013302fee23cda9183a26	tables.10309.tar
+data/starts.jsonl.zst	14919864	b36357a6281e05e2af344e222afe5356c42778802ce0f6e6ba2fdddaa1d45866	tables.10309.tar
+samples/NPAMMF2E/TU_Fp_K59_q8408_a3q0z0_ra1a1a1q0a0q1a0q0a1/L0.lean	554481	757b5bd722ab986ea936ef5296284f1d51a324b17da57e68aab6379b8e140e5c	tables.10309.tar

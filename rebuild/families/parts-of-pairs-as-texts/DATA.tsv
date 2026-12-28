@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/parts-of-pairs-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+names/closings.txt	905668	2ac124161702e11eb3c921417ffde3d96d027886344e8e7e0611f0cb79b1bb3f	tables.10309.tar

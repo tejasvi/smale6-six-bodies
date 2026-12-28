@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/strips-near-the-diagonal`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/strips.tsv	7129416	424133a758aeff16a9419eaf55f7c2f7a7b2e9c38bbe1e2f56686feb226d3494	tables.10309.tar

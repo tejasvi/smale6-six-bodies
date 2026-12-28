@@ -1,0 +1,5 @@
+import C41T_PM_uP21_vP43_h6_q01_q11_q00_q11_q10_q11_q00_D3
+namespace Smale6AllMasses.C41T_PM_uP21_vP43_h6_q01_q11_q00_q11_q10_q11_q00.P3A1
+open Smale6AllMasses.C41PfaffSmallN1Ops Smale6AllMasses.C41T_PM_uP21_vP43_h6_q01_q11_q00_q11_q10_q11_q00.Anc Smale6AllMasses.C41T_PM_uP21_vP43_h6_q01_q11_q00_q11_q10_q11_q00.D3
+theorem chk_a_3_1 : checkSmallN1Simples tP tK tKd false tS3h sy_3 x0_3 tau1_3 dx_3 dtau1_3 bc_3 simples_3_1 = true := by decide +kernel
+end Smale6AllMasses.C41T_PM_uP21_vP43_h6_q01_q11_q00_q11_q10_q11_q00.P3A1

@@ -1,0 +1,21 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-closed-by-masses-sizes-and-phase`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/APHK.RP209.B.xz	54924	32950958c6c1fcff3796663c1d0c3eb5d4192d582be009d3627ab5f754ad72a1	tables.10705.tar
+data/APHK.RP262.B.xz	55520	8318024775063de09f85ccd1bdf02ba707fde8b35af5189ecfa66e523cb87037	tables.10705.tar
+data/APHK.RP320.B.xz	64652	b3a42aeb7f2346c06cbfdf3144d0a7b580b5e974050c49cac5dba0aceb2a6c6c	tables.10705.tar
+data/APHK.RP343.B.xz	159512	afd9a94dc7ef968e0d8ee2fde6a096a67f904406790990557d0d5413d9cfa8cd	tables.10705.tar
+data/APHK.RP400.B.xz	135144	e69019dcd7e3a76c462f5cd800a88d53356ad75f575b4841a4b95c8c144ccba2	tables.10705.tar
+data/APHK.RP402.B.xz	51704	7c6bc70f7de9798e61b7c9df0df170e08de6ce882c6c2f5b46c995930d546b9f	tables.10705.tar
+data/APHK.RP459.B.xz	56204	fd402e956e5b43af901386854c9c1031ff966b3e11ff8f0e62ef413102c18a90	tables.10705.tar
+data/R3KP.LWB565.SP6K.xz	160808	7e4d7ee4dedf2c1797366be34462d2dd281f4d6bb4e81851a267ba57a784969c	tables.10705.tar
+data/R3KP.LWB566.SP2K.xz	132792	e23bbd437b457584558efec8e36439134f35c78ce6dfc1ac9f70d9526c6dd4e2	tables.10705.tar
+data/R3KP.LWB574.SP10K.xz	237252	1c7b849a61df01c56b6543eaeaf27ea443bc5831c08489121dfebd8b129097a5	tables.10705.tar
+data/R3KP.LWB575.SP4K.xz	70432	d913c6e7d2ab1d4495b156b24a516924a685704273c67412a04806fabd8faa94	tables.10705.tar
+data/R3KP.LWB577.SP5K.xz	76552	ed55d84040f6e16d3d9d6f2c86a4386ddcf0d08e9c3d8c02dad50e4b177db3d5	tables.10705.tar
+data/R3KP.LWB578.SP7K.xz	51704	6ca6061f3ae31e0a6db2055eda78345d1f3748485f194034d312f8221217a7cb	tables.10705.tar
+data/R3KP.LWB582.SP8K.xz	51220	5c746b4fe6301baed94a0f00995e0ba4c3d8f676ce85ada8965e63b20d78514f	tables.10705.tar
+data/R3KP.LWB585.SP9K.xz	88136	bbc36348b540070a4f336e82496472fbec877ee360135e83a1e91f2e5beb4380	tables.10705.tar
+samples/APHK/QN1/B0000.lean	242013	a831f3ad93a2e8d7fac62c882d9df96f381dd6b02806488a381f643d48967d97	tables.10705.tar
+samples/APHK/RP392/B0000.lean	92588	e8ed46fe0e2ea6cc5c7117dedfd694b14c22fc732bdcbeca3b19a70097e37266	tables.10705.tar
+samples/R3KP/LWB207/PK0.lean	59872	fe6676d2897f84550f21540094187b691b73873c6ce590ad2d9d8558b181f3c3	tables.10705.tar
+samples/R3KP/LWB546/SP1K162.lean	300712	06d109f386462be43ac6ea0c8c6698574fe080d94c69431489c3b9206a6459b0	tables.10705.tar

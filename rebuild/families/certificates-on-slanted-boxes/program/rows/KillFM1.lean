@@ -1,0 +1,3 @@
+-- the operations and outputs of the Lean module MixHoTM.KillFM1: numerator and denominator of the mass quotient
+def prog : List Ins := [.var 5, .pow 0 3, .var 7, .pow 2 3, .mul 1 3, .cst 1 0, .var 2, .pow 6 3, .kmul 7 0 1, .add 5 8, .var 3, .var 0, .mul 10 11, .sub 5 8, .mul 12 13, .add 9 14, .pow 15 2, .var 1, .pow 17 2, .pow 13 2, .mul 18 19, .sub 16 20, .mul 4 21, .neg 22, .var 4, .pow 24 3, .mul 1 25, .var 8, .pow 27 3, .mul 26 28, .pow 10 2, .mul 30 18, .mul 31 19, .sub 16 32, .mul 29 33, .add 23 34, .var 6, .pow 36 3, .mul 25 37, .mul 38 18, .mul 39 19, .cst (-1) 0, .add 41 30, .mul 40 42, .add 35 43, .sub 25 1, .mul 20 45]
+def out : List Nat := [44, 46]

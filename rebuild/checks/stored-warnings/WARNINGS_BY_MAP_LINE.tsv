@@ -1,0 +1,276 @@
+# folder	line of its MAP.tsv (first field)	files of the line	files looked at	of these with a stored warning	linter	examples	how it is known
+balls-without-a-solution	EqMass\.QBM\.B[0-9]+	97	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedTactic	EqMass.QBM.B0327 EqMass.QBM.B0355	by lot
+balls-without-a-solution	EqMass\.QBQM?\.[BM][0-9]+\.(?!OkQ$)[A-Za-z0-9]+	1995	3	2	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedSimpArgs,linter.unusedTactic	EqMass.QBQM.M0244.Topm30 EqMass.QBQM.M0278.Topm150	by lot
+balls-without-a-solution	EqMass\.QB\.B[0-9]+\.(?!Ok$)[A-Za-z0-9]+	10560	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	EqMass.QB.B0551.Front	by lot
+balls-without-a-solution	list:names/lemmas-and-numbers.txt	8	3	2	linter.unnecessarySimpa,linter.unreachableTactic,linter.unusedSimpArgs,linter.unusedTactic	EqMass.K12DdmV1 EqMass.K3FinV1	by lot
+boxes-along-a-path-of-solutions	RCB[0-9]+\.HOC41\.P[0-9]+X1RPathC	2717	3	3	linter.unreachableTactic,linter.unusedTactic	RCB08.HOC41.P1593X1RPathC RCB18.HOC41.P3246X1RPathC	by lot
+boxes-along-the-curve-where-six-solutions-run-off	NPBS3X\.czPE_[PQ]W_[A-Za-z0-9_]+_R2V1	152	3	3	linter.unreachableTactic,linter.unusedTactic	NPBS3X.czPE_PW_48_0_896_wU06_sv21_r3g7_R2V1 NPBS3X.czPE_QW_48_0_896_wL04_h21_r3g7_R2V1	by lot
+boxes-at-a-corner-all-solutions	TTREBox\.BoxK[0-9]+J[0-9]+(T[01]G[01])?(Data|Base|Pairs|Final|P[0-9][0-9])V1	4656	3	2	linter.unusedSimpArgs	TTREBox.BoxK0J344P09V1 TTREBox.BoxK2J332T1G1FinalV1	by lot
+boxes-at-a-corner-all-solutions	TTRG2\.BandX\.Box[A-Za-z0-9]+V1	12544	3	2	linter.unusedSimpArgs	TTRG2.BandX.BoxX6u695w1P06V1 TTRG2.BandX.BoxbX11u721w1P10V1	by lot
+boxes-at-a-corner-all-solutions	TTRLowBox\.(A|ST|TR|TT)[0-9]+(B|[DP][0-9]+)?V1	782	3	1	linter.unusedSimpArgs,linter.unusedVariables	TTRLowBox.ST00V1	by lot
+boxes-at-a-corner-all-solutions	TTRN108\.N[0-9]+(Bp|Glue|All|[DP][0-9]+)V1	294	3	2	linter.unusedSimpArgs	TTRN108.N0713P06V1 TTRN108.N1713P08V1	by lot
+boxes-beside-an-edge-all-solutions	C1XBox\.Box[A-Z0-9]+FinalV1	1134	3	3	linter.unusedSimpArgs	C1XBox.BoxDPE7S8FinalV1 C1XBox.BoxMT7H10FinalV1	by lot
+boxes-beside-an-edge-all-solutions	C1XBox\.Box[A-Z0-9]+P[0-9][0-9]V1	13608	3	3	linter.unusedSimpArgs	C1XBox.BoxDPA36R8P11V1 C1XBox.BoxMT3Z236P09V1	by lot
+boxes-beside-an-edge-bodies-exchanged	TTRMirB\.Box[NV][0-9]+H[0-9]+T[0-9]+W[0-9]+FinalV1	235	3	3	linter.unusedSimpArgs	TTRMirB.BoxN2448H816T4448W32FinalV1 TTRMirB.BoxN816H816T4544W64FinalV1	by lot
+boxes-beside-an-edge-bodies-exchanged	TTRMirB\.Box[NV][0-9]+H[0-9]+T[0-9]+W[0-9]+P[0-9][0-9]V1	2820	3	3	linter.unusedSimpArgs	TTRMirB.BoxN2448H816T4448W32P02V1 TTRMirB.BoxN816H816T4544W64P06V1	by lot
+boxes-beside-an-edge-y-below-one	NPC0XYB\.Box[A-Z0-9]+FinalV1	293	3	3	linter.unusedSimpArgs	NPC0XYB.BoxB64H64T3520W64FinalV1 NPC0XYB.BoxC1E5T2144FinalV1	by lot
+boxes-beside-an-edge-y-below-one	NPC0XYB\.Box[A-Z0-9]+P[0-9][0-9]V1	3516	3	3	linter.unusedSimpArgs	NPC0XYB.BoxB64H64T3520W64P02V1 NPC0XYB.BoxC1E5T2336P03V1	by lot
+boxes-by-sizes-third-part	list:names/pieces.txt.xz	6290	3	1	linter.unreachableTactic,linter.unusedTactic	SMSF074.G0003	by lot
+boxes-by-sizes-third-part	list:names/whole.txt.xz	14501	3	1	linter.unreachableTactic,linter.unusedTactic	SMSWD187.G0013	by lot
+boxes-closed-by-coded-trees-corner-charts	list:names/definitions-and-links.txt.xz	306	3	3	linter.unnecessarySeqFocus,linter.unusedTactic,linter.unusedVariables	G4HCL.DomKGt G4HCL.G0KCWdoBfRegionR59	by lot
+boxes-cut-into-leaves-printed-from-trees	list:names/rest.zst	38	3	1	linter.unusedVariables	C167FN.C57MainGtV1	by lot
+boxes-cut-into-leaves-printed-from-trees	list:names/trees.zst	2368	3	2	linter.unusedVariables	C167FN.TTR.TTRSASaEoc055V1 C167FN.TTR.TTRTK181V1	by lot
+boxes-cut-into-leaves-printed-from-trees	list:names/unions.zst	2037	3	2	linter.unusedVariables	C167FN.TTR.TTRCore5RC005V2 C167FN.TTR.TTRE4V6SaKC072V1	by lot
+boxes-near-a-root-with-up-to-120-classes	NRL1B\.[A-Za-z0-9]+\.[A-Za-z0-9]+\.R[12]\.[A-Z][A-Za-z0-9]+	47255	3	3	linter.unreachableTactic,linter.unusedTactic	NRL1B.MfsJ.B7o32x55o128x15o64x1o32x1o128x1o64xr2xaQ647318cc.R2.RS9831d4a6F38092561 NRL1B.MfsJE.B5o32x33o128x43o64x1o32x1o128x1o64xr1xaQ35a88f02.R1.S3b7000cb	by lot
+boxes-of-the-low-corner	PieceB1\.P1C\d{4}	1115	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedTactic	PieceB1.P1C0290 PieceB1.P1C0539	by lot
+boxes-of-the-low-corner	PieceB1\.P1S\d{4}	128	3	2	linter.unusedVariables	PieceB1.P1S0022 PieceB1.P1S0090	by lot
+boxes-of-the-low-corner	PieceB1\.P2[CL]?(SB\d{3}|S\d\d)_(11|1w|w1|ww|ww2)	105	3	3	linter.unusedVariables	PieceB1.P2S02_w1 PieceB1.P2S05_ww	by lot
+boxes-of-the-low-corner	PieceB1\.P2[CL]?C\d{3,}_(11|1w|w1|ww|ww2)	3857	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	PieceB1.P2C1113_w1 PieceB1.P2C1979_w1	by lot
+boxes-on-fold-rows	FPK\.C\.R(?!986400$)[0-9]+b?	753	3	3	linter.dupNamespace	FPK.C.R940043 FPK.C.R940092	by lot
+boxes-that-hold-a-pair-of-solutions	list:names/kit.txt.xz	61	3	3	linter.unusedSimpArgs	PZPB.DoubleV1 PZPB.LinkJ1P0V3	by lot
+boxes-with-a-tight-light-pair	KSL3K\.L\.[A-Za-z0-9]+	11400	3	2	linter.unusedSimpArgs	KSL3K.L.KS59f0004lC0007 KSL3K.L.KS62f0000lC0022	by lot
+boxes-with-open-classes	PMSLAB\.\w+?(?:Li|Ch)[0-9]+V1	3113	3	3	linter.unreachableTactic,linter.unusedTactic	PMSLAB.E2A_PW_bA_L06Li1V1 PMSLAB.E2A_QW_bA_L08Li0V1	by lot
+boxes-with-open-classes	PMSLAB\.\w+?FV1	197	3	3	linter.unreachableTactic,linter.unusedTactic	PMSLAB.E2A_PW_bA_L09FV1 PMSLAB.E2A_QW_bB_L08FV1	by lot
+boxes-with-open-classes	PMSLAB\.\w+?Fr[0-9]+_[0-9]+V1	2433	3	3	linter.unreachableTactic,linter.unusedTactic	PMSLAB.N14_QW_d1_7o8_3o4_wU11Fr1_30V1 PMSLAB.QW_d1_1o2_3o4Fr1_16V1	by lot
+boxes-with-open-classes	PMSLAB\.\w+?Ro[0-9]+V1	656	3	3	linter.unreachableTactic,linter.unusedTactic	PMSLAB.E2A_PW_bA_U11Ro101V1 PMSLAB.N14_PW_d1_7o8_5o8_wU12Ro98V1	by lot
+boxes-with-up-to-120-tubes-short-files	list:names/boxes.zst	36206	3	1	linter.unreachableTactic,linter.unusedTactic	NPBS3C.CREM_RK2a_q2_b3_c2R2V1	by lot
+cell-40-box-files-printed-from-forms	K40R3B1\..+	44341	3	1	linter.dupNamespace	K40R3B1.mm6_61_16_1_q3_b534_29_6_12_s11	by lot
+cell-40-box-files-printed-from-forms	K40R3Q1\..+	5146	3	2	linter.dupNamespace	K40R3Q1.pm6_62_13_0_q3_b323_6_1_6_s7 K40R3Q1.pm6_62_13_0_q3_b534_23_1_11_s16	by lot
+cell-40-box-files-printed-from-forms	K40S3B1\..+	21440	3	2	linter.dupNamespace	K40S3B1.mm6_63_25_1_q0_b112_0_1_0_s19 K40S3B1.pm6_63_24_0_q0_b112_1_0_2_s7	by lot
+cell-40-box-files-printed-from-forms	K40S4Q1\..+	62070	3	3	linter.dupNamespace	K40S4Q1.pm6_61_8_24_q3_b112_1_0_3_s19 K40S4Q1.pm_31_4_13_q3_b222_2_1_2_s15	by lot
+cell-40-box-files-printed-from-forms	K40S4Y\..+	1603	3	1	linter.dupNamespace	K40S4Y.mp_31_12_1_q2	by lot
+cell-40-box-files-printed-from-forms	K40S5Q1\..+	1572	3	2	linter.dupNamespace	K40S5Q1.pm6_63_10_1_q1_b222_2_0_0_s14 K40S5Q1.pm6_63_8_1_q1_b222_2_3_3_s8	by lot
+cell-40-box-files-printed-from-forms	list:names/07-k40sf.txt.xz	13479	3	1	linter.dupNamespace	K40SF.D.Vpm_6_43_8_39_Um0_0_8_175_9_78	by lot
+cell-40-box-files-printed-from-forms	list:names/17-k40se.txt.xz	3929	3	2	linter.dupNamespace	K40SE.EX.Ummp_31_7_l7_127_9_124_x127x124 K40SE.EY.Uppm_31_0_c7_125_9_0	by lot
+cell-40-box-files-printed-from-forms	list:names/20-k40s4b2.txt.xz	2754	3	1	linter.dupNamespace	K40S4B2.pm_26_20_7_q3	by lot
+cell-40-box-files-printed-from-forms	list:names/21-k40lbv.txt.xz	2211	3	1	linter.dupNamespace	K40LBV.CX.pm_m_U_6_62_4_2_8_7	by lot
+cell-40-box-files-printed-from-forms	list:names/22-k40s3b2.txt.xz	2011	3	1	linter.dupNamespace	K40S3B2.mm6_63_24_1_q0_b112_0_0_0	by lot
+cell-40-box-files-printed-from-forms	list:names/26-k40gb.txt.xz	1500	3	1	linter.dupNamespace	K40GB.P.mp4_3_2_2_1_0	by lot
+cell-40-box-files-printed-from-forms	list:names/39-k40s12j.txt.xz	177	3	1	linter.dupNamespace	K40S12J.mp_31_26_s0	by lot
+cell-40-box-files-printed-from-forms	list:names/57-k40s4r2.txt.xz	16	3	1	linter.dupNamespace	K40S4R2.pm6_62_10_1_q3	by lot
+cell-40-box-files-printed-from-forms	list:names/62-k40s4a2.txt.xz	4	3	2	linter.dupNamespace	K40S4A2.pm_26_13_8_q3 K40S4A2.pm_28_15_11_q3	by lot
+cells-and-box-trees-input-33	(FGRVCHART1\.(S2R|S2T|Z2F)\.GL|FGROUTER1\.(B3|T2C|T2R|Z2F)\.GL|FGRPN1\.ECB\.(R1MGN|S1ZGN|T2CGN)|FGRGAUGEX1\.R1M\.GN)\.[A-Za-z0-9_]+	4923	3	2	linter.style.nameCheck	FGROUTER1.T2C.GL.Z72UA244V1 FGROUTER1.T2R.GL.ZU12A374V1	by lot
+cells-and-box-trees-input-33	FGRCASC1\.T2KN2\.[A-Za-z0-9_]+	299	2	2	linter.defProp	FGRCASC1.T2KN2.F23C147 FGRCASC1.T2KN2.F23C234	by lot
+cells-and-columns-from-one-tree-each	MUX[0-9]+Top	64	1	1	linter.unusedVariables	MUX12110Top	by lot
+cells-and-pieces-one-heavy-mass	list:names/frame.xz	55	3	1	linter.unreachableTactic,linter.unusedSimpArgs,linter.unusedTactic,linter.unusedVariables	T9PH1.D3C1F.GroupNG5	by lot
+cells-four-to-a-file-input-33	FGRA833\.(?!(?:Z1DB|Z4D|U12D)\.[A-Za-z0-9_]+$).*	21	3	1	linter.unusedSimpArgs	FGRA833.Z2F.LinkZ2FV1	by lot
+cells-in-flat-charts	list:names/fwse.xz	42795	3	1	linter.style.nameCheck	FWSE.Jzwg203m1v580B0138	by lot
+cells-in-flat-charts	list:names/fwsu.xz	26413	3	1	linter.style.nameCheck	FWSU.Jzrf013m2p16397q16384B0130	by lot
+cells-junctions-groups-type-d	list:names/junctions-groups-covers.txt.zst	7626	3	2	linter.unusedSimpArgs	K4TD.KPG.Z0211A1Vc111 K4TD.KPG.Z0274A1CBVc501	by lot
+cells-of-a-ring-with-120-zeros	P1L\.ChildBL\.(?!N3G_s3o128_r1\.g_s3_a25_t9_r1__s2_1_0_3\.).+	92568	3	3	linter.unusedSimpArgs	P1L.ChildBL.N3G_s3o128_r1.g_s3_a25_t9_r1__s2_2_0_3.k2_1_1_0 P1L.ChildBL.N3G_s5o128_r1.g_s5_a19_t8_r1__s2_2_3_0.k2_3_2_1	by lot
+cells-of-a-ring-with-120-zeros	list:names/cells_with_records.list	430	3	3	linter.unusedSimpArgs	P1L.ChildB.N3G_s3o256_r1.g_s1h_a19_t8_r1__s2_0_2_3 P1L.ChildB.N3G_s3o256_r1.g_s1h_a20_t6_r1__s2_2_1_3	by lot
+cells-of-one-solution-on-two-charts-and-slabs	E1WC\.(?:S2E0V1|S2E1V1|S2FK|S2G2V1|S2G3V1|S2GL|V3AlgV1|V6CellV1|V6LinkV1|V6MapV1|V6RegV1|V6SV1|V6SV1K|V9AlgV1|V9BridgeV1|V9CellV1|V9LinkV1|V9MapV1|V9RegV1)	19	3	3	linter.unusedSectionVars,linter.unusedSimpArgs,linter.unusedTactic,linter.unusedVariables	E1WC.V3AlgV1 E1WC.V6RegV1	by lot
+cells-of-the-far-part-with-light-records	NPAST1\.V4N\.[A-Za-z0-9]+\.[A-Za-z0-9]+\.B[0-9]+	3992	3	2	linter.unreachableTactic,linter.unusedTactic	NPAST1.V4N.FmK115.P208W0.B3 NPAST1.V4N.FpK115.P405W0.B1	by lot
+cells-of-the-far-part-with-light-records	NPAST2\.V4N\.[A-Za-z0-9]+\.[A-Za-z0-9]+\.P[0-9]+	565	3	1	linter.unreachableTactic,linter.unusedTactic	NPAST2.V4N.RLFmK113.P503.P0	by lot
+cells-of-the-mass-ratios-second-part	list:names/cells.xz	495850	3	1	linter.style.nameCheck	FWSG.Jzzc114iev5B0060	by lot
+cells-where-two-solutions-meet	F2FB\.(?:C1\..*|Cell\..*|QEval|RawDvd|TileWC)	17	3	2	linter.unreachableTactic,linter.unusedSimpArgs,linter.unusedTactic	F2FB.C1.mx1.R2_72App_ep.Rel F2FB.QEval	by lot
+cells-written-from-box-and-system	S0Lh3Asm5\..*	4313	3	2	linter.unusedVariables	S0Lh3Asm5.PCC.S5pPIZ.P0corepPIxS6m13J90 S0Lh3Asm5.PCC.S5pPIZ.P0corepPIxS6m8J83	by lot
+census-of-four-quadratic-equations-along-curves	CN1CAP\.[A-Za-z0-9_]+\.C(11|1w|w1|ww|ww2)\.L[0-9]+	16762	3	3	linter.unusedSimpArgs	CN1CAP.PZP011S08.Cw1.L3 CN1CAP.PZP058S01c0062.Cww.L0	by lot
+census-of-four-quadratic-equations-over-root-cells	RWKB4T\.(QE1|QE1F|QE1G|QE1K|QE2)\.R[0-9]+_[0-9]+_[0-9]+\.C(11|1w|w1|ww|ww2)\.L[01]*	262025	3	1	linter.unusedSimpArgs	RWKB4T.QE1K.R5_12_23.Cww.L111101100011	by lot
+census-of-four-quadratic-equations-over-root-cells	RWKB4T\.Q[A-Z0-9]+\.R[0-9]+_[0-9]+_[0-9]+\.K[0-9]+	82901	3	2	linter.unusedSimpArgs	RWKB4T.QE4.R10_12_62.K2 RWKB4T.QEBW3F2F.R86_0_0.K242	by lot
+certificates-of-one-solution-in-scaled-charts	B0SC\.(?:X1Side.*|E1C\..*|[A-Za-z0-9]*V\d+|LinkK\d+)	335	3	3	linter.unusedSimpArgs	B0SC.X1Side.deliver_X1xb0sX1s55r96_xc1RW_k1 B0SC.X1Side.deliver_X1xb0sX1s59r95_xc1RW_k0	by lot
+certificates-of-one-solution-in-scaled-charts	B0SC\.VT[GJ]3\..*	275	3	3	linter.unusedSimpArgs	B0SC.VTJ3.S68R23P0 B0SC.VTJ3.S69R43P1	by lot
+certified-cells-of-further-families	list:names/ABnC.zst	322	3	3	linter.unreachableTactic,linter.unusedTactic	AB2C.C9333P054 AB2C.C9333P162	by lot
+certified-cells-of-further-families	list:names/CnX.zst	506	3	3	linter.unreachableTactic,linter.unusedTactic	C1819X.C8369g03q00P006 C1819X.C8369g04q11Q016	by lot
+certified-cells-of-further-families	list:names/DKWPT.zst	597	3	3	linter.unreachableTactic,linter.unusedTactic	DKWPT.C18bp83s00t029 DKWPT.C7p15s02v11_35	by lot
+certified-cells-of-further-families	list:names/KnAnP.zst	179	3	3	linter.unreachableTactic,linter.unusedTactic	K4A1P.C6213EV020bR36x276q31_n0 K4A1P.C6214E5v5k21R36x276c10_n5	by lot
+certified-cells-of-further-families	list:names/KnPnC.zst	563	3	3	linter.unreachableTactic,linter.unusedTactic	K4P2C.g3c8222_g00x00q1q0_83_222_0 K4P2C.g3c8223_g02x01q3q0_276m_1	by lot
+certified-cells-of-further-families	list:names/PnAB.zst	210	3	3	linter.unreachableTactic,linter.unusedTactic	P19AB.P19N8E129c283s011320 P19AB.P19S08P127p2300	by lot
+certified-cells-of-further-families	list:names/PnGnPB.zst	767	3	2	linter.unreachableTactic,linter.unusedTactic	P2G19PB.C08X128I138J226 P2G19PB.C61DM178Q	by lot
+certified-cells-of-further-families	list:names/PnOMPH.zst	360	3	3	linter.unreachableTactic,linter.unusedTactic	P2OMPH.C8230N3ER07_1 P2OMPH.C8230N3K0902	by lot
+certified-cells-of-further-families	list:names/PnRTnPR.zst	599	3	3	linter.unreachableTactic,linter.unusedTactic	P2RT129PR.C8218E2R1C0 P2RT129PR.C8219F5N6	by lot
+certified-cells-of-further-families	list:names/SPSnW.zst	334	3	3	linter.unreachableTactic,linter.unusedTactic	SPS56W.C8264g01x01q2q2w3E1 SPS56W.L8263g03x01q0q0b028p0	by lot
+certified-cells-of-further-families	list:names/WnPT.zst	4180	3	3	linter.unreachableTactic,linter.unusedTactic	W1PT.C6p15s03t025 W1PT.C7p15s04t006	by lot
+certified-cells-of-further-families	list:names/ZJCn.zst	965	3	3	linter.unreachableTactic,linter.unusedTactic	ZJC57.ZR257k88x2064y5328h16 ZJC59.ZT3m59k157x1192y7560h8	by lot
+certified-cells-of-further-families	list:names/ZJPn.zst	512	3	3	linter.unreachableTactic,linter.unusedTactic	ZJP59.ZP59x2384y15728h16 ZJP59.ZP59x2452y15596h4	by lot
+certified-cells-of-further-families	list:names/ZetaCnAB.zst	180	3	3	linter.unreachableTactic,linter.unusedTactic	ZetaC59AB.Zc59a46b166x01y01L1u00v00S0 ZetaC59AB.Zc59a46b166x06y11L1u00v00S0	by lot
+certified-cells-of-further-families	list:names/ZetaSnP.zst	189	3	3	linter.unreachableTactic,linter.unusedTactic	ZetaS65P.A2k36 ZetaS65P.C2k157	by lot
+certified-cells-of-further-families	list:names/ZnCellsn.zst	1426	3	3	linter.unusedVariables	Z0Cells1.QSH2.B00237 Z0Cells1.QSH3.B00268	by lot
+certified-cells-of-further-families	list:names/ZnPB.zst	182	3	3	linter.unreachableTactic,linter.unusedTactic	Z4PB.Q70rAx0y0y0x1x0y0x1y1p15p211 Z4PB.Wc8y1y0y0x0y1x0y0x1p15p276	by lot
+certified-cells-of-further-families	list:names/small-families-input-22.zst	5	3	3	linter.unreachableTactic,linter.unusedTactic	C1819W.C8369COLA C1819W.C8369E3L	by lot
+certified-cells-of-further-families	list:names/small-families-input-35.zst	1271	3	1	linter.unreachableTactic,linter.unusedTactic	C1819AB.C1819a83b222x02y13S0	by lot
+certified-cells-of-twenty-three-families	list:names/AB2D.zst	7176	3	3	linter.unreachableTactic,linter.unusedTactic	AB2D.L1021AB1481_22 AB2D.L1021AB2830	by lot
+certified-cells-of-twenty-three-families	list:names/C13P35B.zst	1805	3	3	linter.unreachableTactic,linter.unusedTactic	C13P35B.CER06r55x1916y4932h4 C13P35B.CER06r88x1876y5100h4	by lot
+certified-tubes-where-one-unknown-is-large	E1CF(ND|AM)\.T\..*\.Data	8263	3	3	linter.dupNamespace	E1CFAM.T.RMDC93CR007p0bbbbar1abaL26n1.Data E1CFND.T.RMDOC200q07L65v1.Data	by lot
+columns-of-boxes-in-one-file	VQ2(?:B[0-9]+[RW]?|FM)C[0-9]+k[0-9]+(?:N[0-9]+)?J[0-9]+Glue	35224	3	3	linter.unusedVariables	VQ2B5C10k3J0943Glue VQ2B6C01k1N128J02395Glue	by lot
+corner-cells-roots-tiles-and-checks	GBQ1E1C\.(C5|C5S710|C6|C8|C9)\.(H|HC|HCL|H2)(\..+)?	14586	3	1	linter.unreachableTactic,linter.unusedTactic	GBQ1E1C.C5.H.c56_h.mx3.Q72Ap_em_sp_Am	by lot
+corner-cells-roots-tiles-and-checks	GBQ1E1C\.C5\.mx[123]\..+	738	3	3	linter.unnecessarySeqFocus,linter.unusedSimpArgs,linter.unusedTactic	GBQ1E1C.C5.mx1.Q24Ad_em_sm_k0.Row3 GBQ1E1C.C5.mx1.R2_72App_ep.Row4	by lot
+cover-trees-on-4486-rectangles	^(P2G01WB?_|P2G02HR8419_|P2G03W[0-9]+Y?_|P2G04Wn_|P2G06PW[12]_|P2G07Win_|P2G12B?W_|P2G13[.]W[.]|P2G18Win_|P2G19WN?_)(?!.*_c[0-9]+(_(t8a|t8b|dp7|e5|e1|e2|e3)_s[0-9]+)?$)[A-Za-z0-9_]+$	4483	3	3	linter.unusedVariables	P2G03W27Y_c8227yaE5v4k93 P2G18Win_G8258c185x167	by lot
+cover-trees-on-rectangles-fifth-part	list:names/others.txt.zst	3907	3	1	linter.unusedVariables	K18P2.W.c10168cX129sbabaw05	by lot
+cover-trees-on-rectangles-fifth-part	list:names/rectangles.txt.zst	1583	3	3	linter.unusedVariables	C13W_c9405w116 C13W_c9406w281	by lot
+cover-trees-on-rectangles-from-cells	^H2CMXhrB3_c[0-9]+g[0-9]+x[0-9]+$	45	2	2	linter.unusedVariables	H2CMXhrB3_c6022g02x03 H2CMXhrB3_c6067g02x01	by lot
+cover-trees-on-rectangles-second-part	list:names/kept.txt.zst	790	3	1	linter.unusedVariables	H2CMXg_P2c10268L11bw	by lot
+cover-trees-on-rectangles-second-part	list:names/rectangles.txt.zst	4153	3	2	linter.unusedVariables	H2CMXhrCe_C072 H2CMXhrN4_S4hKAik35rbR0q3q3q2bk04	by lot
+cover-trees-on-rectangles-third-part	list:names/older.txt.zst	6334	3	2	linter.unusedVariables	H2C1972O_c1972sg03x02q2q3q1w P2RT129WB_b5846_015	by lot
+cover-trees-on-rectangles-third-part	list:names/rectangles.txt.zst	18312	3	2	linter.unusedVariables	C8A2Win_c8257s216L95768 P2R0WKW_c1955lm20828w4	by lot
+cover-trees-on-rectangles-with-parts	^H2CMXe3r4_c[0-9]+t[0-9]+$	59	3	3	linter.unusedVariables	H2CMXe3r4_c2122t31 H2CMXe3r4_c6121t32	by lot
+covers-and-closings-of-the-core	HVRKM\.CoreKill\.CoreP.*	1377252	3	3	linter.unreachableTactic,linter.unusedTactic	HVRKM.CoreKill.CorePBm102s011RP38pL68y79j22b1g5V9192 HVRKM.CoreKill.CorePBm403s100RP1055pL47y78j27b2g1243V9276	by lot
+crossing-leaves-near-a-root	PMVCL\.PVC[0-9ox]+V1	1343	3	3	linter.unreachableTactic,linter.unusedTactic	PMVCL.PVC1o64x41o256x59o128x1o64x1o256x1o128V1 PMVCL.PVC3o64x151o1024x213o512x1o64x1o1024x1o512V1	by lot
+crossing-leaves-near-a-root	PVF1L\.PVFB[0-9ox]+r2V1	2916	3	3	linter.unreachableTactic,linter.unusedTactic	PVF1L.PVFB17o128x93o512x129o256x1o128x1o512x1o256r2V1 PVF1L.PVFB27o128x103o512x143o256x1o128x1o512x1o256r2V1	by lot
+data-and-joins-of-columns-of-boxes	list:names/last-files.txt	142	3	3	linter.unusedVariables	VQ2GMC11k0N1J11921Glue VQ2GTC00k3N1J12447Glue	by lot
+end-pieces-computed-from-their-boxes	P1B4H1\.EPU\.[A-Za-z0-9]+_(?:Z|ZE[0-9]*)	5876	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	P1B4H1.EPU.P2S0A04233XD1_Z P1B4H1.EPU.P3NB3M00994XU2_Z	by lot
+escape-windows-first-chart	EBGTLC1\.W\.(?!(L08327R\.B03\.S09ap2|L10465R\.B1[01]\.S12wpa3|L10466R\.B13\.S12wpa3|L10496R\.B00\.S12wp1|L10503R\.B0[23]\.S12wp1)\.)L[0-9]{5}[NR]\.[BG][0-9]+\.(?!S[0-9]+(L[0-9]+)?(r[0-9]+[a-z]+[0-9]*|c[0-9]+pta?[0-9]+|c[0-9]+p[0-9]+|w[0-9]+|kzq[0-9]+cp[0-9]+|)\.)[A-Za-z0-9]+\.(S1|WM|E\.(Data|C[0-9]+|Hok2))	383587	3	1	linter.unusedSimpArgs	EBGTLC1.W.L07436N.B02.S08p1.E.Hok2	by lot
+escape-windows-first-chart-more-cells	CS1H1W1\.W\.L[0-9]{5}[NR]\.B[0-9]+\.S[0-9]+L[0-9]+p3[a-z]pa3\.(S1|WM|E\.(Data|C[0-9]+|Hok2))	27175	3	1	linter.unusedSimpArgs	CS1H1W1.W.L05890R.B11.S10L7p3fpa3.E.Hok2	by lot
+escape-windows-third-chart	S3N5F\.W\.S3\.L[0-9]{5}N\.B[0-9]+\.[A-Za-z0-9]+\.(S1|WM|E\.(Data|C[0-9]+|Hok2))	271914	3	1	linter.unusedSimpArgs	S3N5F.W.S3.L03246N.B31.S01L13B3x0zpa3.E.Hok2	by lot
+exact-products-with-number-tables	C116gX(?:\..*)?	99	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	C116gX.XPm.L17_U4	by lot
+exact-products-with-number-tables	S1Col(?:\..*)?	16	3	1	linter.unreachableTactic,linter.unusedTactic	S1Col.RealP17V2	by lot
+exclusion-trees-for-large-mu2-and-small-quotients	NSG48[KPQ][0-9]+C[0-9]+K[0-9]+(N[0-9]+)?B[0-9]+[A-Z]?Glue	4823	3	1	linter.unusedVariables	NSG48Q16C00K1B15Glue	by lot
+exclusion-trees-for-large-mu2-and-small-quotients	NSK6BSQ34J[0-9]+Glue	21896	3	3	linter.unusedVariables	NSK6BSQ34J13239Glue NSK6BSQ34J19745Glue	by lot
+exclusion-trees-in-zoom-charts-with-many-roots	list:names/joined-01.xz	69	3	3	linter.unusedVariables	GSC1Z24MainZM24pB01Glue GSC1ZMainZM12mB13Glue	by lot
+exclusion-trees-in-zoom-charts-with-many-roots	list:names/joined-02.xz	16	3	3	linter.unusedVariables	GSC1Z48U4ZM48mB00Glue GSC1Z48U4ZM48mB06Glue	by lot
+exclusion-trees-of-single-boxes	list:names/joined-base.xz	715	3	3	linter.unusedVariables	G25UbAG68 G25UeAG142	by lot
+exclusion-trees-of-single-boxes	list:names/joined-blow-up.xz	1607	3	3	linter.unusedVariables	CXCiM1152Glue CXCiM196Glue	by lot
+exclusion-trees-of-single-boxes	list:names/joined-far.xz	22373	3	3	linter.unusedVariables	CON3WpK182G83Glue P3MOpFqG2125Glue	by lot
+exclusion-trees-of-single-boxes	list:names/joined-zoom.xz	3603	3	3	linter.unusedVariables	PZS0cts35F3Glue PZS0cts56s8s12s6F0Glue	by lot
+exclusion-trees-on-boxes-in-five-parameters	(?:(?:PA0rc|PU[01]rc)[0-9]+|PA1q[0-9](?:t[0-9])?c[0-9]+(?:sc[0-9]+)*)Glue	11969	-	-	linter.unusedVariables	PA0rc0Glue PA1q0t0c0Glue	every running text: all files of the line
+exclusion-trees-on-boxes-in-five-parameters	(?:(?:PD|PV|XD|XV|MXD|MXV)[01]s[0-9]+c[0-9]+(?:x[0-9]+)?r?)Glue	87281	-	-	linter.unusedVariables	MXD0s0c0Glue MXD1s0c1008Glue	every running text: all files of the line
+exclusion-trees-on-boxes-in-five-parameters	(?:RB[46]P[01]s[0-9]+(?:[rx][0-9]+)*c[0-9]+|MUX[0-9]+x[0-9]+r*|PUDc[0-9]+|PUEc[0-9]+(?:s[0-9]+)?|TA[mp](?!Cc(?:36|44|52|60|16[048]|17[26]|18[048])Pil$)(?:Cc|Hic|Loc|LoSc)[0-9]+(?:Sc[0-9]+)?)Glue	156691	-	-	linter.unusedVariables	PUDc0Glue PUEc1055Glue	every running text: all files of the line
+exclusion-trees-on-boxes-in-five-parameters	list:names/strips-statements.xz	27568	-	-	linter.unusedVariables	B3A3a2013c11s0Glue B3A3b695c15s0Glue	every running text: all files of the line
+exclusion-trees-on-strip-charts	HLQP_q(?:h|i|ia)_[0-9]+_[0-9]+_u[01]_q[0-3]D(?:p[0-9]+)?	444	-	-	linter.unusedVariables	HLQP_qh_2_4_u1_q3D HLQP_qh_4_8_u1_q3D	every running text: 8 files of the line
+exclusion-trees-over-bulk-columns	list:names/statements-01.xz	40583	-	-	linter.unusedVariables	VQ2GMC01k1N1J21914Glue VQ2GMC10k1N1J22631Glue	every running text: all files of the line
+exclusion-trees-over-bulk-columns	list:names/trees-alone-with-a-warning-01.xz	131	-	-	linter.unusedVariables	VQ2GMC11k4N1J0825D VQ2GTC01k0N1J21482D	every running text: all files of the line
+exclusion-trees-where-mu2-u-is-small	OU0O[A-Za-z0-9]+_MG[0-9]+	483	3	3	linter.unusedVariables	OU0OEm2Y4X_MG102 OU0OEm2Y4X_MG83	by lot
+exclusion-trees-where-mu2-u-is-small	ZM[MP](hi|mid|lo)_[0-9]+(_[0-9]+)?Glue	7676	3	3	linter.unusedVariables	ZMMhi_688Glue ZMPhi_176_3Glue	by lot
+exclusion-trees-with-many-roots	list:names/statements-01.xz	869286	-	-	linter.unusedVariables	PQBb5fts229s12s11s8s12s16s14s9s12s13s12s10s10F3Glue PZB0ats48s13s10s10F3Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-02.xz	54821	-	-	linter.unusedVariables	PZF1cts13s3s10s8s10s8F0Glue WCF2OmFuG6279Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-03.xz	22938	-	-	linter.unusedVariables	FZUGmhmF1_1987Glue FZUGmhmF4_604Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-04.xz	9598	-	-	linter.unusedVariables	FZUhiFm1_243Glue FZUhiFp1_391Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-05.xz	5052	-	-	linter.unusedVariables	CXCoM1675Glue CXCoM3206Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-06.xz	2114	-	-	linter.unusedVariables	FZUlomr1_393Glue FZUlopr1_1027Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-07.xz	2055	-	-	linter.unusedVariables	CmhB1aZpS2G1235Glue CmhB1aZpS2G248Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-08.xz	1607	-	-	linter.unusedVariables	CmhB2ZZmF1G340Glue CmhB2ZZpF1G403Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-09.xz	42	-	-	linter.unusedVariables	CmhB2OmF1G16Glue CmhB2OmF1G9Glue	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-of-many-01.xz	9649	-	-	linter.unusedVariables	SQR1HiGgk8_140 SQR1HiGshxp_485	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/statements-of-many-02.xz	2034	-	-	linter.unusedVariables	SQR1LoGlor_77 SQR1LoGsellor_687	every running text: all files of the line
+exclusion-trees-with-many-roots	list:names/trees-with-statements-01.xz	8321	-	-	linter.unusedVariables	CmhB1aZZmH3502G34 CmhB1aZmMXG1570	every running text: all files of the line
+facts-on-pieces-of-tubes	list:names/general-neutral-head.xz	4	3	1	linter.unusedVariables	C143PZH.T120PolyV1	by lot
+facts-on-pieces-of-tubes	list:names/joins-of-regions.xz	98	3	1	linter.unusedTactic	C143ONRA.Esc3aChartIIKillV1	by lot
+far-records-from-box-and-root	NPAMMF1\.V4N\.[A-Za-z0-9]+\.P[0-9A-Za-z]+\.P[0-9]+	168	3	2	linter.unreachableTactic,linter.unusedTactic	NPAMMF1.V4N.FpK109.P002.P0 NPAMMF1.V4N.FpK112.P609.P0	by lot
+five-class-certificates-from-boxes	(R1P|R1PFar|R1PMid|R1PSub|R1PSub2|R1PSub2b|R1PSub3A1|R1PSub3B1|R1PSub3E|R1PSub3S|R1W2|R1W2Far)\.T[0-9]+\.C[0-9]+	81189	3	3	linter.unusedSimpArgs	R1P.T01104.C6 R1PMid.T00093.C35	by lot
+five-class-certificates-from-boxes	(R1R3|R1R3Far|R1R3Sub|R1R3WW2)\.T[0-9A-Z]+\.C[0-9]+	3336	3	3	linter.unusedSimpArgs	R1R3.T000002.C75 R1R3Far.T000027.C22	by lot
+five-class-certificates-from-boxes	R1EW1\.GF\.[A-Za-z0-9]+_Z	9638	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	R1EW1.GF.P3NB3M04337XU1GYB3a_Z	by lot
+joined-records-close-pairs-all	FC1OBL\..*	5903	3	3	linter.unusedSimpArgs	FC1OBL.Gc38_39_b0_psg_tl3182_g0 FC1OBL.Gc48_49_b0_left_lft_tl422_g0	by lot
+joined-records-close-pairs-all	FC1OCS\..*	4991	3	3	linter.unusedSimpArgs	FC1OCS.Gc25_27_b0_v7_tl1429_g0 FC1OCS.Gc45_45_b0_r29x29_fb2_tl141_g0	by lot
+joined-records-close-pairs-all	FC1RPG\..*	132353	3	3	linter.unusedSimpArgs	FC1RPG.NAA.Gc38_39_b0_left_i3cr_v92_s2tp_c1_tl235_g0 FC1RPG.RLD003A.Gc41_42_b0_s2d2b_tl8023_g0	by lot
+joined-tubes-over-exact-masses	EQTP\..*	2779	3	1	linter.unusedTactic	EQTP.EQN6z300402P	by lot
+joins-of-boxes-with-up-to-120-tubes	list:names/further-files-of-boxes.zst	2930	3	1	linter.unreachableTactic,linter.unusedTactic	NPBS3C.CW_128_1o4_512_g2_8R1V1	by lot
+joins-of-boxes-with-up-to-120-tubes	list:names/joined-boxes.zst	16523	3	3	linter.unreachableTactic,linter.unusedTactic	NRL1.J3.B1o128x47o512x51o64x1o128x1o512x1o64.R1.E1o128x47o512x51o64x1o128x1o512x1o64 NRL1.KJL.B45o128x237o512x11o64x1o128x1o512x1o64xskip.R1.E11o32x59o128x1719o4096x1o32x1o128x55o4096xx3	by lot
+joins-of-cover-trees-and-windows	list:names/joins-02.xz	13612	-	-	linter.unusedVariables	Kc0BP000R0Glue Kc0BP000R1Glue	every running text: 49 files of the line
+kills-of-leaves-without-real-masses	list:names/files.txt.zst	9978	3	3	linter.unreachableTactic,linter.unusedTactic	RT0A.Sg.K.mx1b5t5.Ap_mx1c6devep1sep1sdp1_cec50ea8_p17 RT0A.Sg.K.mx2b6t10.Pp_mx2c3ep1_807b51f1_f_p9	by lot
+kills-of-tight-boxes-in-two-charts	SCE1\..*	25519	3	1	linter.unusedVariables	SCE1.Rec.S2.L04931	by lot
+krawczyk-certificates-from-boxes-and-starts	CLEBW1B\.MK[0-9A-Z]\.P\.c[0-9]+_k[0-9]_r[0-9]+_[0-9a-f]+_[0-9a-f]+_q[0-9]+	9779	3	3	linter.unreachableTactic,linter.unusedTactic	CLEBW1B.MK3.P.c325_k2_r151_78291379_5fdc23b7_q49 CLEBW1B.MK7.P.c285_k1_r180_3dde8ec3_5f4b4b40_q36	by lot
+leaves-fold-strips	RCF1W4c\d{5}K\d\d	11295	3	3	linter.unusedSimpArgs	RCF1W4c00523K05 RCF1W4c01085K00	by lot
+leaves-fold-strips	RCF1W4m\d{5}K\d\d	283	3	3	linter.unusedSimpArgs	RCF1W4m00001K75 RCF1W4m00003K24	by lot
+leaves-fold-strips	RCF1W4q\d{5}K\d\d	7433	3	3	linter.unusedSimpArgs	RCF1W4q03561K00 RCF1W4q03958K01	by lot
+leaves-fold-strips	RCF3W4h\d{5}L\d\d	34620	3	3	linter.unusedSimpArgs	RCF3W4h00176L05 RCF3W4h00520L12	by lot
+leaves-in-the-corner-charts	NPGC1L\.(?!\w+(?:RecV1|Ch\d+V1|Sep\d+V1)$)Lf\w+V1	5364	3	3	linter.unreachableTactic,linter.unusedTactic	NPGC1L.LfEM4MMXL_f44_0_0_0p0p0p0p0p1_r1V1 NPGC1L.LfES4MMA_r0_4_5_r1V1	by lot
+leaves-with-120-tubes	SPSP2\.D3PTMV[CW][a-z]\d+R1JV1	1860	3	3	linter.unreachableTactic,linter.unusedTactic	SPSP2.D3PTMVCc160R1JV1 SPSP2.D3PTMVCc669R1JV1	by lot
+leaves-with-120-tubes	SPSP3\.B(T|MT|MQ)m\w+R[12]b?V1	1667	3	3	linter.unreachableTactic,linter.unusedTactic	SPSP3.BMQm3o8_1o2_h0_1o2_t1o4_5o16R2V1 SPSP3.BMTm53o64_107o128_h1o4_3o8_t3o128_1o32_R12R2V1	by lot
+leaves-with-forms-of-first-and-second-order	HD45\.P\.R[0-9]+Ref[0-9]+|CNT\.R[0-9]+\.Ref[0-9]+	2683	3	3	linter.dupNamespace	HD45.P.R02797Ref0 HD45.P.R06156Ref0	by lot
+lifts-rays-and-corners	REPOSL1\.(COR|CORC|CORP)\..*	630	3	2	linter.unnecessarySeqFocus,linter.unusedTactic	REPOSL1.COR.S2.R18117S052	by lot
+lifts-rays-and-corners	REPOSL1\.(RAYR|RAYRJ21|SM|SMZ1)\..*	935	3	1	linter.unusedVariables	REPOSL1.SM.L106	by lot
+lifts-rays-and-corners	REPOSL1\.CORG\.[A-Za-z0-9]+\.A	2478	3	3	linter.unusedSimpArgs	REPOSL1.CORG.Grw100846.A REPOSL1.CORG.Grw200747.A	by lot
+lifts-rays-and-corners	REPOSL1\.CORG\.[A-Za-z0-9]+\.S	2478	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	REPOSL1.CORG.Grw100852.S REPOSL1.CORG.Grw200935.S	by lot
+lifts-rays-and-corners	REPOSL1\.RL\.(?!N[A-Z]+[0-9]).*	11985	3	3	linter.unusedVariables	REPOSL1.RL.D00318 REPOSL1.RL.F02773	by lot
+lifts-rays-and-corners	S1BHMU\.(PairHv|SideHvA)\..*	960	3	1	linter.unusedSimpArgs	S1BHMU.SideHvA.T272_97	by lot
+lifts-rays-and-corners	S1BHMU\.SideL\..*	87	3	3	linter.unusedSimpArgs,linter.unusedVariables	S1BHMU.SideL.T190_96 S1BHMU.SideL.T217_102	by lot
+links-along-common-sides	DKWELLB\.\S+	8	3	3	linter.unusedSimpArgs	DKWELLB.clWTo121bL0_WTo123bL0_d3 DKWELLB.dc9906WTo279_c9906WTo281_d2	by lot
+links-of-own-root-records	N3BOwnL\..+	22699	3	1	linter.style.nameCheck	N3BOwnL.N3B_s31o128_r2_005.s31o128_r2_b43662	by lot
+near-cells-from-box-and-root	NPAMM1\.V4N\.F[mp]K[0-9]+\.P[0-9]+\.B[0-9]+	42	1	1	linter.unreachableTactic,linter.unusedTactic	NPAMM1.V4N.FpK54.P608.B9	by lot
+near-pair-leaves	NKW[23]\.(?:KWT\.(?:PM|MP)(?!m[rf]B)[A-Za-z0-9]*?[BX][0-9m][0-9omx]*r[12]\.R[12](?:Ch)?V1|P\.(?:PM|MP)(?!m[rf]B)[A-Za-z0-9]*?[BX][0-9m][0-9omx]*r[12]V1)	210747	3	1	linter.unreachableTactic,linter.unusedTactic	NKW2.P.PMncB21o64x497o1024x393o512x1o64x1o1024x1o512r2V1	by lot
+near-root-leaves-own-boxes	list:names/whole-piece.txt.xz	23487	3	3	linter.unreachableTactic,linter.unusedTactic	NKW2.P.MPmrB21o64x123o256x29o64x1o64x1o256x1o64r2V1 NKW2.P.PMmrB11o64x485o2048x101o256x1o64x1o2048x1o256r1V1	by lot
+near-root-partner-leaves	NPGPMJ\.MkJ.*	22226	3	3	linter.unreachableTactic,linter.unusedTactic	NPGPMJ.MkJC11o32x51o128x5o32x1o32x1o128x1o32r1E1723o4096x51o4096 NPGPMJ.MkJS215o128x53o512x11o128x1o128x1o512x1o128r1E2399o8192x55o4096	by lot
+near-root-partner-leaves	NPGPMJ\.MkWP.*	2549	3	3	linter.unreachableTactic,linter.unusedTactic	NPGPMJ.MkWP5o32x59o128x3o32x1o32x1o128x1o32r2E19o64x1o64 NPGPMJ.MkWPK223o64x441o1024x1o64x1o64x1o1024x1o64r2E403o4096x31o4096	by lot
+near-root-partner-leaves	NPKPMJ\.WB.*	3574	3	3	linter.unreachableTactic,linter.unusedTactic	NPKPMJ.WB19o64x57o128x1o32x1o64x1o128x1o32r2E29o256x1o256 NPKPMJ.WB21o64x55o128x1o32x1o64x1o128x1o32r2E19o256x1o256	by lot
+one-zero-boxes-in-layer-charts	Q49L\.Z[0-9]+[he]Disc[A-Z]+	56	3	2	linter.unreachableTactic,linter.unusedTactic	Q49L.Z0118eDiscJ Q49L.Z0592eDiscJ	by lot
+one-zero-cells-on-six-charts	list:names/cells.txt.zst	19409	3	1	linter.unusedVariables	T9BTM.C.T9QS55cb34xb2a1b1b2b1b2a1b0a1b2C	by lot
+own-root-records-of-the-neck-cells	N3BOwnR\.N3B_.+	14030	3	3	linter.unusedSimpArgs	N3BOwnR.N3B_s17o128_r2_009.s17o128_r2_b44435.q6 N3BOwnR.N3B_s21o128_r3_013.s21o128_r3_b45328	by lot
+packed-certificates-of-the-inner-corner	EQCZ\.TEv\.[A-Za-z0-9]+	104	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedSimpArgs,linter.unusedTactic	EQCZ.TEv.CV3M3UPLSDcv0 EQCZ.TEv.HP2M3Tcv0	by lot
+packed-certificates-of-the-inner-corner	EQCZ\.TMD\.[A-Za-z0-9]+	139	3	2	linter.unusedVariables	EQCZ.TMD.CV3M3UPLSDcv0 EQCZ.TMD.L0CM2TCOLLcv4	by lot
+pair-boxes-tubes-and-stitches	P2OW2PB\..*	1109	3	3	linter.unreachableTactic,linter.unusedTactic	P2OW2PB.C8366PVN214 P2OW2PB.C9330D1N38	by lot
+pair-boxes-tubes-and-stitches	P2RT129PH\..*	1230	3	2	linter.unreachableTactic,linter.unusedTactic	P2RT129PH.N2EL02_25 P2RT129PH.N2T0308	by lot
+pair-boxes-tubes-and-stitches	SPS56L\..*	15219	3	3	linter.unreachableTactic,linter.unusedTactic	SPS56L.L8263g03x02q3q1a0003132p1 SPS56L.L8263g03x02q3q1a3022331021p0	by lot
+pair-tubes-saved-numbers	list:names/pair-kit.zst	23	3	1	linter.unusedSimpArgs	R0PK.Ev2M3V1	by lot
+pairs-of-solutions-at-a-fold-near-a-vanishing-mass	^KLiftMK1b\.S0F\.R[0-9]x[0-9A-Za-z]+$	2941	3	3	linter.defProp	KLiftMK1b.S0F.R1xN1xc074x077xX524f71e7d3cb KLiftMK1b.S0F.R2x26xc108x111xX48af487f05af	by lot
+pairs-of-solutions-one-box	(?!N3BW\.(?:WNORM[QCM]?|W)c(?:726(?:89Oa03S06s1v0|90Oa03S06s1v1)|C(?:1(?:0(?:41Oa11S42hlhuwue(?:0e(?:0|1)|1e0v0)|68Oa17S16hluwmmv(?:0e(?:0s(?:0|1)|1s(?:0|1))|1s(?:0e(?:0v(?:0|1s1)|1v(?:0|1s1))|1e(?:0v(?:0|1)|1v(?:0|1)))))|9470Oa18S45h(?:huu(?:m(?:m|n)|nm)|luumm))|297Oa05Oa12hlwunmv0|4(?:11Oa11S17lhuu(?:mm|nmv(?:0|1))|72O(?:03S46hhuu(?:mns0v(?:0|1)|n(?:ms0v(?:0|1)|ns0v1))|a05Oa12lhuwmms(?:0v(?:0v(?:0s0e(?:0|1)|1s(?:0e(?:0|1)|1))|1v(?:0s(?:0e(?:0|1)|1)|1s(?:0|1)))|1v(?:0v1|1v(?:0|1)))))|649Oa18S45(?:hluwnn|l(?:hu(?:u(?:m(?:m|n)|n(?:m|n))|w(?:m(?:m|n)|n(?:m|n)))|lu(?:um(?:m|n)|wm(?:m|n))))|7(?:2(?:089Oa04S09hh(?:hwwwe0v0s1e1v1|wwmms(?:0v(?:0s1|1v(?:0s1|1))|1v1v(?:0s0|1s0v(?:0|1))))|2(?:49Oa0(?:4S09hhwwn(?:mv1s0s0|nv(?:0s0s1|1s0))|7S09hlwunms1v1s1)|57Oa06S11hhuu(?:mms0v1|nms1v1s0))|4(?:02Oa06S11hhhhuwv0e0v0e1|18Oa06S11hhh(?:hwuv1v0s0|lwuv(?:0v1s0|1v0s0)))|6(?:18Oa04S01hluu|55Oa11S42llwwn(?:m|n))|770Oa06S11lluwnms0v0)|57Oa17S44lluwnnv(?:0s0v(?:0e1s1|1e1)|1s(?:0|1v1)))|870Oa11S44hhhuwe(?:0v0e1|1v(?:0|1e(?:0v(?:0|1)|1)))|94317O03S46lh(?:lwumv0|w(?:u(?:m(?:ms1v0|ns1v0)|n(?:mv0s(?:0|1)|nv0s(?:0|1)))|wuns0s(?:0|1v0))))|E(?:08V(?:03s15Oa09S42mlmul|13s14Oa19S47hnv1e0s1v1)|10V29s16Oa18S47hwns1v1q)|P(?:1(?:056S17S42hlwumns0|183Oa03S08v1s(?:0|1)|312Oa03S08v0s1v0|7533O04S46l(?:hllwwmv(?:0e(?:0v(?:0|1)|1v(?:0|1e(?:0|1)))|1v0e(?:0s(?:0v(?:0|1)|1v0)|1s0v(?:0|1)))|l(?:hhwwv(?:0e(?:0e(?:0|1)|1e0v1)|1e(?:0v(?:0e(?:0|1s(?:0|1))|1e(?:0s(?:0|1)|1s0))|1v0e0s0))|wwnns0v(?:0|1))))|473O07S47hhuwmms1v1|593Oa14S31hhhhuuu|6(?:33O0(?:4S46hhuummv1s0|7S47hhuwmms0)|70Oa18S47lh(?:lwum|wunm))|881Oa11S43lhuwmnv1|9433(?:3O04S43lhww(?:m(?:ms(?:0s1v0v1|1v(?:0s(?:0v1|1)|1))|ns(?:0s1v0v1|1v(?:0s(?:0v1|1)|1)))|n(?:ms1v(?:0s0|1)|ns1v(?:0|1)))|4S4(?:2S47lhl(?:huwe(?:0v(?:0|1e(?:0v0|1v0))|1v(?:0|1e(?:0v0|1)))|luwue1e0)|3S46lhlhuue1e1)))|QE19V241Oa03S36mhwhhwmh)(?:K|RS|RA|RB[012]|R|T|PT|IQ|POS[QCM]?|B[MQCN])?$)N3BW\.Wc[A-Za-z0-9]*[a-z0-9W]IQ	80322	3	3	linter.unreachableTactic,linter.unusedTactic	N3BW.WcC72795S22S45lwIQ N3BW.WcE09V20s16Oa17S42mlulnwhIQ	by lot
+paths-of-the-second-system	RCC147A\.(E2p|M2|N2p|O2p|Q2p)_r[0-9]+\.(TubeData|PathC)	1576	3	2	linter.unreachableTactic,linter.unusedTactic	RCC147A.O2p_r172.PathC RCC147A.Q2p_r192.PathC	by lot
+pieces-of-cells-contacts-and-kills	list:names/cover.xz	334	3	2	linter.unusedVariables	T9PH2.C01C2Z.O0094c01C2AcvP1C6 T9PH2.C01C2Z.O0423c01C2n6C0	by lot
+pieces-of-cells-contacts-and-kills	list:names/piece-t13.xz	359	3	2	linter.unusedVariables	T9PH2.CB.T13baLV.T13O0433ba0L T9PH2.CB.T13sLV.T13Z1322p4aleL	by lot
+pieces-of-cells-contacts-and-kills	list:names/piece.xz	3861	3	2	linter.unusedVariables	T9PH2.CB.BL4R0KVYV.O0254KYbfk02 T9PH2.CB.CR0KV.Y16GO1430Y	by lot
+pieces-of-cells-contacts-and-kills	list:names/touch-stored-comment.xz	16927	3	2	linter.unusedVariables	T9PH2.CB.CpBcZ.O0737pBcnLJ14 T9PH2.CB.CpBwZ.O0916pBwYxJ1	by lot
+pieces-that-follow-a-solution-over-discs	C3ARIBH1\.HF(?![A-Za-z0-9]*V\d+$).*	10073	3	3	linter.unusedVariables	C3ARIBH1.HFINTw3k3a.C402 C3ARIBH1.HFOKGw3Sa.C52	by lot
+plain-boxes-with-partner-boxes	N3BTW\.PJ\.WB[0-9mox]+w?r[12]E[0-9mox]+	3428	3	3	linter.unreachableTactic,linter.unusedTactic	N3BTW.PJ.WB19o64x135o256x1o64x1o64x1o256x1o64r1E17o256x1o256 N3BTW.PJ.WB3o32x139o256x1o64x1o32x1o256x1o64r1E15o256x1o256	by lot
+records-in-two-other-charts	N3BOwnUA\..+	3412	3	1	linter.style.nameCheck	N3BOwnUA.N3B_s21o128_r1_008.s21o128_r1_b44370	by lot
+records-of-parts-of-the-neck-boxes	N3BChildB\..+	13944	3	3	linter.unusedSimpArgs	N3BChildB.N3B_s19o128_r2_007.s19o128_r2_b44116 N3BChildB.N3B_s25o128_r2_014.s25o128_r2_b45508	by lot
+records-of-parts-of-the-neck-boxes	N3BOwnMB\..+	10379	3	3	linter.unusedSimpArgs	N3BOwnMB.N3B_s19o128_r1_010.s19o128_r1_b44743 N3BOwnMB.N3B_s25o128_r2_000.s25o128_r2_b42570	by lot
+records-of-parts-of-the-neck-boxes	NPCG2ChildB\..+	5641	3	3	linter.unusedSimpArgs	NPCG2ChildB.N3C12_s119o512_r1_002.s119o512_r1_g00212 NPCG2ChildB.N3C12_s69o512_r1_005.s69o512_r1_g00522	by lot
+records-of-parts-of-the-neck-boxes	NPCG2Recs\..+	10598	3	3	linter.unusedSimpArgs	NPCG2Recs.N3C12_s119o512_r1_004.s119o512_r1_g00408 NPCG2Recs.N3C12_s129o512_r2_009.s129o512_r2_g00953	by lot
+records-on-two-parameter-boxes	PPAC\.P(?!080|081|084)[0-9]{3}[FN][0-9](?:S[0-9]{2})?PairK	2804	3	3	linter.unusedSimpArgs	PPAC.P022F7S11PairK PPAC.P142F8S03PairK	by lot
+regions-of-tip-cells	T9KFE\.Tip(?!B7EW|B7NUW|Cell|Link|Param|Pair|Hp)[A-Za-z0-9]+W[A-Za-z0-9]+	105930	3	1	linter.unusedVariables	T9KFE.TipN7RWZ1372BRm122	by lot
+repaired-cells-wall-cells-and-lower-far-roots	NPRLF1\.KillXFPS6.*	2	1	1	linter.unusedSimpArgs,linter.unusedTactic	NPRLF1.KillXFPS6PFaTMM	by lot
+root-boxes-closed-in-strips	FC1B3K\.T[0-9]+\.W_r[0-9]+_g[01]_s[0-2]	2709	3	3	linter.unusedVariables	FC1B3K.T188.W_r1336_g0_s0 FC1B3K.T205.W_r742_g0_s0	by lot
+root-boxes-closed-in-strips	FC1B3Z\.T[0-9]+\.W_r[0-9]+_g[01]_s[0-2](?:c[0-9]+)?	3090	3	3	linter.unusedVariables	FC1B3Z.T209.W_r91_g0_s0 FC1B3Z.T675.W_r37_g0_s0	by lot
+root-boxes-closed-in-strips	X12Q1\.R[0-9]+\.W_r[0-9]+_g[01]_s[0-5]	52056	3	3	linter.unusedVariables	X12Q1.R125127.W_r836_g1_s1 X12Q1.R162960.W_r63_g0_s3	by lot
+rows-of-certified-solutions	CPZS\..*	1652	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedTactic	CPZS.CPGL00337 CPZS.CPGL00862	by lot
+rows-of-certified-solutions	EATFQ\..*	3155	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedTactic	EATFQ.R123607r219m1 EATFQ.R170585r4597s1	by lot
+rows-of-certified-solutions	HK3W\..*	4125	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	HK3W.HN6_T1R_row4070_q15	by lot
+rows-of-certified-solutions	LK1EN\..*	8643	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedTactic	LK1EN.RPLGA00371 LK1EN.RPLGJ00465	by lot
+rows-of-certified-solutions	LK1EW\..*	109	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedTactic	LK1EW.OBW00036 LK1EW.OBW00078	by lot
+rows-of-certified-solutions	MONOE1X\..*	1663	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	MONOE1X.T1R_row2662D MONOE1X.T2R_row1308D	by lot
+rows-of-certified-solutions	MONOE1\..*	2380	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	MONOE1.G0254	by lot
+rows-of-certified-solutions	SMLRO\..*	33	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedTactic	SMLRO.DG00016 SMLRO.DG00025	by lot
+rows-of-certified-solutions	Z1K5N\..*	241	3	3	linter.unnecessarySeqFocus,linter.unreachableTactic,linter.unusedTactic	Z1K5N.EA00030 Z1K5N.EA00122	by lot
+search-over-mass-ratio-squares	RefA2D1\.CBX\.(?!E12b2\.R0910Q(?:00|01|10|20)$)\w+\.\w+	83	2	2	linter.unusedSimpArgs	RefA2D1.CBX.B00b2k4.R0905 RefA2D1.CBX.B00b3v1a.R0910	by lot
+sentences-of-the-leaf-pieces	CLEBW[1-5]\.(EBC|EBW)\..*\.(KM|KN|KQ|KL|KH|KB|PK)[0-9]*	24757	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	CLEBW4.EBC.P6124_10_3_4_W0.J08.KN	by lot
+sentences-of-the-leaf-pieces	CLEBW[1-5]\.(EBC|EBW)\..*\.Hok[0-9]+	50936	3	3	linter.unusedSimpArgs	CLEBW1.EBW.P6300_9_13_2_W1sC4.E2.Hok2 CLEBW4.EBC.P6122_10_3_3_W0.J14.EM1.Hok2	by lot
+sentences-of-the-leaf-pieces	CLEBW[1-5]\.(EBC|EBW)\..*\.WM	35185	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	CLEBW5.EBW.P6434_12_2_1_L15_W1.WM	by lot
+sentences-of-windows-with-paired-labels	DL2bLean1\.EBW\..+\.(WM|KQ[0-9]+|KZ[0-9]+|K[0-9]+Q[0-9]+)	8506	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	DL2bLean1.EBW.P6646_L243_W2.WM	by lot
+sentences-of-windows-with-paired-labels	DL2bLean1\.EBW\..+\.Hok[0-9]+	7696	3	3	linter.unusedSimpArgs	DL2bLean1.EBW.P6422_9_4_5_1n.E.Hok2 DL2bLean1.EBW.P6552_L171_W0t2.T12g2.Hok2	by lot
+sentences-of-windows-with-paired-labels	SCEB1\.J[A-Z]+[0-9]*\..+	8356	3	3	linter.unusedSimpArgs	SCEB1.JFB.S3.L03749N.B03L0 SCEB1.JZB.S2.L04975R.B03L0	by lot
+sentences-of-windows-with-paired-labels	SCEB1\.W\..*\.E\.Hok[0-9]+	45210	3	3	linter.unusedSimpArgs	SCEB1.W.S2.L05182R.B01.S07L3B0gn4pa3.E.Hok2 SCEB1.W.S3.L03842N.B31.S12L12B1pa3.E.Hok2	by lot
+sheets-over-two-parameters	^Diag2D_.*_b[0-9]+$	60539	3	1	linter.unusedSimpArgs	Diag2D_R17M_R_sh16_b03	by lot
+short-files-printed-from-forms-1	list:names/010-fnfn.txt.xz	51686	3	1	linter.unusedSimpArgs	F2F1.FK.regS_S3_final_v1.L221	by lot
+short-files-printed-from-forms-1	list:names/027-ebgtlcnhn.txt.xz	25450	3	3	linter.unreachableTactic,linter.unusedSimpArgs,linter.unusedTactic	EBGTLC1H1.JN.L07818R.B12.S12p1 EBGTLC1H1.JN.L09896N.B22.S08p1	by lot
+short-files-printed-from-forms-1	list:names/031-facefbnb.txt.xz	23049	3	3	linter.unusedVariables	FaceFB1b.K43S.Hz.P1262.S10RYG0 FaceFB1b.K43S.Hz.P3563.S01RCG0	by lot
+short-files-printed-from-forms-1	list:names/043-npnrtn.txt.xz	14009	3	3	linter.dupNamespace	NPNRT1.Reg.N050V06NV1 NPNRT1.Reg.RS22V22bNV1	by lot
+short-files-printed-from-forms-1	list:names/044-amnd.txt.xz	13873	3	1	linter.unusedSimpArgs	AM1D_b12c2r55Raac	by lot
+short-files-printed-from-forms-1	list:names/068-connwmrkngngnglue.txt.xz	9787	3	3	linter.unusedVariables	CON3WmRK283G0G76Glue CON3WmRK558G0G63Glue	by lot
+short-files-printed-from-forms-1	list:names/069-connwprkngngnglue.txt.xz	9755	3	3	linter.unusedVariables	CON3WpRK205G0G30Glue CON3WpRK457G0G44Glue	by lot
+short-files-printed-from-forms-1	list:names/082-ecwnj.txt.xz	8244	3	1	linter.unusedVariables	ECW2J.KSTB.K1M.B0200	by lot
+short-files-printed-from-forms-1	list:names/083-amsfin.txt.xz	8213	3	3	linter.unusedSimpArgs	AMSFin_b12c0r70cbadb AMSFin_b12c2r49bd	by lot
+short-files-printed-from-forms-2	list:names/024-pnwn.txt.xz	9472	3	1	linter.unusedVariables	P2W2.C9334E.c9334_P75_B1567	by lot
+short-files-printed-from-forms-2	list:names/029-smsnkn.txt.xz	8258	3	3	linter.unreachableTactic,linter.unusedTactic	SMSNK28.HCH1KNKF28n18W192p2_0_c2B SMSNK57.HCH1KNKF57n3W192p5_0_c20A	by lot
+short-files-printed-from-forms-2	list:names/041-exbphc.txt.xz	5170	3	3	linter.unusedSimpArgs,linter.unusedVariables	EXBPHC.NS1.L4923R7 EXBPHC.W62C.L4545R50	by lot
+short-files-printed-from-forms-2	list:names/057-rckitln.txt.xz	1515	3	1	linter.unreachableTactic,linter.unusedTactic	RCKitL2.SVXNZ_t9879_root	by lot
+short-files-printed-from-forms-2	list:names/065-utrsi.txt.xz	707	3	1	linter.unusedSimpArgs	UTRSI.K71P15o4	by lot
+slab-kills-of-one-strip	MPC1\.Gen\.Prod[A-Za-z0-9]+\..+	41192	3	1	linter.unusedSimpArgs	MPC1.Gen.ProdF.S1.L07863N.B30	by lot
+slices-four-parameters-coded-trees	list:names/charts-and-joins.xz	227	3	1	linter.unusedVariables	P1CLS1H.GB.CEwxQ9cDefs	by lot
+split-trees-for-two-close-bodies-in-a-kite	HAL1L1\.T1(4|5m)\.W[23]_[mp]+_(pp|rp)	68	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	HAL1L1.T14.W2_mpmp_pp HAL1L1.T14.W3_mmmm_rp	by lot
+strips-and-their-faces	^WE3P[A-Za-z0-9]+$	3996	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	WE3PEUc1927k121n003 WE3PEUc6213k951n009	by lot
+tests-and-joins-of-the-near-roots	MM(N|OK)1B\.(KJ[A-Z]*|F|KU)\..+	20590	3	3	linter.unreachableTactic,linter.unusedTactic	MMN1B.KJG.B167o512x911o2048x455o512x1o512x1o2048x1o512xskip.R1.E167o512x911o2048x455o512x1o512x1o2048x1o512xonly MMN1B.KJG.B75o256x467o1024x225o256x1o256x1o1024x1o256xskip.R1.E75o256x467o1024x225o256x1o256x1o1024x1o256xonly	by lot
+tight-boxes-and-their-joins	MPBR\.HvK1H\..*	66	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	MPBR.HvK1H.b0midj1xb0v10s18c3_s2d2R_k0_c0 MPBR.HvK1H.b0midj1xb0v10s22c2_s2d2R_k1_c1	by lot
+tight-boxes-and-their-joins	MPBR\.HvK1N\..*	381	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	MPBR.HvK1N.deliver_G3xb0sG3s54r22_s2d2RWb_k0_c0 MPBR.HvK1N.deliver_G3xb0sG3s57r20_s2d2RWb_k1_c1	by lot
+tight-boxes-and-their-joins	MPBR\.HvK1V\..*	276	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	MPBR.HvK1V.VTG3_S65R20P3_c0 MPBR.HvK1V.VTJ3_S68R45P1_c0	by lot
+tight-boxes-and-their-joins	MPBR\.HvK1\..*	712	3	3	linter.unnecessarySeqFocus,linter.unusedTactic	MPBR.HvK1.b0f2mid15xb0f5s46r16_s2d2RWs3_k0_c0 MPBR.HvK1.b0far_filteredxb0v16s46c2p_m36_37_38_39_s2d2RWs3_k0_c1	by lot
+tight-boxes-and-their-joins	W6own1\.PH\..*	641	3	3	linter.unusedSimpArgs	W6own1.PH.E.L1633 W6own1.PH.E.L2932	by lot
+tiles-discs-and-boxes	MMA_[pm]\d\d[pm]\d\d[A-Za-z0-9]*_S\d+	72302	3	1	linter.unusedVariables	MMA_m09p08L41_S131	by lot
+trees-and-certificates-over-face-cells	^WT1L\.FQ\.LK\..*	74158	1	1	linter.unreachableTactic,linter.unusedTactic	WT1L.FQ.LK.c325_k1_128_daf47438	by lot
+trees-and-certificates-over-face-cells	^WT1L\.FQ\.L\..*	74158	1	1	linter.unreachableTactic,linter.unusedTactic	WT1L.FQ.L.c325_k1_220_c526f89d	by lot
+trees-and-open-parts-in-nine-cells	FAH1\.G5[0-8]\.\w+	364	3	2	linter.unreachableTactic,linter.unusedTactic	FAH1.G51.B1j0 FAH1.G57.B4j3	by lot
+trees-beside-the-end-of-a-curve	RCN1E[A-Za-z0-9]+K[0-9]+	54174	3	3	linter.unreachableTactic,linter.unusedTactic	RCN1ERbpmp17swpK61 RCN1ERfmpp22f21pK0	by lot
+tube-records-of-the-neck-boxes	N3BRecs\.N3B_s(17|19|21|23|25|27|29|31|33)o128_r[0-3]_[0-9]+\.s[0-9]+o128_r[0-3]_b[0-9]+	46704	3	3	linter.unusedSimpArgs	N3BRecs.N3B_s19o128_r2_002.s19o128_r2_b43094 N3BRecs.N3B_s25o128_r1_014.s25o128_r1_b45334	by lot
+tube-records-of-the-neck-boxes	N3BRecs\.N3_s[0-9]+o(128|512)_r[0-3]_[0-9]+\.s[0-9]+o(128|512)_r[0-3]_b[0-9]+	1322	3	3	linter.unusedSimpArgs	N3BRecs.N3_s11o128_r1_012.s11o128_r1_b01184 N3BRecs.N3_s13o128_r3_001.s13o128_r3_b00146	by lot
+tubes-and-classes-over-chart-boxes	^P2LR\..+$	227845	3	3	linter.defProp,linter.unusedSimpArgs,linter.unusedVariables	P2LR.Am.W2_s14_o04_a11_esc_Fp P2LR.Tp.U2_e0_z2g03_a05_xs1g4a2_000_xs2g1a1_100_pw_Fp	by lot
+tubes-around-very-large-solutions-and-their-trees	MWBT013\.\w+\.T0000	149	-	-	linter.dupNamespace	MWBT013.XA_Z1367_1.T0000 MWBT013.XA_Z1369_1b.T0000	every running text: all files of the line
+tubes-at-two-singular-curves	CSR\.R_C1[A-Za-z0-9_]+	1817	3	3	linter.defProp	CSR.R_C1s1h1Tp2p03 CSR.R_C1s32Ap1p11	by lot
+tubes-near-infinity-from-start-points-second-part	list:names/C143ESC-neutral-head.xz	13	3	1	linter.unusedTactic	C143ESC.F1.CovLatV2	by lot
+tubes-near-infinity-from-start-points-second-part	list:names/C143ESCH-neutral-head.xz	19	3	1	linter.unnecessarySeqFocus,linter.unusedTactic	C143ESCH.T0C4.EvalSoundV1	by lot
+tubes-of-the-near-roots	MMN1B\.KW\.B[0-9ox]+skipR[12]	16504	3	3	linter.dupNamespace	MMN1B.KW.B17o128x253o512x5o128x1o128x1o512x1o128xskipR1 MMN1B.KW.B381o1024x1781o4096x909o1024x1o1024x1o4096x1o1024xskipR1	by lot
+tubes-on-parts-of-the-neck-boxes	N3BChildAB\..+	183	3	3	linter.unusedSimpArgs	N3BChildAB.N3_s11o128_r1_005.s11o128_r1_b00489 N3BChildAB.N3_s13o128_r1_001.s13o128_r1_b00150	by lot
+tubes-on-parts-of-the-neck-boxes	N3BChildBQ\..+	71	3	3	linter.unusedSimpArgs	N3BChildBQ.N3G_s3o256_r3.g_s1h_a3_t0_r3 N3BChildBQ.N3G_s5o128_r3.g_s5_a6_t1_r3	by lot
+tubes-on-parts-of-the-neck-boxes	N3BRecsQ\..+	72	3	3	linter.unusedSimpArgs	N3BRecsQ.N3G_s3o128_r3.g_s3_a7_t2_r3 N3BRecsQ.N3G_s5o128_r3.g_s5_a3_t2_r3	by lot
+tubes-on-parts-of-the-neck-boxes	N3BUKBP\..+	14565	3	3	linter.style.nameCheck	N3BUKBP.N3B_s19o128_r1_011.s19o128_r1_b44940.M000 N3BUKBP.N3B_s25o128_r1_011.s25o128_r1_b44744.M002	by lot
+tubes-on-parts-of-the-neck-boxes	N3BUKBXP\..+	18	2	1	linter.style.nameCheck	N3BUKBXP.N3B_s21o128_r1_007.s21o128_r1_b44116.M000	by lot
+tubes-on-parts-of-the-neck-boxes	NPCRB1\..+	15217	3	1	linter.unusedSimpArgs	NPCRB1.RecsQ.N3G_s3o256_r3.g_s1h_a3_t3_r3	by lot
+twelve-tubes-near-the-end-of-a-chart	MmInt1\.EndData_[mp][0-9]+[mp][0-9]+_[0-9]_(?!c0$)[0-9a-z]+	29606	3	3	linter.dupNamespace	MmInt1.EndData_m09m07_0_qmm2 MmInt1.EndData_m26p08_0_w1g	by lot
+windows-with-taylor-forms	CORECLEB\.W\..*	78099	3	3	linter.unnecessarySeqFocus,linter.unusedSimpArgs,linter.unusedTactic	CORECLEB.W.AM20261217133727AZ_00465.NONE.All CORECLEB.W.AM20261218045832AZ_00086.U1V2.All	by lot

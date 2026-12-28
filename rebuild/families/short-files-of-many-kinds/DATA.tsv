@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/short-files-of-many-kinds`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+KINDS.tsv	9034827	0adcc218b309c26f0e37f6b93f4810e690977cf961c6ffb774d1b2bf60f2377e	tables.10309.tar
+changed_texts.tsv	525787	f4a61fd29236b1eb961260020ff3bedc58490e4f21afa160f7fa5672a7afb907	tables.10309.tar
+data_files.tsv	479292	1c1b2f8c3134a5aa4b9061787f3cd3753f80b0dd66efb5b0d7eb1cbc85717732	tables.10309.tar

@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-by-sizes-second-part`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/huge.tsv.zst	27922798	3f70ea060a524d2535aca7715bc4cd7a7a1219dede15111067d0064bf39f5716	tables.11004.tar

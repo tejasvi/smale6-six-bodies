@@ -1,0 +1,14 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-in-two-field-widths`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.xz	3777660	83b19376bc2770033cbb8100f58b59527c6c319e1ccf02e0904e001bc5f5774f	tables.10309.tar
+data/new_sums.tsv	1137915	eda6d0aca99b8de498b8a6cc594199500b5b74940d727677aaea1eaf61f17704	tables.10309.tar
+data/tm2gk-prodc-001.book.xz	3215180	851c5f5f0dd130969a54e5d87038412948024993dfba942e79b4bf3d88a3a59a	tables.10309.tar
+data/tm2gk-prodckv2-001.book.xz	775200	36a7e04fcdd0e802a9819890a888439b22656edad48d44860a5ed023d1d4bf2e	tables.10309.tar
+data/tm2gk-prodr0-001.book.xz	3162652	362e87aaa516ab40eb5135ac26491ab49fb594ce3c75f5f78faa4afe7a203e00	tables.10309.tar
+tables-1.tar	1399961600	66183f7d0a4c7ae28afa480c69535c785a6b4355c653754089d4de09f54b81e8	certificates-in-two-field-widths.v3-tables-1.tar
+tables-2.tar	1394350080	50996158982ca7b3bdd1059e35cc4502950396b6b5260e5f6dc13e3c00478345	certificates-in-two-field-widths.tables-2.tar
+tables-3.tar	1398005760	04a3c12a218763d8697a0a8a10b718ab91a20d1d9cb93f4c1adc7a79f07dcaca	certificates-in-two-field-widths.tables-3.tar
+tables-4.tar	1398671360	c35a7edf752cf9d4c5613332952f0a35bb37297918a85f93ece5021b5e22cf54	certificates-in-two-field-widths.tables-4.tar
+tables-5.tar	1399736320	a94d354451f0d6457f17910ab9db25fa530a5c2aa59cf1e0d50ea421fc453c85	certificates-in-two-field-widths.tables-5.tar
+tables-6.tar	1394923520	1ac5f9184381fc58a640305d4c91c6c24eb0eb042fd80eb76789e52d41a4a957	certificates-in-two-field-widths.tables-6.tar
+tables-7.tar	1271080960	10bc5ce86b0b8a3900243a28cd422cf9720f6786256f0ad4e78fc1d7114cecc1	certificates-in-two-field-widths.tables-7.tar

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/far-poles-curves-and-neck-routers`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+names/farpoleringn_texts.txt	396013	b0519311005bc37fb25ea895ddb3ecee8affdb6b37cdd19a4fe189bea05c3f01	tables.10309.tar
+names/npghve_texts.txt	917666	0befeef65fd370c57267da7a956369b5ccaaa3192cb19ac497df64fa63606389	tables.10309.tar

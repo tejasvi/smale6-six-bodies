@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/fold-pieces-and-pairs-of-roots-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+sums_of_the_texts.tsv.zst	653629	d19bb1b93285bffa0d86ec87b34a515a9a5237048004d7a08dd4ef376e32336b	tables.7001.tar

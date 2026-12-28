@@ -1,0 +1,22 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-with-very-close-bodies`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates/BC.xz	9105392	6ec8c29db244447b048f8f2de5d8b742276af5b83fcec0bc14c41db8379cf32d	tables.10206.tar
+data/certificates/BE.xz	2792352	3a09820d8c00770786f885db52f86b6660b5a82f21134b419f168e86665eebc9	tables.10206.tar
+data/certificates/QC.xz	346592	408228fb7d36c2fdb676ae8d35e8c8049c13b68019624b7d1a651d43f12cadf7	tables.10206.tar
+data/certificates/RM.xz	485452	4cc03c6a63f877b91a97a1eef8608eee25bb1ded2cb89d3531797ac49a96ee39	tables.10206.tar
+data/certificates/TS.xz	462784	7f013f07612e0a9e3aad041eddff8cbb36a307d35531300bfac46f5533332792	tables.10206.tar
+data/certificates/UC.xz	2080456	da7ffaf2898a4d32fced4c253d644c78e1805911e3a93171a1b7be7673dd4419	tables.10206.tar
+data/certificates/WW.xz	565396	9bf5b37781f4ee11a5a0ccbdfec16ebbe8e6d6faa42fe07fc74e226fddbdc3b9	tables.10206.tar
+data/certificates/XV.xz	1642660	ede35aa9dfd63f4e27b8a4ffe2d3dfc5f4599c270885087fb67b7c0625c372e5	tables.10206.tar
+data/certificates/Z1367.xz	892036	3d39536d659662464bbb41c0e71333487d95259a401dc7a8d791c4430b2e20c5	tables.10206.tar
+data/certificates/Z1419.xz	685872	77a3e267df26a099a6c4727107b29caa1e4000211aa5420ac2c858c35bab99ca	tables.10206.tar
+data/certificates/Z1420.xz	1093740	16f71a46ab1e4da96215cfb3dace2904ac5b27293aae55c2871f7a466cf7481e	tables.10206.tar
+data/certificates/Z1421.xz	1085760	c17001ede027c62e9607f3f44fb7d042cb17170e2af84b2921ba68816e8dfa93	tables.10206.tar
+data/certificates/Z1423.xz	3366204	0642f2bc207daa2fc2bf98ae99aaaccc6b344a596582d93645dd678cfd1cf48f	tables.10206.tar
+data/certificates/Z1424.xz	1112208	5e9a8a4f24fee9f771cad85f01cacac11624ca951e934c6b477fd0c088fbd7a9	tables.10206.tar
+data/certificates/Z1425.xz	1151068	0261fde7c6dd3d295873c1f822447e2ab9a46ae4f92c44ce713358cb7f9aa255	tables.10206.tar
+data/certificates/Z1426.xz	2005996	1f176ad6085f571cd9e3fc5786995974b51a30f10f474c85bf5505fb36623f8b	tables.10206.tar
+data/other_files.xz	4128608	9688cdac51e1800b0a269a40230dac046de1237f3a56dadc606577bd5211fa01	tables.10206.tar
+samples/FarE6C1/B70/BC55Aa1p_c0.lean	514943	fbd6307c0de5df117c884cfdaa4937d0f7968320dde0ceb47edbedc3ff6a872b	tables.10206.tar
+samples/FarE6C1/B70/QC2L_c30.lean	520434	391adec7ba8696f1eb16a6b57d562f4055b9c3f7d8c62870ca2a422c28c30a52	tables.10206.tar
+samples/FarE6C1/B70/XV2bL_c276.lean	519564	8d0c9d5bbcefbd911f7a34275aa6624f8c3dc31d168bb99df548bbaeb5457791	tables.10206.tar

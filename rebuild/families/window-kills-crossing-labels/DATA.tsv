@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/window-kills-crossing-labels`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/items.tsv.xz	532784	a4a8cef1b00767184aaa8ca3a7ff1361122399fe54f6e288a1b38c7570932ca1	tables.10104.tar
+data/records.zip	66617268	39cef6b751b46770864f8fbff3fb122173355d2cf7e0412fcc1909fcd441ba10	tables.10104.tar
+data/sums_of_changed_heads.tsv.xz	997012	426ab89664f3e3c4509733287400561e6b63b5507d05660c74288fd9c574bc38	tables.10104.tar

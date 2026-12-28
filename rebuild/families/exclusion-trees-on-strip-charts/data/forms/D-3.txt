@@ -1,0 +1,10 @@
+/- {{name}}: the tree of a box in four whole numbers, put together out of {{modules}} modules.
+   {{head}} -/
+{{imports}}
+set_option autoImplicit false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}
+
+{{lines}}def M : Nat := {{n}}
+
+end Smale6AllMasses.CaseIpB2.NSO2.HLQCert.{{name}}

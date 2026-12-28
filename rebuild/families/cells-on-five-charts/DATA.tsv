@@ -1,0 +1,20 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-on-five-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/CK1E3M.E3G.p.xz	3957588	3884911c9544dfe0f7f33457fecd424796bab300091219857cd5fd0bf6470352	tables.10206.tar
+data/CK1E3M.E3H.M1.xz	1791288	ab9c5b241033c2f947bffc07e75a16e3bbd8a96e9986227381d8d5e672ce68a0	tables.10206.tar
+data/CK1E3M.E3M.L1.xz	4242788	c1fa4d968618da10bcfc808a574d918c848d5dbee9e6d9ec39ddf8ddf801e577	tables.10206.tar
+data/CK1E3M.E3M.M1.xz	9847972	2eb90c3ad0088cf66acb740554512ebb1fa27584aa416cc960cfe46716a10133	tables.10206.tar
+data/CK1E3M.E3M.p.xz	9246224	d6f25f1637765fb6a0014d9d09346aac389acc451ec78dbd3bc86a23a0621866	tables.10206.tar
+data/S3sCovC.YAL.L0.xz	3455648	cd7aa725248e844801fbc310fe6f183fef207e67265a5810283367ee23eccd71	tables.10206.tar
+data/S3sCovC.YAM.M0.xz	1455136	28a14d59cf9fc1039919a6abce85e6abb1118e5a43e00e9ee50018f63fed06ed	tables.10206.tar
+data/S3sCovC.YAO.q.xz	659372	3be09b93373f84075a582f7235dbf90be2b197f8d8f9ed97b7a870e6e207da4b	tables.10206.tar
+data/S3sCovC.YAQ.q.xz	3129036	f110a800b1b503ee9cb734a1d3168f772f1af9d36b62b4c0064df91f3acf5857	tables.10206.tar
+data/S3sCovC.YBL.L1.xz	1183768	e9cbb67f3adee1f95249135429f232ba557add17eaddbf37bd2dc3e538bb0099	tables.10206.tar
+data/S3sCovC.YBM.M1.xz	2853796	c4c460f938e68908ca9dab5e816ff414be967b976aed4f81cee07aa6b969879d	tables.10206.tar
+data/S3sCovC.YBQ.p.xz	6370720	6691e2267d11f05ee55066ba82187e796dc0427edda8a482bc96bd0c0069d96f	tables.10206.tar
+data/S3sCovC.YHL.L0.xz	380328	904c378a91262fa371a8f028a2afa276528b15270d6e261da3b343f066293497	tables.10206.tar
+data/S3sCovC.YHL.L1.xz	366828	aece1dc00eff931c81b97dc9179a3aed75935dde5f3fab2e488a355174fa544d	tables.10206.tar
+data/S3sCovC.YHM.M0.xz	707884	6a00e13b0347efa407577392b33df7785dd0f97604a6fc8fcaa425a5514cb39d	tables.10206.tar
+data/S3sCovC.YHM.M1.xz	821364	feb93ddb2c6bca3987c60ec93e2e376497f0209f651a14e0987cf96faa81a37b	tables.10206.tar
+data/S3sCovC.YHQ.p.xz	935236	e1a701eb0fe57cac759d53369382d9e486840e85063573400761a702bda9516b	tables.10206.tar
+data/S3sCovC.YHQ.q.xz	633072	56d56a47c5f8299725b4c2f23ad1ee8cf20555c60369fd7cd7b0594d56047089	tables.10206.tar

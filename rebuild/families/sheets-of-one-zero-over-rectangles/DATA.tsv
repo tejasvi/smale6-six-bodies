@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/sheets-of-one-zero-over-rectangles`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/blocks.xz	109366232	c7b26929af23798f953672d71610eddc7636c0f9f0eb3cbdd1f93558d43007c1	tables.10006.tar
+data/sums.tsv.xz	1173948	cb77d93e8cfe2deea948ec9d2a1160b1be50b3f67540b1acfd1820d032d38961	tables.10006.tar

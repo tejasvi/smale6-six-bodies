@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/half-planes-and-covers-of-corner-pieces`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sums.tsv	1064470	f1c9adf8d461118db45a9640ea5fd773028b00189bf648870553099c4e811160	tables.10309.tar

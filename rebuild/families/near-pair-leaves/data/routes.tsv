@@ -1,0 +1,31 @@
+# way of the search: N, S, W, M, K (README.md), settings
+r1	deg=8 e2=skip menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 set=std thi=0.1875 w=w1 way=W
+r2	deg=8 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 set=std thi=0.1875 way=N
+r3	deg=8 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 set=std thi=0.1875 w=w1 way=W
+r4	deg=8 e2=skip menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 set=std thi=0.1875 way=N
+r5	deg=8 e2=skip gen=search_v17u menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2,Opp1,Opp2 res=1e3 set=std ut=29 way=M x=xkon5
+r6	deg=8 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2,S2 set=std thi=0.1875 w=w3 way=W
+r7	deg=6 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 set=std thi=0.1875 w=w1 way=W
+r8	deg=6 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2,S2 set=std thi=0.1875 w=w3 way=W
+r9	deg=6 menu=S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nk w=w2 way=K
+r10	deg=8 menu=S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nk w=w2 way=K
+r11	above=neck deg=6 menu=S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nk w=w2 way=K
+r12	above=neck deg=8 menu=S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nk w=w2 way=K
+r13	deg=8 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2,Opp1,Opp2 res=1e3 set=std way=M x=xko
+r14	deg=8 e2=skip gen=search_v17u menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2,Opp1,Opp2 res=1e3 set=std ut=29 way=M x=xko
+r15	above=neck deg=8 menu=S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nk w=w1 way=K
+r16	deg=8 menu=S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nk w=w1 way=K
+r17	deg=8 menu=T2v,T3rev,Sv,S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nkr w=w2 way=K
+r18	deg=6 menu=T2v,T3rev,Sv,S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nkr w=w2 way=K
+r19	above=neck deg=6 menu=T2v,T3rev,Sv,S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nkr w=w2 way=K
+r20	deg=8 e2=skip menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2,Opp1,Opp2 res=1e3 set=std way=M x=xko
+r21	deg=8 e2=auto gen=search_v17u menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2,Opp1,Opp2 res=1e3 set=std ut=29 way=M x=xko
+r22	deg=8 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 set=std thi=0 way=S
+r23	deg=8 e2=skip menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 set=std thi=0 way=S
+r24	again=again_v2 deg=8 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 menu2=T2,T3re,S,T3ab,KillK,KillK2,T3ab2,Ss set=std thi=0.1875 way=N x2=xks
+r25	deg=8 e2=skip menu=T3re,T2,S,T3ab,KillK,KillK2,KillK7,T3ab2,KillK7sq set=k7v2 thi=0.1875 w=w1 way=W
+r26	deg=8 e2=skip menu=T3re,T2,S,T3ab,KillK,KillK2,KillK7,T3ab2,KillK7sq,E_im,E_re set=k7v3 thi=0.1875 w=w1 way=W
+r27	deg=8 e2=skip menu=T3re,T2,S,T3ab,KillK,KillK2,KillK7,T3ab2 set=k7v1 thi=0.1875 w=w1 way=W
+r28	above=neck deg=8 menu=T2v,T3rev,Sv,S2g,T3re,T2,S,T3ab,KillK,KillK2,T3ab2,T3res24,T2s24,Ss24,T3res40,T2s40,Ss40 set=nkr w=w2 way=K
+r29	deg=8 e2=auto menu=T2,T3re,S,T3ab,KillK,KillK2,T3ab2,Ss set=std thi=0.1875 way=N x=xks
+r30	deg=8 e2=auto menu=T3re,T2,S,T3ab,KillK,KillK2,T3ab2 res=2e-2 set=std thi=0 way=S

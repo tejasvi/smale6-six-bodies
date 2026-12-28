@@ -1,0 +1,14 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/special-roots-with-a-real-mass`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/lines.txt.xz	1001068	df82d7c995c98518fe4810f059ad6b91aaf5ec3d65970967563c0754d1d8b7cc	tables.10803.tar
+data/sums.tsv.xz	331840	843b70d0cfe459880bd9d53ea9eda8ce979f19aa014e3de53962a41b347ce15d	tables.10803.tar
+program/search/text/search19a.s.xz	457988	b4c77f05111f67d7d01b9707b805f6ee87627ae0cd5a8926ab13cbd7cb9ed413	tables.10803.tar
+program/search/text/search19b.s.xz	479820	d29308a35d083eafc3ce6d83003e1a6ac8e72451d2e4c69d7d511efd86b12b2a	tables.10803.tar
+program/search/text/search21a.s.xz	458920	a05e56a3d168b29c963cfc0e18dc00c67857589794b288b2ff2c074abae4c822	tables.10803.tar
+program/search/text/search21b.s.xz	480024	f1b66816cfe905335f830d8fa42819d7e89cc816bc25d302bb8b629ef195e072	tables.10803.tar
+program/search/text/search29a.s.xz	470660	4d67bb3dc1f4540cc48b7cbee9c3b4f719c2214bbdc91da9bcf599e9127310fc	tables.10803.tar
+program/search/text/search29b.s.xz	494644	f09a4a6d302d8f65648bfc4f9ce2e9d20a5d05f71a9c93b2c17336527b9fb463	tables.10803.tar
+program/search/text/search31a.s.xz	471720	7dd4430ca0eafee4405e752e0244e80ef6cedb6ad7d6e4d3761f0db8e217c66e	tables.10803.tar
+program/search/text/search31b.s.xz	496600	a9b10bb5c66daf329af9c09319264ac5c7f4ec3512bc68509596dcbc57e79947	tables.10803.tar
+samples/EFXC/XT2A/F2_964370b1_xc0b1a0a0a0b0b0c0a1x_L203/M1c1s1.lean	1529497	b29463a7355f9be1fab3454bb0cc401d6b157ea12d99ae804ac7e25d8f7958bd	tables.10803.tar
+samples/WXC/B1/F2_967240b1_n0x_L235/M1c0s1.lean	1287500	11adbf18a753e6db187b8c8708f89560bf93af984b06da7e04c5ddf63ca0c1be	tables.10803.tar

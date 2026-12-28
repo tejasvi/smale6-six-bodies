@@ -1,0 +1,24 @@
+/- {{name}}: the statement with the box written out (UinfA pch 1 (TYPE M v4: + Euclidean strip + wide cusp; R2D' + R1D' + KB)):
+   root_{{name}} instantiated with Reg := RegUinfATubeM, boxK 0 = pbox by kdecide%. -/
+import {{name}}Glue
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.Regions
+open Smale6AllMasses.CaseIpB2.NSVPol
+
+def pbox : Box := {{box}}
+
+theorem boxK0_eq : boxK 0 = pbox := kdecide%
+
+theorem pilot_{{name}} : KillOKPol Smale6AllMasses.CaseIpB2.NSVPol.UinfAt FibEtaT RegUinfATubeM pbox :=
+  boxK0_eq ▸ root_{{name}} RegUinfATubeM (fun _ h => h)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.pilot_{{name}}

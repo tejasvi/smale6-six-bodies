@@ -1,0 +1,998 @@
+INPUT 23
+theorem GBSPS1B.R0Final.sps_hG16
+module GBSPS1B.R0FinalV1
+class 127 of the files, diagram 88 of Chang and Chen: Q real and planar with one negative inverse distance, on sixteen boxes of side 1/32: no end
+
+STATEMENT, printed by Lean out of the compiled file:
+  GBSPS1.R0G16.Gaps0R5X16
+
+OWN DEFINITIONS THAT IT USES: 174; NAMES FROM LEAN AND MATHLIB: 138
+
+## C127AsmPart6_c116L_v2 | def | C127Asm.IsClass127 : (Fin 6 → ℂ) → (Fin 6 → ℂ) → Prop
+   := fun α β ↦ (∀ (k : Fin 6), k = 1 ∨ k = 2 ∨ k = 3 ∨ k = 4 → (α k = 1 ∨ α k = -1) ∧ (β k = 1 ∨ β k = -1)) ∧ β 1 = 1
+## C127AsmPart6_c116L_v2 | theorem | C127Asm.IsClass127._proof_1 : NeZero (5 + 1)
+## C127AsmPart6_c116L_v2 | def | C127Asm.s4K : (Fin 4 → ℝ) → ℝ
+   := fun mn ↦ mn 0 * mn 1 + mn 0 * mn 2 + mn 0 * mn 3 + mn 1 * mn 2 + mn 1 * mn 3 + mn 2 * mn 3
+## C127AsmPart6_c116L_v2 | def | C127Asm.wn6 : ℝ → (Fin 4 → ℂ) → Fin 6 → ℂ
+   := fun s Zt ↦
+  Smale6AllMasses.Cell147PsubDeduction.vec6 0 (↑s ^ 2 * (starRingEnd ℂ) (Zt 0) * Zt 0) (↑s ^ 2 * (starRingEnd ℂ) (Zt 1) * Zt 0) (↑s ^ 2 * (starRingEnd ℂ) (Zt 2) * Zt 0)
+    (↑s ^ 2 * (starRingEnd ℂ) (Zt 3) * Zt 0) 0
+## C127AsmPart6_c116L_v2 | def | C127Asm.zn6 : (Fin 4 → ℂ) → Fin 6 → ℂ
+   := fun Zt ↦ Smale6AllMasses.Cell147PsubDeduction.vec6 0 (Zt 0 / Zt 0) (Zt 1 / Zt 0) (Zt 2 / Zt 0) (Zt 3 / Zt 0) 0
+## C127AsmPart6_c116L_v2 | theorem | C127Asm.zn6._proof_1 : NeZero (3 + 1)
+## C127T3.CoreV2 | def | C127T3.c6A : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 W D0 D5 ↦
+  -(3 / 2) *
+    (m0 * m1 * D0 1 * W 1 / W 0 + m5 * m1 * D5 1 * W 1 / W 5 + (m0 * m2 * D0 2 * W 2 / W 0 + m5 * m2 * D5 2 * W 2 / W 5) +
+        (m0 * m3 * D0 3 * W 3 / W 0 + m5 * m3 * D5 3 * W 3 / W 5) +
+      (m0 * m4 * D0 4 * W 4 / W 0 + m5 * m4 * D5 4 * W 4 / W 5))
+## C127T3.CoreV2 | theorem | C127T3.c6A._proof_1 : (2 + 1).AtLeastTwo
+## C127T3.CoreV2 | theorem | C127T3.c6A._proof_2 : NeZero (5 + 1)
+## C127T3.CoreV2 | def | C127T3.c6C : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z D0 D5 ↦
+  -(3 / 2) *
+    (m0 * m1 * D0 1 * Z 0 / Z 1 + m5 * m1 * D5 1 * Z 5 / Z 1 + (m0 * m2 * D0 2 * Z 0 / Z 2 + m5 * m2 * D5 2 * Z 5 / Z 2) +
+        (m0 * m3 * D0 3 * Z 0 / Z 3 + m5 * m3 * D5 3 * Z 5 / Z 3) +
+      (m0 * m4 * D0 4 * Z 0 / Z 4 + m5 * m4 * D5 4 * Z 5 / Z 4))
+## C127T3.CoreV2 | def | C127T3.c6D3U : ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → ℂ
+   := fun m1 m2 m3 m4 Z W a c P ↦
+  m1 * m2 * C127T3.d3uPair (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (a 1 - a 2) (c 1 - c 2) + m1 * m3 * C127T3.d3uPair (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (a 1 - a 3) (c 1 - c 3) +
+          m1 * m4 * C127T3.d3uPair (Z 1 - Z 4) (W 1 - W 4) (P 1 4) (a 1 - a 4) (c 1 - c 4) +
+        m2 * m3 * C127T3.d3uPair (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (a 2 - a 3) (c 2 - c 3) +
+      m2 * m4 * C127T3.d3uPair (Z 2 - Z 4) (W 2 - W 4) (P 2 4) (a 2 - a 4) (c 2 - c 4) +
+    m3 * m4 * C127T3.d3uPair (Z 3 - Z 4) (W 3 - W 4) (P 3 4) (a 3 - a 4) (c 3 - c 4)
+## C127T3.CoreV2 | def | C127T3.c6K : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W a c D0 D5 P ↦
+  -(1 / 2) * C127T3.c6D3U m1 m2 m3 m4 Z W a c P -
+    9 / 8 *
+      (C127T3.c6b m0 m1 m5 (Z 1) (D0 1) (D5 1) * a 1 ^ 2 / Z 1 + C127T3.c6b m0 m2 m5 (Z 2) (D0 2) (D5 2) * a 2 ^ 2 / Z 2 +
+          C127T3.c6b m0 m3 m5 (Z 3) (D0 3) (D5 3) * a 3 ^ 2 / Z 3 +
+        C127T3.c6b m0 m4 m5 (Z 4) (D0 4) (D5 4) * a 4 ^ 2 / Z 4)
+## C127T3.CoreV2 | def | C127T3.c6b : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun m0 mk m5 Zk D0k D5k ↦ mk * (m0 * D0k + m5 * D5k) / Zk
+## C127T3.CoreV2 | def | C127T3.d3uPair : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P a c ↦ -(15 / 8) * P ^ 7 * (a * W + c * Z) ^ 3 + 9 / 2 * P ^ 5 * a * c * (a * W + c * Z)
+## C127T3.CoreV2 | theorem | C127T3.d3uPair._proof_1 : (14 + 1).AtLeastTwo
+## C127T3.CoreV2 | theorem | C127T3.d3uPair._proof_2 : (7 + 1).AtLeastTwo
+## C127T3.CoreV2 | theorem | C127T3.d3uPair._proof_3 : (8 + 1).AtLeastTwo
+## C127T3.CoreV2 | theorem | C127T3.d3uPair._proof_4 : (1 + 1).AtLeastTwo
+## C127T3.DT1V1 | def | C127T3.CoreNondegRel : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m4 Z1 Z2 Z3 Z4 W1 W2 W3 W4 d12 d13 d14 d23 d24 d34 c2 c3 c4 ↦
+  ∀ (dz2 dz3 dz4 dw1 dw2 dw3 dw4 : ℂ),
+    Smale6AllMasses.Class127Asym.Universal4BodyLinSys m1 m2 m3 m4 Z1 Z2 Z3 Z4 W1 W2 W3 W4 d12 d13 d14 d23 d24 d34 0 0 0 0 0 dz2 dz3 dz4 dw1 dw2 dw3 dw4 →
+      c2 * dz2 + c3 * dz3 + c4 * dz4 = 0 → dz2 = 0 ∧ dz3 = 0 ∧ dz4 = 0 ∧ dw1 = 0 ∧ dw2 = 0 ∧ dw3 = 0 ∧ dw4 = 0
+## C127T3.DT1V1 | def | C127T3.NondegDT1 : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Prop
+   := fun m0 m5 m1 m2 m3 m4 Z W P D0 D5 ↦
+  C127T3.CoreNondegRel m1 m2 m3 m4 (Z 1) (Z 2) (Z 3) (Z 4) (W 1) (W 2) (W 3) (W 4) (P 1 2) (P 1 3) (P 1 4) (P 2 3) (P 2 4) (P 3 4)
+    (C127T3.c6b (↑m0) (↑m2) (↑m5) (Z 2) (D0 2) (D5 2)) (C127T3.c6b (↑m0) (↑m3) (↑m5) (Z 3) (D0 3) (D5 3)) (C127T3.c6b (↑m0) (↑m4) (↑m5) (Z 4) (D0 4) (D5 4))
+## C127T3.DT1V1 | theorem | C127T3.NondegDT1._proof_1 : NeZero (5 + 1)
+## C127T3.EndsV2 | def | C127T3.dD0 : ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun f g α y k ↦ -Complex.I * α k * f * g * y k
+## C127T3.EndsV2 | def | C127T3.dD5 : ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun ρ f g β y k ↦ β k * ρ * f * g * y k
+## C127T3.EndsV2 | def | C127T3.dW : ℂ → ℂ → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun m0 f Wn ↦ Smale6AllMasses.Cell147PsubDeduction.vec6 (1 / f ^ 2) (Wn 1) (Wn 2) (Wn 3) (Wn 4) (-m0 / f ^ 2)
+## C127T3.EndsV2 | def | C127T3.dZ : ℂ → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun m0 Zn ↦ Smale6AllMasses.Cell147PsubDeduction.vec6 1 (Zn 1) (Zn 2) (Zn 3) (Zn 4) (-m0)
+## C127T3.EndsV2 | theorem | C127T3.dZ._proof_1 : NeZero (5 + 1)
+## C127T3.OrbitRepsV2 | def | C127T3.orbitRepTab2 : Fin 27 → Fin 6 → ℝ
+   := ![![1, 1, 1, 1, 1, -1], ![1, -1, 1, 1, 1, 1], ![1, -1, 1, 1, 1, -1], ![1, -1, -1, 1, 1, 1], ![1, -1, -1, 1, 1, -1], ![1, -1, 1, -1, 1, 1], ![1, -1, 1, -1, 1, -1],
+  ![1, -1, 1, 1, -1, 1], ![1, -1, 1, 1, -1, -1], ![1, -1, -1, -1, 1, 1], ![1, -1, -1, -1, 1, -1], ![1, -1, -1, -1, -1, 1], ![1, -1, -1, -1, -1, -1], ![-1, 1, 1, 1, 1, 1],
+  ![-1, 1, 1, 1, 1, -1], ![-1, 1, 1, 1, -1, 1], ![-1, -1, 1, 1, 1, -1], ![-1, -1, -1, 1, 1, 1], ![-1, -1, -1, 1, 1, -1], ![-1, -1, 1, -1, 1, 1], ![-1, -1, 1, -1, 1, -1],
+  ![-1, -1, 1, 1, -1, 1], ![-1, -1, 1, 1, -1, -1], ![-1, -1, -1, -1, 1, 1], ![-1, -1, -1, -1, 1, -1], ![-1, -1, -1, -1, -1, 1], ![-1, -1, -1, -1, -1, -1]]
+## C127T3.RegUnitV2 | def | C127T3.bUnit : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun m0R m5R mn1 mn2 mn3 mn4 ZR D0R D5R ↦
+  Smale6AllMasses.Cell147PsubDeduction.vec6 0 (C127T3.c6b m0R mn1 m5R (ZR 1) (D0R 1) (D5R 1)) (C127T3.c6b m0R mn2 m5R (ZR 2) (D0R 2) (D5R 2))
+    (C127T3.c6b m0R mn3 m5R (ZR 3) (D0R 3) (D5R 3)) (C127T3.c6b m0R mn4 m5R (ZR 4) (D0R 4) (D5R 4)) 0
+## C127T3.RegUnitV2 | theorem | C127T3.bUnit._proof_1 : NeZero (5 + 1)
+## C127T3.RegUnitV2 | def | C127T3.shiftA : (Fin 6 → ℂ) → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun ZR xa k ↦ xa k - xa 1 / ZR 1 * ZR k
+## C127T3.RegUnitV2 | def | C127T3.shiftC : (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun ZR WR xa xc k ↦ xc k + xa 1 / ZR 1 * WR k
+## C127T3.SPSAssembleV1 | def | C127T3.RowE : Fin 27 → (Fin 4 → Fin 4 → ℝ) → Prop
+   := fun k ε ↦
+  ε 0 1 = C127T3.orbitRepTab2 k 0 ∧
+    ε 0 2 = C127T3.orbitRepTab2 k 1 ∧
+      ε 0 3 = C127T3.orbitRepTab2 k 2 ∧ ε 1 2 = C127T3.orbitRepTab2 k 3 ∧ ε 1 3 = C127T3.orbitRepTab2 k 4 ∧ ε 2 3 = C127T3.orbitRepTab2 k 5
+## C127T3.SPSAssembleV1 | theorem | C127T3.RowE._proof_1 : NeZero (3 + 1)
+## C127T3.SPSAssembleV1 | theorem | C127T3.RowE._proof_2 : NeZero (5 + 1)
+## C127T3.SPSCCV1 | def | C127T3.HoldK4S : ℝ → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℝ) → Prop
+   := fun s q mn ε ↦ 0 < C127T3.ek4S s q mn ε ∧ C127Asm.s4K mn ^ 3 < C127T3.ek4S s q mn ε ^ 3
+## C127T3.SPSCCV1 | inductive | C127T3.SignedCC4 : (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℝ) → ℝ → Prop
+## C127T3.SPSCCV1 | constructor | C127T3.SignedCC4.mk : ∀ {q : Fin 4 → ℂ} {m : Fin 4 → ℝ} {ε : Fin 4 → Fin 4 → ℝ} {Lam : ℝ},
+  (∀ (k : Fin 4), 0 < m k) →
+    Function.Injective q →
+      (∀ (i j : Fin 4), i ≠ j → ε i j = 1 ∨ ε i j = -1) →
+        (∀ (i j : Fin 4), ε i j = ε j i) →
+          (∀ (i : Fin 4), ∑ j, ↑(m j) * ↑(ε i j / ‖q i - q j‖ ^ 3) * (q i - q j) = ↑Lam * (q i - Smale6AllMasses.Class127Dziobek.com4 q m)) → C127T3.SignedCC4 q m ε Lam
+## C127T3.SPSCCV1 | def | C127T3.ek4S : ℝ → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℝ) → ℝ
+   := fun s q mn ε ↦
+  ε 0 1 * mn 0 * mn 1 / (s * ‖q 0 - q 1‖) + ε 0 2 * mn 0 * mn 2 / (s * ‖q 0 - q 2‖) + ε 0 3 * mn 0 * mn 3 / (s * ‖q 0 - q 3‖) + ε 1 2 * mn 1 * mn 2 / (s * ‖q 1 - q 2‖) +
+      ε 1 3 * mn 1 * mn 3 / (s * ‖q 1 - q 3‖) +
+    ε 2 3 * mn 2 * mn 3 / (s * ‖q 2 - q 3‖)
+## C127T3.SPSCCV1 | def | C127T3.pr6S : ℝ → (Fin 4 → ℂ) → (Fin 4 → Fin 4 → ℝ) → Fin 6 → Fin 6 → ℂ
+   := fun s q ε ↦
+  have P := fun k l ↦ ↑(ε k l / (s * ‖q k - q l‖));
+  ![![0, 0, 0, 0, 0, 0], ![0, 0, P 0 1, P 0 2, P 0 3, 0], ![0, P 1 0, 0, P 1 2, P 1 3, 0], ![0, P 2 0, P 2 1, 0, P 2 3, 0], ![0, P 3 0, P 3 1, P 3 2, 0, 0],
+    ![0, 0, 0, 0, 0, 0]]
+## C127T3.SPSCCV1 | theorem | C127T3.pr6S._proof_1 : NeZero (3 + 1)
+## C127T3.SPSChartV1 | def | C127T3.eps13 : Fin 4 → Fin 4 → ℝ
+   := fun i j ↦ if i = 0 ∧ j = 2 ∨ i = 2 ∧ j = 0 then -1 else 1
+## C127T3.SPSChartV1 | theorem | C127T3.eps13._proof_1 : NeZero (3 + 1)
+## C127T3.SPSChartV1 | def | C127T3.eps34 : Fin 4 → Fin 4 → ℝ
+   := fun i j ↦ if i = 2 ∧ j = 3 ∨ i = 3 ∧ j = 2 then -1 else 1
+## C127T3.SPSChartX4V1 | def | C127T3.L2S : ℂ → ℂ → ℝ → ℝ → ℝ → ℝ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Prop
+   := fun m0 m5 m1 m2 m3 m4 Z W P D0 D5 xa xc za zc ↦
+  C127T3.LSG m1 m2 m3 m4 Z W P (C127T3.l2rz (↑m1) (↑m2) (↑m3) (↑m4) Z W P xa xc) (C127T3.l2rw m0 (↑m1) (↑m2) (↑m3) (↑m4) m5 Z W P D0 D5 xa xc) za zc
+## C127T3.SPSChartX4V1 | def | C127T3.LSG : ℝ → ℝ → ℝ → ℝ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Prop
+   := fun m1 m2 m3 m4 Z W P rz rw dz dw ↦
+  ↑m1 * dz 1 + Smale6AllMasses.Class127Asym.univPairZ m1 m2 (P 1 2) (Z 1 - Z 2) (dz 1) (dz 2) (dw 1) (dw 2) +
+          Smale6AllMasses.Class127Asym.univPairZ m1 m3 (P 1 3) (Z 1 - Z 3) (dz 1) (dz 3) (dw 1) (dw 3) +
+        Smale6AllMasses.Class127Asym.univPairZ m1 m4 (P 1 4) (Z 1 - Z 4) (dz 1) (dz 4) (dw 1) (dw 4) =
+      rz 1 ∧
+    ↑m2 * dz 2 + Smale6AllMasses.Class127Asym.univPairZ m2 m1 (P 1 2) (Z 2 - Z 1) (dz 2) (dz 1) (dw 2) (dw 1) +
+            Smale6AllMasses.Class127Asym.univPairZ m2 m3 (P 2 3) (Z 2 - Z 3) (dz 2) (dz 3) (dw 2) (dw 3) +
+          Smale6AllMasses.Class127Asym.univPairZ m2 m4 (P 2 4) (Z 2 - Z 4) (dz 2) (dz 4) (dw 2) (dw 4) =
+        rz 2 ∧
+      ↑m3 * dz 3 + Smale6AllMasses.Class127Asym.univPairZ m3 m1 (P 1 3) (Z 3 - Z 1) (dz 3) (dz 1) (dw 3) (dw 1) +
+              Smale6AllMasses.Class127Asym.univPairZ m3 m2 (P 2 3) (Z 3 - Z 2) (dz 3) (dz 2) (dw 3) (dw 2) +
+            Smale6AllMasses.Class127Asym.univPairZ m3 m4 (P 3 4) (Z 3 - Z 4) (dz 3) (dz 4) (dw 3) (dw 4) =
+          rz 3 ∧
+        ↑m4 * dz 4 + Smale6AllMasses.Class127Asym.univPairZ m4 m1 (P 1 4) (Z 4 - Z 1) (dz 4) (dz 1) (dw 4) (dw 1) +
+                Smale6AllMasses.Class127Asym.univPairZ m4 m2 (P 2 4) (Z 4 - Z 2) (dz 4) (dz 2) (dw 4) (dw 2) +
+              Smale6AllMasses.Class127Asym.univPairZ m4 m3 (P 3 4) (Z 4 - Z 3) (dz 4) (dz 3) (dw 4) (dw 3) =
+            rz 4 ∧
+          ↑m1 * dw 1 + Smale6AllMasses.Class127Asym.univPairW m1 m2 (P 1 2) (W 1 - W 2) (dz 1) (dz 2) (dw 1) (dw 2) +
+                  Smale6AllMasses.Class127Asym.univPairW m1 m3 (P 1 3) (W 1 - W 3) (dz 1) (dz 3) (dw 1) (dw 3) +
+                Smale6AllMasses.Class127Asym.univPairW m1 m4 (P 1 4) (W 1 - W 4) (dz 1) (dz 4) (dw 1) (dw 4) =
+              rw 1 ∧
+            ↑m2 * dw 2 + Smale6AllMasses.Class127Asym.univPairW m2 m1 (P 1 2) (W 2 - W 1) (dz 2) (dz 1) (dw 2) (dw 1) +
+                    Smale6AllMasses.Class127Asym.univPairW m2 m3 (P 2 3) (W 2 - W 3) (dz 2) (dz 3) (dw 2) (dw 3) +
+                  Smale6AllMasses.Class127Asym.univPairW m2 m4 (P 2 4) (W 2 - W 4) (dz 2) (dz 4) (dw 2) (dw 4) =
+                rw 2 ∧
+              ↑m3 * dw 3 + Smale6AllMasses.Class127Asym.univPairW m3 m1 (P 1 3) (W 3 - W 1) (dz 3) (dz 1) (dw 3) (dw 1) +
+                      Smale6AllMasses.Class127Asym.univPairW m3 m2 (P 2 3) (W 3 - W 2) (dz 3) (dz 2) (dw 3) (dw 2) +
+                    Smale6AllMasses.Class127Asym.univPairW m3 m4 (P 3 4) (W 3 - W 4) (dz 3) (dz 4) (dw 3) (dw 4) =
+                  rw 3 ∧
+                ↑m4 * dw 4 + Smale6AllMasses.Class127Asym.univPairW m4 m1 (P 1 4) (W 4 - W 1) (dz 4) (dz 1) (dw 4) (dw 1) +
+                      Smale6AllMasses.Class127Asym.univPairW m4 m2 (P 2 4) (W 4 - W 2) (dz 4) (dz 2) (dw 4) (dw 2) +
+                    Smale6AllMasses.Class127Asym.univPairW m4 m3 (P 3 4) (W 4 - W 3) (dz 4) (dz 3) (dw 4) (dw 3) =
+                  rw 4
+## C127T3.SPSChartX4V1 | theorem | C127T3.LSG._proof_1 : NeZero (5 + 1)
+## C127T3.SPSChartX4V1 | def | C127T3.T4S : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc za zc u ↦
+  C127T3.t4K m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc za zc + u ^ 4 * C127T3.t4Bz m0 m1 m2 m3 m4 Z D0 D5 xa + u ^ 6 * C127T3.t4Bw m0 m1 m2 m3 m4 m5 Z W D0 D5 xa xc +
+    u ^ 9 * C127T3.t4S0 m0 m1 m2 m3 m4 m5 Z W D0 D5
+## C127T3.SPSChartX4V1 | def | C127T3.l2rw : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc ↦
+  Smale6AllMasses.Cell147PsubDeduction.vec6 0
+    (m1 * m2 * C127T3.pairQW2 (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (xa 1 - xa 2) (xc 1 - xc 2) +
+          m1 * m3 * C127T3.pairQW2 (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (xa 1 - xa 3) (xc 1 - xc 3) +
+        m1 * m4 * C127T3.pairQW2 (Z 1 - Z 4) (W 1 - W 4) (P 1 4) (xa 1 - xa 4) (xc 1 - xc 4) -
+      3 / 2 * (m1 * (m0 * D0 1 + m5 * D5 1)) * (xa 1 / Z 1 ^ 2))
+    (m2 * m1 * C127T3.pairQW2 (Z 2 - Z 1) (W 2 - W 1) (P 1 2) (xa 2 - xa 1) (xc 2 - xc 1) +
+          m2 * m3 * C127T3.pairQW2 (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (xa 2 - xa 3) (xc 2 - xc 3) +
+        m2 * m4 * C127T3.pairQW2 (Z 2 - Z 4) (W 2 - W 4) (P 2 4) (xa 2 - xa 4) (xc 2 - xc 4) -
+      3 / 2 * (m2 * (m0 * D0 2 + m5 * D5 2)) * (xa 2 / Z 2 ^ 2))
+    (m3 * m1 * C127T3.pairQW2 (Z 3 - Z 1) (W 3 - W 1) (P 1 3) (xa 3 - xa 1) (xc 3 - xc 1) +
+          m3 * m2 * C127T3.pairQW2 (Z 3 - Z 2) (W 3 - W 2) (P 2 3) (xa 3 - xa 2) (xc 3 - xc 2) +
+        m3 * m4 * C127T3.pairQW2 (Z 3 - Z 4) (W 3 - W 4) (P 3 4) (xa 3 - xa 4) (xc 3 - xc 4) -
+      3 / 2 * (m3 * (m0 * D0 3 + m5 * D5 3)) * (xa 3 / Z 3 ^ 2))
+    (m4 * m1 * C127T3.pairQW2 (Z 4 - Z 1) (W 4 - W 1) (P 1 4) (xa 4 - xa 1) (xc 4 - xc 1) +
+          m4 * m2 * C127T3.pairQW2 (Z 4 - Z 2) (W 4 - W 2) (P 2 4) (xa 4 - xa 2) (xc 4 - xc 2) +
+        m4 * m3 * C127T3.pairQW2 (Z 4 - Z 3) (W 4 - W 3) (P 3 4) (xa 4 - xa 3) (xc 4 - xc 3) -
+      3 / 2 * (m4 * (m0 * D0 4 + m5 * D5 4)) * (xa 4 / Z 4 ^ 2))
+    0
+## C127T3.SPSChartX4V1 | def | C127T3.l2rz : ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Fin 6 → ℂ
+   := fun m1 m2 m3 m4 Z W P xa xc ↦
+  Smale6AllMasses.Cell147PsubDeduction.vec6 0
+    (m1 * m2 * C127T3.pairQZ2 (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (xa 1 - xa 2) (xc 1 - xc 2) +
+        m1 * m3 * C127T3.pairQZ2 (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (xa 1 - xa 3) (xc 1 - xc 3) +
+      m1 * m4 * C127T3.pairQZ2 (Z 1 - Z 4) (W 1 - W 4) (P 1 4) (xa 1 - xa 4) (xc 1 - xc 4))
+    (m2 * m1 * C127T3.pairQZ2 (Z 2 - Z 1) (W 2 - W 1) (P 1 2) (xa 2 - xa 1) (xc 2 - xc 1) +
+        m2 * m3 * C127T3.pairQZ2 (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (xa 2 - xa 3) (xc 2 - xc 3) +
+      m2 * m4 * C127T3.pairQZ2 (Z 2 - Z 4) (W 2 - W 4) (P 2 4) (xa 2 - xa 4) (xc 2 - xc 4))
+    (m3 * m1 * C127T3.pairQZ2 (Z 3 - Z 1) (W 3 - W 1) (P 1 3) (xa 3 - xa 1) (xc 3 - xc 1) +
+        m3 * m2 * C127T3.pairQZ2 (Z 3 - Z 2) (W 3 - W 2) (P 2 3) (xa 3 - xa 2) (xc 3 - xc 2) +
+      m3 * m4 * C127T3.pairQZ2 (Z 3 - Z 4) (W 3 - W 4) (P 3 4) (xa 3 - xa 4) (xc 3 - xc 4))
+    (m4 * m1 * C127T3.pairQZ2 (Z 4 - Z 1) (W 4 - W 1) (P 1 4) (xa 4 - xa 1) (xc 4 - xc 1) +
+        m4 * m2 * C127T3.pairQZ2 (Z 4 - Z 2) (W 4 - W 2) (P 2 4) (xa 4 - xa 2) (xc 4 - xc 2) +
+      m4 * m3 * C127T3.pairQZ2 (Z 4 - Z 3) (W 4 - W 3) (P 3 4) (xa 4 - xa 3) (xc 4 - xc 3))
+    0
+## C127T3.SPSChartX4V1 | def | C127T3.pairQW2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 ↦ P ^ 3 * W * (15 / 8 * (dz1 / Z) ^ 2 + 3 / 4 * (dz1 / Z) * (dw1 / W) + 3 / 8 * (dw1 / W) ^ 2)
+## C127T3.SPSChartX4V1 | def | C127T3.pairQZ2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 ↦ P ^ 3 * Z * (3 / 8 * (dz1 / Z) ^ 2 + 3 / 4 * (dz1 / Z) * (dw1 / W) + 15 / 8 * (dw1 / W) ^ 2)
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairQZ2._proof_1 : (2 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairQZ2._proof_2 : (7 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairQZ2._proof_3 : (3 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairQZ2._proof_4 : (14 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | def | C127T3.pairT4 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 dz2 dw2 ↦
+  have a1 := dz1 / Z;
+  have b1 := dw1 / W;
+  have a2 := dz2 / Z;
+  have b2 := dw2 / W;
+  P *
+    (3 / 4 * ((5 * a1 ^ 2 + 2 * a1 * b1 + b1 ^ 2) * a2 + (a1 ^ 2 + 2 * a1 * b1 + 5 * b1 ^ 2) * b2) -
+      1 / 16 * (35 * a1 ^ 4 + 20 * a1 ^ 3 * b1 + 18 * a1 ^ 2 * b1 ^ 2 + 20 * a1 * b1 ^ 3 + 35 * b1 ^ 4))
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairT4._proof_1 : (4 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairT4._proof_2 : (1 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairT4._proof_3 : (15 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairT4._proof_4 : (34 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairT4._proof_5 : (19 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | theorem | C127T3.pairT4._proof_6 : (17 + 1).AtLeastTwo
+## C127T3.SPSChartX4V1 | def | C127T3.t4Bw : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W D0 D5 xa xc ↦
+  -(m1 * (m0 * D0 1 - m5 ^ 2 / m0 * D5 1) * (xa 1 / Z 1) * (W 1 / W 0) + m2 * (m0 * D0 2 - m5 ^ 2 / m0 * D5 2) * (xa 2 / Z 2) * (W 2 / W 0) +
+          m3 * (m0 * D0 3 - m5 ^ 2 / m0 * D5 3) * (xa 3 / Z 3) * (W 3 / W 0) +
+        m4 * (m0 * D0 4 - m5 ^ 2 / m0 * D5 4) * (xa 4 / Z 4) * (W 4 / W 0)) +
+    2 *
+      (m1 * (m0 * D0 1 - m5 ^ 2 / m0 * D5 1) * (xc 1 / W 0) + m2 * (m0 * D0 2 - m5 ^ 2 / m0 * D5 2) * (xc 2 / W 0) +
+          m3 * (m0 * D0 3 - m5 ^ 2 / m0 * D5 3) * (xc 3 / W 0) +
+        m4 * (m0 * D0 4 - m5 ^ 2 / m0 * D5 4) * (xc 4 / W 0))
+## C127T3.SPSChartX4V1 | def | C127T3.t4Bz : ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 Z D0 D5 xa ↦
+  -3 *
+    (m1 * (m0 * D0 1 - m0 * D5 1) * (xa 1 / Z 1) * (Z 0 / Z 1) + m2 * (m0 * D0 2 - m0 * D5 2) * (xa 2 / Z 2) * (Z 0 / Z 2) +
+        m3 * (m0 * D0 3 - m0 * D5 3) * (xa 3 / Z 3) * (Z 0 / Z 3) +
+      m4 * (m0 * D0 4 - m0 * D5 4) * (xa 4 / Z 4) * (Z 0 / Z 4))
+## C127T3.SPSChartX4V1 | def | C127T3.t4K : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc za zc ↦
+  3 / 2 *
+        (m1 * (m0 * D0 1 + m5 * D5 1) * (xa 1 / Z 1) * (za 1 / Z 1) + m2 * (m0 * D0 2 + m5 * D5 2) * (xa 2 / Z 2) * (za 2 / Z 2) +
+            m3 * (m0 * D0 3 + m5 * D5 3) * (xa 3 / Z 3) * (za 3 / Z 3) +
+          m4 * (m0 * D0 4 + m5 * D5 4) * (xa 4 / Z 4) * (za 4 / Z 4)) -
+      5 / 4 *
+        (m1 * (m0 * D0 1 + m5 * D5 1) * (xa 1 / Z 1) ^ 3 + m2 * (m0 * D0 2 + m5 * D5 2) * (xa 2 / Z 2) ^ 3 + m3 * (m0 * D0 3 + m5 * D5 3) * (xa 3 / Z 3) ^ 3 +
+          m4 * (m0 * D0 4 + m5 * D5 4) * (xa 4 / Z 4) ^ 3) -
+    1 / 2 *
+      (m1 * m2 * C127T3.pairT4 (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (xa 1 - xa 2) (xc 1 - xc 2) (za 1 - za 2) (zc 1 - zc 2) +
+                m1 * m3 * C127T3.pairT4 (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (xa 1 - xa 3) (xc 1 - xc 3) (za 1 - za 3) (zc 1 - zc 3) +
+              m1 * m4 * C127T3.pairT4 (Z 1 - Z 4) (W 1 - W 4) (P 1 4) (xa 1 - xa 4) (xc 1 - xc 4) (za 1 - za 4) (zc 1 - zc 4) +
+            m2 * m3 * C127T3.pairT4 (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (xa 2 - xa 3) (xc 2 - xc 3) (za 2 - za 3) (zc 2 - zc 3) +
+          m2 * m4 * C127T3.pairT4 (Z 2 - Z 4) (W 2 - W 4) (P 2 4) (xa 2 - xa 4) (xc 2 - xc 4) (za 2 - za 4) (zc 2 - zc 4) +
+        m3 * m4 * C127T3.pairT4 (Z 3 - Z 4) (W 3 - W 4) (P 3 4) (xa 3 - xa 4) (xc 3 - xc 4) (za 3 - za 4) (zc 3 - zc 4))
+## C127T3.SPSChartX4V1 | def | C127T3.t4S0 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W D0 D5 ↦
+  2 * ((m1 * D0 1 + m2 * D0 2 + m3 * D0 3 + m4 * D0 4) / W 0) *
+    (m1 * (m0 * D0 1 + m5 * D5 1) / Z 1 + m2 * (m0 * D0 2 + m5 * D5 2) / Z 2 + m3 * (m0 * D0 3 + m5 * D5 3) / Z 3 + m4 * (m0 * D0 4 + m5 * D5 4) / Z 4)
+## C127T3.SPSChartXV1 | def | C127T3.Hold127c6S : ℝ → (Fin 4 → ℂ) → (Fin 4 → ℝ) → (Fin 4 → Fin 4 → ℝ) → ℝ → ℝ → Prop
+   := fun s q mn ε m0 u ↦
+  ∃ mB3,
+    0 < mB3 ∧ mB3 ^ 3 = 1 + m0 ∧ ((u ^ 3) ^ 2 * C127Asm.s4K mn + u ^ 3 * 1 * (1 + m0) + m0) ^ 3 ≤ (u ^ 3 * 1 + (1 + m0)) * (u ^ 5 * C127T3.ek4S s q mn ε + m0 / mB3) ^ 3
+## C127T3.SPSCoverV1 | def | C127T3.SignedEps : (Fin 4 → Fin 4 → ℝ) → Prop
+   := fun ε ↦ (∀ (i j : Fin 4), ε i j = ε j i) ∧ (∀ (i j : Fin 4), i ≠ j → ε i j = 1 ∨ ε i j = -1) ∧ ∃ i j, i ≠ j ∧ ε i j = -1
+## C127T3.SPSKitV1 | def | C127T3.InCollar13 : (ℝ → ℝ → ℝ → Prop) → ℝ → ℝ → ℝ → ℝ → (Fin 4 → Fin 4 → ℝ) → Prop
+   := fun W x3 y3 x4 y4 ε ↦
+  ∃ σ a b flip ρ u x4' κ,
+    a ≠ 0 ∧
+      (if flip = Bool.true then fun k ↦ (starRingEnd ℂ) (a * (Smale6AllMasses.Class127Dziobek.chartQ x3 y3 x4 y4 (σ k) + b))
+          else fun k ↦ a * (Smale6AllMasses.Class127Dziobek.chartQ x3 y3 x4 y4 (σ k) + b)) =
+          Smale6AllMasses.Class127Dziobek.chartQ (ρ ^ 2 * κ) (ρ * √(1 - ρ ^ 2 * κ ^ 2)) x4' (ρ * u * (1 - x4') * √(1 - ρ ^ 2 * κ ^ 2) / (1 - ρ ^ 2 * κ)) ∧
+        W ρ u x4' ∧ |κ| ≤ 5 ∧ ∀ (i j : Fin 4), i ≠ j → ε (σ i) (σ j) = C127T3.eps13 i j
+## C127T3.SPSKitV1 | theorem | C127T3.InCollar13._proof_1 : (4 + 1).AtLeastTwo
+## C127T3.SPSKitV1 | def | C127T3.InCollar34 : (ℝ → ℝ → ℝ → ℝ → Prop) → ℝ → ℝ → ℝ → ℝ → (Fin 4 → Fin 4 → ℝ) → Prop
+   := fun W x3 y3 x4 y4 ε ↦
+  ∃ σ a b flip ρ u ξ3 ξ4,
+    a ≠ 0 ∧
+      (if flip = Bool.true then fun k ↦ (starRingEnd ℂ) (a * (Smale6AllMasses.Class127Dziobek.chartQ x3 y3 x4 y4 (σ k) + b))
+          else fun k ↦ a * (Smale6AllMasses.Class127Dziobek.chartQ x3 y3 x4 y4 (σ k) + b)) =
+          Smale6AllMasses.Class127Dziobek.chartQ (1 / 2 + ξ3) (ρ * (1 - u)) (1 / 2 + ξ4) (-(ρ * u)) ∧
+        W ρ u ξ3 ξ4 ∧ ∀ (i j : Fin 4), i ≠ j → ε (σ i) (σ j) = C127T3.eps34 i j
+## C127T3.SPSKitV1 | theorem | C127T3.InCollar34._proof_1 : (1 + 1).AtLeastTwo
+## C127T3.SPSSubRootV1 | def | C127T3.SubRoot : ℕ → ℕ → ℕ → ℕ → ℝ → ℝ → ℝ → ℝ → Prop
+   := fun i j k l x3 y3 x4 y4 ↦
+  ↑i / 32 ≤ x3 ∧ x3 ≤ (↑i + 1) / 32 ∧ ↑j / 32 ≤ y3 ∧ y3 ≤ (↑j + 1) / 32 ∧ ↑k / 32 ≤ x4 ∧ x4 ≤ (↑k + 1) / 32 ∧ -7 / 8 + ↑l / 32 ≤ y4 ∧ y4 ≤ -7 / 8 + (↑l + 1) / 32
+## C127T3.SPSSubRootV1 | theorem | C127T3.SubRoot._proof_1 : (31 + 1).AtLeastTwo
+## C127T3.SPSSubRootV1 | theorem | C127T3.SubRoot._proof_2 : (6 + 1).AtLeastTwo
+## C127T3.SPSSubRootV1 | theorem | C127T3.SubRoot._proof_3 : (7 + 1).AtLeastTwo
+## C127T3.UniqV2 | def | C127T3.LS : ℝ → ℝ → ℝ → ℝ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Prop
+   := fun m1 m2 m3 m4 Z W P b dz dw ↦
+  Smale6AllMasses.Class127Asym.Universal4BodyLinSys m1 m2 m3 m4 (Z 1) (Z 2) (Z 3) (Z 4) (W 1) (W 2) (W 3) (W 4) (P 1 2) (P 1 3) (P 1 4) (P 2 3) (P 2 4) (P 3 4) (b 1)
+    (b 2) (b 3) (b 4) (dz 1) (dz 2) (dz 3) (dz 4) (dw 1) (dw 2) (dw 3) (dw 4)
+## C127T3.UniqV2 | theorem | C127T3.LS._proof_1 : NeZero (5 + 1)
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6 : {A : Type u_1} → A → A → A → A → A → A → Fin 6 → A
+   := fun {A} a0 a1 a2 a3 a4 a5 i ↦
+  match ↑i with
+  | 0 => a0
+  | 1 => a1
+  | 2 => a2
+  | 3 => a3
+  | 4 => a4
+  | x => a5
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → (Unit → motive 1) → (Unit → motive 2) → (Unit → motive 3) → (Unit → motive 4) → ((x : ℕ) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 h_5 h_6 ↦
+  dite (x = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦
+      dite (x = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ dite (x = 3) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦ dite (x = 4) (Eq.ndrec_symm (h_5 ())) fun h_5 ↦ h_6 x
+## Class127BorderedHtildeKill_v1 | def | Smale6AllMasses.Class127DegCore.borderedMatrix : {R : Type u_1} → [Zero R] → {n : ℕ} → Matrix (Fin n) (Fin n) R → (Fin n → R) → (Fin n → R) → Matrix (Fin (n + 1)) (Fin (n + 1)) R
+   := fun {R} [Zero R] {n} M b r ↦ Matrix.of fun i j ↦ Fin.lastCases (Fin.lastCases 0 b j) (fun i0 ↦ Fin.lastCases (r i0) (fun j0 ↦ M i0 j0) j) i
+## Class127DziobekTheorem_v1 | def | Smale6AllMasses.Class127Dziobek.ChartDomain : ℝ → ℝ → ℝ → ℝ → Prop
+   := fun x3 y3 x4 y4 ↦
+  0 ≤ y3 ∧
+    ‖{ re := x3, im := y3 }‖ ≤ 1 ∧
+      ‖{ re := x3, im := y3 } - 1‖ ≤ 1 ∧ ‖{ re := x4, im := y4 }‖ ≤ 1 ∧ ‖{ re := x4, im := y4 } - 1‖ ≤ 1 ∧ ‖{ re := x3, im := y3 } - { re := x4, im := y4 }‖ ≤ 1
+## Class127DziobekTheorem_v1 | def | Smale6AllMasses.Class127Dziobek.chartQ : ℝ → ℝ → ℝ → ℝ → Fin 4 → ℂ
+   := fun x3 y3 x4 y4 ↦ ![0, 1, { re := x3, im := y3 }, { re := x4, im := y4 }]
+## Class127DziobekTheorem_v1 | def | Smale6AllMasses.Class127Dziobek.com4 : (Fin 4 → ℂ) → (Fin 4 → ℝ) → ℂ
+   := fun q m ↦ (∑ k, ↑(m k) * q k) / ↑(Finset.univ.sum m)
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.bRow8 : ℂ → ℂ → ℂ → ℂ → Fin 8 → ℂ
+   := fun b1 b2 b3 b4 ↦ ![b1, b2, b3, b4, 0, 0, 0, 0]
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.borderedMatrixPerm : {K : Type u_1} → [Zero K] → Equiv.Perm (Fin 4) → Matrix (Fin 8) (Fin 8) K → (Fin 8 → K) → (Fin 8 → K) → Matrix (Fin 8) (Fin 8) K
+   := fun {K} [Zero K] perm A b8 r8 ↦
+  Smale6AllMasses.Class127DegCore.borderedMatrix (A.submatrix (Smale6AllMasses.Class127SignedPS.permRows perm) (Smale6AllMasses.Class127SignedPS.permCols perm))
+    (fun j ↦ b8 (Smale6AllMasses.Class127SignedPS.permCols perm j)) fun i ↦ r8 (Smale6AllMasses.Class127SignedPS.permRows perm i)
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.coreLinMatrix8x8 : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Matrix (Fin 8) (Fin 8) ℂ
+   := fun m1 m2 m3 m4 Z1 Z2 Z3 Z4 W1 W2 W3 W4 d12 d13 d14 d23 d24 d34 ↦
+  have c12 := ↑m1 * ↑m2 * (1 / 2 * d12 ^ 3);
+  have c13 := ↑m1 * ↑m3 * (1 / 2 * d13 ^ 3);
+  have c14 := ↑m1 * ↑m4 * (1 / 2 * d14 ^ 3);
+  have c23 := ↑m2 * ↑m3 * (1 / 2 * d23 ^ 3);
+  have c24 := ↑m2 * ↑m4 * (1 / 2 * d24 ^ 3);
+  have c34 := ↑m3 * ↑m4 * (1 / 2 * d34 ^ 3);
+  have a12 := ↑m1 * ↑m2 * (3 / 2 * d12 ^ 5 * (Z1 - Z2) ^ 2);
+  have a13 := ↑m1 * ↑m3 * (3 / 2 * d13 ^ 5 * (Z1 - Z3) ^ 2);
+  have a14 := ↑m1 * ↑m4 * (3 / 2 * d14 ^ 5 * (Z1 - Z4) ^ 2);
+  have a23 := ↑m2 * ↑m3 * (3 / 2 * d23 ^ 5 * (Z2 - Z3) ^ 2);
+  have a24 := ↑m2 * ↑m4 * (3 / 2 * d24 ^ 5 * (Z2 - Z4) ^ 2);
+  have a34 := ↑m3 * ↑m4 * (3 / 2 * d34 ^ 5 * (Z3 - Z4) ^ 2);
+  have g12 := ↑m1 * ↑m2 * (3 / 2 * d12 ^ 5 * (W1 - W2) ^ 2);
+  have g13 := ↑m1 * ↑m3 * (3 / 2 * d13 ^ 5 * (W1 - W3) ^ 2);
+  have g14 := ↑m1 * ↑m4 * (3 / 2 * d14 ^ 5 * (W1 - W4) ^ 2);
+  have g23 := ↑m2 * ↑m3 * (3 / 2 * d23 ^ 5 * (W2 - W3) ^ 2);
+  have g24 := ↑m2 * ↑m4 * (3 / 2 * d24 ^ 5 * (W2 - W4) ^ 2);
+  have g34 := ↑m3 * ↑m4 * (3 / 2 * d34 ^ 5 * (W3 - W4) ^ 2);
+  Matrix.of fun i j ↦
+    match ↑i, ↑j with
+    | 0, 0 => ↑m1 + c12 + c13 + c14
+    | 0, 1 => -c12
+    | 0, 2 => -c13
+    | 0, 3 => -c14
+    | 0, 4 => a12 + a13 + a14
+    | 0, 5 => -a12
+    | 0, 6 => -a13
+    | 0, 7 => -a14
+    | 1, 0 => -c12
+    | 1, 1 => ↑m2 + c12 + c23 + c24
+    | 1, 2 => -c23
+    | 1, 3 => -c24
+    | 1, 4 => -a12
+    | 1, 5 => a12 + a23 + a24
+    | 1, 6 => -a23
+    | 1, 7 => -a24
+    | 2, 0 => -c13
+    | 2, 1 => -c23
+    | 2, 2 => ↑m3 + c13 + c23 + c34
+    | 2, 3 => -c34
+    | 2, 4 => -a13
+    | 2, 5 => -a23
+    | 2, 6 => a13 + a23 + a34
+    | 2, 7 => -a34
+    | 3, 0 => -c14
+    | 3, 1 => -c24
+    | 3, 2 => -c34
+    | 3, 3 => ↑m4 + c14 + c24 + c34
+    | 3, 4 => -a14
+    | 3, 5 => -a24
+    | 3, 6 => -a34
+    | 3, 7 => a14 + a24 + a34
+    | 4, 0 => g12 + g13 + g14
+    | 4, 1 => -g12
+    | 4, 2 => -g13
+    | 4, 3 => -g14
+    | 4, 4 => ↑m1 + c12 + c13 + c14
+    | 4, 5 => -c12
+    | 4, 6 => -c13
+    | 4, 7 => -c14
+    | 5, 0 => -g12
+    | 5, 1 => g12 + g23 + g24
+    | 5, 2 => -g23
+    | 5, 3 => -g24
+    | 5, 4 => -c12
+    | 5, 5 => ↑m2 + c12 + c23 + c24
+    | 5, 6 => -c23
+    | 5, 7 => -c24
+    | 6, 0 => -g13
+    | 6, 1 => -g23
+    | 6, 2 => g13 + g23 + g34
+    | 6, 3 => -g34
+    | 6, 4 => -c13
+    | 6, 5 => -c23
+    | 6, 6 => ↑m3 + c13 + c23 + c34
+    | 6, 7 => -c34
+    | 7, 0 => -g14
+    | 7, 1 => -g24
+    | 7, 2 => -g34
+    | 7, 3 => g14 + g24 + g34
+    | 7, 4 => -c14
+    | 7, 5 => -c24
+    | 7, 6 => -c34
+    | 7, 7 => ↑m4 + c14 + c24 + c34
+    | x, x_1 => 0
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.coreLinMatrix8x8._proof_1 : (1 + 1).AtLeastTwo
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.coreLinMatrix8x8._proof_2 : (2 + 1).AtLeastTwo
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.coreLinMatrix8x8.match_1 : (motive : ℕ → ℕ → Sort u_1) →
+  (x x_1 : ℕ) →
+    (Unit → motive 0 0) →
+      (Unit → motive 0 1) →
+        (Unit → motive 0 2) →
+          (Unit → motive 0 3) →
+            (Unit → motive 0 4) →
+              (Unit → motive 0 5) →
+                (Unit → motive 0 6) →
+                  (Unit → motive 0 7) →
+                    (Unit → motive 1 0) →
+                      (Unit → motive 1 1) →
+                        (Unit → motive 1 2) →
+                          (Unit → motive 1 3) →
+                            (Unit → motive 1 4) →
+                              (Unit → motive 1 5) →
+                                (Unit → motive 1 6) →
+                                  (Unit → motive 1 7) →
+                                    (Unit → motive 2 0) →
+                                      (Unit → motive 2 1) →
+                                        (Unit → motive 2 2) →
+                                          (Unit → motive 2 3) →
+                                            (Unit → motive 2 4) →
+                                              (Unit → motive 2 5) →
+                                                (Unit → motive 2 6) →
+                                                  (Unit → motive 2 7) →
+                                                    (Unit → motive 3 0) →
+                                                      (Unit → motive 3 1) →
+                                                        (Unit → motive 3 2) →
+                                                          (Unit → motive 3 3) →
+                                                            (Unit → motive 3 4) →
+                                                              (Unit → motive 3 5) →
+                                                                (Unit → motive 3 6) →
+                                                                  (Unit → motive 3 7) →
+                                                                    (Unit → motive 4 0) →
+                                                                      (Unit → motive 4 1) →
+                                                                        (Unit → motive 4 2) →
+                                                                          (Unit → motive 4 3) →
+                                                                            (Unit → motive 4 4) →
+                                                                              (Unit → motive 4 5) →
+                                                                                (Unit → motive 4 6) →
+                                                                                  (Unit → motive 4 7) →
+                                                                                    (Unit → motive 5 0) →
+                                                                                      (Unit → motive 5 1) →
+                                                                                        (Unit → motive 5 2) →
+                                                                                          (Unit → motive 5 3) →
+                                                                                            (Unit → motive 5 4) →
+                                                                                              (Unit → motive 5 5) →
+                                                                                                (Unit → motive 5 6) →
+                                                                                                  (Unit → motive 5 7) →
+                                                                                                    (Unit → motive 6 0) →
+                                                                                                      (Unit → motive 6 1) →
+                                                                                                        (Unit → motive 6 2) →
+                                                                                                          (Unit → motive 6 3) →
+                                                                                                            (Unit → motive 6 4) →
+                                                                                                              (Unit → motive 6 5) →
+                                                                                                                (Unit → motive 6 6) →
+                                                                                                                  (Unit → motive 6 7) →
+                                                                                                                    (Unit → motive 7 0) →
+                                                                                                                      (Unit → motive 7 1) →
+                                                                                                                        (Unit → motive 7 2) →
+                                                                                                                          (Unit → motive 7 3) →
+                                                                                                                            (Unit → motive 7 4) →
+                                                                                                                              (Unit → motive 7 5) →
+                                                                                                                                (Unit → motive 7 6) →
+                                                                                                                                  (Unit → motive 7 7) →
+                                                                                                                                    ((x x_2 : ℕ) → motive x x_2) →
+                                                                                                                                      motive x x_1
+   := fun motive x x_1 h_1 h_2 h_3 h_4 h_5 h_6 h_7 h_8 h_9 h_10 h_11 h_12 h_13 h_14 h_15 h_16 h_17 h_18 h_19 h_20 h_21 h_22 h_23 h_24 h_25 h_26 h_27 h_28 h_29 h_30 h_31 h_32
+    h_33 h_34 h_35 h_36 h_37 h_38 h_39 h_40 h_41 h_42 h_43 h_44 h_45 h_46 h_47 h_48 h_49 h_50 h_51 h_52 h_53 h_54 h_55 h_56 h_57 h_58 h_59 h_60 h_61 h_62 h_63 h_64 h_65 ↦
+  dite (x = 0)
+    (Eq.ndrec_symm
+      (dite (x_1 = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+        dite (x_1 = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦
+          dite (x_1 = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦
+            dite (x_1 = 3) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦
+              dite (x_1 = 4) (Eq.ndrec_symm (h_5 ())) fun h_5 ↦
+                dite (x_1 = 5) (Eq.ndrec_symm (h_6 ())) fun h_6 ↦
+                  dite (x_1 = 6) (Eq.ndrec_symm (h_7 ())) fun h_7 ↦ dite (x_1 = 7) (Eq.ndrec_symm (h_8 ())) fun h_8 ↦ h_65 0 x_1))
+    fun h_1 ↦
+    dite (x = 1)
+      (Eq.ndrec_symm
+        (dite (x_1 = 0) (Eq.ndrec_symm (h_9 ())) fun h_1 ↦
+          dite (x_1 = 1) (Eq.ndrec_symm (h_10 ())) fun h_2 ↦
+            dite (x_1 = 2) (Eq.ndrec_symm (h_11 ())) fun h_3 ↦
+              dite (x_1 = 3) (Eq.ndrec_symm (h_12 ())) fun h_4 ↦
+                dite (x_1 = 4) (Eq.ndrec_symm (h_13 ())) fun h_5 ↦
+                  dite (x_1 = 5) (Eq.ndrec_symm (h_14 ())) fun h_6 ↦
+                    dite (x_1 = 6) (Eq.ndrec_symm (h_15 ())) fun h_7 ↦ dite (x_1 = 7) (Eq.ndrec_symm (h_16 ())) fun h_8 ↦ h_65 1 x_1))
+      fun h_2 ↦
+      dite (x = 2)
+        (Eq.ndrec_symm
+          (dite (x_1 = 0) (Eq.ndrec_symm (h_17 ())) fun h_1 ↦
+            dite (x_1 = 1) (Eq.ndrec_symm (h_18 ())) fun h_2 ↦
+              dite (x_1 = 2) (Eq.ndrec_symm (h_19 ())) fun h_3 ↦
+                dite (x_1 = 3) (Eq.ndrec_symm (h_20 ())) fun h_4 ↦
+                  dite (x_1 = 4) (Eq.ndrec_symm (h_21 ())) fun h_5 ↦
+                    dite (x_1 = 5) (Eq.ndrec_symm (h_22 ())) fun h_6 ↦
+                      dite (x_1 = 6) (Eq.ndrec_symm (h_23 ())) fun h_7 ↦ dite (x_1 = 7) (Eq.ndrec_symm (h_24 ())) fun h_8 ↦ h_65 2 x_1))
+        fun h_3 ↦
+        dite (x = 3)
+          (Eq.ndrec_symm
+            (dite (x_1 = 0) (Eq.ndrec_symm (h_25 ())) fun h_1 ↦
+              dite (x_1 = 1) (Eq.ndrec_symm (h_26 ())) fun h_2 ↦
+                dite (x_1 = 2) (Eq.ndrec_symm (h_27 ())) fun h_3 ↦
+                  dite (x_1 = 3) (Eq.ndrec_symm (h_28 ())) fun h_4 ↦
+                    dite (x_1 = 4) (Eq.ndrec_symm (h_29 ())) fun h_5 ↦
+                      dite (x_1 = 5) (Eq.ndrec_symm (h_30 ())) fun h_6 ↦
+                        dite (x_1 = 6) (Eq.ndrec_symm (h_31 ())) fun h_7 ↦ dite (x_1 = 7) (Eq.ndrec_symm (h_32 ())) fun h_8 ↦ h_65 3 x_1))
+          fun h_4 ↦
+          dite (x = 4)
+            (Eq.ndrec_symm
+              (dite (x_1 = 0) (Eq.ndrec_symm (h_33 ())) fun h_1 ↦
+                dite (x_1 = 1) (Eq.ndrec_symm (h_34 ())) fun h_2 ↦
+                  dite (x_1 = 2) (Eq.ndrec_symm (h_35 ())) fun h_3 ↦
+                    dite (x_1 = 3) (Eq.ndrec_symm (h_36 ())) fun h_4 ↦
+                      dite (x_1 = 4) (Eq.ndrec_symm (h_37 ())) fun h_5 ↦
+                        dite (x_1 = 5) (Eq.ndrec_symm (h_38 ())) fun h_6 ↦
+                          dite (x_1 = 6) (Eq.ndrec_symm (h_39 ())) fun h_7 ↦ dite (x_1 = 7) (Eq.ndrec_symm (h_40 ())) fun h_8 ↦ h_65 4 x_1))
+            fun h_5 ↦
+            dite (x = 5)
+              (Eq.ndrec_symm
+                (dite (x_1 = 0) (Eq.ndrec_symm (h_41 ())) fun h_1 ↦
+                  dite (x_1 = 1) (Eq.ndrec_symm (h_42 ())) fun h_2 ↦
+                    dite (x_1 = 2) (Eq.ndrec_symm (h_43 ())) fun h_3 ↦
+                      dite (x_1 = 3) (Eq.ndrec_symm (h_44 ())) fun h_4 ↦
+                        dite (x_1 = 4) (Eq.ndrec_symm (h_45 ())) fun h_5 ↦
+                          dite (x_1 = 5) (Eq.ndrec_symm (h_46 ())) fun h_6 ↦
+                            dite (x_1 = 6) (Eq.ndrec_symm (h_47 ())) fun h_7 ↦ dite (x_1 = 7) (Eq.ndrec_symm (h_48 ())) fun h_8 ↦ h_65 5 x_1))
+              fun h_6 ↦
+              dite (x = 6)
+                (Eq.ndrec_symm
+                  (dite (x_1 = 0) (Eq.ndrec_symm (h_49 ())) fun h_1 ↦
+                    dite (x_1 = 1) (Eq.ndrec_symm (h_50 ())) fun h_2 ↦
+                      dite (x_1 = 2) (Eq.ndrec_symm (h_51 ())) fun h_3 ↦
+                        dite (x_1 = 3) (Eq.ndrec_symm (h_52 ())) fun h_4 ↦
+                          dite (x_1 = 4) (Eq.ndrec_symm (h_53 ())) fun h_5 ↦
+                            dite (x_1 = 5) (Eq.ndrec_symm (h_54 ())) fun h_6 ↦
+                              dite (x_1 = 6) (Eq.ndrec_symm (h_55 ())) fun h_7 ↦ dite (x_1 = 7) (Eq.ndrec_symm (h_56 ())) fun h_8 ↦ h_65 6 x_1))
+                fun h_7 ↦
+                dite (x = 7)
+                  (Eq.ndrec_symm
+                    (dite (x_1 = 0) (Eq.ndrec_symm (h_57 ())) fun h_1 ↦
+                      dite (x_1 = 1) (Eq.ndrec_symm (h_58 ())) fun h_2 ↦
+                        dite (x_1 = 2) (Eq.ndrec_symm (h_59 ())) fun h_3 ↦
+                          dite (x_1 = 3) (Eq.ndrec_symm (h_60 ())) fun h_4 ↦
+                            dite (x_1 = 4) (Eq.ndrec_symm (h_61 ())) fun h_5 ↦
+                              dite (x_1 = 5) (Eq.ndrec_symm (h_62 ())) fun h_6 ↦
+                                dite (x_1 = 6) (Eq.ndrec_symm (h_63 ())) fun h_7 ↦ dite (x_1 = 7) (Eq.ndrec_symm (h_64 ())) fun h_8 ↦ h_65 7 x_1))
+                  fun h_8 ↦ h_65 x x_1
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.lightPairRescaleL : {K : Type u_1} → [Field K] → K → K → K → K → Matrix (Fin 8) (Fin 8) K
+   := fun {K} [Field K] mL1 mL2 mL s_eff ↦
+  Matrix.of fun i j ↦
+    match ↑i, ↑j with
+    | 0, 0 => s_eff / mL1
+    | 1, 1 => s_eff / mL2
+    | 2, 2 => 1
+    | 3, 2 => s_eff / mL
+    | 3, 3 => s_eff / mL
+    | 4, 4 => s_eff / mL1
+    | 5, 5 => s_eff / mL2
+    | 6, 6 => 1
+    | 7, 7 => s_eff ^ 2 / mL
+    | x, x_1 => 0
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.lightPairRescaleL.match_1 : (motive : ℕ → ℕ → Sort u_1) →
+  (x x_1 : ℕ) →
+    (Unit → motive 0 0) →
+      (Unit → motive 1 1) →
+        (Unit → motive 2 2) →
+          (Unit → motive 3 2) →
+            (Unit → motive 3 3) → (Unit → motive 4 4) → (Unit → motive 5 5) → (Unit → motive 6 6) → (Unit → motive 7 7) → ((x x_2 : ℕ) → motive x x_2) → motive x x_1
+   := fun motive x x_1 h_1 h_2 h_3 h_4 h_5 h_6 h_7 h_8 h_9 h_10 ↦
+  dite (x = 0) (Eq.ndrec_symm (dite (x_1 = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦ h_10 0 x_1)) fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (dite (x_1 = 1) (Eq.ndrec_symm (h_2 ())) fun h_1 ↦ h_10 1 x_1)) fun h_2 ↦
+      dite (x = 2) (Eq.ndrec_symm (dite (x_1 = 2) (Eq.ndrec_symm (h_3 ())) fun h_1 ↦ h_10 2 x_1)) fun h_3 ↦
+        dite (x = 3) (Eq.ndrec_symm (dite (x_1 = 2) (Eq.ndrec_symm (h_4 ())) fun h_1 ↦ dite (x_1 = 3) (Eq.ndrec_symm (h_5 ())) fun h_2 ↦ h_10 3 x_1)) fun h_4 ↦
+          dite (x = 4) (Eq.ndrec_symm (dite (x_1 = 4) (Eq.ndrec_symm (h_6 ())) fun h_1 ↦ h_10 4 x_1)) fun h_5 ↦
+            dite (x = 5) (Eq.ndrec_symm (dite (x_1 = 5) (Eq.ndrec_symm (h_7 ())) fun h_1 ↦ h_10 5 x_1)) fun h_6 ↦
+              dite (x = 6) (Eq.ndrec_symm (dite (x_1 = 6) (Eq.ndrec_symm (h_8 ())) fun h_1 ↦ h_10 6 x_1)) fun h_7 ↦
+                dite (x = 7) (Eq.ndrec_symm (dite (x_1 = 7) (Eq.ndrec_symm (h_9 ())) fun h_1 ↦ h_10 7 x_1)) fun h_8 ↦ h_10 x x_1
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.lightPairRescaleR : {K : Type u_1} → [Field K] → K → K → Matrix (Fin 8) (Fin 8) K
+   := fun {K} [Field K] mL s_eff ↦ Matrix.diagonal ![1 / s_eff, 1 / s_eff, mL / s_eff, 1 / s_eff, 1 / s_eff, 1, 1, 1]
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.permCols : Equiv.Perm (Fin 4) → Fin 7 → Fin 8
+   := fun perm ↦ ![⟨↑(perm 0), ⋯⟩, ⟨↑(perm 1), ⋯⟩, ⟨↑(perm 3), ⋯⟩, ⟨↑(perm 0) + 4, ⋯⟩, ⟨↑(perm 1) + 4, ⋯⟩, ⟨↑(perm 2) + 4, ⋯⟩, ⟨↑(perm 3) + 4, ⋯⟩]
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permCols._proof_2 : ∀ (perm : Equiv.Perm (Fin 4)), ↑(perm 2) + 4 < 8
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.permRows : Equiv.Perm (Fin 4) → Fin 7 → Fin 8
+   := fun perm ↦ ![⟨↑(perm 0), ⋯⟩, ⟨↑(perm 1), ⋯⟩, ⟨↑(perm 2), ⋯⟩, ⟨↑(perm 3), ⋯⟩, ⟨↑(perm 0) + 4, ⋯⟩, ⟨↑(perm 1) + 4, ⋯⟩, ⟨↑(perm 3) + 4, ⋯⟩]
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permRows._proof_10 : ∀ (perm : Equiv.Perm (Fin 4)), ↑(perm 1) < 8
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permRows._proof_11 : ∀ (perm : Equiv.Perm (Fin 4)), ↑(perm 2) < 8
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permRows._proof_12 : ∀ (perm : Equiv.Perm (Fin 4)), ↑(perm 3) < 8
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permRows._proof_13 : ∀ (perm : Equiv.Perm (Fin 4)), ↑(perm 0) + 4 < 8
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permRows._proof_14 : ∀ (perm : Equiv.Perm (Fin 4)), ↑(perm 1) + 4 < 8
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permRows._proof_15 : ∀ (perm : Equiv.Perm (Fin 4)), ↑(perm 3) + 4 < 8
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permRows._proof_8 : NeZero (3 + 1)
+## Class127SignedPSRescaledBordered_v1 | theorem | Smale6AllMasses.Class127SignedPS.permRows._proof_9 : ∀ (perm : Equiv.Perm (Fin 4)), ↑(perm 0) < 8
+## Class127SignedPSRescaledBordered_v1 | def | Smale6AllMasses.Class127SignedPS.rescaledBorderedMatrixPerm : {K : Type u_1} → [Field K] → Equiv.Perm (Fin 4) → K → K → K → K → Matrix (Fin 8) (Fin 8) K → (Fin 8 → K) → (Fin 8 → K) → Matrix (Fin 8) (Fin 8) K
+   := fun {K} [Field K] perm mL1 mL2 mL s_eff A b8 r8 ↦
+  Smale6AllMasses.Class127SignedPS.lightPairRescaleL mL1 mL2 mL s_eff * Smale6AllMasses.Class127SignedPS.borderedMatrixPerm perm A b8 r8 *
+    Smale6AllMasses.Class127SignedPS.lightPairRescaleR mL s_eff
+## Class127UniversalOrderPDef_nc1 | def | Smale6AllMasses.Class127Asym.Universal4BodyLinSys : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 m4 Z1 Z2 Z3 Z4 W1 W2 W3 W4 d12 d13 d14 d23 d24 d34 b1 b2 b3 b4 dz1 dz2 dz3 dz4 dw1 dw2 dw3 dw4 ↦
+  ↑m1 * dz1 + Smale6AllMasses.Class127Asym.univPairZ m1 m2 d12 (Z1 - Z2) dz1 dz2 dw1 dw2 + Smale6AllMasses.Class127Asym.univPairZ m1 m3 d13 (Z1 - Z3) dz1 dz3 dw1 dw3 +
+        Smale6AllMasses.Class127Asym.univPairZ m1 m4 d14 (Z1 - Z4) dz1 dz4 dw1 dw4 =
+      0 ∧
+    ↑m2 * dz2 + Smale6AllMasses.Class127Asym.univPairZ m2 m1 d12 (Z2 - Z1) dz2 dz1 dw2 dw1 + Smale6AllMasses.Class127Asym.univPairZ m2 m3 d23 (Z2 - Z3) dz2 dz3 dw2 dw3 +
+          Smale6AllMasses.Class127Asym.univPairZ m2 m4 d24 (Z2 - Z4) dz2 dz4 dw2 dw4 =
+        0 ∧
+      ↑m3 * dz3 + Smale6AllMasses.Class127Asym.univPairZ m3 m1 d13 (Z3 - Z1) dz3 dz1 dw3 dw1 +
+              Smale6AllMasses.Class127Asym.univPairZ m3 m2 d23 (Z3 - Z2) dz3 dz2 dw3 dw2 +
+            Smale6AllMasses.Class127Asym.univPairZ m3 m4 d34 (Z3 - Z4) dz3 dz4 dw3 dw4 =
+          0 ∧
+        ↑m4 * dz4 + Smale6AllMasses.Class127Asym.univPairZ m4 m1 d14 (Z4 - Z1) dz4 dz1 dw4 dw1 +
+                Smale6AllMasses.Class127Asym.univPairZ m4 m2 d24 (Z4 - Z2) dz4 dz2 dw4 dw2 +
+              Smale6AllMasses.Class127Asym.univPairZ m4 m3 d34 (Z4 - Z3) dz4 dz3 dw4 dw3 =
+            0 ∧
+          ↑m1 * dw1 + Smale6AllMasses.Class127Asym.univPairW m1 m2 d12 (W1 - W2) dz1 dz2 dw1 dw2 +
+                  Smale6AllMasses.Class127Asym.univPairW m1 m3 d13 (W1 - W3) dz1 dz3 dw1 dw3 +
+                Smale6AllMasses.Class127Asym.univPairW m1 m4 d14 (W1 - W4) dz1 dz4 dw1 dw4 =
+              b1 ∧
+            ↑m2 * dw2 + Smale6AllMasses.Class127Asym.univPairW m2 m1 d12 (W2 - W1) dz2 dz1 dw2 dw1 +
+                    Smale6AllMasses.Class127Asym.univPairW m2 m3 d23 (W2 - W3) dz2 dz3 dw2 dw3 +
+                  Smale6AllMasses.Class127Asym.univPairW m2 m4 d24 (W2 - W4) dz2 dz4 dw2 dw4 =
+                b2 ∧
+              ↑m3 * dw3 + Smale6AllMasses.Class127Asym.univPairW m3 m1 d13 (W3 - W1) dz3 dz1 dw3 dw1 +
+                      Smale6AllMasses.Class127Asym.univPairW m3 m2 d23 (W3 - W2) dz3 dz2 dw3 dw2 +
+                    Smale6AllMasses.Class127Asym.univPairW m3 m4 d34 (W3 - W4) dz3 dz4 dw3 dw4 =
+                  b3 ∧
+                ↑m4 * dw4 + Smale6AllMasses.Class127Asym.univPairW m4 m1 d14 (W4 - W1) dz4 dz1 dw4 dw1 +
+                      Smale6AllMasses.Class127Asym.univPairW m4 m2 d24 (W4 - W2) dz4 dz2 dw4 dw2 +
+                    Smale6AllMasses.Class127Asym.univPairW m4 m3 d34 (W4 - W3) dz4 dz3 dw4 dw3 =
+                  b4
+## Class127UniversalOrderPDef_nc1 | def | Smale6AllMasses.Class127Asym.univPairW : ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun mi mj P Y dzi dzj dwi dwj ↦ ↑mi * ↑mj * (3 / 2 * P ^ 5 * Y ^ 2 * (dzi - dzj) + 1 / 2 * P ^ 3 * (dwi - dwj))
+## Class127UniversalOrderPDef_nc1 | def | Smale6AllMasses.Class127Asym.univPairZ : ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun mi mj P X dzi dzj dwi dwj ↦ ↑mi * ↑mj * (1 / 2 * P ^ 3 * (dzi - dzj) + 3 / 2 * P ^ 5 * X ^ 2 * (dwi - dwj))
+## Class127UniversalOrderPDef_nc1 | theorem | Smale6AllMasses.Class127Asym.univPairZ._proof_1 : (1 + 1).AtLeastTwo
+## Class127UniversalOrderPDef_nc1 | theorem | Smale6AllMasses.Class127Asym.univPairZ._proof_2 : (2 + 1).AtLeastTwo
+## GBSPS1.BlkLibV1 | def | GBSPS1.Blk.AllL : {α : Type} → (α → Prop) → List α → Prop
+   := fun {α} Q x ↦ List.brecOn x (GBSPS1.Blk.AllL._f Q)
+## GBSPS1.BlkLibV1 | def | GBSPS1.Blk.AllL._f : {α : Type} → (α → Prop) → (x : List α) → List.below x → Prop
+   := fun {α} Q x f ↦
+  (match (motive := (x : List α) → List.below x → Prop) x with
+    | [] => fun x ↦ True
+    | a :: l => fun x ↦ Q a ∧ x.1)
+    f
+## GBSPS1.BlkLibV1 | def | GBSPS1.Blk.AllL.match_1 : {α : Type} → (motive : List α → Sort u_1) → (x : List α) → (Unit → motive []) → ((a : α) → (l : List α) → motive (a :: l)) → motive x
+   := fun {α} motive x h_1 h_2 ↦ List.casesOn x (h_1 ()) fun head tail ↦ h_2 head tail
+## GBSPS1.R0G16V1 | def | GBSPS1.R0G16.Gaps0R5X16 : Prop
+   := GBSPS1.Blk.AllL (fun b ↦ GBSPS1.Blk.AllL (fun r ↦ GBSPS1.Blk.AllL (fun l ↦ GBSPS1.BoxKillR5 GBSPS1.W13 GBSPS1.W34 0 b.1 b.2.1 r.1 l) r.2) b.2.2) GBSPS1.R0G16.gapBlocksX16
+## GBSPS1.R0G16V1 | theorem | GBSPS1.R0G16.Gaps0R5X16._proof_1 : NeZero (26 + 1)
+## GBSPS1.R0G16V1 | def | GBSPS1.R0G16.gapBlocksX16 : List (ℕ × ℕ × List (ℕ × List ℕ))
+   := [(14, 0, SPSROW0.R0X.g_14_0), (14, 1, SPSROW0.R0X.g_14_1), (14, 12, SPSROW0.R0X.g_14_12), (14, 13, SPSROW0.R0X.g_14_13), (15, 0, SPSROW0.R0X.gX_15_0),
+  (15, 27, SPSROW0.R0X.g_15_27), (16, 0, SPSROW0.R0X.gX_16_0), (16, 27, SPSROW0.R0X.g_16_27), (17, 0, SPSROW0.R0X.g_17_0), (17, 1, SPSROW0.R0X.g_17_1),
+  (17, 12, SPSROW0.R0X.g_17_12), (17, 13, SPSROW0.R0X.g_17_13)]
+## GBSPS1.TopV1 | def | GBSPS1.W13 : ℝ → ℝ → ℝ → Prop
+   := Smale6AllMasses.SignedPSPartA.L2Sound.win13FixedRect
+## GBSPS1.TopV1 | def | GBSPS1.W34 : ℝ → ℝ → ℝ → ℝ → Prop
+   := Smale6AllMasses.SignedPSPartA.L1Sym.win34Fixed
+## GBSPS1.TopX5V3 | def | GBSPS1.BoxKillR5 : (ℝ → ℝ → ℝ → Prop) → (ℝ → ℝ → ℝ → ℝ → Prop) → Fin 27 → ℕ → ℕ → ℕ → ℕ → Prop
+   := fun W13' W34' k0 i j k l ↦
+  ∀ (x3 y3 x4 y4 : ℝ) (ε : Fin 4 → Fin 4 → ℝ),
+    C127T3.SubRoot i j k l x3 y3 x4 y4 →
+      Smale6AllMasses.Class127Dziobek.ChartDomain x3 y3 x4 y4 →
+        y3 ≠ 0 ∨ y4 ≠ 0 →
+          C127T3.SignedEps ε → C127T3.RowE k0 ε → ¬C127T3.InCollar13 W13' x3 y3 x4 y4 ε → ¬C127T3.InCollar34 W34' x3 y3 x4 y4 ε → C127T3.X5P.RenormX5 x3 y3 x4 y4 ε
+## SPSChartX5PV1 | def | C127T3.L3S : ℂ →
+  ℂ →
+    ℝ →
+      ℝ →
+        ℝ →
+          ℝ →
+            (Fin 6 → ℂ) →
+              (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ → Prop
+   := fun m0 m5 m1 m2 m3 m4 Z W P D0 D5 xa xc za zc ya yc u ↦
+  C127T3.LSG m1 m2 m3 m4 Z W P (C127T3.l3rz m0 (↑m1) (↑m2) (↑m3) (↑m4) m5 Z W P D0 D5 xa xc za zc u) (C127T3.l3rw m0 (↑m1) (↑m2) (↑m3) (↑m4) m5 Z W P D0 D5 xa xc za zc u)
+    ya yc
+## SPSChartX5PV1 | def | C127T3.NEB5P : ℝ → ℝ → (Fin 4 → ℝ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → Prop
+   := fun m0 u mn ZR WR PR D0R D5R ↦
+  C127T3.NondegDT1 m0 1 (mn 0) (mn 1) (mn 2) (mn 3) ZR WR PR D0R D5R ∧
+    ¬∃ xa xc za zc ya yc,
+        xa 1 = 0 ∧
+          za 1 = 0 ∧
+            ya 1 = 0 ∧
+              C127T3.LS (mn 0) (mn 1) (mn 2) (mn 3) ZR WR PR (C127T3.bUnit (↑m0) 1 (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) ZR D0R D5R) xa xc ∧
+                C127T3.c6b (↑m0) (↑(mn 0)) 1 (ZR 1) (D0R 1) (D5R 1) * C127T3.shiftA ZR xa 1 +
+                          C127T3.c6b (↑m0) (↑(mn 1)) 1 (ZR 2) (D0R 2) (D5R 2) * C127T3.shiftA ZR xa 2 +
+                        C127T3.c6b (↑m0) (↑(mn 2)) 1 (ZR 3) (D0R 3) (D5R 3) * C127T3.shiftA ZR xa 3 +
+                      C127T3.c6b (↑m0) (↑(mn 3)) 1 (ZR 4) (D0R 4) (D5R 4) * C127T3.shiftA ZR xa 4 =
+                    0 ∧
+                  C127T3.c6A (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 WR D0R D5R * ↑u ^ 6 +
+                          C127T3.c6C (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 ZR D0R D5R * ↑u ^ 4 +
+                        C127T3.c6K (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 ZR WR (C127T3.shiftA ZR xa) (C127T3.shiftC ZR WR xa xc) D0R D5R PR =
+                      0 ∧
+                    C127T3.L2S (↑m0) 1 (mn 0) (mn 1) (mn 2) (mn 3) ZR WR PR D0R D5R xa xc za zc ∧
+                      C127T3.T4S (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 ZR WR PR D0R D5R xa xc za zc ↑u = 0 ∧
+                        C127T3.L3S (↑m0) 1 (mn 0) (mn 1) (mn 2) (mn 3) ZR WR PR D0R D5R xa xc za zc ya yc ↑u ∧
+                          C127T3.T5S (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 ZR WR PR D0R D5R xa xc za zc ya yc ↑u = 0
+## SPSChartX5PV1 | theorem | C127T3.NEB5P._proof_1 : NeZero (3 + 1)
+## SPSChartX5PV1 | def | C127T3.SPSChartDetX5P : ℝ → ℝ → ℝ → ℝ → (Fin 4 → Fin 4 → ℝ) → Prop
+   := fun x3 y3 x4 y4 eps ↦
+  ∀ (mn : Fin 4 → ℝ) (lam : ℝ),
+    C127T3.SignedCC4 (Smale6AllMasses.Class127Dziobek.chartQ x3 y3 x4 y4) mn eps lam →
+      mn 0 + mn 1 + mn 2 + mn 3 = 1 →
+        ∀ (s m0 f rho u : ℝ) (y al be : Fin 6 → ℂ),
+          0 < s →
+            s ^ 3 = lam →
+              0 < m0 →
+                0 < f →
+                  f ^ 3 = (1 + m0) ^ 2 →
+                    0 < rho →
+                      rho ^ 2 * m0 = 1 →
+                        0 < u →
+                          C127Asm.IsClass127 al be →
+                            have q := Smale6AllMasses.Class127Dziobek.chartQ x3 y3 x4 y4;
+                            have Zt := fun k ↦ q k - Smale6AllMasses.Class127Dziobek.com4 q mn;
+                            have g := Zt 0 * y 1;
+                            have ZR := C127T3.dZ (↑m0) (C127Asm.zn6 Zt);
+                            have WR := C127T3.dW (↑m0) (↑f) (C127Asm.wn6 s Zt);
+                            have PR := C127T3.pr6S s q eps;
+                            have D0R := C127T3.dD0 (↑f) g al y;
+                            have D5R := C127T3.dD5 (↑rho) (↑f) g be y;
+                            y 1 ^ 2 * Zt 0 = 1 →
+                              y 2 ^ 2 * Zt 1 = 1 →
+                                y 3 ^ 2 * Zt 2 = 1 →
+                                  y 4 ^ 2 * Zt 3 = 1 →
+                                    C127T3.c6b (↑m0) (↑(mn 0)) 1 (ZR 1) (D0R 1) (D5R 1) * ZR 1 + C127T3.c6b (↑m0) (↑(mn 1)) 1 (ZR 2) (D0R 2) (D5R 2) * ZR 2 +
+                                            C127T3.c6b (↑m0) (↑(mn 2)) 1 (ZR 3) (D0R 3) (D5R 3) * ZR 3 +
+                                          C127T3.c6b (↑m0) (↑(mn 3)) 1 (ZR 4) (D0R 4) (D5R 4) * ZR 4 =
+                                        0 →
+                                      C127T3.HoldK4S s q mn eps →
+                                        C127T3.Hold127c6S s q mn eps m0 u →
+                                          (∃ gam perm mL1 mL2 mL s_eff,
+                                              ¬gam = 0 ∧
+                                                have A :=
+                                                  Smale6AllMasses.Class127SignedPS.coreLinMatrix8x8 (mn 0) (mn 1) (mn 2) (mn 3) (gam * ZR 1) (gam * ZR 2) (gam * ZR 3)
+                                                    (gam * ZR 4) (WR 1 / gam) (WR 2 / gam) (WR 3 / gam) (WR 4 / gam) (PR 1 2) (PR 1 3) (PR 1 4) (PR 2 3) (PR 2 4)
+                                                    (PR 3 4);
+                                                have b1 := C127T3.c6b (↑m0) (↑(mn 0)) 1 (gam * ZR 1) (D0R 1) (D5R 1);
+                                                have b2 := C127T3.c6b (↑m0) (↑(mn 1)) 1 (gam * ZR 2) (D0R 2) (D5R 2);
+                                                have b3 := C127T3.c6b (↑m0) (↑(mn 2)) 1 (gam * ZR 3) (D0R 3) (D5R 3);
+                                                have b4 := C127T3.c6b (↑m0) (↑(mn 3)) 1 (gam * ZR 4) (D0R 4) (D5R 4);
+                                                ¬(Smale6AllMasses.Class127SignedPS.rescaledBorderedMatrixPerm perm mL1 mL2 mL s_eff A
+                                                        (Smale6AllMasses.Class127SignedPS.bRow8 b1 b2 b3 b4) ![0, 0, 0, 0, b1, b2, b3, b4]).det =
+                                                    0) ∨
+                                            (C127T3.NondegDT1 m0 1 (mn 0) (mn 1) (mn 2) (mn 3) ZR WR PR D0R D5R ∧
+                                                ¬∃ xa xc za zc,
+                                                    xa 1 = 0 ∧
+                                                      za 1 = 0 ∧
+                                                        C127T3.LS (mn 0) (mn 1) (mn 2) (mn 3) ZR WR PR
+                                                            (C127T3.bUnit (↑m0) 1 (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) ZR D0R D5R) xa xc ∧
+                                                          C127T3.c6b (↑m0) (↑(mn 0)) 1 (ZR 1) (D0R 1) (D5R 1) * C127T3.shiftA ZR xa 1 +
+                                                                    C127T3.c6b (↑m0) (↑(mn 1)) 1 (ZR 2) (D0R 2) (D5R 2) * C127T3.shiftA ZR xa 2 +
+                                                                  C127T3.c6b (↑m0) (↑(mn 2)) 1 (ZR 3) (D0R 3) (D5R 3) * C127T3.shiftA ZR xa 3 +
+                                                                C127T3.c6b (↑m0) (↑(mn 3)) 1 (ZR 4) (D0R 4) (D5R 4) * C127T3.shiftA ZR xa 4 =
+                                                              0 ∧
+                                                            C127T3.c6A (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 WR D0R D5R * ↑u ^ 6 +
+                                                                    C127T3.c6C (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 ZR D0R D5R * ↑u ^ 4 +
+                                                                  C127T3.c6K (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 ZR WR (C127T3.shiftA ZR xa)
+                                                                    (C127T3.shiftC ZR WR xa xc) D0R D5R PR =
+                                                                0 ∧
+                                                              C127T3.L2S (↑m0) 1 (mn 0) (mn 1) (mn 2) (mn 3) ZR WR PR D0R D5R xa xc za zc ∧
+                                                                C127T3.T4S (↑m0) (↑(mn 0)) (↑(mn 1)) (↑(mn 2)) (↑(mn 3)) 1 ZR WR PR D0R D5R xa xc za zc ↑u = 0) ∨
+                                              C127T3.NEB5P m0 u mn ZR WR PR D0R D5R
+## SPSChartX5PV1 | def | C127T3.T5S : ℂ →
+  ℂ →
+    ℂ →
+      ℂ →
+        ℂ →
+          ℂ →
+            (Fin 6 → ℂ) →
+              (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc za zc ya yc u ↦
+  C127T3.t5K m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc za zc ya yc + u ^ 4 * C127T3.t5Bz m0 m1 m2 m3 m4 Z D0 D5 xa za +
+            u ^ 6 * C127T3.t5Bw m0 m1 m2 m3 m4 m5 Z W D0 D5 xa xc za zc +
+          u ^ 8 * C127T3.t5Cz2 m0 m1 m2 m3 m4 m5 Z D0 D5 +
+        u ^ 9 * C127T3.t5S0 m0 m1 m2 m3 m4 m5 Z W D0 D5 xa +
+      u ^ 10 * C127T3.t5Czw m0 m1 m2 m3 m4 m5 Z W D0 D5 +
+    u ^ 12 * C127T3.t5Cw2 m0 m1 m2 m3 m4 m5 W D0 D5
+## SPSChartX5PV1 | def | C127T3.l3rw : ℂ →
+  ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ → Fin 6 → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc za zc u ↦
+  Smale6AllMasses.Cell147PsubDeduction.vec6 0
+    (m1 * m2 * C127T3.pairQW3 (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (xa 1 - xa 2) (xc 1 - xc 2) (za 1 - za 2) (zc 1 - zc 2) +
+              m1 * m3 * C127T3.pairQW3 (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (xa 1 - xa 3) (xc 1 - xc 3) (za 1 - za 3) (zc 1 - zc 3) +
+            m1 * m4 * C127T3.pairQW3 (Z 1 - Z 4) (W 1 - W 4) (P 1 4) (xa 1 - xa 4) (xc 1 - xc 4) (za 1 - za 4) (zc 1 - zc 4) +
+          m1 * (m0 * D0 1 + m5 * D5 1) / Z 1 * (15 / 8 * (xa 1 / Z 1) ^ 2 - 3 / 2 * (za 1 / Z 1)) +
+        u ^ 4 * (3 / 2 * (m1 * (m0 * D0 1 - m0 * D5 1)) * (Z 0 / Z 1 ^ 2)) +
+      u ^ 6 * (1 / 2 * (m1 * (m0 * D0 1 - m5 ^ 2 / m0 * D5 1)) * (W 1 / (W 0 * Z 1))))
+    (m2 * m1 * C127T3.pairQW3 (Z 2 - Z 1) (W 2 - W 1) (P 1 2) (xa 2 - xa 1) (xc 2 - xc 1) (za 2 - za 1) (zc 2 - zc 1) +
+              m2 * m3 * C127T3.pairQW3 (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (xa 2 - xa 3) (xc 2 - xc 3) (za 2 - za 3) (zc 2 - zc 3) +
+            m2 * m4 * C127T3.pairQW3 (Z 2 - Z 4) (W 2 - W 4) (P 2 4) (xa 2 - xa 4) (xc 2 - xc 4) (za 2 - za 4) (zc 2 - zc 4) +
+          m2 * (m0 * D0 2 + m5 * D5 2) / Z 2 * (15 / 8 * (xa 2 / Z 2) ^ 2 - 3 / 2 * (za 2 / Z 2)) +
+        u ^ 4 * (3 / 2 * (m2 * (m0 * D0 2 - m0 * D5 2)) * (Z 0 / Z 2 ^ 2)) +
+      u ^ 6 * (1 / 2 * (m2 * (m0 * D0 2 - m5 ^ 2 / m0 * D5 2)) * (W 2 / (W 0 * Z 2))))
+    (m3 * m1 * C127T3.pairQW3 (Z 3 - Z 1) (W 3 - W 1) (P 1 3) (xa 3 - xa 1) (xc 3 - xc 1) (za 3 - za 1) (zc 3 - zc 1) +
+              m3 * m2 * C127T3.pairQW3 (Z 3 - Z 2) (W 3 - W 2) (P 2 3) (xa 3 - xa 2) (xc 3 - xc 2) (za 3 - za 2) (zc 3 - zc 2) +
+            m3 * m4 * C127T3.pairQW3 (Z 3 - Z 4) (W 3 - W 4) (P 3 4) (xa 3 - xa 4) (xc 3 - xc 4) (za 3 - za 4) (zc 3 - zc 4) +
+          m3 * (m0 * D0 3 + m5 * D5 3) / Z 3 * (15 / 8 * (xa 3 / Z 3) ^ 2 - 3 / 2 * (za 3 / Z 3)) +
+        u ^ 4 * (3 / 2 * (m3 * (m0 * D0 3 - m0 * D5 3)) * (Z 0 / Z 3 ^ 2)) +
+      u ^ 6 * (1 / 2 * (m3 * (m0 * D0 3 - m5 ^ 2 / m0 * D5 3)) * (W 3 / (W 0 * Z 3))))
+    (m4 * m1 * C127T3.pairQW3 (Z 4 - Z 1) (W 4 - W 1) (P 1 4) (xa 4 - xa 1) (xc 4 - xc 1) (za 4 - za 1) (zc 4 - zc 1) +
+              m4 * m2 * C127T3.pairQW3 (Z 4 - Z 2) (W 4 - W 2) (P 2 4) (xa 4 - xa 2) (xc 4 - xc 2) (za 4 - za 2) (zc 4 - zc 2) +
+            m4 * m3 * C127T3.pairQW3 (Z 4 - Z 3) (W 4 - W 3) (P 3 4) (xa 4 - xa 3) (xc 4 - xc 3) (za 4 - za 3) (zc 4 - zc 3) +
+          m4 * (m0 * D0 4 + m5 * D5 4) / Z 4 * (15 / 8 * (xa 4 / Z 4) ^ 2 - 3 / 2 * (za 4 / Z 4)) +
+        u ^ 4 * (3 / 2 * (m4 * (m0 * D0 4 - m0 * D5 4)) * (Z 0 / Z 4 ^ 2)) +
+      u ^ 6 * (1 / 2 * (m4 * (m0 * D0 4 - m5 ^ 2 / m0 * D5 4)) * (W 4 / (W 0 * Z 4))))
+    0
+## SPSChartX5PV1 | def | C127T3.l3rz : ℂ →
+  ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ → Fin 6 → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc za zc u ↦
+  Smale6AllMasses.Cell147PsubDeduction.vec6 0
+    (m1 * m2 * C127T3.pairQZ3 (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (xa 1 - xa 2) (xc 1 - xc 2) (za 1 - za 2) (zc 1 - zc 2) +
+          m1 * m3 * C127T3.pairQZ3 (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (xa 1 - xa 3) (xc 1 - xc 3) (za 1 - za 3) (zc 1 - zc 3) +
+        m1 * m4 * C127T3.pairQZ3 (Z 1 - Z 4) (W 1 - W 4) (P 1 4) (xa 1 - xa 4) (xc 1 - xc 4) (za 1 - za 4) (zc 1 - zc 4) -
+      u ^ 6 * (m1 * (m0 * D0 1 - m5 ^ 2 / m0 * D5 1) / W 0))
+    (m2 * m1 * C127T3.pairQZ3 (Z 2 - Z 1) (W 2 - W 1) (P 1 2) (xa 2 - xa 1) (xc 2 - xc 1) (za 2 - za 1) (zc 2 - zc 1) +
+          m2 * m3 * C127T3.pairQZ3 (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (xa 2 - xa 3) (xc 2 - xc 3) (za 2 - za 3) (zc 2 - zc 3) +
+        m2 * m4 * C127T3.pairQZ3 (Z 2 - Z 4) (W 2 - W 4) (P 2 4) (xa 2 - xa 4) (xc 2 - xc 4) (za 2 - za 4) (zc 2 - zc 4) -
+      u ^ 6 * (m2 * (m0 * D0 2 - m5 ^ 2 / m0 * D5 2) / W 0))
+    (m3 * m1 * C127T3.pairQZ3 (Z 3 - Z 1) (W 3 - W 1) (P 1 3) (xa 3 - xa 1) (xc 3 - xc 1) (za 3 - za 1) (zc 3 - zc 1) +
+          m3 * m2 * C127T3.pairQZ3 (Z 3 - Z 2) (W 3 - W 2) (P 2 3) (xa 3 - xa 2) (xc 3 - xc 2) (za 3 - za 2) (zc 3 - zc 2) +
+        m3 * m4 * C127T3.pairQZ3 (Z 3 - Z 4) (W 3 - W 4) (P 3 4) (xa 3 - xa 4) (xc 3 - xc 4) (za 3 - za 4) (zc 3 - zc 4) -
+      u ^ 6 * (m3 * (m0 * D0 3 - m5 ^ 2 / m0 * D5 3) / W 0))
+    (m4 * m1 * C127T3.pairQZ3 (Z 4 - Z 1) (W 4 - W 1) (P 1 4) (xa 4 - xa 1) (xc 4 - xc 1) (za 4 - za 1) (zc 4 - zc 1) +
+          m4 * m2 * C127T3.pairQZ3 (Z 4 - Z 2) (W 4 - W 2) (P 2 4) (xa 4 - xa 2) (xc 4 - xc 2) (za 4 - za 2) (zc 4 - zc 2) +
+        m4 * m3 * C127T3.pairQZ3 (Z 4 - Z 3) (W 4 - W 3) (P 3 4) (xa 4 - xa 3) (xc 4 - xc 3) (za 4 - za 3) (zc 4 - zc 3) -
+      u ^ 6 * (m4 * (m0 * D0 4 - m5 ^ 2 / m0 * D5 4) / W 0))
+    0
+## SPSChartX5PV1 | theorem | C127T3.l3rz._proof_1 : NeZero (5 + 1)
+## SPSChartX5PV1 | def | C127T3.pairQW3 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 dz2 dw2 ↦
+  have a1 := dz1 / Z;
+  have b1 := dw1 / W;
+  have a2 := dz2 / Z;
+  have b2 := dw2 / W;
+  P ^ 3 * W *
+    (-(35 / 16) * a1 ^ 3 - 15 / 16 * a1 ^ 2 * b1 - 9 / 16 * a1 * b1 ^ 2 - 5 / 16 * b1 ^ 3 + 15 / 4 * a1 * a2 + 3 / 4 * a1 * b2 + 3 / 4 * a2 * b1 + 3 / 4 * b1 * b2)
+## SPSChartX5PV1 | def | C127T3.pairQZ3 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 dz2 dw2 ↦
+  have a1 := dz1 / Z;
+  have b1 := dw1 / W;
+  have a2 := dz2 / Z;
+  have b2 := dw2 / W;
+  P ^ 3 * Z *
+    (-(5 / 16) * a1 ^ 3 - 9 / 16 * a1 ^ 2 * b1 - 15 / 16 * a1 * b1 ^ 2 - 35 / 16 * b1 ^ 3 + 3 / 4 * a1 * a2 + 3 / 4 * a1 * b2 + 3 / 4 * a2 * b1 + 15 / 4 * b1 * b2)
+## SPSChartX5PV1 | theorem | C127T3.pairQZ3._proof_1 : (4 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairQZ3._proof_2 : (15 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairQZ3._proof_3 : (8 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairQZ3._proof_4 : (14 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairQZ3._proof_5 : (34 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairQZ3._proof_6 : (2 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairQZ3._proof_7 : (3 + 1).AtLeastTwo
+## SPSChartX5PV1 | def | C127T3.pairT5 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ
+   := fun Z W P dz1 dw1 dz2 dw2 dz3 dw3 ↦
+  have a1 := dz1 / Z;
+  have b1 := dw1 / W;
+  have a2 := dz2 / Z;
+  have b2 := dw2 / W;
+  have a3 := dz3 / Z;
+  have b3 := dw3 / W;
+  P *
+    (3 / 4 * ((5 * a1 ^ 2 + 2 * a1 * b1 + b1 ^ 2) * a3 + (a1 ^ 2 + 2 * a1 * b1 + 5 * b1 ^ 2) * b3) +
+          3 / 8 * (5 * a1 * a2 ^ 2 + 2 * a1 * a2 * b2 + a1 * b2 ^ 2 + a2 ^ 2 * b1 + 2 * a2 * b1 * b2 + 5 * b1 * b2 ^ 2) -
+        3 / 16 * ((35 * a1 ^ 3 + 15 * a1 ^ 2 * b1 + 9 * a1 * b1 ^ 2 + 5 * b1 ^ 3) * a2 + (5 * a1 ^ 3 + 9 * a1 ^ 2 * b1 + 15 * a1 * b1 ^ 2 + 35 * b1 ^ 3) * b2) +
+      1 / 128 * (315 * a1 ^ 5 + 175 * a1 ^ 4 * b1 + 150 * a1 ^ 3 * b1 ^ 2 + 150 * a1 ^ 2 * b1 ^ 3 + 175 * a1 * b1 ^ 4 + 315 * b1 ^ 5))
+## SPSChartX5PV1 | theorem | C127T3.pairT5._proof_1 : (1 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairT5._proof_2 : (7 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairT5._proof_3 : (127 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairT5._proof_4 : (314 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairT5._proof_5 : (174 + 1).AtLeastTwo
+## SPSChartX5PV1 | theorem | C127T3.pairT5._proof_6 : (149 + 1).AtLeastTwo
+## SPSChartX5PV1 | def | C127T3.t5Bw : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W D0 D5 xa xc za zc ↦
+  m1 * (m0 * D0 1 - m5 ^ 2 / m0 * D5 1) *
+          (15 / 16 * (xa 1 / Z 1) ^ 2 * (W 1 / W 0) - 3 / 4 * (za 1 / Z 1) * (W 1 / W 0) - 5 / 4 * (xa 1 / Z 1) * (xc 1 / W 0) + 3 / 2 * (zc 1 / W 0)) +
+        m2 * (m0 * D0 2 - m5 ^ 2 / m0 * D5 2) *
+          (15 / 16 * (xa 2 / Z 2) ^ 2 * (W 2 / W 0) - 3 / 4 * (za 2 / Z 2) * (W 2 / W 0) - 5 / 4 * (xa 2 / Z 2) * (xc 2 / W 0) + 3 / 2 * (zc 2 / W 0)) +
+      m3 * (m0 * D0 3 - m5 ^ 2 / m0 * D5 3) *
+        (15 / 16 * (xa 3 / Z 3) ^ 2 * (W 3 / W 0) - 3 / 4 * (za 3 / Z 3) * (W 3 / W 0) - 5 / 4 * (xa 3 / Z 3) * (xc 3 / W 0) + 3 / 2 * (zc 3 / W 0)) +
+    m4 * (m0 * D0 4 - m5 ^ 2 / m0 * D5 4) *
+      (15 / 16 * (xa 4 / Z 4) ^ 2 * (W 4 / W 0) - 3 / 4 * (za 4 / Z 4) * (W 4 / W 0) - 5 / 4 * (xa 4 / Z 4) * (xc 4 / W 0) + 3 / 2 * (zc 4 / W 0))
+## SPSChartX5PV1 | def | C127T3.t5Bz : ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 Z D0 D5 xa za ↦
+  m1 * (m0 * D0 1 - m0 * D5 1) * (Z 0 / Z 1) * (75 / 16 * (xa 1 / Z 1) ^ 2 - 9 / 4 * (za 1 / Z 1)) +
+        m2 * (m0 * D0 2 - m0 * D5 2) * (Z 0 / Z 2) * (75 / 16 * (xa 2 / Z 2) ^ 2 - 9 / 4 * (za 2 / Z 2)) +
+      m3 * (m0 * D0 3 - m0 * D5 3) * (Z 0 / Z 3) * (75 / 16 * (xa 3 / Z 3) ^ 2 - 9 / 4 * (za 3 / Z 3)) +
+    m4 * (m0 * D0 4 - m0 * D5 4) * (Z 0 / Z 4) * (75 / 16 * (xa 4 / Z 4) ^ 2 - 9 / 4 * (za 4 / Z 4))
+## SPSChartX5PV1 | theorem | C127T3.t5Bz._proof_1 : (74 + 1).AtLeastTwo
+## SPSChartX5PV1 | def | C127T3.t5Cw2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 W D0 D5 ↦
+  15 / 8 * (m1 * (m0 * D0 1 + m5 ^ 3 / m0 ^ 2 * D5 1)) * (W 1 / W 0) ^ 2 + 15 / 8 * (m2 * (m0 * D0 2 + m5 ^ 3 / m0 ^ 2 * D5 2)) * (W 2 / W 0) ^ 2 +
+      15 / 8 * (m3 * (m0 * D0 3 + m5 ^ 3 / m0 ^ 2 * D5 3)) * (W 3 / W 0) ^ 2 +
+    15 / 8 * (m4 * (m0 * D0 4 + m5 ^ 3 / m0 ^ 2 * D5 4)) * (W 4 / W 0) ^ 2
+## SPSChartX5PV1 | def | C127T3.t5Cz2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z D0 D5 ↦
+  15 / 8 * (m1 * (m0 * D0 1 + m0 ^ 2 / m5 * D5 1)) * (Z 0 / Z 1) ^ 2 + 15 / 8 * (m2 * (m0 * D0 2 + m0 ^ 2 / m5 * D5 2)) * (Z 0 / Z 2) ^ 2 +
+      15 / 8 * (m3 * (m0 * D0 3 + m0 ^ 2 / m5 * D5 3)) * (Z 0 / Z 3) ^ 2 +
+    15 / 8 * (m4 * (m0 * D0 4 + m0 ^ 2 / m5 * D5 4)) * (Z 0 / Z 4) ^ 2
+## SPSChartX5PV1 | def | C127T3.t5Czw : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W D0 D5 ↦
+  5 / 4 * (m1 * (m0 * D0 1 + m5 * D5 1)) * (Z 0 / Z 1) * (W 1 / W 0) + 5 / 4 * (m2 * (m0 * D0 2 + m5 * D5 2)) * (Z 0 / Z 2) * (W 2 / W 0) +
+      5 / 4 * (m3 * (m0 * D0 3 + m5 * D5 3)) * (Z 0 / Z 3) * (W 3 / W 0) +
+    5 / 4 * (m4 * (m0 * D0 4 + m5 * D5 4)) * (Z 0 / Z 4) * (W 4 / W 0)
+## SPSChartX5PV1 | def | C127T3.t5K : ℂ →
+  ℂ →
+    ℂ →
+      ℂ →
+        ℂ →
+          ℂ →
+            (Fin 6 → ℂ) →
+              (Fin 6 → ℂ) → (Fin 6 → Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W P D0 D5 xa xc za zc ya yc ↦
+  m1 * (m0 * D0 1 + m5 * D5 1) *
+            (175 / 128 * (xa 1 / Z 1) ^ 4 - 45 / 16 * (xa 1 / Z 1) ^ 2 * (za 1 / Z 1) + 3 / 2 * (xa 1 / Z 1) * (ya 1 / Z 1) + 3 / 8 * (za 1 / Z 1) ^ 2) +
+          m2 * (m0 * D0 2 + m5 * D5 2) *
+            (175 / 128 * (xa 2 / Z 2) ^ 4 - 45 / 16 * (xa 2 / Z 2) ^ 2 * (za 2 / Z 2) + 3 / 2 * (xa 2 / Z 2) * (ya 2 / Z 2) + 3 / 8 * (za 2 / Z 2) ^ 2) +
+        m3 * (m0 * D0 3 + m5 * D5 3) *
+          (175 / 128 * (xa 3 / Z 3) ^ 4 - 45 / 16 * (xa 3 / Z 3) ^ 2 * (za 3 / Z 3) + 3 / 2 * (xa 3 / Z 3) * (ya 3 / Z 3) + 3 / 8 * (za 3 / Z 3) ^ 2) +
+      m4 * (m0 * D0 4 + m5 * D5 4) *
+        (175 / 128 * (xa 4 / Z 4) ^ 4 - 45 / 16 * (xa 4 / Z 4) ^ 2 * (za 4 / Z 4) + 3 / 2 * (xa 4 / Z 4) * (ya 4 / Z 4) + 3 / 8 * (za 4 / Z 4) ^ 2) -
+    1 / 2 *
+      (m1 * m2 * C127T3.pairT5 (Z 1 - Z 2) (W 1 - W 2) (P 1 2) (xa 1 - xa 2) (xc 1 - xc 2) (za 1 - za 2) (zc 1 - zc 2) (ya 1 - ya 2) (yc 1 - yc 2) +
+                m1 * m3 * C127T3.pairT5 (Z 1 - Z 3) (W 1 - W 3) (P 1 3) (xa 1 - xa 3) (xc 1 - xc 3) (za 1 - za 3) (zc 1 - zc 3) (ya 1 - ya 3) (yc 1 - yc 3) +
+              m1 * m4 * C127T3.pairT5 (Z 1 - Z 4) (W 1 - W 4) (P 1 4) (xa 1 - xa 4) (xc 1 - xc 4) (za 1 - za 4) (zc 1 - zc 4) (ya 1 - ya 4) (yc 1 - yc 4) +
+            m2 * m3 * C127T3.pairT5 (Z 2 - Z 3) (W 2 - W 3) (P 2 3) (xa 2 - xa 3) (xc 2 - xc 3) (za 2 - za 3) (zc 2 - zc 3) (ya 2 - ya 3) (yc 2 - yc 3) +
+          m2 * m4 * C127T3.pairT5 (Z 2 - Z 4) (W 2 - W 4) (P 2 4) (xa 2 - xa 4) (xc 2 - xc 4) (za 2 - za 4) (zc 2 - zc 4) (ya 2 - ya 4) (yc 2 - yc 4) +
+        m3 * m4 * C127T3.pairT5 (Z 3 - Z 4) (W 3 - W 4) (P 3 4) (xa 3 - xa 4) (xc 3 - xc 4) (za 3 - za 4) (zc 3 - zc 4) (ya 3 - ya 4) (yc 3 - yc 4))
+## SPSChartX5PV1 | theorem | C127T3.t5K._proof_1 : (44 + 1).AtLeastTwo
+## SPSChartX5PV1 | def | C127T3.t5S0 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → (Fin 6 → ℂ) → ℂ
+   := fun m0 m1 m2 m3 m4 m5 Z W D0 D5 xa ↦
+  have SumAZ := m1 * (m0 * D0 1 + m5 * D5 1) / Z 1 + m2 * (m0 * D0 2 + m5 * D5 2) / Z 2 + m3 * (m0 * D0 3 + m5 * D5 3) / Z 3 + m4 * (m0 * D0 4 + m5 * D5 4) / Z 4;
+  have SumAZ1 :=
+    m1 * (m0 * D0 1 + m5 * D5 1) * (xa 1 / Z 1 ^ 2) + m2 * (m0 * D0 2 + m5 * D5 2) * (xa 2 / Z 2 ^ 2) + m3 * (m0 * D0 3 + m5 * D5 3) * (xa 3 / Z 3 ^ 2) +
+      m4 * (m0 * D0 4 + m5 * D5 4) * (xa 4 / Z 4 ^ 2);
+  have S0 := m1 * D0 1 + m2 * D0 2 + m3 * D0 3 + m4 * D0 4;
+  have SumD0z1 := m1 * D0 1 * (xa 1 / Z 1) + m2 * D0 2 * (xa 2 / Z 2) + m3 * D0 3 * (xa 3 / Z 3) + m4 * D0 4 * (xa 4 / Z 4);
+  have SumD5z1 := m5 * (m1 * D5 1 * (xa 1 / Z 1) + m2 * D5 2 * (xa 2 / Z 2) + m3 * D5 3 * (xa 3 / Z 3) + m4 * D5 4 * (xa 4 / Z 4));
+  -(3 / 4) * (SumAZ / W 0) * SumD0z1 + 1 / 2 * (SumAZ / (m0 * W 0)) * SumD5z1 - 15 / 4 * (S0 / W 0) * SumAZ1
+## SPSCoverX5PV1 | def | C127T3.X5P.RenormX5 : ℝ → ℝ → ℝ → ℝ → (Fin 4 → Fin 4 → ℝ) → Prop
+   := fun x3 y3 x4 y4 ε ↦
+  ∃ σ a b flip x3' y3' x4' y4',
+    a ≠ 0 ∧
+      (if flip = Bool.true then fun k ↦ (starRingEnd ℂ) (a * (Smale6AllMasses.Class127Dziobek.chartQ x3 y3 x4 y4 (σ k) + b))
+          else fun k ↦ a * (Smale6AllMasses.Class127Dziobek.chartQ x3 y3 x4 y4 (σ k) + b)) =
+          Smale6AllMasses.Class127Dziobek.chartQ x3' y3' x4' y4' ∧
+        C127T3.SPSChartDetX5P x3' y3' x4' y4' fun i j ↦ ε (σ i) (σ j)
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.gX_15_0 : List (ℕ × List ℕ)
+   := [(15, [0]), (16, [0])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.gX_16_0 : List (ℕ × List ℕ)
+   := [(15, [0]), (16, [0])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_14_0 : List (ℕ × List ℕ)
+   := [(14, [14])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_14_1 : List (ℕ × List ℕ)
+   := [(14, [15])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_14_12 : List (ℕ × List ℕ)
+   := [(14, [26])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_14_13 : List (ℕ × List ℕ)
+   := [(14, [27])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_15_27 : List (ℕ × List ℕ)
+   := [(15, [27]), (16, [27])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_16_27 : List (ℕ × List ℕ)
+   := [(15, [27]), (16, [27])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_17_0 : List (ℕ × List ℕ)
+   := [(17, [14])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_17_1 : List (ℕ × List ℕ)
+   := [(17, [15])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_17_12 : List (ℕ × List ℕ)
+   := [(17, [26])]
+## SPSROW0.R0X.GapsR5V1 | def | SPSROW0.R0X.g_17_13 : List (ℕ × List ℕ)
+   := [(17, [27])]
+## SignedPSL1Sym_v1 | def | Smale6AllMasses.SignedPSPartA.L1Sym.win34Fixed : ℝ → ℝ → ℝ → ℝ → Prop
+   := fun rho u xi3 xi4 ↦ 0 < rho ∧ rho ≤ 1 / 20 ∧ 0 ≤ u ∧ u ≤ 1 ∧ |xi3| ≤ 3 / 100 ∧ |xi4| ≤ 3 / 100
+## SignedPSL1Sym_v1 | theorem | Smale6AllMasses.SignedPSPartA.L1Sym.win34Fixed._proof_1 : (19 + 1).AtLeastTwo
+## SignedPSL1Sym_v1 | theorem | Smale6AllMasses.SignedPSPartA.L1Sym.win34Fixed._proof_2 : (2 + 1).AtLeastTwo
+## SignedPSL1Sym_v1 | theorem | Smale6AllMasses.SignedPSPartA.L1Sym.win34Fixed._proof_3 : (99 + 1).AtLeastTwo
+## SignedPSL2GeomSound_v1 | def | Smale6AllMasses.SignedPSPartA.L2Sound.win13FixedRect : ℝ → ℝ → ℝ → Prop
+   := fun rho u x4 ↦ 0 < rho ∧ rho ≤ 1 / 20 ∧ 0 ≤ u ∧ u ≤ 1 ∧ 38 / 100 ≤ x4 ∧ x4 ≤ 45 / 100
+## SignedPSL2GeomSound_v1 | theorem | Smale6AllMasses.SignedPSPartA.L2Sound.win13FixedRect._proof_1 : (19 + 1).AtLeastTwo
+## SignedPSL2GeomSound_v1 | theorem | Smale6AllMasses.SignedPSPartA.L2Sound.win13FixedRect._proof_2 : (37 + 1).AtLeastTwo
+## SignedPSL2GeomSound_v1 | theorem | Smale6AllMasses.SignedPSPartA.L2Sound.win13FixedRect._proof_3 : (99 + 1).AtLeastTwo
+## SignedPSL2GeomSound_v1 | theorem | Smale6AllMasses.SignedPSPartA.L2Sound.win13FixedRect._proof_4 : (44 + 1).AtLeastTwo
+
+NAMES FROM LEAN AND MATHLIB: [List.brecOn, Norm.norm, Unit.unit, Real.instLE, Real, instHDiv, Matrix.submatrix, Equiv.instEquivLike, HMul.hMul, Real.lattice, Finset.univ, Complex.commRing, Real.instZero, abs, CommSemiring.toSemiring, Matrix, Real.instDivInvMonoid, Real.instSub, Matrix.instHMulOfFintypeOfMulOfAddCommMonoid, Matrix.of, instDecidableEqFin, AddGroupWithOne.toAddMonoidWithOne, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, RingHom, Complex.instDivInvMonoid, Exists, Field.toDivisionRing, Complex.instMul, Complex.instNorm, DivisionRing.toDivInvMonoid, Fin.lastCases, Fin.mk, Fin.instOfNat, Equiv, HDiv.hDiv, instDecidableEqBool, Prod.mk, Real.instAddGroup, Ne, DivisionRing.toRing, instOfNatNat, LE.le, Complex.instNatCast, Fin.val, Complex.ofReal, Nat.cast, Field.toSemifield, Prod.fst, NPow.toPow, dite, Fin.fintype, List.cons, instDistribOfSemiring, Real.instAdd, Real.instOne, AddMonoidWithOne.toOne, Real.instMonoid, Bool.true, List, instHAdd, And, Unit, RingHom.instFunLike, instHSub, PProd, HPow.hPow, Distrib.toMul, HAdd.hAdd, Equiv.Perm, Complex.instCommSemiring, Nat, Real.instMul, LT.lt, True, List.casesOn, Real.instNeg, Eq.ndrec_symm, Complex.instStarRing, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, Bool, Real.instAddCommMonoid, One.toOfNat1, instAddNat, List.below, Real.sqrt, Zero.toOfNat0, instDecidableEqNat, Semifield.toCommSemiring, Or, Complex.instSub, instHPow, Function.Injective, instLTNat, instDecidableAnd, Complex.instAdd, Complex, NeZero, Prod, starRingEnd, OfNat.ofNat, Fin, Semiring.toNonAssocSemiring, Eq, Field, Prod.snd, DFunLike.coe, instDecidableOr, Matrix.vecCons, Semiring.toAddCommMonoid, Ring.toAddGroupWithOne, instOfNatAtLeastTwo, Complex.mk, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, Complex.instNeg, Finset.sum, Matrix.det, Matrix.diagonal, Neg.neg, Complex.instField, MulZeroClass.toZero, EquivLike.toFunLike, Nat.AtLeastTwo, instMulZeroClassOfSemiring, Complex.instSemiring, instHMul, List.nil, Complex.I, Zero, Real.instNatCast, ite]
+MODULES THAT HOLD THESE DEFINITIONS: [C127T3.SPSSubRootV1, Cell147PsubArbitraryTailDeduction_v1, C127T3.RegUnitV2, Class127SignedPSRescaledBordered_v1, Class127BorderedHtildeKill_v1, GBSPS1.TopX5V3, GBSPS1.R0G16V1, C127T3.UniqV2, C127T3.SPSChartV1, SPSROW0.R0X.GapsR5V1, C127AsmPart6_c116L_v2, C127T3.SPSChartXV1, GBSPS1.BlkLibV1, C127T3.DT1V1, C127T3.SPSKitV1, C127T3.SPSAssembleV1, C127T3.SPSChartX4V1, GBSPS1.TopV1, Class127UniversalOrderPDef_nc1, Class127DziobekTheorem_v1, SPSChartX5PV1, SPSCoverX5PV1, C127T3.SPSCoverV1, SignedPSL2GeomSound_v1, C127T3.CoreV2, C127T3.SPSCCV1, C127T3.EndsV2, SignedPSL1Sym_v1, C127T3.OrbitRepsV2]

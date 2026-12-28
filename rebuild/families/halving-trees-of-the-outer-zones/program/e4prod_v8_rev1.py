@@ -1,0 +1,495 @@
+"""Search of one tree of the kind E4L, first form: the certificates of the test with moduli are searched in exact arithmetic (slow)."""
+import sys, os, time, pickle
+import numpy as np
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+np.seterr(all='ignore')
+os.environ.setdefault('YF', '0'); os.environ.setdefault('ZR', '0'); os.environ.setdefault('ZG', '0')
+ZO = float(os.environ.get('ZO', '0.25')); ZS = float(os.environ.get('ZS', '0.5'))
+os.environ['ZO'] = str(ZO); os.environ['ZS'] = str(ZS)
+import e4est_v4 as E4
+import tk2f_v3 as TF
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+import tk2mirror_v1 as K
+import leaf6mirror_v1 as L5
+import tree6_v1 as T6
+BATCH = int(os.environ.get('BATCH', '4096'))
+U = 1 << 32
+NOMOD = os.environ.get('NOMOD', '0') == '1'      # 1: no MOD prefilter (YF / OUT / zones only; for pilots of emittable chunks)
+KILLS = os.environ.get('KILLS', 'real')
+NOSV3 = os.environ.get('NOSV3', '0') == '1'
+CORNERISO = os.environ.get('CORNERISO', '0') == '1'
+CORNALL = os.environ.get('CORNALL', '0') == '1'
+CORNERZ = 0.0 if CORNERISO else float(os.environ.get('CORNERZ', '0.5'))
+CSQ = ((-0.5, 0.5), (0.5, 1.5), (-0.5, 0.5), (0.5, 1.5))   # corner square: Re W2, Im W2, Re W3, Im W3
+if KILLS == 'real':
+    sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+    sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+    import mf6mirror_v1 as MF6
+    sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+    import mode4_v1 as M4
+    import corner1mirror_v1 as CM
+
+
+def out_codes(C, tc):
+    """first passing OUT code 0..10 of tree5_v1.out_check on the whole box (-1: none). Float, exact for dyadic boxes."""
+    x2lo, x2hi = C[:, 0], C[:, 1]
+    if tc:
+        tlo, thi = C[:, 2], C[:, 3]; x3lo = x2lo + tlo; x3hi = x2hi + thi
+    else:
+        x3lo, x3hi = C[:, 2], C[:, 3]; tlo = x3lo - x2hi; thi = x3hi - x2lo
+    conds = [(4 * x2hi <= tlo) if tc else (5 * x2hi <= x3lo), x3hi <= 10, 15 < x2lo, x2hi * U <= 226492416, thi * U <= 51380224,
+             (10 <= x2lo) & (36 * thi <= x2lo), (9 <= x2lo) & (40 * thi <= x2lo), (x2hi <= 1 / 8) & (x3hi * U <= 62277025792),
+             x2hi <= 2, 75 <= x3lo, 60 <= tlo]
+    oc = np.full(C.shape[0], -1, dtype=np.int8)
+    for i in range(10, -1, -1):
+        oc = np.where(conds[i], i, oc)
+    return oc
+
+
+def zone_code(C):
+    def dmax(rl, rh, il, ih, p):
+        return np.hypot(np.maximum(np.abs(rl - p.real), np.abs(rh - p.real)), np.maximum(np.abs(il - p.imag), np.abs(ih - p.imag)))
+    p2p = dmax(C[:, 4], C[:, 5], C[:, 6], C[:, 7], 1j); p2m = dmax(C[:, 4], C[:, 5], C[:, 6], C[:, 7], -1j)
+    p3p = dmax(C[:, 8], C[:, 9], C[:, 10], C[:, 11], 1j); p3m = dmax(C[:, 8], C[:, 9], C[:, 10], C[:, 11], -1j)
+    return ((p2p <= ZO) & (p3m <= ZO)) | ((p2m <= ZO) & (p3p <= ZO)) | ((p2p <= ZS) & (p3p <= ZS)) | ((p2m <= ZS) & (p3m <= ZS))
+
+
+def evaluate(C, tc):
+    """kind (-1 none, 0 YF, 2 reserved (MOD / ZONE), 3 OUT), sub (OUT code / MOD-ZONE tag), codes (n, 32), smear (n, 4)."""
+    TF.CHART = 't' if tc else 'x3'
+    n = C.shape[0]
+    kind = np.full(n, -1, dtype=np.int8); sub = np.zeros(n, dtype=np.int8)
+    codes = np.full((n, 32), -1, dtype=np.int8); SM = np.zeros((n, 4))
+    PAYS = {}
+    for b0 in range(0, n, BATCH):
+        sl = slice(b0, min(n, b0 + BATCH)); Cb = C[sl]; nb = Cb.shape[0]
+        kb = np.full(nb, -1, dtype=np.int8); sb = np.zeros(nb, dtype=np.int8)
+        oc = out_codes(Cb, tc)
+        kb = np.where(oc >= 0, 3, kb); sb = np.where(oc >= 0, oc, sb)
+        if KILLS == 'real':
+            if CORNERZ > 0:
+                def dmx(rl, rh, il, ih, pt):
+                    return np.hypot(np.maximum(np.abs(rl - pt.real), np.abs(rh - pt.real)), np.maximum(np.abs(il - pt.imag), np.abs(ih - pt.imag)))
+                incz = (dmx(Cb[:, 4], Cb[:, 5], Cb[:, 6], Cb[:, 7], 1j) <= CORNERZ) & (dmx(Cb[:, 8], Cb[:, 9], Cb[:, 10], Cb[:, 11], 1j) <= CORNERZ)
+                kb = np.where(incz & (kb < 0), 5, kb)
+            for i in np.nonzero(kb < 0)[0]:
+                r = Cb[i]; box = ibox(r)
+                bx = tuple(((v[0], 0) if v[0] >= 0 else (0, -v[0])) for v in box) + tuple(v[1] for v in box)
+                code = MF6.first_kill6(tc, bx)
+                if code > 0:
+                    kb[i] = 2; sb[i] = code; continue
+                if NOSV3:
+                    continue
+                try:
+                    pm = M4.payload_mod(box, tc)
+                except (ZeroDivisionError, ValueError, AssertionError):
+                    pm = None
+                if pm is not None:
+                    kb[i] = 4; PAYS[b0 + i] = ('mod', pm[0], pm[1])
+        elif not NOMOD:
+            if tc:
+                Cx = Cb.copy(); Cx[:, 2] = Cb[:, 0] + Cb[:, 2]; Cx[:, 3] = Cb[:, 1] + Cb[:, 3]
+                km, _, _, _, kt = E4.evaluate(Cx, Cb[:, 2:4])
+            else:
+                km, _, _, _, kt = E4.evaluate(Cb)
+            km = np.asarray(km, dtype=bool) & (kb < 0)
+            kb = np.where(km, 2, kb); sb = np.where(km, np.clip(kt, 0, 7), sb)
+        else:
+            kz = zone_code(Cb) & (kb < 0)
+            kb = np.where(kz, 2, kb); sb = np.where(kz, 5, sb)
+        need = kb < 0
+        if need.any():
+            idx = np.nonzero(need)[0]
+            SMi = np.zeros((len(idx), 4))
+            ok, pb = TF.status(Cb[idx], want_all=False, smear=SMi)
+            allk = ok & (pb != 0).all(axis=1)
+            low = np.full((len(idx), 32), -1, dtype=np.int8)
+            for c in range(8, -1, -1):
+                low = np.where(((pb >> c) & 1) == 1, c, low)
+            ii = idx[allk]
+            kb[ii] = 0
+            cb = codes[sl]; cb[ii] = low[allk]; codes[sl] = cb
+            sm = SM[sl]; sm[idx] = np.where(ok[:, None], SMi, 0.0); SM[sl] = sm
+        if KILLS == 'real':
+            for i in np.nonzero(kb < 0)[0]:
+                r = Cb[i]
+                if not CORNALL:
+                    meet = all(r[4 + 2 * q] < hi and r[5 + 2 * q] > lo for q, (lo, hi) in enumerate(CSQ))
+                    if not meet:
+                        continue
+                try:
+                    pay, st_ = CM.corn_find(ibox(r), tc)
+                except (ZeroDivisionError, ValueError, AssertionError):
+                    pay = None
+                if pay is not None:
+                    kb[i] = 7; PAYS[b0 + i] = ('corn', pay, 64)
+        kind[sl] = kb; sub[sl] = sb
+    return kind, sub, codes, SM, PAYS
+
+
+def split_dims(Cs, SMs):
+    wx = np.stack([(Cs[:, 1] - Cs[:, 0]) / Cs[:, 0], (Cs[:, 3] - Cs[:, 2]) / np.maximum(Cs[:, 2], 1e-9)], axis=1)
+    wW = Cs[:, [5, 7, 9, 11]] - Cs[:, [4, 6, 8, 10]]
+    W2c = (Cs[:, 4] + Cs[:, 5]) / 2 + 1j * (Cs[:, 6] + Cs[:, 7]) / 2; W3c = (Cs[:, 8] + Cs[:, 9]) / 2 + 1j * (Cs[:, 10] + Cs[:, 11]) / 2
+    s2 = np.minimum(np.minimum(np.abs(W2c - 1j), np.abs(W2c + 1j)), np.abs(W2c - W3c)) + 0.05 * (1 + np.abs(W2c))
+    s3 = np.minimum(np.minimum(np.abs(W3c - 1j), np.abs(W3c + 1j)), np.abs(W2c - W3c)) + 0.05 * (1 + np.abs(W3c))
+    sc = np.concatenate([wx * 4.0, wW / np.stack([s2, s2, s3, s3], axis=1)], axis=1)
+    j = np.argmax(sc, axis=1)
+    ok_ = SMs.max(axis=1) > 0
+    jv = np.argmax(SMs, axis=1)
+    jW2 = np.where(wW[:, 0] >= wW[:, 1], 2, 3); jW3 = np.where(wW[:, 2] >= wW[:, 3], 4, 5)
+    js = np.select([jv == 0, jv == 1, jv == 2, jv == 3], [jW2, jW3, np.zeros_like(jv), np.ones_like(jv)])
+    return np.where(ok_, js, j)
+
+
+class Tree:
+    """flat node store: kind (-2 chart switch, -1 split, 0 YF, 2 reserved, 3 OUT), dim, left, right (right unused for switches),
+    tc, box (float), sub, codes."""
+    def __init__(s):
+        s.kind = []; s.dim = []; s.left = []; s.right = []; s.tc = []; s.box = []; s.sub = []; s.codes = []; s.pay = []
+
+    def new(s, box, tc):
+        s.kind.append(-1); s.dim.append(-1); s.left.append(-1); s.right.append(-1); s.tc.append(tc)
+        s.box.append(np.array(box, dtype=float)); s.sub.append(0); s.codes.append(None); s.pay.append(None)
+        return len(s.kind) - 1
+
+
+NPROC = int(os.environ.get('NPROC', '1'))
+_POOL = [None]
+
+
+def _ev(args):
+    return evaluate(args[0], args[1])
+
+
+def pevaluate(C, tc):
+    n = C.shape[0]
+    if NPROC <= 1 or n < 1024:
+        return evaluate(C, tc)
+    if _POOL[0] is None:
+        import multiprocessing as mp, atexit
+        _POOL[0] = mp.get_context('fork').Pool(NPROC)
+        atexit.register(_POOL[0].terminate)
+    nparts = int(min(NPROC * 4, max(2, n // 512)))
+    bd = np.linspace(0, n, nparts + 1).astype(np.int64)
+    res = _POOL[0].map(_ev, [(C[bd[i]:bd[i + 1]], tc) for i in range(nparts)], chunksize=1)
+    kind = np.concatenate([r[0] for r in res]); sub = np.concatenate([r[1] for r in res])
+    codes = np.concatenate([r[2] for r in res]); SM = np.concatenate([r[3] for r in res])
+    PAYS = {}
+    for i, r in enumerate(res):
+        off = int(bd[i])
+        for key, val in r[4].items():
+            PAYS[off + int(key)] = val
+    return kind, sub, codes, SM, PAYS
+
+
+def bfs(T, ids, tc, maxdepth):
+    """grow from node ids (all in chart tc) until resolved; returns number unresolved."""
+    ids = np.array(ids, dtype=np.int64)
+    C = np.vstack([T.box[i] for i in ids]) if len(ids) else np.zeros((0, 12))
+    unres = 0
+    for depth in range(maxdepth + 1):
+        if C.shape[0] == 0:
+            break
+        kind, sub, codes, SM, PAYS = pevaluate(C, tc)
+        for i in np.nonzero(kind >= 0)[0]:
+            v = int(ids[i]); T.kind[v] = int(kind[i]); T.sub[v] = int(sub[i])
+            if kind[i] == 0:
+                T.codes[v] = codes[i].copy()
+            elif kind[i] in (4, 7):
+                T.pay[v] = PAYS[int(i)]
+        surv = kind < 0
+        if depth == maxdepth:
+            unres += int(surv.sum()); break
+        Cs = C[surv]; sid = ids[surv]
+        if Cs.shape[0] == 0:
+            break
+        j = split_dims(Cs, SM[surv])
+        lo = 2 * j; ar = np.arange(Cs.shape[0])
+        mid = (Cs[ar, lo] + Cs[ar, lo + 1]) / 2
+        A = Cs.copy(); B = Cs.copy(); A[ar, lo + 1] = mid; B[ar, lo] = mid
+        la = []; ra = []
+        for i in range(Cs.shape[0]):
+            v = int(sid[i])
+            a = T.new(A[i], tc); b = T.new(B[i], tc)
+            T.kind[v] = -1; T.dim[v] = int(j[i]); T.left[v] = a; T.right[v] = b
+            la.append(a); ra.append(b)
+        ids = np.array(la + ra, dtype=np.int64); C = np.vstack([A, B])
+    return unres
+
+
+def to_t_float(r):
+    x2c = (r[0] + r[1]) / 2; h0 = (r[1] - r[0]) / 2; x3c = (r[2] + r[3]) / 2; h1 = (r[3] - r[2]) / 2
+    q = r.copy(); q[2] = (x3c - x2c) - (h1 + h0); q[3] = (x3c - x2c) + (h1 + h0)
+    return q
+
+
+def ibox(r):
+    f = lambda v: int(round(v * U))
+    return [(f((r[0] + r[1]) / 2), f((r[1] - r[0]) / 2)), (f((r[2] + r[3]) / 2), f((r[3] - r[2]) / 2)),
+            (f((r[4] + r[5]) / 2), f((r[5] - r[4]) / 2)), (f((r[6] + r[7]) / 2), f((r[7] - r[6]) / 2)),
+            (f((r[8] + r[9]) / 2), f((r[9] - r[8]) / 2)), (f((r[10] + r[11]) / 2), f((r[11] - r[10]) / 2))]
+
+
+def out_check(box, tc, code):
+    (C0, H0), (C1, H1) = box[0], box[1]
+    x2lo = C0 - H0; x2hi = C0 + H0; lo1 = C1 - H1; hi1 = C1 + H1
+    if tc:
+        x3lo = x2lo + lo1; x3hi = x2hi + hi1; tlo = lo1; thi = hi1
+    else:
+        x3lo = lo1; x3hi = hi1; tlo = lo1 - x2hi; thi = hi1 - x2lo
+    if code == 0:
+        return 4 * x2hi <= tlo if tc else 5 * x2hi <= x3lo
+    if code == 1:
+        return x3hi <= 10 * U
+    if code == 2:
+        return 15 * U < x2lo
+    if code == 3:
+        return x2hi <= 226492416
+    if code == 4:
+        return thi <= 51380224
+    if code == 5:
+        return 10 * U <= x2lo and 36 * thi <= x2lo
+    if code == 6:
+        return 9 * U <= x2lo and 40 * thi <= x2lo
+    if code == 7:
+        return x2hi <= U // 8 and x3hi <= 62277025792
+    if code == 8:
+        return x2hi <= 2 * U
+    if code == 9:
+        return 75 * U <= x3lo
+    if code == 10:
+        return 60 * U <= tlo
+    return False
+
+
+def exact_codes(r, tc, pred):
+    box = ibox(r)
+    if not L5.box_q(box, tc)[4]:
+        return None
+    F, ok = L5.leaf_setup6(box, tc)
+    if not ok:
+        return None
+    P = K.leaf_shared(F)
+    cap = L5.Cap(F, P, box, tc)
+    out = []
+    for m in range(32):
+        c0 = int(pred[m])
+        if c0 >= 0 and L5.leaf_test6(P, cap, box, tc, m, c0):
+            out.append(c0); continue
+        got = -1
+        for c in range(9):
+            if c != c0 and L5.leaf_test6(P, cap, box, tc, m, c):
+                got = c; break
+        if got < 0:
+            return None
+        out.append(got)
+    return out
+
+
+def corner_isolate(T, roots):
+    """split the given root nodes along W coordinates until every piece is inside the corner square (-> kind 6 leaf) or misses it
+    (-> returned for the BFS). Returns (normal roots list, corner leaf ids)."""
+    normal = []; corner = []
+    st = list(roots)
+    while st:
+        v = st.pop()
+        r = T.box[v]
+        inside = True; miss = False; jsplit = -1
+        for q, (lo, hi) in enumerate(CSQ):
+            a, b = r[4 + 2 * q], r[5 + 2 * q]
+            if b <= lo or a >= hi:
+                miss = True; break
+            if not (a >= lo and b <= hi):
+                inside = False
+                if jsplit < 0:
+                    jsplit = 2 + q
+        if miss:
+            normal.append(v); continue
+        if inside:
+            T.kind[v] = 6; corner.append(v); continue
+        lo_i = 2 * jsplit; mid = (r[lo_i] + r[lo_i + 1]) / 2
+        A = r.copy(); B = r.copy(); A[lo_i + 1] = mid; B[lo_i] = mid
+        a = T.new(A, T.tc[v]); b = T.new(B, T.tc[v])
+        T.kind[v] = -1; T.dim[v] = jsplit; T.left[v] = a; T.right[v] = b
+        st.append(b); st.append(a)
+    return normal, corner
+
+
+def main():
+    k, j = int(sys.argv[1]), int(sys.argv[2]); outp = sys.argv[3]
+    maxdepth = int(sys.argv[4]) if len(sys.argv) > 4 else 60
+    L = int(sys.argv[5]) if len(sys.argv) > 5 else 150
+    EXACT = (sys.argv[6] if len(sys.argv) > 6 else '1') == '1'
+    t0 = time.time()
+    T = Tree()
+    root = [k / 2, (k + 1) / 2, j / 2, (j + 1) / 2, -4.0, 4.0, 0.0, 4.0, -4.0, 4.0, -4.0, 4.0]
+    if os.environ.get('ROOTBOX'):   # test mode: an explicit dyadic sub-box (12 floats, x3 chart) instead of the cell
+        root = [float(v) for v in os.environ['ROOTBOX'].split(',')]
+    r0 = T.new(root, False)
+    diag = ((k >= 18 and j <= k + 3) and not os.environ.get('ROOTBOX')) or os.environ.get('FORCEDIAG', '0') == '1'
+    unres = 0
+    if diag:
+        # pre-split x2 three times, then switch each slab to the t chart
+        level = [r0]
+        for _ in range(3):
+            nxt = []
+            for v in level:
+                r = T.box[v]; mid = (r[0] + r[1]) / 2
+                A = r.copy(); B = r.copy(); A[1] = mid; B[0] = mid
+                a = T.new(A, False); b = T.new(B, False)
+                T.kind[v] = -1; T.dim[v] = 0; T.left[v] = a; T.right[v] = b
+                nxt += [a, b]
+            level = nxt
+        tro = []
+        for v in level:
+            q = to_t_float(T.box[v])
+            w = T.new(q, True)
+            T.kind[v] = -2; T.dim[v] = 6; T.left[v] = w
+            tro.append(w)
+        if CORNERISO:
+            tro, _cl = corner_isolate(T, tro)
+        unres += bfs(T, tro, True, maxdepth)
+    else:
+        roots = [r0]
+        if CORNERISO:
+            roots, _cl = corner_isolate(T, roots)
+        unres += bfs(T, roots, False, maxdepth)
+    tg = time.time() - t0
+    nrej = 0; nver = 0; tex = 0.0; rounds = 0; oute = 0
+    if EXACT:
+        todo = [v for v in range(len(T.kind)) if T.kind[v] == 0]
+        frac = float(os.environ.get('EXACTFRAC', '1'))   # < 1: verify a random sample of YF leaves (Lean is the final check)
+        if frac < 1 and todo:
+            rs = np.random.default_rng(int(os.environ.get('EXACTSEED', '1')))
+            todo = [v for v in todo if rs.random() < frac]
+        while todo and rounds < 6:
+            rounds += 1
+            rej = []
+            t1 = time.time()
+            for v in todo:
+                cs = exact_codes(T.box[v], T.tc[v], T.codes[v]); nver += 1
+                if cs is None:
+                    rej.append(v)
+                else:
+                    T.codes[v] = np.array(cs, dtype=np.int8)
+            tex += time.time() - t1
+            nrej += len(rej)
+            if not rej:
+                break
+            newroots = {False: [], True: []}
+            for v in rej:
+                r = T.box[v]
+                jj = int(split_dims(r[None, :], np.zeros((1, 4)))[0])
+                lo = 2 * jj; mid = (r[lo] + r[lo + 1]) / 2
+                A = r.copy(); B = r.copy(); A[lo + 1] = mid; B[lo] = mid
+                a = T.new(A, T.tc[v]); b = T.new(B, T.tc[v])
+                T.kind[v] = -1; T.dim[v] = jj; T.left[v] = a; T.right[v] = b; T.codes[v] = None
+                newroots[T.tc[v]] += [a, b]
+            n0 = len(T.kind)
+            for tcv in (False, True):
+                if newroots[tcv]:
+                    unres += bfs(T, newroots[tcv], tcv, maxdepth)
+            todo = [v for v in newroots[False] + newroots[True] + list(range(n0, len(T.kind))) if T.kind[v] == 0]
+        for v in range(len(T.kind)):
+            if T.kind[v] == 3 and not T6.out_check(ibox(T.box[v]), T.tc[v], T.sub[v]):
+                oute += 1
+    # leaf counts, chunking
+    n = len(T.kind)
+    lc = np.zeros(n, dtype=np.int64); res_ = np.zeros(n, dtype=bool); nn = np.zeros(n, dtype=np.int64); c6 = np.zeros(n, dtype=bool)
+    order = []; st = [r0]
+    while st:
+        v = st.pop(); order.append(v)
+        if T.kind[v] == -1:
+            st.append(T.left[v]); st.append(T.right[v])
+        elif T.kind[v] == -2:
+            st.append(T.left[v])
+    for v in reversed(order):
+        kd = T.kind[v]
+        if kd == -1:
+            lc[v] = lc[T.left[v]] + lc[T.right[v]]; res_[v] = res_[T.left[v]] or res_[T.right[v]]; nn[v] = 1 + nn[T.left[v]] + nn[T.right[v]]
+            c6[v] = c6[T.left[v]] or c6[T.right[v]]
+        elif kd == -2:
+            lc[v] = lc[T.left[v]]; res_[v] = res_[T.left[v]]; nn[v] = 1 + nn[T.left[v]]; c6[v] = c6[T.left[v]]
+        else:
+            lc[v] = 1; res_[v] = (kd in (5, 6)) or (kd < 0); nn[v] = 1; c6[v] = (kd == 6)
+    chunks = []
+    skel_nodes = []
+
+    def ibox_path(v):
+        return ibox(T.box[v])
+    PURESPLIT = os.environ.get('PURESPLIT', '0') == '1'   # 1: a chunk may not contain reserved (MOD / ZONE) leaves unless it is one leaf
+    st = [r0]
+    while st:
+        v = st.pop()
+        if T.kind[v] >= 0 or (lc[v] <= L and not (PURESPLIT and res_[v]) and not c6[v]):
+            chunks.append(v)
+        else:
+            skel_nodes.append(v)
+            if T.kind[v] == -1:
+                st.append(T.right[v]); st.append(T.left[v])
+            else:
+                st.append(T.left[v])
+    chunkset = set(chunks)
+
+    def encode(root, ext_mode):
+        val = 0; pos = 0
+        stk = [root]
+        while stk:
+            v = stk.pop()
+            if ext_mode and v in chunkset:
+                val |= (1 | (1 << 1)) << pos; pos += 3      # leaf, kind 1 = EXT
+                continue
+            kd = T.kind[v]
+            if kd == -1:
+                val |= (int(T.dim[v]) << 1) << pos; pos += 4
+                stk.append(T.right[v]); stk.append(T.left[v])
+            elif kd == -2:
+                val |= (6 << 1) << pos; pos += 4
+                stk.append(T.left[v])
+            elif kd == 0:
+                val |= 1 << pos; pos += 3                   # leaf, kind 0
+                pay = 0
+                for m in range(32):
+                    pay |= int(T.codes[v][m]) << (4 * m)
+                val |= pay << pos; pos += 128
+            elif kd == 3:
+                val |= (1 | (3 << 1)) << pos; pos += 3
+                val |= (int(T.sub[v]) & 15) << pos; pos += 4
+            elif kd == 2:
+                val |= (1 | (2 << 1)) << pos; pos += 3      # leaf kind 2
+                val |= 0 << pos; pos += 1                  # sub-kind 0 = ZONE
+                val |= (int(T.sub[v]) & 63) << pos; pos += 6
+            elif kd in (4, 7):
+                tagp, pst, pnb = T.pay[v]
+                val |= (1 | (2 << 1)) << pos; pos += 3      # leaf kind 2
+                val |= 1 << pos; pos += 1                  # sub-kind 1 = MOD slot (H4BH1.ModDispV1.modD)
+                val |= (1 if kd == 4 else 0) << pos; pos += 1   # dispatch: 1 moduli (HE1H1.ModE4V1.modS), 0 corner (HE4B.cornS)
+                val |= int(pst) << pos; pos += int(pnb)
+            else:
+                val |= (1 | (2 << 1)) << pos; pos += 3      # kind 5 / 6: PENDING (not emittable)
+                val |= 1 << pos; pos += 1
+        return val, pos
+    recs = []; tbits = 0
+    for v in chunks:
+        val, nb = encode(v, False)
+        recs.append(dict(tc=bool(T.tc[v]), box=ibox(T.box[v]), stream=val, nbits=nb, nodes=int(nn[v]), leaves=int(lc[v]),
+                         reserved=bool(res_[v]), corner=bool(T.kind[v] == 6)))
+        tbits += nb
+    skel_val, skel_bits = encode(r0, True)
+    ext = [(bool(T.tc[v]), ibox(T.box[v])) for v in chunks]   # chunk roots in preorder = the skeleton's EXT order
+    kinds = np.array(T.kind)
+    cnt = {nm: int((kinds == c).sum()) for nm, c in (('YF', 0), ('ZONE', 2), ('OUT', 3), ('MOD', 4), ('CORNS', 7), ('CORNERPH', 5), ('CORNEREXT', 6))}
+    nleaf = int((kinds >= 0).sum())
+    res = dict(k=k, j=j, L=L, diag=diag, leaves=nleaf, counts=cnt, unresolved=unres, nodes=n, chunks=recs,
+               skel=dict(stream=skel_val, nbits=skel_bits, nodes=len(skel_nodes) + len(chunks), ext=ext, root=ibox(root)),
+               gen_s=tg, exact_s=tex, verified=nver, rejected=nrej, rounds=rounds, out_errors=oute, bits=tbits)
+    with open(outp, 'wb') as fh:
+        pickle.dump(res, fh)
+    nres = sum(1 for r in recs if r['reserved'])
+    print('e4prod_v8 cell (%d,%d)%s: leaves %d %s unres %d nodes %d | chunks %d (with reserved %d) skel nodes %d | %.1f B/leaf | gen %.1fs exact %.1fs (%d verified, %d rejected, %d rounds) out-errors %d' % (
+        k, j, ' diag(t)' if diag else '', nleaf, cnt, unres, n, len(recs), nres, len(skel_nodes), tbits / 8 / max(nleaf, 1), tg, tex, nver, nrej, rounds, oute), flush=True)
+
+
+if __name__ == '__main__':
+    main()

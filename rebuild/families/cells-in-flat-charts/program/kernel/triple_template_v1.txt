@@ -1,0 +1,48 @@
+# THREE zeros of the tree rows %(base)s (copied unchanged) at once: x = c + h v + h^2 w with h^3 = P h + Q,
+# v_%(J)d = 1, w_%(J)d = 0 (h = x_%(J)d minus the mean of the three); unknowns c_i (10), v_i (i not %(J)d), w_i (i not %(J)d), P, Q = 30; rows: the coefficients of 1, h, h^2 of the ten tree rows
+import importlib.util
+_s = importlib.util.spec_from_file_location('base_%(tag)s', %(basepath)r)
+BASE = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(BASE)
+
+
+def ad(a, b): return b if a is None else a if b is None else a + b
+def mu(a, b): return None if a is None or b is None else a * b
+
+
+class P3:
+    """a0 + a1 h + a2 h^2 with h^3 = P h + Q; None = zero"""
+    __slots__ = ('a', 'P', 'Q')
+
+    def __init__(s, a, P, Q): s.a, s.P, s.Q = a, P, Q
+
+    def __add__(s, t):
+        if not isinstance(t, P3): return P3((ad(s.a[0], t) if s.a[0] is not None else t, s.a[1], s.a[2]), s.P, s.Q)
+        return P3(tuple(ad(x, y) for x, y in zip(s.a, t.a)), s.P, s.Q)
+    __radd__ = __add__
+
+    def __mul__(s, t):
+        if not isinstance(t, P3): return P3(tuple(None if x is None else x * t for x in s.a), s.P, s.Q)
+        a, b = s.a, t.a
+        c0 = mu(a[0], b[0]); c1 = ad(mu(a[0], b[1]), mu(a[1], b[0])); c2 = ad(ad(mu(a[0], b[2]), mu(a[2], b[0])), mu(a[1], b[1])); c3 = ad(mu(a[1], b[2]), mu(a[2], b[1])); c4 = mu(a[2], b[2])
+        return P3((ad(c0, mu(s.Q, c3)), ad(ad(c1, mu(s.P, c3)), mu(s.Q, c4)), ad(c2, mu(s.P, c4))), s.P, s.Q)
+    __rmul__ = __mul__
+
+    def __neg__(s): return P3(tuple(None if x is None else -1.0 * x for x in s.a), s.P, s.Q)
+    def __sub__(s, t): return s + (-1.0 * t)
+    def __rsub__(s, t): return (-1.0 * s) + t
+
+
+NB = BASE.NX
+NX = 3 * NB
+NP = 3
+J = %(J)d
+PARAMS = BASE.PARAMS
+UNKNOWNS = tuple('c%%d' %% i for i in range(NB)) + tuple('v%%d' %% i for i in range(NB) if i != J) + tuple('w%%d' %% i for i in range(NB) if i != J) + ('P', 'Q')
+
+
+def rows(y, p):
+    y = list(y)
+    c, v, w, P, Q = y[:NB], y[NB:NB + J] + [1.0] + y[NB + J:2 * NB - 1], y[2 * NB - 1:2 * NB - 1 + J] + [None] + y[2 * NB - 1 + J:3 * NB - 2], y[3 * NB - 2], y[3 * NB - 1]
+    R = BASE.rows([P3((a, b, d), P, Q) for a, b, d in zip(c, v, w)], [P3((t, None, None), P, Q) for t in p])
+    return [r.a[0] for r in R] + [r.a[1] for r in R] + [r.a[2] for r in R]

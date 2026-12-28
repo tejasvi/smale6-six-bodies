@@ -1,0 +1,5 @@
+LC1P2c[0-9]+[a-z0-9]*_w0M[0-9]+_v3	34926	program	H2bP2FinalV1	-j1 -DElab.async=false ?	states ModOkP for one part of the tree of a slice: the skeleton cuts the box of the part into the boxes of its shards, and every shard passes
+LC[12](?:L|Lb|Lw|S)[0-9]+M[0-9]+_v3	32149	program	H2bP2FinalV1	-j1 -DElab.async=false ?	states ModOkP for one part of the tree of a slice: the skeleton cuts the box of the part into the boxes of its shards, and every shard passes
+LC[12](?:W|N|G|J|V|Vw|Aw|C[0-9]+w)[0-9]+r?M[0-9]+_v3	17174	program	HAL1.FaceALFinalV1	-j1 -DElab.async=false ?	states ModOkP for one part of the tree of a slice: the skeleton cuts the box of the part into the boxes of its shards, and every shard passes
+LC1E\w+?M[0-9]+_v6	1802	program	H2bP2FinalV1	-j1 -DElab.async=false ?	states ModOkPER, ModOkPEW or a like form for one part of the tree of a slice: the skeleton cuts the box of the part into the boxes of its shards, and every shard passes
+LC2EW1P(?:Ac|Bt)[0-9]+M[0-9]+_v6	3702	program	H2bP2FinalV1	-j1 -DElab.async=false ?	states ModOkPER for one part of the tree of a slice: the skeleton cuts the box of the part into the boxes of its shards, and every shard passes

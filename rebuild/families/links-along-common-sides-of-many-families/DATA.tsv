@@ -1,0 +1,18 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/links-along-common-sides-of-many-families`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/C8LKZT.jsonl.zst	4067603	7e2fe131227eb51f1e4eeac40539f63b68e4c22d20d92f58c78e0aad44e8997b	tables.10604.tar
+data/C8LKZV.jsonl.zst	4752665	e08bba276705847a7ef3a4420845bb43c39de6536ae4d5df9a8dd14d518b91ed	tables.10604.tar
+data/C93SST.jsonl.zst	1050038	15e917edd54f7bff83f4475f926768b83fccec776a48a968a25b27bb459b4eed	tables.10604.tar
+data/C9EL.jsonl.zst	432718	048ca89e64c0303db929bb340316bea8a1789a2a7e533e4251a3ac233667e4d8	tables.10604.tar
+data/C9e1ELL.jsonl.zst	8226541	99526a66897618731573724624cdb06faf77d14b0fed42ff4edf92925e45a0e5	tables.10604.tar
+data/HpH2P.jsonl.zst	4750337	28ecc01ff6da07462892da81f147edc0bbc707e6be944157ad3afd0f90d75229	tables.10604.tar
+data/MU1W1HO.jsonl.zst	6308335	5925981eaeb8556bc221b8c371a4bc36bba50b1a587c5056130a04d5ae851968	tables.10604.tar
+data/MU1W1PF.jsonl.zst	972476	6c067a9400fc35d42989f6b16a0e1868c9e8f04674e505669484c84ec25c92e6	tables.10604.tar
+data/MU1W1TE.jsonl.zst	2978106	4fff7a5c16da0aca9cdda742ee9f2f535dc131cf4474e24ba1379850504ce34d	tables.10604.tar
+data/P2C93C1.jsonl.zst	566981	5b02701a78e85d1367242e500d1bf0be5bd2f315a4cf92390900cf2863977bc0	tables.10604.tar
+data/P2C93D1.jsonl.zst	2969504	571a8ff33bf279e0dfc773db71d9e8f1174173537dcd35b221e23e4c8887e3be	tables.10604.tar
+data/P2G17.jsonl.zst	722407	845b9f25c7b465cd7c14fb7933f215ede0f5ab64e3b03edcf301c397511d5aa8	tables.10604.tar
+data/P2L1.jsonl.zst	3440140	ea7aa823115e0ed1f7b0e5b5ec6ea08621a361c46aac10eea53bacdad23bba39	tables.10604.tar
+data/SPS93.jsonl.zst	311701	05f158a6f14c05b7eba9d008ac4350823126fb456ac3452b68899aa7e6031db3	tables.10604.tar
+data/ZC3L.jsonl.zst	2582399	c2397043e7a7a4a552f39d698ee99b4e9598ad4a49dc1aa745074457ee7f66a4	tables.10604.tar
+data/ZetaB62.jsonl.zst	951377	a5abb217984dbff0f6bd260813814e24f580dadc960e73d4c49319355c3ad1e0	tables.10604.tar

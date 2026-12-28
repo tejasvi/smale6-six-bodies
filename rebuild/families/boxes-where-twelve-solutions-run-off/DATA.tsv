@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-where-twelve-solutions-run-off`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/records.tsv	587144	53364b8660cbea3d654c4125230c1690236cac64ecf0eb6725a817252c5ef176	tables.6602.tar
+samples/SPSSL/E00AV1.lean	2699799	eaeffc69a6262fb0ce570b89ba75fcc5060f8da4df827c20e61285cfd7485572	tables.6602.tar
+samples/SPSSL/L18500aV1.lean	2008928	54034e97dd7ced930f543245ed3ed79f34836e4f6343a2f20246a62e131f0c64	tables.6602.tar

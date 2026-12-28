@@ -1,0 +1,30 @@
+# sourced by the task scripts of the flat charts): text_step GEN CONV LIB CHARTDIR HERE = the Lean text of a whole cell from its cell file. Uses ID S O E PAR PK B PY; sets grc (code of the generator), CF, FIT (words for the result row).
+# Before the 1st try, for cells with boxes with two zeros: fit_cell_v6.py (see below).  1st try: small boxes with the widest tubes that fit (fwb1_onebox_c31_v2.py), no search on the finer grid (NOWIDE=1), kill numbers by the converter (FZFAST=1).
+# When faces have no join (code 3) or the converter leaves a held box in the slow form and the cell was not fitted yet: fit_cell_v6.py (all pieces to one copy of the solution by the symmetry s, r -> w s, w r; wider outer tubes for boxes with two zeros, boxes with two zeros cut where their kill is just missed), then 2nd try with the finer grid; faces with other lists: rehold_v2.py first (the zero of the neighbours held anew in boxes where the search had jumped); 3rd try with the pair boxes of the failed comparisons as wide as the check takes them; last with exact kill numbers.
+# Every try is a new text; Lean checks the last one in full.  The statement of the cell (region, list of zeros, closed cell) does not depend on any of this.
+text_step() {
+  local G=$1 C=$2 L=$3 D=$4 H=$5 n=0 obx=fwb1_onebox_c31_v2 REH=0 ol=0; FIT=-; CF=-
+  ts_run() { FZFAST=$1 NOWIDE=$2 ONEBOX=$3 PYTHONPATH=$B $PY -B $G $ID $S $O $PAR $PK > $O/make.log 2>&1; grc=$?; CF=-; [ $grc = 0 ] || return 0
+    cp $O/build_cell.txt $O/all.txt; if PYTHONPATH=$B $PY -B $C $S $PAR $D $O/all.txt > $O/conv.log 2>&1; then CF=fast; else CF=conv_failed; grc=9; fi; awk '{print $2}' $O/SUMMARY_cell.txt > $O/tree.txt; return 0; }
+  ts_good() { [ $grc = 0 ] && [ $CF = fast ] && ! grep -q "^$L\\.H[opqt][^	]*	[^	]*	OLD" $O/conv.log; }
+  ts_aside() { n=$((n + 1)); mkdir -p $O/try$n; cp $O/make.log $O/make_try$n.log; [ -s $O/conv.log ] && mv $O/conv.log $O/conv_try$n.log; mv $S/$L $O/try$n/; mkdir -p $S/$L; [ -d $E/unmerged_fz ] && mv $E/unmerged_fz $E/unmerged_fz_try$n; return 0; }
+  ts_fit() {   # FITFIRST: fit_cell_v6.py on the file in use; a new file is taken when it wrote one
+    mkdir -p $O/fit/src; FITFIRST=$1 PYTHONPATH=$B $PY -B $H/fit_cell_v6.py $G $ID $O/fit/src $O/fit $PAR $PK $O/fit/cell.pkl.gz $D >> $O/fit.log 2>&1 || return 0
+    if [ -s $O/fit/cell.pkl.gz ] && [ -s $O/fit/FIT.tsv ]; then PK=$O/fit/cell.pkl.gz; cp $O/fit/FIT.tsv $O/FIT.tsv; FIT="$(awk -F'\t' '!/^#/ {if ($3 == "cut") {c++; next} if ($3 > 0) a++; if ($4 > 1) b++} END {print "turned " a + 0 " widened " b + 0 " cut " c + 0}' $O/FIT.tsv)"; fi; return 0; }
+  ts_rehold() {   # boxes where the search had jumped to another zero (faces with other lists that no turn cures): rehold_v2.py, round by round, until it finds nothing more
+    local r; for r in 1 2 3; do mkdir -p $O/reh$r/src; ONEBOX=$obx PYTHONPATH=$B $PY -B $H/rehold_v2.py $G $ID $O/reh$r/src $O/reh$r $PAR $PK $O/reh$r/cell.pkl.gz >> $O/rehold.log 2>&1 || break
+      [ -s $O/reh$r/cell.pkl.gz ] || break; PK=$O/reh$r/cell.pkl.gz; REH=$((REH + $(awk '!/^#/ {n++} END {print n + 0}' $O/reh$r/REHOLD.tsv))); done; return 0; }
+  ts_fit 1; ts_run 1 1 $obx; ts_good && return 0
+  case $grc in 0|3|9) ;; *) return 0;; esac   # 4 nothing usable, 5 and 6 a box without a kill, 7 the list, 8 the region: no cure here
+  ts_aside; ol=$(awk '/faces with other lists/ {match($0, /faces with other lists [0-9]+/); x = substr($0, RSTART + 23, RLENGTH - 23)} END {print x + 0}' $O/make_try$n.log)
+  if [ "$ol" -gt 0 ]; then ts_rehold; [ "$REH" -gt 0 ] && { ts_fit 0; FIT="$FIT reheld $REH"; }; fi
+  [ "$FIT" = - ] && ts_fit 0
+  ts_run 1 0 $obx; ts_good && return 0
+  if [ $grc = 3 ] && [ -s $O/NOJOIN.tsv ]; then   # third try: the pair boxes of the failed comparisons get the widest tube that the check takes
+    cp $O/NOJOIN.tsv $O/NOJOIN_try$((n + 1)).tsv; ts_aside; mkdir -p $O/fit2/src
+    FAILED=$O/NOJOIN_try$n.tsv PYTHONPATH=$B $PY -B $H/fit_cell_v6.py $G $ID $O/fit2/src $O/fit2 $PAR $PK $O/fit2/cell.pkl.gz $D >> $O/fit2.log 2>&1
+    if [ -s $O/fit2/cell.pkl.gz ] && [ -s $O/fit2/FIT.tsv ]; then PK=$O/fit2/cell.pkl.gz; cp $O/fit2/FIT.tsv $O/FIT2.tsv; FIT="$FIT again $(awk -F'\t' '!/^#/ {n++} END {print n + 0}' $O/FIT2.tsv)"; fi
+    ts_run 1 0 $obx; ts_good && return 0; fi
+  [ $grc = 0 ] || [ $grc = 9 ] || return 0
+  ts_aside; ts_run 0 0 $obx; return 0
+}

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-of-compact-charts-up-to-infinite-masses`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+CHANGED.tsv	1014452	70da357a96d6a1c2bec23649938dc5d8a9ee4db1e263228bc3538b37fed49513	tables.10309.tar
+data/leaves.zip	11606493	4dc494b96023792bcda4a6e3ec9f470cd4d07cf62a397d4f2ac49b12c7b5569e	tables.10309.tar

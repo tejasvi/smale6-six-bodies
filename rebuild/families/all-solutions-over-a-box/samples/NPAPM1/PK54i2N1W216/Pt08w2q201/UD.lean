@@ -1,0 +1,62 @@
+import NPAPM1.PieceNRU4V1
+import KT4F.PosV1
+import KT4F.CokV1
+import NPTL1.CertO43EV1
+import HKD.P43C.KTE
+import NPTL1.CEEqV1
+import HKD.P43.Row
+import O3P1.TM4.U4ProvV1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! # NPAPM1.PK54i2N1W216.Pt08w2q201.UD (npaPMProd1 emit_u4i_v1 over hpAL2r1e1 npa_kt4_emit_pm_v5c2 --cubic I2): the ORDER-4 near u-tube (deviation form, cubic centre) -/
+
+namespace NPAPM1.PK54i2N1W216.Pt08w2q201
+
+open HA1.GK L8B.F1.Iv
+
+noncomputable def csL : List NPAMMF1.CU4.Mono := [⟨-16961931986800417959837696, -519516022539775165595648, 2, 0, 0⟩, ⟨-4598005618941003277795328, -51253127694977127677952, 1, 1, 0⟩, ⟨270569050330999057022976, 6237695579083843171254272, 1, 0, 1⟩, ⟨-158535273317055116345344, 37310201374608023617536, 0, 2, 0⟩, ⟨173156485094095332573184, 571147370283028543700992, 0, 1, 1⟩, ⟨2276926354203313606492160, 718690891845339235483648, 0, 0, 2⟩, ⟨-48374288140868949817425920, 41347981221013433626918912, 3, 0, 0⟩, ⟨-26445298557049603845259264, 17865010942061176307056640, 2, 1, 0⟩, ⟨28587763491424952576376832, 24075604023165587923402752, 2, 0, 1⟩, ⟨-2559783255039503532818432, 2098825103513497559367680, 1, 2, 0⟩, ⟨8038808545734540574851072, 6772685133447626286432256, 1, 1, 1⟩, ⟨4770579208123191041982464, -7987227032077267529367552, 1, 0, 2⟩, ⟨-33727403505617712709632, 65078553748902493814784, 0, 3, 0⟩, ⟨404957522633956062658560, 203953881812679463534592, 0, 2, 1⟩, ⟨375413014091401206431744, -972686228695749968789504, 0, 1, 2⟩, ⟨-348177049813324675416064, -2122338656591835069153280, 0, 0, 3⟩]
+noncomputable def cs : List NPAMMF1.CU4.Mono := csL
+
+theorem hcs : NPAMMF1.CU4.csOK cs = true := by decide
+
+noncomputable def u4pcL : List Int := [(255670554401858395099872), (2134283170781285862563185), (436395992026298773074355)]
+noncomputable def u4hL : List Int := [(23857747956770693606758), (140524041335636194083134), (7354369659637078204375)]
+noncomputable def u4VL : List (List Int) := [[(-3547985623928013554974720), (-325553327875558247235584), (-1853097454966368697843712)], [(-1859198070974080438239232), (-124906162433491954827264), (1894820875264765364011008)]]
+noncomputable def u4YL : List (List Int) := [[(49863588316913172480), (725673536300701924196352)], [(-725673536300701924196352), (49863588316913172480)]]
+noncomputable def u4Y1L : List (List (List Int)) := [[[(1731664677920001228800), (2323377489419045340971008)], [(-2323377489419045340971008), (1731664677920001228800)]], [[(24902242383489568768), (210716227293003525390336)], [(-210716227293003525390336), (24902242383489568768)]], [[(-54625164487180836864), (-463347315124993410465792)], [(463347315124993410465792), (-54625164487180836864)]]]
+
+noncomputable def D4 : HA1.GK.TM2.KDataT :=
+  { k := 3, n := 1, F := fun _ => CHTail.GK.csubst (NPAMMF1.CU4.shQ (NPAMMF1.CU4.qPoly (fun t => u4pcL.getD t 0) cs)) NPAL1.FNR.FUQ,
+    pc := fun t => u4pcL.getD t 0, h := fun t => u4hL.getD t 0,
+    cR := fun j => ([(-1062421232037927529218048)] : List Int).getD j 0, cI := fun j => ([(-1152571017851078552059904)] : List Int).getD j 0,
+    V := fun a t => (u4VL.getD a []).getD t 0,
+    rR := fun j => ([(145071098353755495596032)] : List Int).getD j 0, rI := fun j => ([(145071098353755495596032)] : List Int).getD j 0,
+    Y := fun a c => (u4YL.getD a []).getD c 0,
+    Y1 := fun t a c => ((u4Y1L.getD t []).getD a []).getD c 0 }
+
+noncomputable def ellL : List Int := [(55843779630415258383177), (56120024884945446692822)]
+noncomputable def ell : Nat → Int := fun a => ellL.getD a 0
+
+theorem hok : HKD.P43C.ellOK4PPE D4 ell = true := by decide +kernel
+
+theorem hUq : ∀ q : Nat → ℝ, HA1.GK.qOK D4.k D4.h q → ∀ w1 w2 : ℂ,
+    D4.toKDataA.inX q 0 (w1 - NPAMMF1.CU4.PcVal2 cs q) → D4.toKDataA.inX q 0 (w2 - NPAMMF1.CU4.PcVal2 cs q) →
+    NPAL1.FNR.FUQ.eval (D4.toKDataA.envR q (fun _ => w1)) = 0 →
+    NPAL1.FNR.FUQ.eval (D4.toKDataA.envR q (fun _ => w2)) = 0 → w1 = w2 :=
+  O3P1.TM4.U4.uuniq_of_ellOK4PPE D4 ell hok rfl NPAL1.FNR.FUQ (NPAMMF1.CU4.PcVal2 cs)
+    (NPAMMF1.CU4.hsub2_U4 D4 cs NPAL1.FNR.FUQ rfl rfl rfl)
+
+noncomputable def aU : Int := 17408531802450658827278
+
+theorem haU : (0 : Int) ≤ aU := by decide
+theorem hrRU : aU * SC ≤ D4.toKDataA.rR 0 * D4.toKDataA.rR 0 := by decide +kernel
+theorem hrIU : aU * SC ≤ D4.toKDataA.rI 0 * D4.toKDataA.rI 0 := by decide +kernel
+theorem hR0U : 0 ≤ D4.toKDataA.rR 0 := by decide +kernel
+theorem hI0U : 0 ≤ D4.toKDataA.rI 0 := by decide +kernel
+
+end NPAPM1.PK54i2N1W216.Pt08w2q201
+
+#print axioms NPAPM1.PK54i2N1W216.Pt08w2q201.hUq

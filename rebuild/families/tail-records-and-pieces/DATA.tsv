@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tail-records-and-pieces`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/B.00.zst	1322744792	579f8bf25c109d2bbd1d2202757c9ada6d4afdda1e7ce8f9e771e891da7e16fd	tail-records-and-pieces.B.00.zst
+data/L.00.zst	1979376178	e83f23017a84a510b9e6bd7b95a4c6d771c6164c05222511653273c2518698a9	tail-records-and-pieces.L.00.zst
+data/L.01.zst	128349266	ee0950c679fc713f69eda85f5215819bfe3fa5a89eb324d66b97011e18c64c7e	tail-records-and-pieces.L.01.zst
+data/P.00.zst	1990375814	d13691e30b2f010fa2e064873f2d87b5d73ac3f03cbbe89e940a916c897c85d8	tail-records-and-pieces.P.00.zst
+data/P.01.zst	415688491	a1ae51b7e96830ef3dd2d2fc9c6a74fef63405e01ec5dcf1d558c70bb7175fc4	tail-records-and-pieces.P.01.zst
+data/index.tsv.zst	11760545	209ca96fcf1d11e2510037981cdd80d77bae41c11c6ad17e830ba13d6b002fd9	tables.10309.tar
+samples/NPTLD/R05C/T555_7_13_10N2/B002.lean	1558114	d98d37e6ed32000f3f00144b3b78d7d0eaf95cf19c3e81bdd68a09437b665ec3	tables.10309.tar

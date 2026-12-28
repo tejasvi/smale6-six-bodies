@@ -1,0 +1,4 @@
+# names	files	way	used by	options	what such a file says
+HLQP_q(?:h|i|ia)_[0-9]+_[0-9]+_u[01]_q[0-3]C[0-9]+	298352	program	input 1, by way of NSTopFinalQi14_v1, NSTopFinalQi864_v1, NSTopFinalQh864_v1	-DElab.async=false ?	kernel checks of a few portions of the tree of a strip: okRange .. a n = true
+HLQP_q(?:h|i|ia)_[0-9]+_[0-9]+_u[01]_q[0-3]D(?:p[0-9]+)?	444	program	input 1, by way of NSTopFinalQi14_v1, NSTopFinalQi864_v1, NSTopFinalQh864_v1	-DElab.async=false ?	the tree of a strip in four long whole numbers, or literals of these numbers
+HLQP_q(?:h|i|ia)_[0-9]+_[0-9]+_u[01]_q[0-3]G	118	program	input 1, by way of NSTopFinalQi14_v1, NSTopFinalQi864_v1, NSTopFinalQh864_v1	-DElab.async=false ?	no point outside the region has its coordinates in the box of the strip: root_X : KillOK.. Reg mlo mhi T0 B

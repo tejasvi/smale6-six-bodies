@@ -1,0 +1,21 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certified-tubes-where-one-unknown-is-large`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/entries/00.zst	8416017	79bb46dbacece9106f86cfc7e8fe9663364a2aa77af89c57922b439465d68157	tables.10104.tar
+data/entries/01.zst	8754637	3eb53a231b312f899afaa84182ea89a2adb0f56bd188c1c0d22c989424a97c21	tables.10104.tar
+data/entries/02.zst	8384202	d4edecd6009009650d90bbe4720a4055efbc8e4762c78d8e3436153b5b07c510	tables.10104.tar
+data/entries/03.zst	1141207	f8126e0241f8855e284b78043f9a5f355d505ba8b089e1720328be462ef68e18	tables.10104.tar
+data/entries/06.zst	305514	77d0df2f14c1d9a3f624d757a7d98c85e2da7a6f8f558ea1b009499d432bca8d	tables.10104.tar
+data/entries/11.zst	845946	4acfaf2dce3849790b4f579a21ea1c9f2f8b17cb51239fab764d6d0aa44e28e5	tables.10104.tar
+data/entries/12.zst	342790	f5e7d0f61cbd5160cc3e687d98ac7a6e03b5d5665a450fd424b0513c7fb46c48	tables.10104.tar
+data/entries/13.zst	346235	3e528d543509b597c8dc9cda23d132db20a3d8e336daf199f94637164aed5019	tables.10104.tar
+data/entries/14.zst	347852	b547fddfceab5d0451c837519a1e35938e4fad3b3b494fd85b564e27d6f73998	tables.10104.tar
+data/entries/15.zst	347307	380f02ee62e3113859f0bfe79bb6fc364de92b91620a2535fbcff4383a972979	tables.10104.tar
+data/entries/16.zst	357592	d5311a51a54d3d22ca9cf2e74b801a2eeca71acc5b61c59d62688961383e7d27	tables.10104.tar
+data/entries/17.zst	362654	fb944ffd4586d1ed895ae6620e89d088e6545eb72002bf6a3ad1aa0d2cf552b4	tables.10104.tar
+data/entries/18.zst	363678	1d3e7d47e205407fcd5c6441acb61d20190c3dfe611835d49d42e66ab81fbb6b	tables.10104.tar
+data/entries/19.zst	6690726	aba49fe6ca74064d7377676532fb72f05c2790cb61326ec47099691aa4e6177f	tables.10104.tar
+data/entries/20.zst	9816409	19b6611b104476d08c7de528e1f6ed447e38597fedba7c319c1039d8aadfe775	tables.10104.tar
+data/entries/21.zst	7827375	bfd5ad3aa5a3908a499130af7478ec0f274365b2c1ad43f05735c370428fd822	tables.10104.tar
+data/entries/22.zst	1415069	817e79b44302adcca61e84a5f01ba57097de272b028d49dde836d4b9c00c018c	tables.10104.tar
+samples/E1CFAM/T/RMDVR1q22C001m0L26n1/Data.lean	332794	550959fd5ec6fb34e1997ddff454d68e1c4d60a3fa0fe01a0ec11a1fa5e48037	tables.10104.tar
+samples/E1CFND/T/NDW0020c000r003v0/Data.lean	335752	413ee4b33086a3b61121d7e2cb9272df9761c2cae769e0de311c779cd711e4fe	tables.10104.tar

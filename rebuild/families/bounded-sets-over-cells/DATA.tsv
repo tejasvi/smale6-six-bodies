@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/bounded-sets-over-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tsv	1850526	062e40343e6f9eb6f0ff27c6f2117ab1dd43f7a571943aff106557243ad4ac86	tables.9001.tar

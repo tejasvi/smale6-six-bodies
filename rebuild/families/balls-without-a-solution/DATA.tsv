@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/balls-without-a-solution`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/fixed/K3FinV1.lean	686166	10ad41417f9c35dee81211cedb83004a77e86993206e20380c9f962cee2de941	tables.10309.tar
+data/mirror_constants.json	820774	adb3b5f17ba01f424a5d3defb8fb6090de79df1a0a45660e6b29167915366633	tables.10309.tar
+data/sums.tsv	1171974	2ae975382bfee537c869a5011218dc49e7db1f9295e3c56a59d1b611cabf658c	tables.10309.tar

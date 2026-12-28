@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/crossing-leaves-near-a-root`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.tsv	422419	3e15b2d9aa9c0be431c25a80491b495f557025a7555e25626461690897990f87	tables.10309.tar

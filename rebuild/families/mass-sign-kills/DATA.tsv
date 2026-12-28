@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/mass-sign-kills`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sums.tsv.zst	1493543	ef689264d78c10712f842f414c31cff9c754e5b72e4244add115a90e5fa1edb1	tables.10309.tar

@@ -1,0 +1,3 @@
+E3SWKP\.(?!Chart|LB5_C[NS]Z2_000$)[A-Za-z0-9_]+	997	program	E3SWR.*, E3HWF.*, E3SWT.* and others; D3ASM1.LastThmR23 in input 33	-DElab.async=false ?	bundles of cells: for all parameters of a box the equations of the chart have exactly one zero in a tube, strictly inside (tube), and every zero in the tube lies in a smaller one (loc)
+E3SWKP\.ChartE3SWC[SN]Z[25]V[34]	5	program	the bundles of this package	-DElab.async=false ?	the eleven equations of a chart as a straight-line program
+E3SWKP\.LB5_C[NS]Z2_000	2	program	E3SWR.*, E3HWF.*, E3SWT.* and others; D3ASM1.LastThmR23 in input 33	-DElab.async=false ? (stored head changed)	only imports the file E3SWKP.LC00_C[NS]Z2_000, which holds the same ten cells

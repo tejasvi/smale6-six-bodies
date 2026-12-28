@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/number-files-of-boxes-with-up-to-120-tubes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/NRL1/NP05F/B1o128x97o256x71o128x1o128x1o256x1o128xf35/R2RecV1.lean	524144	1e46debf9673c4d840e08d17ef9ab1cc0a8e8fa6eab3180f9c748822632f2925	tables.9604.tar
+samples/NRL1/NP05N/B1o128x1483o4096x1177o2048x1o128x1o4096x1o2048xn13l4/R2RecV1.lean	533985	e9484080cac408a83c98d850f8eea153779ed2a95942a5cab14504419896d4de	tables.9604.tar

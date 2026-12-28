@@ -1,0 +1,123 @@
+"""Search of the certificate of one leaf, first form (family QE1)."""
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+import sys, math, importlib.util
+import numpy as np
+
+def _load(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    m = importlib.util.module_from_spec(spec)
+    saved = sys.argv
+    sys.argv = ['x']
+    spec.loader.exec_module(m)
+    sys.argv = saved
+    return m
+te = _load('te3', os.path.join(BASE, 'series.py'))
+tp = _load('tp1', os.path.join(BASE, 'pairs.py'))
+SC = 2 ** 80
+NG = 9
+
+def g_grid(R, y, rc, h, n=NG):
+    D = R.D
+    rho = []
+    for t in range(3):
+        P = np.zeros(R.n, dtype=complex)
+        P[0] = rc[t]
+        P[R.var[t]] = h[t]
+        rho.append(P)
+    yj = [(y[0][j], 0.0) for j in range(4)]
+    cube = lambda v: R.mul(v, R.mul(v, v, D), D)
+    g = cube(yj[0])[0]
+    for t in range(3):
+        g = g + R.mul((rho[t], 0.0), cube(yj[t + 1]), D)[0]
+    us = np.linspace(-1.0, 1.0, n)
+    pw = np.array([us ** e for e in range(D + 1)])
+    val = np.zeros((n, n, n), dtype=complex)
+    for idx, (i, j, k) in enumerate(R.mon):
+        if g[idx] != 0:
+            val += g[idx] * pw[i][:, None, None] * pw[j][None, :, None] * pw[k][None, None, :]
+    return val
+
+def genuine_zero(val):
+    a = np.abs(val)
+    if np.max(np.abs(val.imag)) <= 1e-09 * np.max(a):
+        re = val.real
+        return bool(re.min() <= 0.0 <= re.max())
+    if a.min() == 0.0:
+        return True
+    ang = np.angle(val)
+    c = [ang[i0:i0 + val.shape[0] - 1, i1:i1 + val.shape[1] - 1, i2:i2 + val.shape[2] - 1] for i0 in (0, 1) for i1 in (0, 1) for i2 in (0, 1)]
+    A = np.sort(np.stack([x.reshape(-1) for x in c], axis=1), axis=1)
+    gaps = np.diff(A, axis=1)
+    wrap = A[:, 0] + 2 * np.pi - A[:, -1]
+    mg = np.maximum(gaps.max(axis=1), wrap)
+    return bool(np.any(mg <= np.pi + 1e-09))
+
+def class_check(cname, pc, h_int, D, DY, want_records=False):
+    R = te.ring(D)
+    rc = [pc[t] / SC for t in range(3)]
+    h = [h_int[t] / SC for t in range(3)]
+    S = te.solve(cname, pc)
+    a, b = (complex(S['a']), complex(S['b']))
+    sols = S['sols']
+    if len(sols) != S['want']:
+        return dict(ok=False, pair=False, why=['nsol'])
+    recs = []
+    for y0 in sols:
+        y, A, J0i = te.expand_solution(R, y0, rc, h, a, b)
+        Y = te.precond(R, y, A, J0i, DY)
+        kc = te.record_check(R, y, A, Y, DY, None)
+        rec = dict(y0=[complex(v) for v in y0], y=y, Y=Y, kc=kc, r=None, good=False, why='kraw', kill=None)
+        if kc['ok']:
+            r = min(4 * kc['rlo'], math.sqrt(kc['rlo'] * kc['rhi']))
+            kk = te.kills(R, y, rc, h, r)
+            rec['r'] = r
+            if not kk['nz']:
+                rec['why'] = 'nz'
+            elif kk['gkill']:
+                rec['good'], rec['why'], rec['kill'] = (True, '', 'g')
+            elif kk['rkill'] is not None:
+                rec['good'], rec['why'], rec['kill'] = (True, '', ('r',) + tuple(kk['rkill']))
+            else:
+                rec['why'] = 'kill'
+        recs.append(rec)
+    n = len(recs)
+    bad = set((k for k in range(n) if not recs[k]['good']))
+    for i1 in range(n):
+        for i2 in range(i1 + 1, n):
+            if i1 in bad or i2 in bad:
+                continue
+            if not te.tm_disjoint(R, recs[i1]['y'], recs[i1]['r'], recs[i2]['y'], recs[i2]['r']):
+                bad.add(i1)
+                bad.add(i2)
+    allg = all((r['kill'] == 'g' for r in recs if r['good']))
+    if not bad:
+        out = dict(ok=True, pair=False, why=[], allg=allg)
+        if want_records:
+            out['recs'] = recs
+        return out
+    why = sorted(set((recs[k]['why'] or 'disj' for k in bad)))
+    if len(bad) == 1:
+        ke, = tuple(bad)
+        re_ = recs[ke]
+        if re_['why'] == 'kill' and re_['r'] is not None:
+            dj = all((te.tm_disjoint(R, re_['y'], re_['r'], recs[k]['y'], recs[k]['r']) for k in range(n) if k != ke))
+            if dj:
+                escg = genuine_zero(g_grid(R, re_['y'], rc, h))
+                out = dict(ok=False, pair=False, esc=True, escg=escg, escidx=ke, why=['kill'], nfail=1, allg=allg)
+                if want_records:
+                    out['recs'] = [recs[k] for k in range(n) if k != ke]
+                    out['escrec'] = re_
+                return out
+    if len(bad) != 2 or S['want'] - 2 < 13:
+        return dict(ok=False, pair=False, why=why, nfail=len(bad))
+    i1, i2 = sorted(bad)
+    regs = [(recs[k]['y'], recs[k]['r']) for k in range(n) if k not in bad]
+    pr = tp.pair_record(R, te, recs[i1]['y0'], recs[i2]['y0'], rc, h, a, b, DY, regs, DF=te.TRUNC['DF'], DM=te.TRUNC['DM'], DK=te.TRUNC['DK'])
+    if not pr['ok']:
+        return dict(ok=False, pair=False, why=why + ['pair:' + pr['why']], nfail=2)
+    out = dict(ok=True, pair=True, why=[], allg=allg)
+    if want_records:
+        out['recs'] = [recs[k] for k in range(n) if k not in bad]
+        out['pairrec'] = pr
+    return out

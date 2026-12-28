@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""ln_ptm_w2e_v1"""
+import hashlib
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+import ln_ptm_v2 as LN2
+import fam_corner_v1 as FC
+
+
+def prog_U_w2e():
+    return LN2.prog_U()
+
+
+def prog_F_w2e(ch='W2'):
+    assert ch == 'W2', ch
+    P = LN2.Prog()
+    Bq = LN2.base_trace(P)
+    U2, V3 = LN2.pv(P, 3), LN2.pv(P, 4)
+    Z = [LN2.fv(P, j) for j in range(6)]
+    U3 = Bq['iu'] * U2 + Bq['G'] * V3
+    Q12 = Bq['s2'] * Bq['s']
+    V = dict(g=Bq['e'], Q12=Q12, m2=Bq['m2'], m3=Bq['m3'], U2=U2, U3=U3, X=Z[0], Y=Z[1], C12=Z[2], C13=Z[3], C23=Z[4], Wi=Z[5])
+    rows = FC.rows_W2(V)
+    assert len(rows) == 6 and all(hasattr(x, 'i') for x in rows), ch
+    return P.nodes, [x.i for x in rows]
+
+
+box_pins_w2e = LN2.box_pins
+_LN_BASE_OUTS = LN2.prog_base_outs
+
+
+def base_outs_w2e(names):
+    return _LN_BASE_OUTS(names)
+
+
+if __name__ == '__main__':
+    LN2.set_sc(96)
+    FU, OU = prog_U_w2e()
+    print('U_LN: FP %d nodes' % len(FU), flush=True)
+    F2, O2 = prog_F_w2e('W2')
+    print('W2: FP %d nodes (rows %d)' % (len(F2), len(O2)), flush=True)

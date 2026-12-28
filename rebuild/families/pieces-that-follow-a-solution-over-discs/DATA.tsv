@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pieces-that-follow-a-solution-over-discs`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/frames/C3ARIBH1-00.zst	388444	597d3d7c54cae5261d909d13a9549b2abdd905fe03bd56281302b8dda8c5a525	tables.11004.tar
+data/frames/C3ARIBH1-01.zst	307775	be846164c73346903ad9b7489bfd902b999ad22e9c8fcf10455de6f8c90290d5	tables.11004.tar
+data/frames/C3RD-00.zst	409684	5cdb43a95ce7a3a1613e92be123d3a25c7456d0956c6183b99cac3fc2dd58874	tables.11004.tar
+data/pieces.zst	3940926	465f7b093bfa2a1e24ff44a7d9d6689934cc0cd1c09a791a426ad88267dcd66d	tables.11004.tar
+samples/C3RD/Fam/OKGw3Sa/V16.lean	912127	8b2bd4ac7cdfc893c154463d368f92f74f37f22e254ca1bfe135499913ef042d	tables.11004.tar

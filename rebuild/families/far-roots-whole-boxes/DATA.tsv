@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/far-roots-whole-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv	1448777	e988d01a1bb8969ebdfc083719c6dc6eefffef47ee74a42baeb9249f0aec93bc	tables.10309.tar
+data/equations_s.json	4367774	e76cc1d3ab7d22e0e0da05a28651a763ffc6ea1a0003fcd71ab0e253e53e1b54	tables.10309.tar
+data/needs_1.json	6632389	d9e302c1656a7e98b9e5f72d7a80e57108247ab5a26433681c067006e7c2cb1a	tables.10309.tar
+samples/NPPF2WM/Fm/W961536X1024Q86272X256S1043008X5568/L0.lean	555183	c51d64e85f243922b4ce04d52e3a807dd1459c2d2ae82a34edfa8af699576992	tables.10309.tar

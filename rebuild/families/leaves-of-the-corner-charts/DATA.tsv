@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-of-the-corner-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.zst	1561922	c2004d084bd0bacecfb8d6f5e908bae54d437bf303899566e433a5cd792dc484	tables.10309.tar
+data/leaves-k10.book.zst	292407844	d1580ed2154939c084e1ef4a4abd81fa56573c0287ae94b9df90608932f721a0	leaves-of-the-corner-charts.leaves-k10.book.zst
+data/leaves-k10w.book.zst	294617845	3e90b68ccd5fa37356794354b740ca6f83efa99e185eac374f6440a1d5220db2	leaves-of-the-corner-charts.leaves-k10w.book.zst
+data/leaves-w10h-1.book.zst	1444238018	3916fb07267a05b3a77739df4a9f5d0b0124bc5dfaaddb9bde823e054ada74d8	leaves-of-the-corner-charts.leaves-w10h-1.book.zst
+data/leaves-w10h-2.book.zst	1438637121	b2b5f3b7b7a80172a92231ed57b2e307fd4f6354e8c1a64beddd1b2c764637c1	leaves-of-the-corner-charts.leaves-w10h-2.book.zst

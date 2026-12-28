@@ -1,0 +1,960 @@
+THE THEOREM ON THE DIAGRAMS
+theorem L6CheckK.F1.F1_main_k
+module L6CheckK.F1.Main
+in words: exactly 82,712 labelled diagrams on six bodies satisfy the rules; up to the names of the bodies and the exchange of the two colors they are the 191 classes of the list classes6L,
+which are pairwise different; the list gives the number of labelled diagrams of each class. (932,677 is the number of assignments of strokes that satisfy the rules on strokes alone.)
+
+STATEMENT, printed by Lean out of the compiled file:
+  {d ∈ L6F1.allDiagrams 6 | L6F1.okRules 6 d = Bool.true}.card = 82712 ∧
+  {e ∈ Finset.range (4 ^ 15) | L6F1.edgeRules 6 e = Bool.true}.card = 932677 ∧
+    L6CheckK.F1.classes6L.length = 191 ∧
+      (∀ (d : L6F1.Diagram), d ∈ L6F1.allDiagrams 6 ∧ L6F1.okRules 6 d = Bool.true ↔ ∃ x ∈ L6CheckK.F1.classes6L, d ∈ L6F1.orbit 6 x.1) ∧
+        List.Pairwise (fun x y ↦ Disjoint (L6F1.orbit 6 x.1) (L6F1.orbit 6 y.1)) L6CheckK.F1.classes6L ∧
+          (∀ x ∈ L6CheckK.F1.classes6L, (L6F1.orbit 6 x.1).ncard = x.2) ∧
+            (∀ x ∈ L6CheckK.F1.classes6L, ∀ d ∈ L6F1.orbit 6 x.1, L6F1.rawKey 6 x.1 ≤ L6F1.rawKey 6 d) ∧
+              (∀ x ∈ L6CheckK.F1.classes6L, L6F1.canonKey 6 Bool.false x.1 = L6F1.rawKey 6 x.1) ∧
+                List.Pairwise (fun x1 x2 ↦ x1 < x2) (List.map (fun x ↦ L6F1.rawKey 6 x.1) L6CheckK.F1.classes6L)
+
+OWN DEFINITIONS THAT IT USES: 268
+
+## L6CheckK.F1.Reps.All | def | L6CheckK.F1.classes6L : List (L6F1.Diagram × ℕ)
+   := have y :=
+  have y :=
+    have y :=
+      have y :=
+        have y :=
+          [L6CheckK.F1.Reps.R23.r185, L6CheckK.F1.Reps.R23.r186, L6CheckK.F1.Reps.R23.r187, L6CheckK.F1.Reps.R23.r188, L6CheckK.F1.Reps.R23.r189,
+            L6CheckK.F1.Reps.R23.r190];
+        L6CheckK.F1.Reps.R22.r179 ::
+          L6CheckK.F1.Reps.R22.r180 :: L6CheckK.F1.Reps.R22.r181 :: L6CheckK.F1.Reps.R22.r182 :: L6CheckK.F1.Reps.R22.r183 :: L6CheckK.F1.Reps.R23.r184 :: y;
+      have y :=
+        L6CheckK.F1.Reps.R21.r173 ::
+          L6CheckK.F1.Reps.R21.r174 :: L6CheckK.F1.Reps.R21.r175 :: L6CheckK.F1.Reps.R22.r176 :: L6CheckK.F1.Reps.R22.r177 :: L6CheckK.F1.Reps.R22.r178 :: y;
+      L6CheckK.F1.Reps.R20.r167 ::
+        L6CheckK.F1.Reps.R21.r168 :: L6CheckK.F1.Reps.R21.r169 :: L6CheckK.F1.Reps.R21.r170 :: L6CheckK.F1.Reps.R21.r171 :: L6CheckK.F1.Reps.R21.r172 :: y;
+    have y :=
+      have y :=
+        L6CheckK.F1.Reps.R20.r161 ::
+          L6CheckK.F1.Reps.R20.r162 :: L6CheckK.F1.Reps.R20.r163 :: L6CheckK.F1.Reps.R20.r164 :: L6CheckK.F1.Reps.R20.r165 :: L6CheckK.F1.Reps.R20.r166 :: y;
+      L6CheckK.F1.Reps.R19.r155 ::
+        L6CheckK.F1.Reps.R19.r156 :: L6CheckK.F1.Reps.R19.r157 :: L6CheckK.F1.Reps.R19.r158 :: L6CheckK.F1.Reps.R19.r159 :: L6CheckK.F1.Reps.R20.r160 :: y;
+    have y :=
+      L6CheckK.F1.Reps.R18.r149 ::
+        L6CheckK.F1.Reps.R18.r150 :: L6CheckK.F1.Reps.R18.r151 :: L6CheckK.F1.Reps.R19.r152 :: L6CheckK.F1.Reps.R19.r153 :: L6CheckK.F1.Reps.R19.r154 :: y;
+    L6CheckK.F1.Reps.R17.r143 ::
+      L6CheckK.F1.Reps.R18.r144 :: L6CheckK.F1.Reps.R18.r145 :: L6CheckK.F1.Reps.R18.r146 :: L6CheckK.F1.Reps.R18.r147 :: L6CheckK.F1.Reps.R18.r148 :: y;
+  have y :=
+    have y :=
+      have y :=
+        L6CheckK.F1.Reps.R17.r137 ::
+          L6CheckK.F1.Reps.R17.r138 :: L6CheckK.F1.Reps.R17.r139 :: L6CheckK.F1.Reps.R17.r140 :: L6CheckK.F1.Reps.R17.r141 :: L6CheckK.F1.Reps.R17.r142 :: y;
+      L6CheckK.F1.Reps.R16.r131 ::
+        L6CheckK.F1.Reps.R16.r132 :: L6CheckK.F1.Reps.R16.r133 :: L6CheckK.F1.Reps.R16.r134 :: L6CheckK.F1.Reps.R16.r135 :: L6CheckK.F1.Reps.R17.r136 :: y;
+    have y :=
+      L6CheckK.F1.Reps.R15.r125 ::
+        L6CheckK.F1.Reps.R15.r126 :: L6CheckK.F1.Reps.R15.r127 :: L6CheckK.F1.Reps.R16.r128 :: L6CheckK.F1.Reps.R16.r129 :: L6CheckK.F1.Reps.R16.r130 :: y;
+    L6CheckK.F1.Reps.R14.r119 ::
+      L6CheckK.F1.Reps.R15.r120 :: L6CheckK.F1.Reps.R15.r121 :: L6CheckK.F1.Reps.R15.r122 :: L6CheckK.F1.Reps.R15.r123 :: L6CheckK.F1.Reps.R15.r124 :: y;
+  have y :=
+    have y :=
+      L6CheckK.F1.Reps.R14.r113 ::
+        L6CheckK.F1.Reps.R14.r114 :: L6CheckK.F1.Reps.R14.r115 :: L6CheckK.F1.Reps.R14.r116 :: L6CheckK.F1.Reps.R14.r117 :: L6CheckK.F1.Reps.R14.r118 :: y;
+    L6CheckK.F1.Reps.R13.r107 ::
+      L6CheckK.F1.Reps.R13.r108 :: L6CheckK.F1.Reps.R13.r109 :: L6CheckK.F1.Reps.R13.r110 :: L6CheckK.F1.Reps.R13.r111 :: L6CheckK.F1.Reps.R14.r112 :: y;
+  have y :=
+    L6CheckK.F1.Reps.R12.r101 ::
+      L6CheckK.F1.Reps.R12.r102 :: L6CheckK.F1.Reps.R12.r103 :: L6CheckK.F1.Reps.R13.r104 :: L6CheckK.F1.Reps.R13.r105 :: L6CheckK.F1.Reps.R13.r106 :: y;
+  L6CheckK.F1.Reps.R11.r95 ::
+    L6CheckK.F1.Reps.R12.r96 :: L6CheckK.F1.Reps.R12.r97 :: L6CheckK.F1.Reps.R12.r98 :: L6CheckK.F1.Reps.R12.r99 :: L6CheckK.F1.Reps.R12.r100 :: y;
+have y :=
+  have y :=
+    have y :=
+      have y :=
+        L6CheckK.F1.Reps.R11.r89 ::
+          L6CheckK.F1.Reps.R11.r90 :: L6CheckK.F1.Reps.R11.r91 :: L6CheckK.F1.Reps.R11.r92 :: L6CheckK.F1.Reps.R11.r93 :: L6CheckK.F1.Reps.R11.r94 :: y;
+      L6CheckK.F1.Reps.R10.r83 ::
+        L6CheckK.F1.Reps.R10.r84 :: L6CheckK.F1.Reps.R10.r85 :: L6CheckK.F1.Reps.R10.r86 :: L6CheckK.F1.Reps.R10.r87 :: L6CheckK.F1.Reps.R11.r88 :: y;
+    have y :=
+      L6CheckK.F1.Reps.R9.r77 ::
+        L6CheckK.F1.Reps.R9.r78 :: L6CheckK.F1.Reps.R9.r79 :: L6CheckK.F1.Reps.R10.r80 :: L6CheckK.F1.Reps.R10.r81 :: L6CheckK.F1.Reps.R10.r82 :: y;
+    L6CheckK.F1.Reps.R8.r71 :: L6CheckK.F1.Reps.R9.r72 :: L6CheckK.F1.Reps.R9.r73 :: L6CheckK.F1.Reps.R9.r74 :: L6CheckK.F1.Reps.R9.r75 :: L6CheckK.F1.Reps.R9.r76 :: y;
+  have y :=
+    have y :=
+      L6CheckK.F1.Reps.R8.r65 :: L6CheckK.F1.Reps.R8.r66 :: L6CheckK.F1.Reps.R8.r67 :: L6CheckK.F1.Reps.R8.r68 :: L6CheckK.F1.Reps.R8.r69 :: L6CheckK.F1.Reps.R8.r70 :: y;
+    L6CheckK.F1.Reps.R7.r59 :: L6CheckK.F1.Reps.R7.r60 :: L6CheckK.F1.Reps.R7.r61 :: L6CheckK.F1.Reps.R7.r62 :: L6CheckK.F1.Reps.R7.r63 :: L6CheckK.F1.Reps.R8.r64 :: y;
+  have y :=
+    L6CheckK.F1.Reps.R6.r53 :: L6CheckK.F1.Reps.R6.r54 :: L6CheckK.F1.Reps.R6.r55 :: L6CheckK.F1.Reps.R7.r56 :: L6CheckK.F1.Reps.R7.r57 :: L6CheckK.F1.Reps.R7.r58 :: y;
+  L6CheckK.F1.Reps.R5.r47 :: L6CheckK.F1.Reps.R6.r48 :: L6CheckK.F1.Reps.R6.r49 :: L6CheckK.F1.Reps.R6.r50 :: L6CheckK.F1.Reps.R6.r51 :: L6CheckK.F1.Reps.R6.r52 :: y;
+have y :=
+  have y :=
+    have y :=
+      L6CheckK.F1.Reps.R5.r41 :: L6CheckK.F1.Reps.R5.r42 :: L6CheckK.F1.Reps.R5.r43 :: L6CheckK.F1.Reps.R5.r44 :: L6CheckK.F1.Reps.R5.r45 :: L6CheckK.F1.Reps.R5.r46 :: y;
+    L6CheckK.F1.Reps.R4.r35 :: L6CheckK.F1.Reps.R4.r36 :: L6CheckK.F1.Reps.R4.r37 :: L6CheckK.F1.Reps.R4.r38 :: L6CheckK.F1.Reps.R4.r39 :: L6CheckK.F1.Reps.R5.r40 :: y;
+  have y :=
+    L6CheckK.F1.Reps.R3.r29 :: L6CheckK.F1.Reps.R3.r30 :: L6CheckK.F1.Reps.R3.r31 :: L6CheckK.F1.Reps.R4.r32 :: L6CheckK.F1.Reps.R4.r33 :: L6CheckK.F1.Reps.R4.r34 :: y;
+  L6CheckK.F1.Reps.R2.r23 :: L6CheckK.F1.Reps.R3.r24 :: L6CheckK.F1.Reps.R3.r25 :: L6CheckK.F1.Reps.R3.r26 :: L6CheckK.F1.Reps.R3.r27 :: L6CheckK.F1.Reps.R3.r28 :: y;
+have y :=
+  have y :=
+    L6CheckK.F1.Reps.R2.r17 :: L6CheckK.F1.Reps.R2.r18 :: L6CheckK.F1.Reps.R2.r19 :: L6CheckK.F1.Reps.R2.r20 :: L6CheckK.F1.Reps.R2.r21 :: L6CheckK.F1.Reps.R2.r22 :: y;
+  L6CheckK.F1.Reps.R1.r11 :: L6CheckK.F1.Reps.R1.r12 :: L6CheckK.F1.Reps.R1.r13 :: L6CheckK.F1.Reps.R1.r14 :: L6CheckK.F1.Reps.R1.r15 :: L6CheckK.F1.Reps.R2.r16 :: y;
+have y := L6CheckK.F1.Reps.R0.r5 :: L6CheckK.F1.Reps.R0.r6 :: L6CheckK.F1.Reps.R0.r7 :: L6CheckK.F1.Reps.R1.r8 :: L6CheckK.F1.Reps.R1.r9 :: L6CheckK.F1.Reps.R1.r10 :: y;
+L6CheckK.F1.Reps.R0.r0 :: L6CheckK.F1.Reps.R0.r1 :: L6CheckK.F1.Reps.R0.r2 :: L6CheckK.F1.Reps.R0.r3 :: L6CheckK.F1.Reps.R0.r4 :: y
+
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r0 : L6F1.Diagram × ℕ
+   := ({ e := 33816576, zc := 24, wc := 36 }, 90)
+
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r1 : L6F1.Diagram × ℕ
+   := ({ e := 42205184, zc := 24, wc := 38 }, 360)
+
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r2 : L6F1.Diagram × ℕ
+   := ({ e := 44302336, zc := 24, wc := 39 }, 120)
+
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r3 : L6F1.Diagram × ℕ
+   := ({ e := 1007419392, zc := 0, wc := 0 }, 20)
+
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r4 : L6F1.Diagram × ℕ
+   := ({ e := 1024196608, zc := 60, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r5 : L6F1.Diagram × ℕ
+   := ({ e := 1028390912, zc := 62, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r6 : L6F1.Diagram × ℕ
+   := ({ e := 1029439488, zc := 63, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R0 | def | L6CheckK.F1.Reps.R0.r7 : L6F1.Diagram × ℕ
+   := ({ e := 10813440, zc := 28, wc := 35 }, 180)
+
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r10 : L6F1.Diagram × ℕ
+   := ({ e := 1011679232, zc := 62, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r11 : L6F1.Diagram × ℕ
+   := ({ e := 1012727808, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r12 : L6F1.Diagram × ℕ
+   := ({ e := 186531840, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r13 : L6F1.Diagram × ℕ
+   := ({ e := 29245440, zc := 63, wc := 63 }, 360)
+
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r14 : L6F1.Diagram × ℕ
+   := ({ e := 8717312, zc := 0, wc := 34 }, 120)
+
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r15 : L6F1.Diagram × ℕ
+   := ({ e := 8717312, zc := 24, wc := 34 }, 360)
+
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r8 : L6F1.Diagram × ℕ
+   := ({ e := 101253120, zc := 60, wc := 60 }, 90)
+
+## L6CheckK.F1.Reps.R1 | def | L6CheckK.F1.Reps.R1.r9 : L6F1.Diagram × ℕ
+   := ({ e := 1011679232, zc := 6, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r80 : L6F1.Diagram × ℕ
+   := ({ e := 631284736, zc := 0, wc := 18 }, 720)
+
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r81 : L6F1.Diagram × ℕ
+   := ({ e := 631284736, zc := 12, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r82 : L6F1.Diagram × ℕ
+   := ({ e := 631284736, zc := 12, wc := 18 }, 720)
+
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r83 : L6F1.Diagram × ℕ
+   := ({ e := 28632064, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r84 : L6F1.Diagram × ℕ
+   := ({ e := 1057950720, zc := 0, wc := 0 }, 15)
+
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r85 : L6F1.Diagram × ℕ
+   := ({ e := 1062145024, zc := 62, wc := 0 }, 240)
+
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r86 : L6F1.Diagram × ℕ
+   := ({ e := 6228992, zc := 35, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R10 | def | L6CheckK.F1.Reps.R10.r87 : L6F1.Diagram × ℕ
+   := ({ e := 274664448, zc := 35, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r88 : L6F1.Diagram × ℕ
+   := ({ e := 274664448, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r89 : L6F1.Diagram × ℕ
+   := ({ e := 1063193600, zc := 63, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r90 : L6F1.Diagram × ℕ
+   := ({ e := 1059015680, zc := 3, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r91 : L6F1.Diagram × ℕ
+   := ({ e := 1059015680, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r92 : L6F1.Diagram × ℕ
+   := ({ e := 6245376, zc := 33, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r93 : L6F1.Diagram × ℕ
+   := ({ e := 6245376, zc := 29, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r94 : L6F1.Diagram × ℕ
+   := ({ e := 6245376, zc := 35, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R11 | def | L6CheckK.F1.Reps.R11.r95 : L6F1.Diagram × ℕ
+   := ({ e := 6245376, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r100 : L6F1.Diagram × ℕ
+   := ({ e := 256924672, zc := 0, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r101 : L6F1.Diagram × ℕ
+   := ({ e := 256924672, zc := 18, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r102 : L6F1.Diagram × ℕ
+   := ({ e := 256924672, zc := 46, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r103 : L6F1.Diagram × ℕ
+   := ({ e := 256924672, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r96 : L6F1.Diagram × ℕ
+   := ({ e := 274680832, zc := 33, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r97 : L6F1.Diagram × ℕ
+   := ({ e := 274680832, zc := 61, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r98 : L6F1.Diagram × ℕ
+   := ({ e := 274680832, zc := 35, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R12 | def | L6CheckK.F1.Reps.R12.r99 : L6F1.Diagram × ℕ
+   := ({ e := 274680832, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r104 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 0, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r105 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 60, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r106 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 18, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r107 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 46, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r108 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 62, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r109 : L6F1.Diagram × ℕ
+   := ({ e := 525360128, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r110 : L6F1.Diagram × ℕ
+   := ({ e := 257989632, zc := 63, wc := 63 }, 360)
+
+## L6CheckK.F1.Reps.R13 | def | L6CheckK.F1.Reps.R13.r111 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 0, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r112 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 12, wc := 0 }, 1440)
+
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r113 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 14, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r114 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 53, wc := 0 }, 1440)
+
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r115 : L6F1.Diagram × ℕ
+   := ({ e := 812725504, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r116 : L6F1.Diagram × ℕ
+   := ({ e := 168921344, zc := 63, wc := 30 }, 720)
+
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r117 : L6F1.Diagram × ℕ
+   := ({ e := 27400448, zc := 63, wc := 63 }, 360)
+
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r118 : L6F1.Diagram × ℕ
+   := ({ e := 27924736, zc := 63, wc := 63 }, 720)
+
+## L6CheckK.F1.Reps.R14 | def | L6CheckK.F1.Reps.R14.r119 : L6F1.Diagram × ℕ
+   := ({ e := 14883072, zc := 63, wc := 63 }, 360)
+
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r120 : L6F1.Diagram × ℕ
+   := ({ e := 11737344, zc := 63, wc := 63 }, 720)
+
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r121 : L6F1.Diagram × ℕ
+   := ({ e := 28514560, zc := 63, wc := 63 }, 720)
+
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r122 : L6F1.Diagram × ℕ
+   := ({ e := 18913536, zc := 63, wc := 63 }, 120)
+
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r123 : L6F1.Diagram × ℕ
+   := ({ e := 816920832, zc := 63, wc := 63 }, 720)
+
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r124 : L6F1.Diagram × ℕ
+   := ({ e := 2442512, zc := 0, wc := 33 }, 30)
+
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r125 : L6F1.Diagram × ℕ
+   := ({ e := 2442512, zc := 24, wc := 33 }, 180)
+
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r126 : L6F1.Diagram × ℕ
+   := ({ e := 2442512, zc := 28, wc := 33 }, 120)
+
+## L6CheckK.F1.Reps.R15 | def | L6CheckK.F1.Reps.R15.r127 : L6F1.Diagram × ℕ
+   := ({ e := 2442512, zc := 30, wc := 33 }, 30)
+
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r128 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 0, wc := 0 }, 20)
+
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r129 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 0, wc := 48 }, 120)
+
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r130 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 0, wc := 49 }, 40)
+
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r131 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 12, wc := 48 }, 180)
+
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r132 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 12, wc := 49 }, 120)
+
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r133 : L6F1.Diagram × ℕ
+   := ({ e := 538977552, zc := 14, wc := 49 }, 20)
+
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r134 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 0, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R16 | def | L6CheckK.F1.Reps.R16.r135 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 0, wc := 17 }, 360)
+
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r136 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 12, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r137 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 12, wc := 17 }, 360)
+
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r138 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 10, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r139 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 10, wc := 17 }, 720)
+
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r140 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 14, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r141 : L6F1.Diagram × ℕ
+   := ({ e := 622863632, zc := 14, wc := 17 }, 360)
+
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r142 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 0, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R17 | def | L6CheckK.F1.Reps.R17.r143 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 0, wc := 17 }, 120)
+
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r144 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 12, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r145 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 12, wc := 17 }, 360)
+
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r146 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 14, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r147 : L6F1.Diagram × ℕ
+   := ({ e := 627057936, zc := 14, wc := 17 }, 120)
+
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r148 : L6F1.Diagram × ℕ
+   := ({ e := 808465680, zc := 0, wc := 0 }, 40)
+
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r149 : L6F1.Diagram × ℕ
+   := ({ e := 808465680, zc := 12, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r150 : L6F1.Diagram × ℕ
+   := ({ e := 808465680, zc := 14, wc := 0 }, 40)
+
+## L6CheckK.F1.Reps.R18 | def | L6CheckK.F1.Reps.R18.r151 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 0, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r152 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 12, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r153 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 6, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r154 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 14, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r155 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 57, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r156 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 61, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r157 : L6F1.Diagram × ℕ
+   := ({ e := 875574544, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r158 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 0, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R19 | def | L6CheckK.F1.Reps.R19.r159 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 12, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r16 : L6F1.Diagram × ℕ
+   := ({ e := 8717312, zc := 28, wc := 34 }, 120)
+
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r17 : L6F1.Diagram × ℕ
+   := ({ e := 10814464, zc := 0, wc := 35 }, 120)
+
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r18 : L6F1.Diagram × ℕ
+   := ({ e := 10814464, zc := 24, wc := 35 }, 360)
+
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r19 : L6F1.Diagram × ℕ
+   := ({ e := 10814464, zc := 28, wc := 35 }, 120)
+
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r20 : L6F1.Diagram × ℕ
+   := ({ e := 2114560, zc := 30, wc := 33 }, 90)
+
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r21 : L6F1.Diagram × ℕ
+   := ({ e := 2376704, zc := 6, wc := 33 }, 360)
+
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r22 : L6F1.Diagram × ℕ
+   := ({ e := 2376704, zc := 30, wc := 33 }, 360)
+
+## L6CheckK.F1.Reps.R2 | def | L6CheckK.F1.Reps.R2.r23 : L6F1.Diagram × ℕ
+   := ({ e := 672678912, zc := 63, wc := 0 }, 240)
+
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r160 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 10, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r161 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 14, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r162 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 57, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r163 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 61, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r164 : L6F1.Diagram × ℕ
+   := ({ e := 892351760, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r165 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 0, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r166 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 12, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R20 | def | L6CheckK.F1.Reps.R20.r167 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 14, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r168 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 57, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r169 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 61, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r170 : L6F1.Diagram × ℕ
+   := ({ e := 896546064, zc := 63, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r171 : L6F1.Diagram × ℕ
+   := ({ e := 23369808, zc := 0, wc := 63 }, 120)
+
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r172 : L6F1.Diagram × ℕ
+   := ({ e := 23369808, zc := 30, wc := 63 }, 360)
+
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r173 : L6F1.Diagram × ℕ
+   := ({ e := 23369808, zc := 63, wc := 63 }, 120)
+
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r174 : L6F1.Diagram × ℕ
+   := ({ e := 1010577616, zc := 6, wc := 0 }, 30)
+
+## L6CheckK.F1.Reps.R21 | def | L6CheckK.F1.Reps.R21.r175 : L6F1.Diagram × ℕ
+   := ({ e := 1027354832, zc := 6, wc := 0 }, 240)
+
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r176 : L6F1.Diagram × ℕ
+   := ({ e := 1027354832, zc := 63, wc := 0 }, 240)
+
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r177 : L6F1.Diagram × ℕ
+   := ({ e := 1031549136, zc := 0, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r178 : L6F1.Diagram × ℕ
+   := ({ e := 1031549136, zc := 6, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r179 : L6F1.Diagram × ℕ
+   := ({ e := 1031549136, zc := 61, wc := 0 }, 240)
+
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r180 : L6F1.Diagram × ℕ
+   := ({ e := 1031549136, zc := 63, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r181 : L6F1.Diagram × ℕ
+   := ({ e := 1070583600, zc := 0, wc := 0 }, 6)
+
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r182 : L6F1.Diagram × ℕ
+   := ({ e := 1071632176, zc := 63, wc := 0 }, 60)
+
+## L6CheckK.F1.Reps.R22 | def | L6CheckK.F1.Reps.R22.r183 : L6F1.Diagram × ℕ
+   := ({ e := 808468272, zc := 0, wc := 0 }, 10)
+
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r184 : L6F1.Diagram × ℕ
+   := ({ e := 875577136, zc := 0, wc := 0 }, 180)
+
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r185 : L6F1.Diagram × ℕ
+   := ({ e := 875577136, zc := 63, wc := 0 }, 180)
+
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r186 : L6F1.Diagram × ℕ
+   := ({ e := 825507632, zc := 0, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r187 : L6F1.Diagram × ℕ
+   := ({ e := 825507632, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r188 : L6F1.Diagram × ℕ
+   := ({ e := 812728176, zc := 0, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r189 : L6F1.Diagram × ℕ
+   := ({ e := 812728176, zc := 63, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R23 | def | L6CheckK.F1.Reps.R23.r190 : L6F1.Diagram × ℕ
+   := ({ e := 1073741823, zc := 0, wc := 0 }, 1)
+
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r24 : L6F1.Diagram × ℕ
+   := ({ e := 1008485376, zc := 7, wc := 0 }, 240)
+
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r25 : L6F1.Diagram × ℕ
+   := ({ e := 1008485376, zc := 63, wc := 0 }, 240)
+
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r26 : L6F1.Diagram × ℕ
+   := ({ e := 2442240, zc := 18, wc := 33 }, 360)
+
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r27 : L6F1.Diagram × ℕ
+   := ({ e := 2442240, zc := 26, wc := 33 }, 720)
+
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r28 : L6F1.Diagram × ℕ
+   := ({ e := 2442240, zc := 30, wc := 33 }, 360)
+
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r29 : L6F1.Diagram × ℕ
+   := ({ e := 629179392, zc := 0, wc := 0 }, 180)
+
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r30 : L6F1.Diagram × ℕ
+   := ({ e := 629179392, zc := 0, wc := 18 }, 360)
+
+## L6CheckK.F1.Reps.R3 | def | L6CheckK.F1.Reps.R3.r31 : L6F1.Diagram × ℕ
+   := ({ e := 629179392, zc := 12, wc := 18 }, 180)
+
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r32 : L6F1.Diagram × ℕ
+   := ({ e := 613450752, zc := 5, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r33 : L6F1.Diagram × ℕ
+   := ({ e := 613450752, zc := 5, wc := 18 }, 720)
+
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r34 : L6F1.Diagram × ℕ
+   := ({ e := 148669440, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r35 : L6F1.Diagram × ℕ
+   := ({ e := 41714688, zc := 63, wc := 63 }, 720)
+
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r36 : L6F1.Diagram × ℕ
+   := ({ e := 547718144, zc := 0, wc := 33 }, 720)
+
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r37 : L6F1.Diagram × ℕ
+   := ({ e := 547718144, zc := 0, wc := 35 }, 720)
+
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r38 : L6F1.Diagram × ℕ
+   := ({ e := 547718144, zc := 12, wc := 33 }, 720)
+
+## L6CheckK.F1.Reps.R4 | def | L6CheckK.F1.Reps.R4.r39 : L6F1.Diagram × ℕ
+   := ({ e := 547718144, zc := 12, wc := 35 }, 720)
+
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r40 : L6F1.Diagram × ℕ
+   := ({ e := 817939456, zc := 12, wc := 0 }, 120)
+
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r41 : L6F1.Diagram × ℕ
+   := ({ e := 885048320, zc := 12, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r42 : L6F1.Diagram × ℕ
+   := ({ e := 885048320, zc := 62, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r43 : L6F1.Diagram × ℕ
+   := ({ e := 901825536, zc := 0, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r44 : L6F1.Diagram × ℕ
+   := ({ e := 901825536, zc := 12, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r45 : L6F1.Diagram × ℕ
+   := ({ e := 901825536, zc := 58, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r46 : L6F1.Diagram × ℕ
+   := ({ e := 901825536, zc := 62, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R5 | def | L6CheckK.F1.Reps.R5.r47 : L6F1.Diagram × ℕ
+   := ({ e := 818988032, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r48 : L6F1.Diagram × ℕ
+   := ({ e := 886096896, zc := 5, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r49 : L6F1.Diagram × ℕ
+   := ({ e := 886096896, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r50 : L6F1.Diagram × ℕ
+   := ({ e := 902874112, zc := 51, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r51 : L6F1.Diagram × ℕ
+   := ({ e := 902874112, zc := 59, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r52 : L6F1.Diagram × ℕ
+   := ({ e := 902874112, zc := 63, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r53 : L6F1.Diagram × ℕ
+   := ({ e := 820036608, zc := 12, wc := 51 }, 360)
+
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r54 : L6F1.Diagram × ℕ
+   := ({ e := 819250176, zc := 5, wc := 0 }, 1440)
+
+## L6CheckK.F1.Reps.R6 | def | L6CheckK.F1.Reps.R6.r55 : L6F1.Diagram × ℕ
+   := ({ e := 819250176, zc := 13, wc := 0 }, 1440)
+
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r56 : L6F1.Diagram × ℕ
+   := ({ e := 819250176, zc := 63, wc := 0 }, 1440)
+
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r57 : L6F1.Diagram × ℕ
+   := ({ e := 305710080, zc := 63, wc := 63 }, 720)
+
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r58 : L6F1.Diagram × ℕ
+   := ({ e := 41468928, zc := 63, wc := 63 }, 1440)
+
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r59 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 9, wc := 0 }, 1440)
+
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r60 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 13, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r61 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 51, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r62 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 59, wc := 0 }, 1440)
+
+## L6CheckK.F1.Reps.R7 | def | L6CheckK.F1.Reps.R7.r63 : L6F1.Diagram × ℕ
+   := ({ e := 819315712, zc := 63, wc := 0 }, 720)
+
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r64 : L6F1.Diagram × ℕ
+   := ({ e := 6329344, zc := 63, wc := 51 }, 180)
+
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r65 : L6F1.Diagram × ℕ
+   := ({ e := 40408064, zc := 63, wc := 63 }, 720)
+
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r66 : L6F1.Diagram × ℕ
+   := ({ e := 41473024, zc := 63, wc := 63 }, 720)
+
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r67 : L6F1.Diagram × ℕ
+   := ({ e := 10527744, zc := 12, wc := 0 }, 90)
+
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r68 : L6F1.Diagram × ℕ
+   := ({ e := 10527744, zc := 12, wc := 34 }, 360)
+
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r69 : L6F1.Diagram × ℕ
+   := ({ e := 10527744, zc := 12, wc := 51 }, 90)
+
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r70 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 0 }, 180)
+
+## L6CheckK.F1.Reps.R8 | def | L6CheckK.F1.Reps.R8.r71 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 48 }, 180)
+
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r72 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 34 }, 720)
+
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r73 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 50 }, 360)
+
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r74 : L6F1.Diagram × ℕ
+   := ({ e := 547398656, zc := 12, wc := 51 }, 180)
+
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r75 : L6F1.Diagram × ℕ
+   := ({ e := 94413824, zc := 0, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r76 : L6F1.Diagram × ℕ
+   := ({ e := 94413824, zc := 0, wc := 18 }, 720)
+
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r77 : L6F1.Diagram × ℕ
+   := ({ e := 94413824, zc := 12, wc := 0 }, 360)
+
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r78 : L6F1.Diagram × ℕ
+   := ({ e := 94413824, zc := 12, wc := 18 }, 720)
+
+## L6CheckK.F1.Reps.R9 | def | L6CheckK.F1.Reps.R9.r79 : L6F1.Diagram × ℕ
+   := ({ e := 631284736, zc := 0, wc := 0 }, 360)
+
+## L6F1.Rules | inductive | L6F1.Diagram : Type
+
+## L6F1.Rules | def | L6F1.Diagram.casesOn : {motive : L6F1.Diagram → Sort u} → (t : L6F1.Diagram) → ((e zc wc : ℕ) → motive { e := e, zc := zc, wc := wc }) → motive t
+   := fun {motive} t mk ↦ L6F1.Diagram.rec (fun e zc wc ↦ mk e zc wc) t
+
+## L6F1.Rules | def | L6F1.Diagram.e : L6F1.Diagram → ℕ
+   := fun self ↦ self.1
+
+## L6F1.Rules | constructor | L6F1.Diagram.mk : ℕ → ℕ → ℕ → L6F1.Diagram
+
+## L6F1.Rules | def | L6F1.Diagram.mk.noConfusion : {P : Sort u} → {e zc wc e' zc' wc' : ℕ} → { e := e, zc := zc, wc := wc } = { e := e', zc := zc', wc := wc' } → (e = e' → zc = zc' → wc = wc' → P) → P
+   := fun {P} {e zc wc e' zc' wc'} eq k ↦ id (L6F1.Diagram.noConfusion eq k)
+
+## L6F1.Rules | def | L6F1.Diagram.noConfusion : {P : Sort u} → {t t' : L6F1.Diagram} → t = t' → L6F1.Diagram.noConfusionType P t t'
+   := fun {P} {t t'} eq ↦ eq ▸ L6F1.Diagram.casesOn t fun e zc wc k ↦ k ⋯ ⋯ ⋯
+
+## L6F1.Rules | def | L6F1.Diagram.noConfusionType : Sort u → L6F1.Diagram → L6F1.Diagram → Sort u
+   := fun P t t' ↦ L6F1.Diagram.casesOn t fun e zc wc ↦ L6F1.Diagram.casesOn t' fun e_1 zc_1 wc_1 ↦ (e = e_1 → zc = zc_1 → wc = wc_1 → P) → P
+
+## L6F1.Rules | recursor | L6F1.Diagram.rec : {motive : L6F1.Diagram → Sort u} → ((e zc wc : ℕ) → motive { e := e, zc := zc, wc := wc }) → (t : L6F1.Diagram) → motive t
+
+## L6F1.Rules | def | L6F1.Diagram.relabel : ℕ → (ℕ → ℕ) → L6F1.Diagram → L6F1.Diagram
+   := fun n τ d ↦
+  { e := L6F1.codeOf n fun a b ↦ L6F1.kind d.e (τ a) (τ b), zc := L6F1.maskOf n fun k ↦ L6F1.circled d.zc (τ k), wc := L6F1.maskOf n fun k ↦ L6F1.circled d.wc (τ k) }
+
+## L6F1.Rules | def | L6F1.Diagram.swap : ℕ → L6F1.Diagram → L6F1.Diagram
+   := fun n d ↦ { e := L6F1.swapE n d.e, zc := d.wc, wc := d.zc }
+
+## L6F1.Rules | def | L6F1.Diagram.wc : L6F1.Diagram → ℕ
+   := fun self ↦ self.3
+
+## L6F1.Rules | def | L6F1.Diagram.zc : L6F1.Diagram → ℕ
+   := fun self ↦ self.2
+
+## L6F1.Rules | def | L6F1.bit : ℕ → ℕ → Bool
+   := fun c k ↦ c / 2 ^ k % 2 == 1
+
+## L6F1.Rules | def | L6F1.circled : ℕ → ℕ → Bool
+   := fun c k ↦ L6F1.bit c k
+
+## L6F1.Rules | def | L6F1.codeOf : ℕ → (ℕ → ℕ → ℕ) → ℕ
+   := fun n f ↦ L6F1.digitsVal 4 (fun i ↦ f (L6F1.pairAt i).1 (L6F1.pairAt i).2) (L6F1.numPairs n)
+
+## L6F1.Rules | def | L6F1.component : ℕ → (ℕ → ℕ → Bool) → ℕ → List ℕ
+   := fun n s k ↦ L6F1.grow n s n [k]
+
+## L6F1.Rules | def | L6F1.digit : ℕ → ℕ → ℕ
+   := fun e i ↦ e / 4 ^ i % 4
+
+## L6F1.Rules | def | L6F1.digitsVal : ℕ → (ℕ → ℕ) → ℕ → ℕ
+   := fun base g x ↦ Nat.brecOn x (L6F1.digitsVal._f base g)
+
+## L6F1.Rules | def | L6F1.digitsVal._f : ℕ → (ℕ → ℕ) → (x : ℕ) → Nat.below x → ℕ
+   := fun base g x f ↦
+  (match (motive := (x : ℕ) → Nat.below x → ℕ) x with
+    | 0 => fun x ↦ 0
+    | m.succ => fun x ↦ x.1 + g m * base ^ m)
+    f
+
+## L6F1.Rules | def | L6F1.digitsVal.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → ((m : ℕ) → motive m.succ) → motive x
+   := fun motive x h_1 h_2 ↦ Nat.casesOn x (h_1 ()) fun n ↦ h_2 n
+
+## L6F1.Rules | def | L6F1.edgeRules : ℕ → ℕ → Bool
+   := fun n e ↦ L6F1.ruleE2 n e && L6F1.ruleE3 n e && L6F1.ruleE6 n e
+
+## L6F1.Rules | def | L6F1.grow : ℕ → (ℕ → ℕ → Bool) → ℕ → List ℕ → List ℕ
+   := fun n s x x_1 ↦ Nat.brecOn (motive := fun x ↦ List ℕ → List ℕ) x (L6F1.grow._f n s) x_1
+
+## L6F1.Rules | def | L6F1.grow._f : ℕ → (ℕ → ℕ → Bool) → (x : ℕ) → Nat.below (motive := fun x ↦ List ℕ → List ℕ) x → List ℕ → List ℕ
+   := fun n s x f x_1 ↦
+  (match (motive := (x : ℕ) → List ℕ → Nat.below (motive := fun x ↦ List ℕ → List ℕ) x → List ℕ) x, x_1 with
+    | 0, S => fun x ↦ S
+    | r.succ, S => fun x ↦
+      let N := List.filter (fun j ↦ !S.contains j && S.any fun i ↦ s i j) (List.range n);
+      if N.isEmpty = Bool.true then S else x.1 (S ++ N))
+    f
+
+## L6F1.Rules | def | L6F1.grow.match_1 : (motive : ℕ → List ℕ → Sort u_1) → (x : ℕ) → (x_1 : List ℕ) → ((S : List ℕ) → motive 0 S) → ((r : ℕ) → (S : List ℕ) → motive r.succ S) → motive x x_1
+   := fun motive x x_1 h_1 h_2 ↦ Nat.casesOn x (h_1 x_1) fun n ↦ h_2 n x_1
+
+## L6F1.Rules | def | L6F1.instDecidableEqDiagram : DecidableEq L6F1.Diagram
+   := L6F1.instDecidableEqDiagram.decEq
+
+## L6F1.Rules | def | L6F1.instDecidableEqDiagram.decEq : (x x_1 : L6F1.Diagram) → Decidable (x = x_1)
+   := fun x x_1 ↦
+  match x, x_1 with
+  | { e := a, zc := a_1, wc := a_2 }, { e := b, zc := b_1, wc := b_2 } =>
+    if h : a = b then h ▸ if h : a_1 = b_1 then h ▸ if h : a_2 = b_2 then h ▸ Decidable.isTrue ⋯ else Decidable.isFalse ⋯ else Decidable.isFalse ⋯
+    else Decidable.isFalse ⋯
+
+## L6F1.Rules | theorem | L6F1.instDecidableEqDiagram.decEq._proof_1 : ∀ (a a_1 a_2 : ℕ), { e := a, zc := a_1, wc := a_2 } = { e := a, zc := a_1, wc := a_2 }
+
+## L6F1.Rules | theorem | L6F1.instDecidableEqDiagram.decEq._proof_2 : ∀ (a a_1 a_2 b : ℕ), ¬a_2 = b → { e := a, zc := a_1, wc := a_2 } = { e := a, zc := a_1, wc := b } → False
+
+## L6F1.Rules | theorem | L6F1.instDecidableEqDiagram.decEq._proof_3 : ∀ (a a_1 a_2 b b_1 : ℕ), ¬a_1 = b → { e := a, zc := a_1, wc := a_2 } = { e := a, zc := b, wc := b_1 } → False
+
+## L6F1.Rules | theorem | L6F1.instDecidableEqDiagram.decEq._proof_4 : ∀ (a a_1 a_2 b b_1 b_2 : ℕ), ¬a = b → { e := a, zc := a_1, wc := a_2 } = { e := b, zc := b_1, wc := b_2 } → False
+
+## L6F1.Rules | def | L6F1.instDecidableEqDiagram.decEq.match_1 : (motive : L6F1.Diagram → L6F1.Diagram → Sort u_1) →
+  (x x_1 : L6F1.Diagram) → ((a a_1 a_2 b b_1 b_2 : ℕ) → motive { e := a, zc := a_1, wc := a_2 } { e := b, zc := b_1, wc := b_2 }) → motive x x_1
+   := fun motive x x_1 h_1 ↦ L6F1.Diagram.casesOn x fun e zc wc ↦ L6F1.Diagram.casesOn x_1 fun e_1 zc_1 wc_1 ↦ h_1 e zc wc e_1 zc_1 wc_1
+
+## L6F1.Rules | def | L6F1.isEdge : ℕ → ℕ → ℕ → Bool
+   := fun e a b ↦ L6F1.kind e a b != 0
+
+## L6F1.Rules | def | L6F1.isZW : ℕ → ℕ → ℕ → Bool
+   := fun e a b ↦ L6F1.kind e a b == 3
+
+## L6F1.Rules | def | L6F1.kind : ℕ → ℕ → ℕ → ℕ
+   := fun e a b ↦ if a = b then 0 else L6F1.digit e (L6F1.ppos a b)
+
+## L6F1.Rules | def | L6F1.maskOf : ℕ → (ℕ → Bool) → ℕ
+   := fun n f ↦ L6F1.digitsVal 2 (fun k ↦ if f k = Bool.true then 1 else 0) n
+
+## L6F1.Rules | def | L6F1.numPairs : ℕ → ℕ
+   := fun n ↦ n * (n - 1) / 2
+
+## L6F1.Rules | def | L6F1.numZW : ℕ → ℕ → ℕ
+   := fun n e ↦ List.countP (fun p ↦ L6F1.isZW e p.1 p.2) (L6F1.pairs n)
+
+## L6F1.Rules | def | L6F1.okRules : ℕ → L6F1.Diagram → Bool
+   := fun n d ↦ L6F1.rulesZ n d.e d.zc && L6F1.rulesZ n (L6F1.swapE n d.e) d.wc
+
+## L6F1.Rules | def | L6F1.pairAt : ℕ → ℕ × ℕ
+   := fun i ↦ L6F1.pairAt.go (i + 1) 0 i
+
+## L6F1.Rules | def | L6F1.pairAt.go : ℕ → ℕ → ℕ → ℕ × ℕ
+   := fun a a_1 a_2 ↦ Nat.brecOn (motive := fun a ↦ ℕ → ℕ → ℕ × ℕ) a L6F1.pairAt.go._f a_1 a_2
+
+## L6F1.Rules | def | L6F1.pairAt.go._f : (a : ℕ) → Nat.below (motive := fun a ↦ ℕ → ℕ → ℕ × ℕ) a → ℕ → ℕ → ℕ × ℕ
+   := fun a f a_1 a_2 ↦
+  (match (motive := (x : ℕ) → ℕ → ℕ → Nat.below (motive := fun a ↦ ℕ → ℕ → ℕ × ℕ) x → ℕ × ℕ) a, a_1, a_2 with
+    | 0, x, x_1 => fun x ↦ (0, 0)
+    | fuel.succ, b, r => fun x ↦ if r < b + 1 then (r, b + 1) else x.1 (b + 1) (r - (b + 1)))
+    f
+
+## L6F1.Rules | def | L6F1.pairAt.go.match_1 : (motive : ℕ → ℕ → ℕ → Sort u_1) → (x x_1 x_2 : ℕ) → ((x x_3 : ℕ) → motive 0 x x_3) → ((fuel b r : ℕ) → motive fuel.succ b r) → motive x x_1 x_2
+   := fun motive x x_1 x_2 h_1 h_2 ↦ Nat.casesOn x (h_1 x_1 x_2) fun n ↦ h_2 n x_1 x_2
+
+## L6F1.Rules | def | L6F1.pairs : ℕ → List (ℕ × ℕ)
+   := fun n ↦ List.flatMap (fun b ↦ List.map (fun a ↦ (a, b)) (List.range b)) (List.range n)
+
+## L6F1.Rules | def | L6F1.pos : ℕ → ℕ → ℕ
+   := fun a b ↦ b * (b - 1) / 2 + a
+
+## L6F1.Rules | def | L6F1.ppos : ℕ → ℕ → ℕ
+   := fun a b ↦ if a < b then L6F1.pos a b else L6F1.pos b a
+
+## L6F1.Rules | def | L6F1.ruleC1 : ℕ → ℕ → ℕ → Bool
+   := fun n e c ↦ Decidable.decide (∀ k < n, (L6F1.zDeg n e k = 0 → L6F1.circled c k = Bool.false) ∧ (L6F1.zDeg n e k = 1 → L6F1.circled c k = Bool.true))
+
+## L6F1.Rules | def | L6F1.ruleC2 : ℕ → ℕ → ℕ → Bool
+   := fun n e c ↦ Decidable.decide (∀ k < n, L6F1.circled c k = Bool.true → ∀ l < n, l ≠ k → L6F1.wStroke e k l = Bool.true → L6F1.circled c l = Bool.true)
+
+## L6F1.Rules | def | L6F1.ruleC3 : ℕ → ℕ → ℕ → Bool
+   := fun n e c ↦
+  Decidable.decide
+    (∀ k < n,
+      L6F1.circled c k = Bool.true →
+        have K := L6F1.component n (L6F1.zStroke e) k;
+        have L := L6F1.component n (L6F1.wStroke e) k;
+        ∃ j < n, L6F1.circled c j = Bool.true ∧ j ∈ K ∧ j ∉ L)
+
+## L6F1.Rules | def | L6F1.ruleC4 : ℕ → ℕ → ℕ → Bool
+   := fun n e c ↦
+  Decidable.decide
+    (∀ l < n,
+      L6F1.circled c l = Bool.false →
+        ∀ k < n,
+          k ≠ l →
+            L6F1.circled c k = Bool.true →
+              L6F1.zStroke e k l = Bool.true → ∀ j < n, j ≠ k → j ≠ l → L6F1.circled c j = Bool.true → L6F1.zStroke e l j = Bool.true → L6F1.zStroke e k j = Bool.true)
+
+## L6F1.Rules | def | L6F1.ruleE1 : ℕ → ℕ → Bool
+   := fun n e ↦ Decidable.decide (∃ a < n, ∃ b < n, a ≠ b ∧ L6F1.zStroke e a b = Bool.true)
+
+## L6F1.Rules | def | L6F1.ruleE2 : ℕ → ℕ → Bool
+   := fun n e ↦ Decidable.decide (∀ a < n, ∀ b < n, a ≠ b → L6F1.isZW e a b = Bool.true → ∀ c < n, c ≠ a → c ≠ b → L6F1.isZW e b c = Bool.true → L6F1.isZW e a c = Bool.true)
+
+## L6F1.Rules | def | L6F1.ruleE3 : ℕ → ℕ → Bool
+   := fun n e ↦
+  Decidable.decide
+    (∀ a < n,
+      ∀ b < n,
+        a ≠ b →
+          L6F1.isEdge e a b = Bool.true →
+            ∀ c < n,
+              c ≠ a → c ≠ b → L6F1.isEdge e b c = Bool.true → L6F1.isEdge e a c = Bool.true → L6F1.kind e a b = L6F1.kind e b c ∧ L6F1.kind e b c = L6F1.kind e a c)
+
+## L6F1.Rules | def | L6F1.ruleE4 : ℕ → ℕ → Bool
+   := fun n e ↦
+  Decidable.decide (∀ a < n, ∀ b < n, a ≠ b → L6F1.isZW e a b = Bool.true → ∃ c < n, c ≠ a ∧ c ≠ b ∧ (L6F1.zStroke e a c = Bool.true ∨ L6F1.zStroke e b c = Bool.true))
+
+## L6F1.Rules | def | L6F1.ruleE5 : ℕ → ℕ → Bool
+   := fun n e ↦ Decidable.decide (L6F1.numZW n e ≠ 1)
+
+## L6F1.Rules | def | L6F1.ruleE6 : ℕ → ℕ → Bool
+   := fun n e ↦
+  Decidable.decide
+    (∀ a < n,
+      ∀ b < n,
+        a ≠ b →
+          L6F1.isEdge e a b = Bool.true →
+            ∀ c < n,
+              c ≠ a →
+                c ≠ b →
+                  L6F1.isEdge e b c = Bool.true →
+                    ∀ d < n,
+                      d ≠ a →
+                        d ≠ b →
+                          d ≠ c → L6F1.isEdge e c d = Bool.true → L6F1.isEdge e d a = Bool.true → L6F1.kind e a b = L6F1.kind e c d ∧ L6F1.kind e b c = L6F1.kind e d a)
+
+## L6F1.Rules | def | L6F1.rulesZ : ℕ → ℕ → ℕ → Bool
+   := fun n e c ↦
+  L6F1.ruleE1 n e && L6F1.ruleE2 n e && L6F1.ruleE3 n e && L6F1.ruleE4 n e && L6F1.ruleE5 n e && L6F1.ruleE6 n e && L6F1.ruleC1 n e c && L6F1.ruleC2 n e c &&
+      L6F1.ruleC3 n e c &&
+    L6F1.ruleC4 n e c
+
+## L6F1.Rules | def | L6F1.swapE : ℕ → ℕ → ℕ
+   := fun n e ↦ L6F1.codeOf n fun a b ↦ L6F1.swapKind (L6F1.kind e a b)
+
+## L6F1.Rules | def | L6F1.swapKind : ℕ → ℕ
+   := fun v ↦ if v = 1 then 2 else if v = 2 then 1 else v
+
+## L6F1.Rules | def | L6F1.wStroke : ℕ → ℕ → ℕ → Bool
+   := fun e a b ↦ L6F1.kind e a b == 2 || L6F1.kind e a b == 3
+
+## L6F1.Rules | def | L6F1.zDeg : ℕ → ℕ → ℕ → ℕ
+   := fun n e k ↦ List.countP (fun l ↦ l != k && L6F1.zStroke e k l) (List.range n)
+
+## L6F1.Rules | def | L6F1.zStroke : ℕ → ℕ → ℕ → Bool
+   := fun e a b ↦ L6F1.kind e a b == 1 || L6F1.kind e a b == 3
+
+## L6F1.Search | def | L6F1.act : ℕ → List ℕ → Bool → L6F1.Diagram → L6F1.Diagram
+   := fun n p s d ↦
+  have d' := L6F1.Diagram.relabel n (fun k ↦ p.getD k k) d;
+  if s = Bool.true then L6F1.Diagram.swap n d' else d'
+
+## L6F1.Search | def | L6F1.canonKey : ℕ → Bool → L6F1.Diagram → ℕ
+   := fun n lex d ↦ List.foldl (fun m x ↦ Min.min m (L6F1.keyOf n lex x)) (L6F1.keyOf n lex d) (L6F1.orbitList n d)
+
+## L6F1.Search | def | L6F1.circKey : ℕ → ℕ → ℕ
+   := fun n c ↦ L6F1.maskOf n fun k ↦ L6F1.circled c (n - 1 - k)
+
+## L6F1.Search | def | L6F1.edgeKey : ℕ → ℕ → ℕ
+   := fun n e ↦ L6F1.digitsVal 4 (fun i ↦ L6F1.digit e (L6F1.numPairs n - 1 - i)) (L6F1.numPairs n)
+
+## L6F1.Search | def | L6F1.edgesUpTo.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → ((j : ℕ) → motive j.succ) → motive x
+   := fun motive x h_1 h_2 ↦ Nat.casesOn x (h_1 ()) fun n ↦ h_2 n
+
+## L6F1.Search | def | L6F1.keyOf : ℕ → Bool → L6F1.Diagram → ℕ
+   := fun n lex d ↦ if lex = Bool.true then L6F1.rawKeyLex n d else L6F1.rawKey n d
+
+## L6F1.Search | def | L6F1.orbitList : ℕ → L6F1.Diagram → List L6F1.Diagram
+   := fun n d ↦ List.flatMap (fun p ↦ [L6F1.act n p Bool.false d, L6F1.act n p Bool.true d]) (L6F1.perms n)
+
+## L6F1.Search | def | L6F1.perms : ℕ → List (List ℕ)
+   := fun x ↦ Nat.brecOn x L6F1.perms._f
+
+## L6F1.Search | def | L6F1.perms._f : (x : ℕ) → Nat.below x → List (List ℕ)
+   := fun x f ↦
+  (match (motive := (x : ℕ) → Nat.below x → List (List ℕ)) x with
+    | 0 => fun x ↦ [[]]
+    | n.succ => fun x ↦ List.flatMap (fun p ↦ List.map (fun i ↦ List.take i p ++ n :: List.drop i p) (List.range (n + 1))) x.1)
+    f
+
+## L6F1.Search | def | L6F1.rawKey : ℕ → L6F1.Diagram → ℕ
+   := fun n d ↦ (L6F1.edgeKey n d.e * 2 ^ n + L6F1.circKey n d.zc) * 2 ^ n + L6F1.circKey n d.wc
+
+## L6F1.Search | def | L6F1.rawKeyLex : ℕ → L6F1.Diagram → ℕ
+   := fun n d ↦ (L6F1.edgeKey n d.e * 2 ^ n + d.zc) * 2 ^ n + d.wc
+
+## L6Sound.F1.Classes | def | L6F1.allDiagrams : ℕ → Finset L6F1.Diagram
+   := fun n ↦ Finset.image (fun x ↦ { e := x.1.1, zc := x.1.2, wc := x.2 }) ((Finset.range (4 ^ L6F1.numPairs n) ×ˢ Finset.range (2 ^ n)) ×ˢ Finset.range (2 ^ n))
+
+## L6Sound.F1.Orbit | def | L6F1.actP : (n : ℕ) → Equiv.Perm (Fin n) → Bool → L6F1.Diagram → L6F1.Diagram
+   := fun n σ s d ↦
+  have d' := L6F1.Diagram.relabel n (L6F1.invMap σ) d;
+  if s = Bool.true then L6F1.Diagram.swap n d' else d'
+
+## L6Sound.F1.Orbit | def | L6F1.invMap : {n : ℕ} → Equiv.Perm (Fin n) → ℕ → ℕ
+   := fun {n} σ k ↦ if h : k < n then ↑((Equiv.symm σ) ⟨k, h⟩) else k
+
+## L6Sound.F1.Orbit | def | L6F1.orbit : ℕ → L6F1.Diagram → Set L6F1.Diagram
+   := fun n d ↦ {d' | ∃ σ s, d' = L6F1.actP n σ s d}

@@ -1,0 +1,83 @@
+name = "input32"
+defaultTargets = ["Input32Proof", "Input32All"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+# input 32: all 403 files of texts/
+[[lean_lib]]
+name = "Input32Proof"
+srcDir = "texts"
+globs = [
+  "B32_cut_00_e84ad58ea93a", "B32_cut_01_fcb0c4563a97", "B32_cut_02_0e54bb65b6ea", "B32_cut_03_3223cb313034", "B32_cut_04_2fd567ab1251",
+  "B32_cut_05_dac523b4230e", "B32_cut_06_74d0fc4342f6", "B32_cut_07_97ef9ba95e64", "B32_mmmp_00_a7ad44757011", "B32_mmmp_01_7688659fa1dd",
+  "B32_mmmp_02_28880a0a0aff", "B32_mmmp_03_5ac4c395188f", "B32_mmmp_04_6378ec293fae", "B32_mmmp_05_758d2f8bc5ca", "B32_mmmp_06_84d2f0b4fe75",
+  "B32_mmmp_07_a1f3e5055cf4", "B32_mmmp_08_4862ae04ab2f", "B32_mmmp_09_14ac601b0458", "B32_mmmp_10_14b3a34dbf5e", "B32_mmpm_00_cc5bef3f37cb",
+  "B32_mmpm_01_fc21d7dc909b", "B32_mmpm_02_c388879e1544", "B32_mmpm_03_4a74902741ed", "B32_mmpm_04_810f2cf842f2", "B32_mmpm_05_d788d3e27078",
+  "B32_mmpm_06_97914de6c7a2", "B32_mmpm_07_9dfbe2161260", "B32_mmpm_08_e013f5c3a7f7", "B32_mmpm_09_946698c75c84", "B32_mmpp_00_f27708e467f2",
+  "B32_mmpp_01_f3ca60e1306e", "B32_mmpp_02_ea3ecba8c340", "B32_mmpp_03_f106fd1be750", "B32_mmpp_04_0b740e741a33", "B32_mmpp_05_b7243da66cbf",
+  "B32_mmpp_06_e38bb2be82eb", "B32_mmpp_07_2194ad9e21c9", "B32_mmpp_08_29d4f412d177", "B32_mmpp_09_82014059f4eb", "B32_mmpp_10_742adcd28b0d",
+  "B32_mmpp_11_622735a9c67a", "B32_mmpp_12_4ba206d6c266", "B32_mmpp_13_1b4fa0f2f50d", "B32_mmpp_14_689d5f7612f4", "B32_mmpp_15_9c50573fbf3c",
+  "B32_mmpp_16_4789e555c242", "B32_mmpp_17_c3f241f27be3", "B32_mmpp_18_9ddfc8391077", "B32_mmpp_19_4b2802b43c9e", "B32_mpmm_00_7480cd1b03bd",
+  "B32_mpmm_01_0bfec6ef611f", "B32_mpmm_02_da0b1c859177", "B32_mpmm_03_06d5f8d30ec8", "B32_mpmm_04_2fb11d303874", "B32_mpmm_05_2c06b9dc3236",
+  "B32_mpmm_06_35808a4d8140", "B32_mpmm_07_d673e83a85fa", "B32_mpmm_08_6d3c2a79e7c0", "B32_mpmm_09_234776df7129", "B32_mpmm_10_f7835b9561e3",
+  "B32_mppm_00_3e8fafae17d5", "B32_mppm_01_9a122176554d", "B32_mppm_02_0bc11850ab66", "B32_mppm_03_35f65228c90b", "B32_mppm_04_15f8196bad55",
+  "B32_mppm_05_8c17f2b5efc9", "B32_mppm_06_c8111fd91263", "B32_mppm_07_aa84a764b9a3", "B32_mppm_08_bbed28acc72e", "B32_mppm_09_82c724c7ced4",
+  "B32_mppp_00_f533db5c4b47", "B32_mppp_01_d60c184cb4cd", "B32_mppp_02_56933dd23737", "B32_mppp_03_f6912e07cd95", "B32_mppp_04_c5d4f38e63a7",
+  "B32_mppp_05_3faa56add80b", "B32_mppp_06_113b0eff7515", "B32_mppp_07_a0289a97c760", "B32_mppp_08_130fdea74049", "B32_pmmm_00_f4a4fed3dda7",
+  "B32_pmmm_01_7cc2668e1e6c", "B32_pmmm_02_4d521aafe765", "B32_pmmm_03_334fbe7c4b6e", "B32_pmmm_04_ac6e8a4f756d", "B32_pmmm_05_d703f4170724",
+  "B32_pmmm_06_b4221681c182", "B32_pmmm_07_d6925d705b08", "B32_pmmm_08_1b2eb3a0cae3", "B32_pmmm_09_7ba9e7e37a55", "B32_pmmp_00_4bca71e00f79",
+  "B32_pmmp_01_f66e310323f7", "B32_pmmp_02_ddd8bb442c78", "B32_pmmp_03_fbc77a807c8a", "B32_pmmp_04_fbc8811b9779", "B32_pmmp_05_af9789f9e10b",
+  "B32_pmmp_06_c2aa4d81710c", "B32_pmmp_07_d17cb32f9df1", "B32_pmmp_08_0dac47784bbf", "B32_pmmp_09_fced2e4ea7a6", "B32_pmpp_00_1f731a0dc7e0",
+  "B32_pmpp_01_66338b5378ed", "B32_pmpp_02_53b48601da0d", "B32_pmpp_03_ad3c487c812e", "B32_pmpp_04_c6d4cb2b1d52", "B32_pmpp_05_cae8319b2f5f",
+  "B32_pmpp_06_c6b6b3523fa6", "B32_pmpp_07_bf35c780468c", "B32_pmpp_08_13b2e1695f41", "B32_pmpp_09_3aad582e8468", "B32_ppmm_00_4c2acb1e7aeb",
+  "B32_ppmm_01_05e9c242fef1", "B32_ppmm_02_e5eaaa38833b", "B32_ppmm_03_8ccf731942e7", "B32_ppmm_04_e01609619889", "B32_ppmm_05_50a9d010da4a",
+  "B32_ppmm_06_ba8ef916e00c", "B32_ppmm_07_cef980419dbb", "B32_ppmm_08_1ceede1f478a", "B32_ppmm_09_c279da774c8d", "B32_ppmm_10_24ed80f2b1e7",
+  "B32_ppmm_11_5a75398097bc", "B32_ppmm_12_eaf2c97f4e07", "B32_ppmm_13_a68401f64274", "B32_ppmm_14_61a32e571d0f", "B32_ppmm_15_e6e9efa27cc6",
+  "B32_ppmm_16_46b4ba548bca", "B32_ppmm_17_6ea0b79d3f08", "B32_ppmm_18_b9b2486cc9b5", "B32_ppmm_19_c510b7efa3d9", "B32_ppmp_00_757a4db07f61",
+  "B32_ppmp_01_913f509c45ae", "B32_ppmp_02_2b6c35febc30", "B32_ppmp_03_cf3c75e6ba9a", "B32_ppmp_04_effb91e319ea", "B32_ppmp_05_e85335add548",
+  "B32_ppmp_06_574695c3b7f5", "B32_ppmp_07_419f3533a628", "B32_ppmp_08_a614adead4b9", "B32_pppm_00_406f09556228", "B32_pppm_01_cae72b56b5d0",
+  "B32_pppm_02_96b4eaa335e6", "B32_pppm_03_28ffd8ac726e", "B32_pppm_04_5757940f8e70", "B32_pppm_05_6349e197dc20", "B32_pppm_06_452cf3d73966",
+  "B32_pppm_07_3b2a00fcbf43", "B32_pppm_08_6369f41cf081", "B32_pppm_09_f05dd308d6a1", "ClassKit", "ClsR_mmmm", "ClsR_mpmp", "ClsR_pmpm", "ClsR_pppp",
+  "Cls_cut", "Cls_mmmp", "Cls_mmpm", "Cls_mmpp", "Cls_mpmm", "Cls_mppm", "Cls_mppp", "Cls_pmmm", "Cls_pmmp", "Cls_pmpp", "Cls_ppmm", "Cls_ppmp",
+  "Cls_pppm", "DiffMap", "F7Fast", "F7Prog", "F7Sem", "Final", "FinalKit", "First", "Fmt32", "FmtR", "GKit", "GSound", "GTree", "Goal", "GoalCX",
+  "GoalRe", "HpureVirialExterior_v1", "Input32", "InputPartB", "L32Defs", "L32PartA", "LinAlg", "LinAlgN", "LinDefs", "LinRows", "MainDefs",
+  "NamedNodes", "NatLit", "NearBox", "NearDefs", "NearGoal", "NearHom", "NearKit", "NearLin", "NearMore", "NearQ", "NearReal", "NearT4", "PTCore_v1",
+  "PTMCore_v1", "PTMDefs_v1", "PTMDiffSound_v2", "PTMDiffSpecs_v2", "PTMDiffWF_v1", "PTMDiff_v1", "PTMDigitFacts_v1", "PTMDigits_v1",
+  "PTMDotFSound_v1", "PTMDotF_v1", "PTMEvalSoundAxioms_v1", "PTMEvalSound_v1", "PTMFastEq_v1", "PTMFast_v1", "PTMKillSound_v1", "PTMKill_v1",
+  "PTMLeafBridge_v2", "PTMLeafDefs_v2", "PTMOps_v1", "PTMSemDefs_v1", "PTMSemIface2_v1", "PTMSemIface_v1", "PTMSemMono_v2", "PTMSemMul_v1",
+  "PTMSemSym_v1", "PTMSem_v1", "PartA0", "PartA1", "PartA2", "PartA3", "PartA4", "PartA5", "PartA6", "PartA7", "PartA8", "PosBox",
+  "R32_mmmm_H00_f4d0a254fcd6", "R32_mmmm_H01_ee2809f3ed3c", "R32_mmmm_H02_69bb2034e99a", "R32_mmmm_H03_24e8a62ae6a3", "R32_mmmm_H04_954f22f0f1b9",
+  "R32_mmmm_H05_964a17b380a0", "R32_mmmm_H06_fc24628b16f4", "R32_mmmm_H07_c3fedd8f3c14", "R32_mmmm_N00_e9cbf71a1a5f", "R32_mmmm_N01_bfbf738e6d21",
+  "R32_mmmm_Q00_3ca3f6dacfc6", "R32_mmmm_Q01_9e6044a76c3d", "R32_mmmm_Q02_d92e6e10adc9", "R32_mmmm_Q03_ae544dbde32b", "R32_mmmm_Q04_dccebae423a7",
+  "R32_mmmm_Q05_0b4d4c0dcae9", "R32_mmmm_Q06_356e3266b800", "R32_mmmm_Q07_59825b58a92a", "R32_mpmp_H00_3c8ffb60cbb6", "R32_mpmp_H01_35df46f719d9",
+  "R32_mpmp_H02_0404f4b0e83d", "R32_mpmp_H03_236149e6ebbd", "R32_mpmp_H04_f4444d8b4df3", "R32_mpmp_H05_1690d7026beb", "R32_mpmp_H06_90a98b5608d2",
+  "R32_mpmp_H07_e177bd6faf9f", "R32_mpmp_H08_380667d6dde0", "R32_mpmp_H09_45f616f9a408", "R32_mpmp_H10_9d9c3fdf0e1a", "R32_mpmp_H11_502adde3d81b",
+  "R32_mpmp_H12_7d1241602051", "R32_mpmp_H13_d53e5ace5a40", "R32_mpmp_H14_2c6494a68441", "R32_mpmp_H15_7912e4fc41e3", "R32_mpmp_H16_c254d6ee0010",
+  "R32_mpmp_H17_a97a4a500ba5", "R32_mpmp_H18_1c99c75e2a4c", "R32_mpmp_N00_3dec67cc81f2", "R32_mpmp_N01_c39282a895aa", "R32_mpmp_N02_7ae416e1978c",
+  "R32_mpmp_N03_982adf16eba8", "R32_mpmp_N04_97d324528107", "R32_mpmp_N05_c639135bdfca", "R32_mpmp_N06_be99924eb7ee", "R32_mpmp_N07_4ee70ea2b510",
+  "R32_mpmp_N08_444bd78eabc1", "R32_mpmp_N09_242a9b4698be", "R32_mpmp_N10_5c31af890104", "R32_mpmp_N11_ddcb26ace6f4", "R32_mpmp_Q00_97ce3db8f397",
+  "R32_mpmp_Q01_67b1538299b2", "R32_mpmp_Q02_76cd0e846bf3", "R32_mpmp_Q03_e1fa36ab57b8", "R32_mpmp_Q04_796d73510197", "R32_mpmp_Q05_3d1edf69305f",
+  "R32_mpmp_Q06_0e14ef9d9922", "R32_mpmp_Q07_55ca72207ae5", "R32_mpmp_Q08_c9e3d7877c0e", "R32_mpmp_Q09_fdf6c8ab6cff", "R32_mpmp_Q10_7c7499fac644",
+  "R32_mpmp_Q11_86c416c8dd5d", "R32_mpmp_Q12_e351bb2dffb6", "R32_mpmp_Q13_7b7221f9ed8a", "R32_mpmp_Q14_c49b2633a83c", "R32_mpmp_Q15_9eb2394d49bd",
+  "R32_mpmp_Q16_682d2b22438a", "R32_mpmp_Q17_4546df4fdbe7", "R32_pmpm_H00_b4f1657a114c", "R32_pmpm_H01_0fc666c47a2b", "R32_pmpm_H02_4924aa5996c0",
+  "R32_pmpm_H03_40f5260d2d83", "R32_pmpm_H04_bef71f5a8ed2", "R32_pmpm_H05_4f59d3eed0ea", "R32_pmpm_H06_03d559239ea7", "R32_pmpm_H07_1a2cc8a6b85c",
+  "R32_pmpm_H08_9ba941ce6dbb", "R32_pmpm_H09_e54aea1fe97b", "R32_pmpm_H10_378af88d1746", "R32_pmpm_H11_1620ae4b8e12", "R32_pmpm_N00_cde696282866",
+  "R32_pmpm_N01_4d2df27db36b", "R32_pmpm_N02_a456acb66979", "R32_pmpm_N03_0dcc575070ac", "R32_pmpm_N04_3810cd40f544", "R32_pmpm_N05_2199b0125f4d",
+  "R32_pmpm_Q00_0014ed6039d5", "R32_pmpm_Q01_c8c19cfc99b6", "R32_pmpm_Q02_04a54dd58f8a", "R32_pmpm_Q03_51e9e6c84017", "R32_pmpm_Q04_06031671ceba",
+  "R32_pmpm_Q05_6a250a249e7b", "R32_pmpm_Q06_4fb376ef311d", "R32_pmpm_Q07_d709bf082530", "R32_pmpm_Q08_2155de050364", "R32_pmpm_Q09_37495af8b1f3",
+  "R32_pmpm_Q10_211b479930af", "R32_pppp_H00_b129827759a8", "R32_pppp_H01_063836a236ff", "R32_pppp_H02_289380af15bc", "R32_pppp_H03_94c8c43350d6",
+  "R32_pppp_H04_34822b6366e1", "R32_pppp_H05_de34c2db5c8f", "R32_pppp_H06_cff8f5263873", "R32_pppp_H07_839977627564", "R32_pppp_N00_333abf45b489",
+  "R32_pppp_N01_8780b5d88d71", "R32_pppp_Q00_ed3881d804b8", "R32_pppp_Q01_6324c2b828ed", "R32_pppp_Q02_81daf38bbe51", "R32_pppp_Q03_b4fdaf03f547",
+  "R32_pppp_Q04_6d671e6a66d7", "R32_pppp_Q05_42b9e25d9196", "R32_pppp_Q06_a948fa8bda27", "R32_pppp_Q07_8827d1c7f15e", "RealA", "RealB", "RealC",
+  "RealDefs", "RealEnd", "RealKit", "RouteDKrawczyk_v1", "RowsMain", "RspBox", "RspBoxN", "SemN", "SemP", "SemQ", "SemR", "SemX", "StripAct",
+  "StripDefs", "StripHold", "StripHyp", "StripNorm", "StripSmall", "StripUniq", "StripUniqQ", "SysN", "SysP", "SysQ", "SysR", "SysX", "T1Cls",
+  "T4Sign", "TAux", "TileBase", "TileBaseN", "TileDefs", "TileDefsN", "TileFast", "TileFastN", "TileLetters", "TileSound", "TileSoundN", "W7",
+  "WKill", "WKind12", "WSeam", "WSheet", "WTile1", "WTileOk", "WTree", "WTube"
+]
+
+# the same case for every condition on the region, from which input 32 follows
+[[lean_lib]]
+name = "Input32All"

@@ -1,0 +1,14 @@
+/- part {{k}} of {{files}} of the checks of {{name}}, dealt out in turn. -/
+import {{name}}
+import KDecide_v3
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+{{opens}}
+{{checks}}
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}

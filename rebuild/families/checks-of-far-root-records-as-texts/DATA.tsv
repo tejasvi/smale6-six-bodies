@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/checks-of-far-root-records-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+table.tsv.zst	3966713	17e11840ec418ffbf00b89698bee6c61a78f72ce2f8ec0033b69bf11c5f55069	tables.10309.tar

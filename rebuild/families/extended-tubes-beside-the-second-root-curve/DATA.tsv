@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/extended-tubes-beside-the-second-root-curve`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells-01.xz	186085776	d29e7ab71aff33dfec6552bd20a602284325d8b17ac151482ec2cdcb37c2638b	extended-tubes-beside-the-second-root-curve.cells-01.xz
+data/matrices_a_8_3.txt.xz	846700	58b0ff407d085894e8764a7c22afe2264c05a0279fde2908fcfa380132eb5cc1	tables.10309.tar
+data/matrices_a_8_5.txt.xz	1006916	9b7d79511e5082464d016b6900bbc33ee7977243953e26b48679ff4d670f98b2	tables.10309.tar
+samples/C1XT/C25mix1L10x021.lean	606497	cebba06b45800fe4e91ff484cc6879f855efa050187160d2fc23cbc0c887ef2e	tables.10309.tar
+samples/C1XT/TC_R0PP1M2B1t001_w_110_l7.lean	337776	008527a053ebab1320d035d1e38cdd9bd4a7a87d842192d32f536200570e58b7	tables.10309.tar

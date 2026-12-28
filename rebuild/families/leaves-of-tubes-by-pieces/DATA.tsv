@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-of-tubes-by-pieces`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/packages.tsv	427151	f987321a595da23c42c73db131ca08e6b5866f46f492a8243ccf15433193d7cc	tables.9201.tar

@@ -1,0 +1,15 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/closed-lifts-from-certificates-3`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+certificates_1.tar	1201612800	d7572ac9871cccbffdef198fbed72d7a70f35256924f22f0ebc49d59826510e0	closed-lifts-from-certificates-3.certificates_1.tar
+certificates_2.tar	1200650240	c59ecbc9d06bbb06c9344a294afcbfe6f71b70e7532bb544158a1becd5e6c93b	closed-lifts-from-certificates-3.certificates_2.tar
+certificates_3.tar	1196687360	71b8b66aadc69eebc033ce5baaa95a7ebdd8de83a69c7a566bd6532b46fc3d74	closed-lifts-from-certificates-3.certificates_3.tar
+certificates_4.tar	1200650240	1e9560ea8254e3a82ac7cb1be57a707930d2d4fce9dc0ae9a3b1f32c58e7c503	closed-lifts-from-certificates-3.certificates_4.tar
+certificates_5.tar	1200947200	5370fe2456889ecc80341a0420ddc89f94877d8a1d6881c2bd6f907741ee0fbb	closed-lifts-from-certificates-3.certificates_5.tar
+certificates_6.tar	1201776640	9e9e5c7c9fd2f2b21c02b603ef1c4e3a0c86843bcc15b9008f04d61d3a1d84f8	closed-lifts-from-certificates-3.certificates_6.tar
+certificates_7.tar	1200660480	3c95993c93f6982f5404bcf04f1be0913c368ea36d38047894b5285a76b19126	closed-lifts-from-certificates-3.certificates_7.tar
+certificates_8.tar	437452800	1523191cc89ac54aa972382b0b3548c69b78cf1b99d401b2ecae6206efc7b16d	closed-lifts-from-certificates-3.certificates_8.tar
+data/certificates/b7887.jsonl.xz	304256	98b38ddc20f89aa9236ca0708836c0884c8b04a615e01248d81c0947b1d2d289	tables.10705.tar
+data/files.tsv	11757724	6e26ded847abbd80887842f43f72125c1285db94689202e0c6b2e74fa5a7a318	tables.10705.tar
+data/lifts.tsv	1803179	c2f5b959be32fd30ac38f83733e23114ca2186f0913952ba41894cd367a07a38	tables.10705.tar
+program/finished/okform_gcall.tsv	1125127	9095217dbc48867415e76f4e108844e9be01b4b66140ffd8fef6ee5c27596fd3	tables.10705.tar
+samples/SMKS7887/G003P01.lean	784513	7f4f8091c5505f83c81674627720e83c3853913141ce972da13459df44bdd8a8	tables.10705.tar

@@ -1,0 +1,173 @@
+def ebE0KillC0pT (Z : List Bool) (E : List Int) : List Node := [
+    .pv 0, .pv 2, .pv 4, scC (Z.getD 1 false) (E.getD 1 0), scN (Z.getD 1 false) 2 1, .pv 5,
+    scC (Z.getD 2 false) (E.getD 2 0), scN (Z.getD 2 false) 2 1, .pv 6, scC (Z.getD 3 false) (E.getD 3 0), scN (Z.getD 3 false) 2 1, .pv 8,
+    scC (Z.getD 5 false) (E.getD 5 0), scN (Z.getD 5 false) 2 1, .pv 9, scC (Z.getD 6 false) (E.getD 6 0), scN (Z.getD 6 false) 2 1, .cst (Int.ofNat (nat_lit 576460752303423488)) (Int.ofNat (nat_lit 0)),
+    .cst (Int.ofNat (nat_lit 1152921504606846976)) (Int.ofNat (nat_lit 0)), .fv 0, scC (Z.getD 7 false) (E.getD 7 0), scN (Z.getD 7 false) 2 1, .fv 1, scC (Z.getD 8 false) (E.getD 8 0),
+    scN (Z.getD 8 false) 2 1, .fv 2, scC (Z.getD 9 false) (E.getD 9 0), scN (Z.getD 9 false) 2 1, .fv 3, scC (Z.getD 10 false) (E.getD 10 0),
+    scN (Z.getD 10 false) 2 1, .mul 31 31, .mul 32 1, .mul 32 1, .neg 2, .mul 4 2,
+    .add 18 1, .mul 3 1, .add 5 1, .mul 22 1, .neg 7, .mul 10 1,
+    .add 24 1, .mul 9 1, .add 4 1, .mul 28 1, .cst (Int.ofNat (nat_lit 0)) (Int.negSucc (nat_lit 1152921504606846975)), .mul 43 1,
+    .mul 44 44, .mul 36 18, .add 46 1, .mul 38 1, .mul 48 39, .add 2 1,
+    .mul 7 7, .mul 39 24, .add 9 1, .mul 41 1, .mul 42 11, .add 2 1,
+    .mul 12 6, .mul 30 2, .add 8 1, .mul 10 1, .mul 16 5, .add 2 1,
+    .mul 49 18, .mul 36 14, .add 20 1, .mul 30 1, .mul 53 17, .add 2 1,
+    .mul 55 18, .mul 28 11, .mul 57 15, .add 2 1, .mul 52 45, .add 59 1,
+    .mul 3 1, .mul 55 7, .add 2 1, .add 15 9, .add 11 2, .mul 62 2,
+    .mul 63 2, .add 54 1, .mul 55 1, .add 4 1, .mul 23 1, .mul 29 4,
+    .add 2 1, .mul 70 70, .mul 53 30, .add 19 1, .mul 87 87, .mul 68 64,
+    .add 89 1, .mul 70 1, .mul 91 71, .add 2 1, .mul 93 6, .mul 5 2,
+    .mul 75 8, .add 2 1, .mul 32 4, .mul 74 2, .add 6 1, .mul 14 1,
+    .mul 36 5, .add 2 1, .mul 62 62, .mul 58 43, .mul 64 59, .add 2 1,
+    .sub 1 23, .mul 84 1, .add 6 1, .mul 8 1, .mul 14 4, .add 2 1,
+    .mul 75 52, .add 51 1, .mul 112 112, .mul 93 92, .add 114 1, .mul 95 1,
+    .mul 116 96, .add 2 1, .mul 118 6, .mul 5 2, .mul 100 8, .add 2 1,
+    .mul 66 4, .mul 102 2, .add 6 1, .mul 14 1, .mul 70 5, .add 2 1,
+    .mul 61 1, .mul 115 7, .add 2 1, .mul 87 87, .mul 83 80, .mul 89 84,
+    .add 2 1, .mul 121 68, .add 122 1, .mul 116 56, .mul 2 1, .add 58 1,
+    .sub 6 1, .mul 120 1, .add 11 1, .mul 13 1, .mul 22 4, .add 2 1,
+    .add 37 1, .mul 136 1, .cst (Int.ofNat (nat_lit 0)) (Int.ofNat (nat_lit 0))]
+
+def ebE0KillC0pO : List Nat := [158, 158, 157, 90]
+
+theorem ebE0KillC0pT_length (Z : List Bool) (E : List Int) : (ebE0KillC0pT Z E).length = 159
+
+def ebE0KillPrBC0pT (Z : List Bool) (E : List Int) : List Node := [
+    .pv 0, .pv 2, .pv 4, scC (Z.getD 1 false) (E.getD 1 0), scN (Z.getD 1 false) 2 1, .pv 6,
+    scC (Z.getD 3 false) (E.getD 3 0), scN (Z.getD 3 false) 2 1, .pv 8, scC (Z.getD 5 false) (E.getD 5 0), scN (Z.getD 5 false) 2 1, .cst (Int.ofNat (nat_lit 576460752303423488)) (Int.ofNat (nat_lit 0)),
+    .cst (Int.ofNat (nat_lit 1152921504606846976)) (Int.ofNat (nat_lit 0)), .fv 0, scC (Z.getD 7 false) (E.getD 7 0), scN (Z.getD 7 false) 2 1, .fv 1, scC (Z.getD 8 false) (E.getD 8 0),
+    scN (Z.getD 8 false) 2 1, .fv 3, scC (Z.getD 10 false) (E.getD 10 0), scN (Z.getD 10 false) 2 1, .fv 4, scC (Z.getD 11 false) (E.getD 11 0),
+    scN (Z.getD 11 false) 2 1, .mul 25 25, .mul 1 1, .mul 27 1, .mul 27 1, .sub 17 2,
+    .add 18 2, .mul 2 1, .mul 21 1, .sub 21 5, .mul 5 1, .mul 24 1,
+    .mul 26 11, .add 33 1, .mul 1 1, .mul 21 14, .add 28 1, .mul 41 26,
+    .mul 2 1, .mul 22 18, .add 37 1, .mul 21 20, .add 35 1, .mul 20 9,
+    .add 16 1, .mul 34 34, .add 38 10, .mul 11 11, .add 2 1, .mul 4 1,
+    .mul 29 1, .mul 54 26, .mul 14 14, .mul 15 1, .sub 46 1, .neg 27,
+    .mul 22 1, .mul 3 1, .add 30 27, .mul 8 1, .mul 22 1, .mul 33 27,
+    .mul 25 1, .add 3 1, .mul 14 1, .add 8 1, .mul 22 16, .mul 33 2,
+    .add 2 1, .mul 25 1, .mul 26 26, .mul 37 37, .mul 30 30, .mul 31 1,
+    .mul 34 34, .mul 35 1, .mul 22 5, .mul 31 1, .mul 8 1, .add 48 35,
+    .mul 19 1, .add 47 30, .mul 2 1, .mul 46 33, .mul 2 1, .add 7 1,
+    .mul 50 13, .mul 2 1, .mul 50 13, .mul 39 1, .mul 59 59, .mul 20 1,
+    .mul 40 22, .sub 2 1, .mul 5 1, .sub 8 1]
+
+def ebE0KillPrBC0pO : List Nat := [53, 48, 99, 73]
+
+theorem ebE0KillPrBC0pT_length (Z : List Bool) (E : List Int) : (ebE0KillPrBC0pT Z E).length = 100
+
+def ebE0KillC0mT (Z : List Bool) (E : List Int) : List Node := [
+    .pv 0, .pv 2, .pv 4, scC (Z.getD 1 false) (E.getD 1 0), scN (Z.getD 1 false) 2 1, .pv 5,
+    scC (Z.getD 2 false) (E.getD 2 0), scN (Z.getD 2 false) 2 1, .pv 6, scC (Z.getD 3 false) (E.getD 3 0), scN (Z.getD 3 false) 2 1, .pv 8,
+    scC (Z.getD 5 false) (E.getD 5 0), scN (Z.getD 5 false) 2 1, .pv 9, scC (Z.getD 6 false) (E.getD 6 0), scN (Z.getD 6 false) 2 1, .cst (Int.ofNat (nat_lit 1152921504606846976)) (Int.ofNat (nat_lit 0)),
+    .fv 0, scC (Z.getD 7 false) (E.getD 7 0), scN (Z.getD 7 false) 2 1, .fv 1, scC (Z.getD 8 false) (E.getD 8 0), scN (Z.getD 8 false) 2 1,
+    .fv 2, scC (Z.getD 9 false) (E.getD 9 0), scN (Z.getD 9 false) 2 1, .fv 3, scC (Z.getD 10 false) (E.getD 10 0), scN (Z.getD 10 false) 2 1,
+    .mul 30 30, .mul 31 1, .cst (Int.ofNat (nat_lit 576460752303423488)) (Int.ofNat (nat_lit 0)), .mul 32 2, .neg 3, .mul 5 2,
+    .add 19 1, .mul 3 1, .add 5 1, .mul 7 1, .neg 7, .mul 11 1,
+    .add 25 1, .mul 9 1, .add 4 1, .mul 13 1, .cst (Int.ofNat (nat_lit 0)) (Int.negSucc (nat_lit 1152921504606846975)), .mul 43 1,
+    .mul 44 44, .mul 36 19, .add 46 1, .mul 38 1, .mul 48 39, .add 2 1,
+    .mul 7 7, .mul 39 25, .add 9 1, .mul 41 1, .mul 42 11, .add 2 1,
+    .mul 12 6, .mul 31 2, .add 8 1, .mul 10 1, .mul 16 5, .add 2 1,
+    .mul 34 18, .mul 37 14, .add 20 1, .mul 30 1, .mul 38 17, .add 2 1,
+    .mul 40 18, .mul 28 11, .mul 42 15, .add 2 1, .mul 53 46, .add 60 1,
+    .mul 3 1, .mul 56 7, .add 2 1, .add 15 9, .add 11 2, .mul 63 2,
+    .mul 64 2, .add 55 1, .mul 56 1, .add 4 1, .mul 23 1, .mul 29 4,
+    .add 2 1, .mul 71 71, .mul 53 30, .add 19 1, .mul 87 87, .mul 69 65,
+    .add 89 1, .mul 71 1, .mul 91 72, .add 2 1, .mul 93 6, .mul 5 2,
+    .mul 76 8, .add 2 1, .mul 32 4, .mul 75 2, .add 6 1, .mul 14 1,
+    .mul 36 5, .add 2 1, .mul 62 62, .mul 58 43, .mul 64 59, .add 2 1,
+    .sub 1 23, .mul 85 1, .add 6 1, .mul 8 1, .mul 14 4, .add 2 1,
+    .mul 75 52, .add 51 1, .mul 112 112, .mul 94 93, .add 114 1, .mul 96 1,
+    .mul 116 97, .add 2 1, .mul 118 6, .mul 5 2, .mul 101 8, .add 2 1,
+    .mul 66 4, .mul 103 2, .add 6 1, .mul 14 1, .mul 70 5, .add 2 1,
+    .mul 61 1, .mul 116 7, .add 2 1, .mul 87 87, .mul 83 80, .mul 89 84,
+    .add 2 1, .mul 122 68, .add 123 1, .mul 117 56, .mul 2 1, .add 58 1,
+    .sub 6 1, .mul 121 1, .add 11 1, .mul 13 1, .mul 22 4, .add 2 1,
+    .add 37 1, .mul 137 1, .cst (Int.ofNat (nat_lit 0)) (Int.ofNat (nat_lit 0))]
+
+def ebE0KillC0mO : List Nat := [158, 158, 157, 90]
+
+theorem ebE0KillC0mT_length (Z : List Bool) (E : List Int) : (ebE0KillC0mT Z E).length = 159
+
+def ebE0KillPrBC0mT (Z : List Bool) (E : List Int) : List Node := [
+    .pv 0, .pv 2, .pv 4, scC (Z.getD 1 false) (E.getD 1 0), scN (Z.getD 1 false) 2 1, .pv 6,
+    scC (Z.getD 3 false) (E.getD 3 0), scN (Z.getD 3 false) 2 1, .pv 8, scC (Z.getD 5 false) (E.getD 5 0), scN (Z.getD 5 false) 2 1, .cst (Int.negSucc (nat_lit 576460752303423487)) (Int.ofNat (nat_lit 0)),
+    .cst (Int.ofNat (nat_lit 1152921504606846976)) (Int.ofNat (nat_lit 0)), .fv 0, scC (Z.getD 7 false) (E.getD 7 0), scN (Z.getD 7 false) 2 1, .fv 1, scC (Z.getD 8 false) (E.getD 8 0),
+    scN (Z.getD 8 false) 2 1, .fv 3, scC (Z.getD 10 false) (E.getD 10 0), scN (Z.getD 10 false) 2 1, .fv 4, scC (Z.getD 11 false) (E.getD 11 0),
+    scN (Z.getD 11 false) 2 1, .cst (Int.ofNat (nat_lit 576460752303423488)) (Int.ofNat (nat_lit 0)), .mul 26 26, .mul 1 1, .mul 28 1, .mul 28 1,
+    .sub 18 2, .add 19 2, .mul 2 1, .mul 8 1, .sub 22 5, .mul 5 1,
+    .mul 11 1, .mul 27 11, .add 34 1, .mul 1 1, .mul 22 14, .add 29 1,
+    .mul 42 27, .mul 2 1, .mul 23 18, .add 38 1, .mul 22 20, .add 36 1,
+    .mul 20 9, .add 16 1, .mul 35 35, .add 39 10, .mul 11 11, .add 2 1,
+    .mul 4 1, .mul 29 1, .mul 55 26, .mul 14 14, .mul 15 1, .sub 47 1,
+    .neg 27, .mul 22 1, .mul 3 1, .add 30 27, .mul 8 1, .mul 22 1,
+    .mul 33 27, .mul 25 1, .add 3 1, .mul 14 1, .add 8 1, .mul 22 16,
+    .mul 33 2, .add 2 1, .mul 25 1, .mul 26 26, .mul 37 37, .mul 30 30,
+    .mul 31 1, .mul 34 34, .mul 35 1, .mul 22 5, .mul 31 1, .mul 8 1,
+    .add 48 35, .mul 19 1, .add 47 30, .mul 2 1, .mul 46 33, .mul 2 1,
+    .add 7 1, .mul 50 13, .mul 2 1, .mul 50 13, .mul 39 1, .mul 59 59,
+    .mul 20 1, .mul 40 22, .sub 2 1, .mul 5 1, .sub 8 1]
+
+def ebE0KillPrBC0mO : List Nat := [54, 49, 100, 74]
+
+theorem ebE0KillPrBC0mT_length (Z : List Bool) (E : List Int) : (ebE0KillPrBC0mT Z E).length = 101
+
+def ec0KillLT (Z : List Bool) (E : List Int) : List Node := [
+    scC (Z.getD 1 false) (E.getD 1 0), .pv 4, scN (Z.getD 1 false) 2 1, scC (Z.getD 2 false) (E.getD 2 0), .pv 5, scN (Z.getD 2 false) 2 1,
+    scC (Z.getD 3 false) (E.getD 3 0), .pv 6, scN (Z.getD 3 false) 2 1, scC (Z.getD 5 false) (E.getD 5 0), .pv 8, scN (Z.getD 5 false) 2 1,
+    scC (Z.getD 6 false) (E.getD 6 0), .pv 9, scN (Z.getD 6 false) 2 1, scC (Z.getD 7 false) (E.getD 7 0), .pv 10, scN (Z.getD 7 false) 2 1,
+    scC (Z.getD 8 false) (E.getD 8 0), .fv 0, scN (Z.getD 8 false) 2 1, scC (Z.getD 9 false) (E.getD 9 0), .fv 1, scN (Z.getD 9 false) 2 1,
+    scC (Z.getD 10 false) (E.getD 10 0), .fv 2, scN (Z.getD 10 false) 2 1, scC (Z.getD 11 false) (E.getD 11 0), .fv 3, scN (Z.getD 11 false) 2 1,
+    .pv 0, .pv 1, .pv 2, .mul 3 3, .mul 3 3, .mul 1 4,
+    .cst (Int.ofNat (nat_lit 1152921504606846976)) (Int.ofNat (nat_lit 0)), .cst (Int.ofNat (nat_lit 576460752303423488)) (Int.ofNat (nat_lit 0)), .mul 5 8, .mul 1 4, .mul 1 8, .neg 2,
+    .mul 6 6, .mul 10 3, .add 8 1, .mul 4 1, .mul 10 6, .add 2 1,
+    .mul 6 11, .mul 2 12, .neg 10, .mul 18 1, .add 16 1, .mul 12 1,
+    .mul 18 4, .add 2 1, .mul 1 19, .cst (Int.ofNat (nat_lit 0)) (Int.negSucc (nat_lit 1152921504606846975)), .mul 1 56, .mul 57 57,
+    .mul 27 46, .add 59 1, .mul 48 1, .mul 61 49, .add 2 1, .mul 7 7,
+    .mul 33 49, .add 9 1, .mul 51 1, .mul 11 52, .add 2 1, .mul 38 37,
+    .mul 52 52, .mul 39 1, .mul 15 9, .mul 42 5, .add 11 1, .mul 13 1,
+    .mul 19 8, .add 2 1, .mul 32 21, .mul 48 17, .add 23 1, .mul 34 1,
+    .mul 36 20, .add 2 1, .mul 38 21, .mul 31 11, .mul 40 18, .add 2 1,
+    .mul 4 79, .mul 58 68, .add 81 1, .mul 4 1, .mul 8 71, .add 2 1,
+    .add 16 6, .add 12 2, .mul 78 2, .mul 66 2, .add 4 1, .mul 81 4,
+    .add 31 1, .mul 29 5, .mul 71 2, .add 7 1, .mul 27 1, .mul 33 5,
+    .add 2 1, .mul 60 33, .add 1 22, .mul 106 106, .mul 79 86, .add 108 1,
+    .mul 88 1, .mul 110 89, .add 2 1, .mul 6 112, .mul 2 5, .mul 8 93,
+    .add 2 1, .mul 35 4, .mul 89 2, .add 6 1, .mul 14 1, .mul 39 5,
+    .add 2 1, .mul 68 68, .mul 64 46, .mul 70 65, .add 2 1, .sub 1 58,
+    .mul 11 5, .mul 100 2, .add 7 1, .mul 9 1, .mul 15 5, .add 2 1,
+    .mul 82 56, .add 1 55, .mul 132 132, .mul 108 112, .add 134 1, .mul 114 1,
+    .mul 136 115, .add 2 1, .mul 6 138, .mul 2 5, .mul 8 119, .add 2 1,
+    .mul 70 4, .mul 118 2, .add 6 1, .mul 14 1, .mul 74 5, .add 2 1,
+    .mul 6 145, .mul 2 65, .mul 8 135, .add 2 1, .mul 95 95, .mul 91 85,
+    .mul 97 92, .add 2 1, .mul 153 153, .mul 142 73, .mul 155 143, .add 2 1,
+    .mul 135 95, .mul 2 1, .mul 6 97, .add 2 1, .sub 9 1, .mul 17 13,
+    .mul 141 2, .add 15 1, .mul 17 1, .mul 21 5, .add 2 1, .add 47 6,
+    .add 43 2, .mul 161 2, .mul 149 2, .add 4 1, .mul 164 4, .cst (Int.ofNat (nat_lit 0)) (Int.ofNat (nat_lit 0))]
+
+def ec0KillLO : List Nat := [185, 185, 184, 108]
+
+theorem ec0KillLT_length (Z : List Bool) (E : List Int) : (ec0KillLT Z E).length = 186
+
+def ec0KillRT (Z : List Bool) (E : List Int) : List Node := [
+    scC (Z.getD 1 false) (E.getD 1 0), .pv 4, scN (Z.getD 1 false) 2 1, scC (Z.getD 3 false) (E.getD 3 0), .pv 6, scN (Z.getD 3 false) 2 1,
+    scC (Z.getD 4 false) (E.getD 4 0), .pv 7, scN (Z.getD 4 false) 2 1, scC (Z.getD 5 false) (E.getD 5 0), .pv 8, scN (Z.getD 5 false) 2 1,
+    scC (Z.getD 6 false) (E.getD 6 0), .pv 9, scN (Z.getD 6 false) 2 1, scC (Z.getD 8 false) (E.getD 8 0), .fv 0, scN (Z.getD 8 false) 2 1,
+    scC (Z.getD 9 false) (E.getD 9 0), .fv 1, scN (Z.getD 9 false) 2 1, scC (Z.getD 11 false) (E.getD 11 0), .fv 3, scN (Z.getD 11 false) 2 1,
+    scC (Z.getD 12 false) (E.getD 12 0), .fv 4, scN (Z.getD 12 false) 2 1, .pv 0, .pv 1, .pv 2,
+    .cst (Int.ofNat (nat_lit 1152921504606846976)) (Int.ofNat (nat_lit 0)), .cst (Int.ofNat (nat_lit 576460752303423488)) (Int.ofNat (nat_lit 0)), .mul 5 5, .mul 5 5, .mul 1 6, .mul 3 3,
+    .mul 1 9, .mul 1 3, .mul 1 9, .sub 9 2, .add 10 2, .mul 2 1,
+    .mul 1 11, .sub 13 5, .mul 5 1, .mul 1 14, .mul 14 32, .add 45 1,
+    .mul 1 1, .mul 15 29, .mul 18 1, .add 40 1, .mul 25 35, .mul 1 2,
+    .mul 22 31, .add 50 1, .mul 24 30, .add 49 1, .mul 21 10, .add 17 1,
+    .mul 43 43, .add 31 10, .mul 11 11, .add 2 1, .mul 4 1, .mul 33 1,
+    .mul 27 37, .mul 14 14, .mul 1 15, .sub 39 1, .mul 5 11, .neg 29,
+    .mul 1 24, .mul 1 4, .add 32 29, .mul 9 1, .mul 1 23, .mul 35 29,
+    .mul 1 26, .add 3 1, .mul 15 1, .add 8 1, .mul 34 1, .add 13 1,
+    .mul 25 1, .mul 26 26, .mul 38 38, .mul 30 30, .mul 1 31, .mul 34 34,
+    .mul 1 35, .mul 5 22, .mul 1 31, .mul 1 8, .add 35 49, .mul 18 1,
+    .add 30 48, .mul 2 1, .mul 46 33, .mul 2 1, .add 7 1, .mul 13 50,
+    .mul 1 2, .mul 13 50, .mul 1 39, .mul 60 60, .mul 1 20, .mul 40 22,
+    .sub 2 1, .mul 5 1, .sub 8 1]
+
+def ec0KillRO : List Nat := [64, 59, 110, 84]
+
+theorem ec0KillRT_length (Z : List Bool) (E : List Int) : (ec0KillRT Z E).length = 111

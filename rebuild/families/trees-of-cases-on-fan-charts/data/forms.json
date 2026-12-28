@@ -1,0 +1,93 @@
+[
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanMerge\u0002_v1\nimport NSFanMergeKM_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK6.KM\nimport NSFanMergeOK\u0002_v1\nimport NSFanMergeKM_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\nnoncomputable def KM : List (Prod Box Nat) := [\n",
+  "block": "kcheck kmD_\u0004 : FK6.KM.killAt6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart KM \u0004\ntheorem km_\u0004 : Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.killAtM Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 = true :=\n  FK6.KM.killAt6_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok kmD_\u0004\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "merged": true
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanMerge\u0002_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK6.KM\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\nnoncomputable def CK : List (Prod Box (Prod Nat FTree)) := [\n",
+  "block": "\u0003\nkcheck ckD_\u0004 : FK6.T6.chunkRangeOK6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6.dom CK \u0005\ntheorem ck_\u0004 : Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.chunkRangeOKM Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 = true :=\n  FK6.Eq.chunkRangeOK6_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok ckD_\u0004\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "kills": true,
+  "merged": true
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanMerge\u0002_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK1.DagH\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\nnoncomputable def CK : List (Prod Box (Prod Nat FTree)) := [\n",
+  "block": "\u0003\nkcheck ckD_\u0004 : FK1.DA.chunkRangeOKDH Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6.dom CK \u0005\ntheorem ck_\u0004 : Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.chunkRangeOKM Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 = true :=\n  FK1.DA.chunkRangeOKDH_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok ckD_\u0004\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "kills": true,
+  "merged": true
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanMerge\u0002_v1\nimport NSFanMergeKM_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK1.DagH\nimport NSFanMergeOK\u0002_v1\nimport NSFanMergeKM_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\nnoncomputable def KM : List (Prod Box Nat) := [\n",
+  "block": "kcheck kmD_\u0004 : FK1.DA.killAtDH Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart KM \u0004\ntheorem km_\u0004 : Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.killAtM Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 = true :=\n  FK1.DA.killAtDH_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok kmD_\u0004\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "merged": true
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanMerge\u0002_v1\nimport NSFanMergeKM_v1\nimport NSFanC8Defs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\nnoncomputable def KM : List (Prod Box Nat) := [\n",
+  "block": "kcheck km_\u0004 : Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.killAtM Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "merged": true
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanC8Defs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\ndef CK : List (Prod Box (Prod Nat FTree)) := [\n",
+  "block": "\u0003\nkcheck ck_\u0004 : chunkRangeOK6 Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 CK \u0005\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "kills": false,
+  "merged": false
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK1.DagEq\nimport NSFanMergeOK\u0002_v1\nimport NSFanMergeKM_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\ndef CK : List (Prod Box (Prod Nat FTree)) := [\n",
+  "block": "\u0003\nkcheck ckD_\u0004 : FK1.DA.chunkRangeOKD Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6.dom CK \u0005\ntheorem ck_\u0004 : chunkRangeOK6 Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 CK \u0005 = true :=\n  Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.chunkRangeOKM_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.mergeOK_ok\n    (FK1.DA.chunkRangeOKD_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok ckD_\u0004)\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "kills": false,
+  "merged": false
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK1.DagEq\nimport NSFanMergeOK\u0002_v1\nimport NSFanMergeKM_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\ndef KM : List (Prod Box Nat) := [\n",
+  "block": "kcheck kmD_\u0004 : FK1.DA.killAtD Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart KM \u0004\ntheorem km_\u0004 : killAt6 Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 KM \u0004 = true :=\n  Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.killAtM_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.mergeOK_ok\n    (FK1.DA.killAtD_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok kmD_\u0004)\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "merged": false
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK1.DagH\nimport NSFanMergeOK\u0002_v1\nimport NSFanMergeKM_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\ndef KM : List (Prod Box Nat) := [\n",
+  "block": "kcheck kmD_\u0004 : FK1.DA.killAtDH Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart KM \u0004\ntheorem km_\u0004 : killAt6 Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 KM \u0004 = true :=\n  Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.killAtM_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.mergeOK_ok\n    (FK1.DA.killAtDH_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok kmD_\u0004)\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "merged": false
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK1.DagH\nimport NSFanMergeOK\u0002_v1\nimport NSFanMergeKM_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\ndef CK : List (Prod Box (Prod Nat FTree)) := [\n",
+  "block": "\u0003\nkcheck ckD_\u0004 : FK1.DA.chunkRangeOKDH Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6.dom CK \u0005\ntheorem ck_\u0004 : chunkRangeOK6 Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 CK \u0005 = true :=\n  Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.chunkRangeOKM_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.mergeOK_ok\n    (FK1.DA.chunkRangeOKDH_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok ckD_\u0004)\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "kills": false,
+  "merged": false
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanC8Defs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\ndef KM : List (Prod Box Nat) := [\n",
+  "block": "kcheck km_\u0004 : killAt6 Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 KM \u0004\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "merged": false
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanMerge\u0002_v1\nimport NSFanC8Defs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\nnoncomputable def CK : List (Prod Box (Prod Nat FTree)) := [\n",
+  "block": "\u0003\nkcheck ck_\u0004 : Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.chunkRangeOKM Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "kills": true,
+  "merged": true
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanMerge\u0002_v1\nimport NSFanMergeKM_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK1.DagEq\nimport NSFanMergeOK\u0002_v1\nimport NSFanMergeKM_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\nnoncomputable def KM : List (Prod Box Nat) := [\n",
+  "block": "kcheck kmD_\u0004 : FK1.DA.killAtD Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart KM \u0004\ntheorem km_\u0004 : Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.killAtM Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 = true :=\n  FK1.DA.killAtD_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M KM \u0004 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok kmD_\u0004\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "merged": true
+ },
+ {
+  "before": "import NSFanMeta6\u0002_v1\nimport NSFanMerge\u0002_v1\nimport NSFanC8Defs_v1\nimport NSFanDagOK\u0002_v1\nimport FK1.DagEq\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nset_option Elab.async false\nset_option profiler true\nset_option profiler.threshold 1000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Fan\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\n\nnoncomputable def CK : List (Prod Box (Prod Nat FTree)) := [\n",
+  "block": "\u0003\nkcheck ckD_\u0004 : FK1.DA.chunkRangeOKD Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6.dom CK \u0005\ntheorem ck_\u0004 : Smale6AllMasses.CaseIpB2.NSO2.Fan.C8M.chunkRangeOKM Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 = true :=\n  FK1.DA.chunkRangeOKD_imp Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.chart Smale6AllMasses.CaseIpB2.NSO2.Fan.M6\u0002.D6 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.MG\u0002.M CK \u0005 Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.DG\u0002.dagOK_ok ckD_\u0004\n",
+  "end": "\nend Smale6AllMasses.CaseIpB2.NSO2.Fan.C8.\u0001\n",
+  "kills": true,
+  "merged": true
+ }
+]

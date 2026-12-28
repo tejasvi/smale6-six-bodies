@@ -1,0 +1,15 @@
+# files of the cone e3 that stand undivided, though they have more than six certificates in several trees
+H2CMXe3r4_c2121t30_c3_e3_s002
+H2CMXe3r4_c2121t30_c7_e3_s000
+H2CMXe3r4_c6067t32_c0_e3_s000
+H2CMXe3r4_c6067t33_c0_e3_s000
+H2CMXe3r4_c6068t30_c2_e3_s002
+H2CMXe3r4_c6068t32_c2_e3_s002
+H2CMXe3r4_c6121t31_c2_e3_s002
+H2CMXe3r4_c6121t33_c2_e3_s002
+H2CMXe3r4_c6168t30_c1_e3_s002
+H2CMXe3r4_c6168t32_c1_e3_s002
+H2CMXe3r4_c6253t30_c1_e3_s002
+H2CMXe3r4_c6253t31_c1_e3_s002
+H2CMXe3r4_c6253t32_c1_e3_s002
+H2CMXe3r4_c6299t30_c1_e3_s001

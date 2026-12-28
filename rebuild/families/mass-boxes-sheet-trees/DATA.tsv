@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/mass-boxes-sheet-trees`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv.zst	9545592	af46792886fc001a269abf3c204f6316056a8e7980454480ee19668cfbdd35ac	tables.10309.tar
+data/given.tar.zst	384788	d069a7633cac3810e4b1f3efd7dc3a8e057c776726bfa9f33065eee378fe872b	tables.10309.tar

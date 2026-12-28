@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/root-certificates-over-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/F51/roots.jsonl.xz	2812448	ae24c818aa9883c1c584c0ba3392d2ca7e2c1bf9e19663bf73e98dc2c9ffca56	tables.10309.tar
+data/FB1/roots.jsonl.xz	318684	11e209747e83588502050221047f2c2a6f87061c38423cf1eb5124d414e31068	tables.10309.tar

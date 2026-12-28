@@ -1,0 +1,2 @@
+PEGC\.L[A-Za-z0-9]*o[a-z]n[0-9]+	5932	cells-in-escape-coordinates	the certificates of cells that an F file imports: box, radii and the polynomials of the centre
+ENDCOV1E\..*	23081	packed-cells-on-fifteen-charts	the same for packed cells

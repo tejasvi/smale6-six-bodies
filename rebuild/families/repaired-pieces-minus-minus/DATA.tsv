@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/repaired-pieces-minus-minus`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/BLOW_PNa_v2.json	1035164	4af5f481d22943ba982ab2a4cd8848b74d3d66c1b36e8060f6cb70c57427de43	tables.10309.tar
+data/BLOW_PNa_v3.json	1089886	8711570de167d640040f6bf6cd141ae4a8c414d6e23f11c93203c576f63831fa	tables.10309.tar
+data/BLOW_PNa_v4.json	988059	27be384dd47ff48af7a96dd663b5e644029b354eb9ef78128477390f668cf183	tables.10309.tar
+data/INV23LX_PNa_v1.json	759234	4b1c59409d0010cda71c573aa3c43b195bfbdaf3c8643e998c491c0f356224fe	tables.10309.tar
+data/fit.txt	948513	a065577652c3b746af4d7389546db9a41067da439b91107bdaba67485b512727	tables.10309.tar
+data/gen_NR_MM_K.json	866062	e9f2fc4bcaabaeb42068606f4ea0103b3c21cea96de7b65773869d6fcce7e7a5	tables.10309.tar
+data/pieces.tsv	301388	1f0fd2e7fa6703f280d5f97660f3fdfbbfa43d9da3961c481fd034e20342c80d	tables.10309.tar

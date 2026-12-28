@@ -1,0 +1,4 @@
+NF2N\.S[0-9ox]+f[0-9]+\.R[0-9]+V1	13393	program	NF2O; SPSMGF.StageMGV3 (inputs 24 to 27)	--threads=1 -DElab.async=false, stored head changed	the facts of one family of tubes on one box, put together: every tube of the list R of the number file is certified, and the tubes are told apart by their keys
+NF2N\.S[0-9ox]+f[0-9]+\.R[0-9]+Ch0V1	13393	program	the file V1 of the same record	--threads=1 -DElab.async=false	the first ten tubes of the list R one by one: the kernel computes the test of a tube (chunkBC) and it answers yes
+NF2N\.S[0-9ox]+f[0-9]+\.R[0-9]+Ch1V1	13393	program	the file V1 of the same record	--threads=1 -DElab.async=false	the last two tubes of the list R, tested in the same way
+NF2N\.S[0-9ox]+f[0-9]+\.R[0-9]+Sep0V1	13393	program	the file V1 of the same record	--threads=1 -DElab.async=false	the keys of the twelve tubes of the list R: the kernel computes row by row that two of them do not meet (sepRB) and it answers yes

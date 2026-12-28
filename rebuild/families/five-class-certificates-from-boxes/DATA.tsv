@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/five-class-certificates-from-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/layers.txt.xz	811340	36c3b2318ee32002d1ff859fa586492c250b95d670db3cd68124c75122bd0252	tables.10309.tar
+data/others/R1PSub3E.Bands.xz	399412	1a431be8aa5c88ec82e575874dc9fb27fcc0acd8d139571115a48d6c234cef3c	tables.10309.tar
+data/others/R1R3WW2.W4.xz	2274528	240f7265f8f3c7e3124c789f5f3dc1dfa2274677d22f6536a8c747a652557cc9	tables.10309.tar

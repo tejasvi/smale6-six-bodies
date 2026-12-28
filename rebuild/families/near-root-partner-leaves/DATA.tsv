@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/near-root-partner-leaves`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/joins.tsv	9487715	f045f8541a7bbf9a969d367630bf7b18132273dd2a9e202343afcfc06a453a8d	tables.10309.tar
+data/leaves.tsv	4051497	98b70f09e387538d7037ae4d0c63a442f87fae1dda971ee6bbd5660fab93cd91	tables.10309.tar

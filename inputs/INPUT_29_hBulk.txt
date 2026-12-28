@@ -1,0 +1,156 @@
+INPUT 29
+not needed by the closing text of this release: the field `c146_k64lteqnc2`, for which it was made, follows from parts of the proofs of the inputs 30 and 31
+printed out of a compiled file of an earlier, longer version of the proof, which is not in the list of this release; the same is true of the module GBC146E1K64RedV1, from which definitions are printed below
+class 146 of the files, diagram 29 of Chang and Chen: the same with 1/16 < m3/m1
+
+STATEMENT, printed by Lean out of the compiled file:
+  GBC146E1.K64Red.RegBCaseOBulk
+
+OWN DEFINITIONS THAT IT USES: 21; NAMES FROM LEAN AND MATHLIB: 84
+
+## C146Outer64RegBCubic_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → (Fin 6 → ℂ) → ℂ
+   := fun m1 m2 m3 m5 Z1 Z2 Z3 W1 W2 W3 W5 P12 P13 P15 P23 P25 P35 v ↦
+  have dz2 := v 0;
+  have dz3 := v 1;
+  have dw1 := v 2;
+  have dw2 := v 3;
+  have dw3 := v 4;
+  have dw5 := v 5;
+  have pairTerm := fun Pij dZ dW dz dw ↦
+    have a := dz / dZ;
+    have b := dw / dW;
+    Pij * (a + b) * (5 * a ^ 2 - 2 * a * b + 5 * b ^ 2);
+  ↑m1 * ↑m2 * pairTerm P12 (Z1 - Z2) (W1 - W2) (-dz2) (dw1 - dw2) + ↑m1 * ↑m3 * pairTerm P13 (Z1 - Z3) (W1 - W3) (-dz3) (dw1 - dw3) +
+          ↑m1 * ↑m5 * pairTerm P15 Z1 (W1 - W5) 0 (dw1 - dw5) +
+        ↑m2 * ↑m3 * pairTerm P23 (Z2 - Z3) (W2 - W3) (dz2 - dz3) (dw2 - dw3) +
+      ↑m2 * ↑m5 * pairTerm P25 Z2 (W2 - W5) dz2 (dw2 - dw5) +
+    ↑m3 * ↑m5 * pairTerm P35 Z3 (W3 - W5) dz3 (dw3 - dw5)
+## C146Outer64RegBCubic_v1 | theorem | Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F._proof_1 : NeZero (5 + 1)
+## C146Outer64RegBCubic_v1 | theorem | Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F._proof_2 : (4 + 1).AtLeastTwo
+## C146Outer64RegBCubic_v1 | theorem | Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F._proof_3 : (1 + 1).AtLeastTwo
+## C146Outer64RegBDefs_v1 | inductive | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData : Type
+## C146Outer64RegBDefs_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData.Z1 : Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData → ℂ
+   := fun self ↦ self.19
+## C146Outer64RegBDefs_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData.Z2 : Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData → ℂ
+   := fun self ↦ self.20
+## C146Outer64RegBDefs_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData.Z3 : Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData → ℂ
+   := fun self ↦ self.21
+## C146Outer64RegBDefs_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData.m1 : Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData → ℝ
+   := fun self ↦ self.2
+## C146Outer64RegBDefs_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData.m2 : Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData → ℝ
+   := fun self ↦ self.3
+## C146Outer64RegBDefs_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData.m3 : Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData → ℝ
+   := fun self ↦ self.4
+## C146Outer64RegBDefs_v1 | constructor | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData.mk : (m0 m1 m2 m3 m4 m5 t e : ℝ) →
+  0 < m1 →
+    0 < m2 →
+      0 < m3 →
+        0 < m4 →
+          0 < m5 →
+            0 < t →
+              ¬t = 1 →
+                0 < e →
+                  m0 = t ^ 2 * m4 →
+                    m5 * (t ^ 2 + 1) ^ 2 = t ^ 3 * m4 →
+                      (Z1 Z2 Z3 W1 W2 W3 W0 W4 P12 P13 P15 P23 P25 P35 P01 P02 P03 P41 P42 P43 S : ℂ) →
+                        ¬S = 0 →
+                          W4 = -↑t ^ 2 * W0 →
+                            ↑m1 * Z1 + ↑m2 * Z2 + ↑m3 * Z3 = 0 →
+                              ↑m1 * W1 + ↑m2 * W2 + ↑m3 * W3 + S = 0 →
+                                ↑m1 * P15 ^ 3 * Z1 + ↑m2 * P25 ^ 3 * Z2 + ↑m3 * P35 ^ 3 * Z3 = 0 →
+                                  P12 ^ 2 * (Z1 - Z2) * (W1 - W2) = 1 →
+                                    P13 ^ 2 * (Z1 - Z3) * (W1 - W3) = 1 →
+                                      P23 ^ 2 * (Z2 - Z3) * (W2 - W3) = 1 →
+                                        P15 ^ 2 * Z1 * W1 = 1 →
+                                          P25 ^ 2 * Z2 * W2 = 1 →
+                                            P35 ^ 2 * Z3 * W3 = 1 →
+                                              Z1 = ↑m2 * P12 ^ 3 * (Z1 - Z2) + ↑m3 * P13 ^ 3 * (Z1 - Z3) + ↑m5 * P15 ^ 3 * Z1 →
+                                                Z2 = ↑m1 * P12 ^ 3 * (Z2 - Z1) + ↑m3 * P23 ^ 3 * (Z2 - Z3) + ↑m5 * P25 ^ 3 * Z2 →
+                                                  Z3 = ↑m1 * P13 ^ 3 * (Z3 - Z1) + ↑m2 * P23 ^ 3 * (Z3 - Z2) + ↑m5 * P35 ^ 3 * Z3 →
+                                                    W1 = ↑m2 * P12 ^ 3 * (W1 - W2) + ↑m3 * P13 ^ 3 * (W1 - W3) + ↑m5 * P15 ^ 3 * W1 →
+                                                      W2 = ↑m1 * P12 ^ 3 * (W2 - W1) + ↑m3 * P23 ^ 3 * (W2 - W3) + ↑m5 * P25 ^ 3 * W2 →
+                                                        W3 = ↑m1 * P13 ^ 3 * (W3 - W1) + ↑m2 * P23 ^ 3 * (W3 - W2) + ↑m5 * P35 ^ 3 * W3 →
+                                                          ↑e = ↑m1 * ↑m2 * P12 + ↑m1 * ↑m3 * P13 + ↑m2 * ↑m3 * P23 + ↑m5 * (↑m1 * P15 + ↑m2 * P25 + ↑m3 * P35) →
+                                                            ↑e = ↑m1 * Z1 * W1 + ↑m2 * Z2 * W2 + ↑m3 * Z3 * W3 →
+                                                              P01 ^ 2 * -Z1 * W0 = 1 →
+                                                                P02 ^ 2 * -Z2 * W0 = 1 →
+                                                                  P03 ^ 2 * -Z3 * W0 = 1 →
+                                                                    P41 ^ 2 * -Z1 * W4 = 1 →
+                                                                      P42 ^ 2 * -Z2 * W4 = 1 →
+                                                                        P43 ^ 2 * -Z3 * W4 = 1 →
+                                                                          ↑m0 * (↑m1 * P01 + ↑m2 * P02 + ↑m3 * P03) + ↑m4 * (↑m1 * P41 + ↑m2 * P42 + ↑m3 * P43) = 0 →
+                                                                            (m0 * m1 + m0 * m2 + m0 * m3 + m0 * m4 + m0 * m5 + m1 * m2 + m1 * m3 + m1 * m4 + m1 * m5 +
+                                                                                              m2 * m3 +
+                                                                                            m2 * m4 +
+                                                                                          m2 * m5 +
+                                                                                        m3 * m4 +
+                                                                                      m3 * m5 +
+                                                                                    m4 * m5) ^
+                                                                                  3 ≤
+                                                                                (m0 + m1 + m2 + m3 + m4 + m5) * e ^ 3 →
+                                                                              (∃ v,
+                                                                                  ¬v = 0 ∧
+                                                                                    (Smale6AllMasses.Open34Closures.ResClasses.c146J7Mat m1 m2 m3 m5 Z1 Z2 Z3 W1 W2 W3 0
+                                                                                              P12 P13 P15 P23 P25 P35).mulVec
+                                                                                          v =
+                                                                                        0 ∧
+                                                                                      Smale6AllMasses.Open34Closures.C146Outer64.c146Outer64D3F m1 m2 m3 m5 Z1 Z2 Z3 W1 W2
+                                                                                          W3 0 P12 P13 P15 P23 P25 P35 v =
+                                                                                        0) →
+                                                                                Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData
+## C146Outer64RegBDefs_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData.t : Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData → ℝ
+   := fun self ↦ self.7
+## C146Outer64RegBK3Exact_v1 | def | Smale6AllMasses.Open34Closures.C146Outer64.C146K3EtaProp : ℝ → ℂ → Prop
+   := fun t eta ↦ ‖eta‖ = 1 ∧ eta.re = (t ^ 6 - 1) / (t ^ 6 + 1) ∧ eta.im ^ 2 = (2 * t ^ 3 / (t ^ 6 + 1)) ^ 2 ∧ ¬eta.re = 0 ∧ ¬eta.im = 0 ∧ t ^ 3 + 1 / t ^ 3 = 2 / |eta.im|
+## C146Outer64RegBK3Exact_v1 | theorem | Smale6AllMasses.Open34Closures.C146Outer64.C146K3EtaProp._proof_1 : (1 + 1).AtLeastTwo
+## Cell146OnLocRankJ7_v1 | def | Smale6AllMasses.Open34Closures.ResClasses.c146J7Mat : ℝ → ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Matrix (Fin 7) (Fin 6) ℂ
+   := fun m1 m2 m3 m5 Z1 Z2 Z3 W1 W2 W3 W5 P12 P13 P15 P23 P25 P35 ↦
+  have c1 := ↑m1;
+  have c2 := ↑m2;
+  have c3 := ↑m3;
+  have c5 := ↑m5;
+  have a12 := P12 ^ 3;
+  have a13 := P13 ^ 3;
+  have a15 := P15 ^ 3;
+  have a23 := P23 ^ 3;
+  have a25 := P25 ^ 3;
+  have a35 := P35 ^ 3;
+  have bz12 := 3 * P12 ^ 5 * (Z1 - Z2) ^ 2;
+  have bz13 := 3 * P13 ^ 5 * (Z1 - Z3) ^ 2;
+  have bz15 := 3 * P15 ^ 5 * Z1 ^ 2;
+  have bz23 := 3 * P23 ^ 5 * (Z2 - Z3) ^ 2;
+  have bz25 := 3 * P25 ^ 5 * Z2 ^ 2;
+  have bz35 := 3 * P35 ^ 5 * Z3 ^ 2;
+  have bw12 := 3 * P12 ^ 5 * (W1 - W2) ^ 2;
+  have bw13 := 3 * P13 ^ 5 * (W1 - W3) ^ 2;
+  have bw23 := 3 * P23 ^ 5 * (W2 - W3) ^ 2;
+  have bw25 := 3 * P25 ^ 5 * (W2 - W5) ^ 2;
+  have bw35 := 3 * P35 ^ 5 * (W3 - W5) ^ 2;
+  !![c2 * a12, c3 * a13, -(c2 * bz12 + c3 * bz13 + c5 * bz15), c2 * bz12, c3 * bz13, c5 * bz15;
+    2 + c1 * a12 + c3 * a23 + c5 * a25, -(c3 * a23), -(c1 * bz12), c1 * bz12 + c3 * bz23 + c5 * bz25, -(c3 * bz23), -(c5 * bz25);
+    -(c2 * a23), 2 + c1 * a13 + c2 * a23 + c5 * a35, -(c1 * bz13), -(c2 * bz23), c1 * bz13 + c2 * bz23 + c5 * bz35, -(c5 * bz35);
+    c2 * a25, c3 * a35, c1 * bz15, c2 * bz25, c3 * bz35, -(c1 * bz15 + c2 * bz25 + c3 * bz35);
+    -(c2 * bw12), -(c3 * bw13), 2 + c2 * a12 + c3 * a13 + c5 * a15, -(c2 * a12), -(c3 * a13), -(c5 * a15);
+    c1 * bw12 + c3 * bw23 + c5 * bw25, -(c3 * bw23), -(c1 * a12), 2 + c1 * a12 + c3 * a23 + c5 * a25, -(c3 * a23), -(c5 * a25);
+    -(c2 * bw23), c1 * bw13 + c2 * bw23 + c5 * bw35, -(c1 * a13), -(c2 * a23), 2 + c1 * a13 + c2 * a23 + c5 * a35, -(c5 * a35)]
+## Cell146OnLocRankJ7_v1 | theorem | Smale6AllMasses.Open34Closures.ResClasses.c146J7Mat._proof_1 : (2 + 1).AtLeastTwo
+## Cell146OnLocRankJ7_v1 | theorem | Smale6AllMasses.Open34Closures.ResClasses.c146J7Mat._proof_2 : (1 + 1).AtLeastTwo
+## GBC146E1K64RedV1 | def | GBC146E1.K64Red.RegBCaseOBulk : Prop
+   := ∀ (H : Smale6AllMasses.Open34Closures.C146Outer64.C146Row64RegBLeadData) (caseId : ℕ) (eta z2 z3 : ℂ),
+  caseId = 1 ∨ caseId = 2 ∨ caseId = 3 →
+    1 < H.t →
+      H.m3 / H.m1 ≤ H.m2 / H.m1 →
+        Smale6AllMasses.Open34Closures.C146Outer64.C146K3EtaProp H.t eta →
+          0 < eta.re →
+            0 < eta.im →
+              z2 ^ 2 = H.Z1 / H.Z2 →
+                z3 ^ 2 = H.Z1 / H.Z3 →
+                  (if caseId.beq 1 = Bool.true then eta else 1) * ↑H.m1 + (if caseId.beq 2 = Bool.true then eta else 1) * ↑H.m2 * z2 +
+                        (if caseId.beq 3 = Bool.true then eta else 1) * ↑H.m3 * z3 =
+                      0 →
+                    1 / 10 < H.m2 / H.m1 → H.m2 / H.m1 ≤ 1 → 1 / 16 < H.m3 / H.m1 → False
+## GBC146E1K64RedV1 | theorem | GBC146E1.K64Red.RegBCaseOMid._proof_1 : (9 + 1).AtLeastTwo
+## GBC146E1K64RedV1 | theorem | GBC146E1.K64Red.RegBCaseOMid._proof_3 : (15 + 1).AtLeastTwo
+
+NAMES FROM LEAN AND MATHLIB: [Norm.norm, False, Real.instLE, Real, instHDiv, NonUnitalCommRing.toNonUnitalNonAssocCommRing, Equiv.instEquivLike, HMul.hMul, Real.lattice, Real.instZero, abs, Matrix, Complex.im, Real.instDivInvMonoid, Real.instSub, Matrix.of, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, Complex.instDivInvMonoid, Exists, Complex.instMul, Complex.instNorm, Fin.instOfNat, Equiv, HDiv.hDiv, Nat.beq, NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring, instDecidableEqBool, Pi.instZero, Real.instAddGroup, instOfNatNat, LE.le, Complex.instNatCast, Complex.instNonUnitalCommRing, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instAdd, Complex.re, Real.instOne, Real.instMonoid, Bool.true, instHAdd, And, instHSub, HPow.hPow, HAdd.hAdd, Nat, Real.instMul, NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing, LT.lt, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, Bool, One.toOfNat1, instAddNat, Zero.toOfNat0, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, NeZero, OfNat.ofNat, Fin, Matrix.mulVec, Eq, DFunLike.coe, Matrix.vecCons, instOfNatAtLeastTwo, Not, Complex.instOne, Monoid.toNPow, Complex.instNeg, Neg.neg, EquivLike.toFunLike, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Real.instNatCast, ite]
+MODULES THAT HOLD THESE DEFINITIONS: [GBC146E1K64RedV1, C146Outer64RegBDefs_v1, C146Outer64RegBK3Exact_v1, C146Outer64RegBCubic_v1, Cell146OnLocRankJ7_v1]

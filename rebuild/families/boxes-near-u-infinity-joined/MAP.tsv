@@ -1,0 +1,4 @@
+UG[01]{3}_[0-9]{5}(_s[0-9]{3})?	6956	program	NSTopFinalUinf_v8 (input 1), by way of UT# and UinfPTopN4	-DElab.async=false ?	one or more boxes near u = infinity, with six coordinates, hold no point of the D form with 1/2 < |omega| <= 1 but those of the region OutUP4, which other files treat (KillUP4): the pieces of the tree of the box, each settled in a module UK.., are put together
+UI[01]{3}_[0-9]{5}	583	program	NSTopFinalUinf_v8 (input 1), by way of UT# and UinfPTopN4	-DElab.async=false ?	the same for up to 40 small boxes, whose whole trees stand in the text
+UT[01]{3}_([0-9]{5}|S)	65	program	NSTopFinalUinf_v8 (input 1), by way of UinfPTopN4	-DElab.async=false ?	the same for a part of one of eight slabs, and for the whole slab (UT.._S)
+UinfPTopN4	1	program	NSTopFinalUinf_v8 (input 1)	-DElab.async=false ?	the eight slabs together: uinfP_slot : UinfPSlotHN4

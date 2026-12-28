@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-with-120-tubes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/records-0.zip	1624262	163144179d8bd23dba1ecfa44281bfa5e0569d3ef79c932785183e5cfa08c15a	tables.10309.tar
+data/records-1.zip	1897600344	1a110bc733540e9bfb76e869669c5addaba735dad7355961bccb36c18627bd9a	leaves-with-120-tubes.records-1.zip
+data/records-2.zip	1357894260	1c0aadb34bd90537c3a330bb8d321b34d6c5aba2c0ac4dbbb48f37ff9895fdfb	leaves-with-120-tubes.records-2.zip
+data/records-3.zip	1899140416	081ef7feda433f2011a695d4a7842d2c97875b9210b0e3eb671fc03ece9cd7c6	leaves-with-120-tubes.records-3.zip
+data/records-4.zip	852837792	a34c5a50f870d975c258456493d7a730640b9e68fe5bb9fc6a5e805109e03ef6	leaves-with-120-tubes.records-4.zip
+samples/SPSP2/D3PTMVCb0R1RecV1.lean	4156110	960a12cb6c87a53afce51306ba366118ad11bf1bf83ddbcf4bf8acb5a03ded1c	tables.10309.tar

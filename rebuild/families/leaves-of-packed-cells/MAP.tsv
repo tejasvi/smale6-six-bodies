@@ -1,0 +1,4 @@
+HpH2R\.[A-Za-z0-9]+\.S[0-9]+	450916	program	H2bP2FinalV1 in input 35	-DElab.async=false ?	up to 1,000 small boxes of a cell, each packed into one number: a tube about a zero of the equations; the kernel computes that their tests hold (theorem ok)
+HpH2R\.[A-Za-z0-9]+\.T[0-9][0-9A-Za-z_]*	248005	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	the trees of small boxes of some zeros of a cell: they fill the cell and fit together along their cuts, computed in the kernel
+HpH2R\.[A-Za-z0-9]+\.L	1809	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	the list of the packed files of a cell, and that all their tests hold
+HpH2R\.[A-Za-z0-9]+\.(?:C[0-9]+|Cell)	3402	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	finished cells as records MixCell: the box and the trees of all zeros that are followed over it

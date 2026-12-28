@@ -1,0 +1,1 @@
+{"name": "LWB0", "rows": "rows_LWB0x_v1.py", "imports": ["B3L.ChartLWB0V1", "B3L.CseLWB0P", "UEF.UnionV1"], "opens": "B3L", "mk": "B3L.mkLWB0", "H": [[29, 3, [1, 0, 0]], [512, 1, [0, -1, 1]], [111, 125, [-3, 1, 0]]], "facts": "B3L.CseLWB0.facts", "prog": "B3L.CseLWB0", "w": [[-2, 0, 0], [-6, -6, 0], [-26, -6, -4]], "d": 1, "kill": "none"}

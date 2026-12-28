@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/whole-box-cells-of-the-tail`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells-00.bin	1857898632	70bb1695e71b9c5818ef8d280906a3c1fd1b57107d09d14b36cab198723f09c3	whole-box-cells-of-the-tail.cells-00.bin
+data/matrices_a_10_6.txt.xz	2965808	3c95bfba4d5961035329f2fcecb5f4081f79c7d545bdeca8da5355de0614f08e	tables.10309.tar
+data/matrices_a_8_5.txt.xz	1006916	9b7d79511e5082464d016b6900bbc33ee7977243953e26b48679ff4d670f98b2	tables.10309.tar
+data/matrices_b_10_6.txt.xz	2931536	7afbfb68512a66b296479f983864e060eb1c03e6703c2628ecee50858a28119f	tables.10309.tar
+data/matrices_b_8_5.txt.xz	1011288	184496e1765bb555edd8de243758e140ea0b81b69a2717fce06844ba854b36fb	tables.10309.tar
+data/matrices_c_10_6.txt.xz	2981844	ebeef80317ab5385d0550da0cebec2ac340e50cf7a0d7b8365d0474fc6b6ed7f	tables.10309.tar
+data/matrices_c_8_5.txt.xz	991308	28d3a6179aaee9d317795081fdf2346b1e7ba3e622902c516007a8a13e6e9f26	tables.10309.tar
+data/modules-00.xz	607288	a793ec99d1205a830bbfc18ae3cd02e5843a07bd3ec6e553b6f4c67a4ec9fce2	tables.10309.tar
+samples/NPTLD/BND/MP7K30B0003L005947N1/C0_0.lean	1777221	23ee9ded8d9e51a6b6c71ed2dfe19617abc006eb85f0e57cc4943da59ed1812f	tables.10309.tar
+samples/NPTLD/BND/MP8K11B0022L002181abaFm/C0_0.lean	1989962	7ec7638ecde7b36197e45076b1411f826fe7d686359b9585da0f84fd29507511	tables.10309.tar

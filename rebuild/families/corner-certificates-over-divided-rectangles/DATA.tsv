@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/corner-certificates-over-divided-rectangles`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/CE_TREES_v1.json	308395	f546026f034477d8ff0c2c62d0d108a5ba9a73eed9274a8a2c18494700e058cc	tables.10309.tar
+data/files.tsv.zst	360835	4155d0bc89306977b0818ef6eccc5279e81129517a068707b16e780fb1f23acd	tables.10309.tar
+data/parents.tsv.zst	23830367	82abe433a7cd5aba7e143ec236811ba96932a60b500bc4aaf9037fcb5e75bf68	tables.10309.tar

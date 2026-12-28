@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-of-tiles-along-one-solution`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/roots.bin.zst	43519721	35403be8dc70fb0d1e3b122a23af28891679c7267ba91c1ee72159351809d62b	tables.10206.tar
+data/trees.jsonl.zst	1248812	0a46a94bbde2471ff99d8b2722b9e542187876ef6257a7295ca3e164e6fd53a0	tables.10206.tar
+samples/K03T8261/kE10002.lean	397043	3aff9bcc9cbc744dcd67ec8ccd261e98239682d79b882648289058c1281d1ee2	tables.10206.tar
+samples/K4T10267/PE3K0023.lean	416371	4ee6d2c233b00edb7f4afd65dbc5902b6669be1e584eada24d0591518101ec85	tables.10206.tar

@@ -1,0 +1,25 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pairs-of-solutions-that-meet-over-mass-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/blocks.xz	929728	c529d88b6f52b5a78f7ba6ea7c315f6077238dd0a4cce012aa9faf03647ea224	tables.10903.tar
+data/new_sums.tsv.xz	2740020	ab897ea8c7e48d057a30101343c6876daa170ede6df633111bd118b2680eb38e	tables.10903.tar
+data/radii/CZ2E1.xz	587348	b82f978296de560843ea0a9669e0c3ef88eb84d2b12d3f3e4794bd88a4a8011c	tables.10903.tar
+data/radii/CZ2E2.xz	2568536	d3b939c552b983896c7be27e3d3ecee6a2134a1d5cddb59dd9fc6dbd53f674f3	tables.10903.tar
+data/radii/CZ2E3.xz	2689616	f783118a6c9cf80d71a8e16bd4a5aeb618cf0c97a12b743e055c5bddc59cefd1	tables.10903.tar
+data/radii/CZ2E4.xz	1705224	99c19dc236673175fa61094cd6dd3c1830dff304fb6509981235d1f5288f5625	tables.10903.tar
+data/radii/CZ2F1.xz	1316260	92f80ab16c1929924ae766bab4ec5639b1d7812a6ba2c1d8f39fc2613e27e440	tables.10903.tar
+data/radii/CZ2F2.xz	2614720	7ea6b459d500fa2e0cc7a018d47fbb072dcd5f5e41369fe49249862b6c56f3a1	tables.10903.tar
+data/radii/CZ2F3.xz	3044300	ab7ebdb4aab76829cf3864064d8fb393eadbd3785f0172a02e7d50e3e3a1759a	tables.10903.tar
+data/radii/CZ2F4.xz	2541264	0d703848fae9eebc92a7982bca6a90b2b4d231d922c476eac70a562d9e699091	tables.10903.tar
+data/radii/CZ3E5.xz	870804	6ea4034bffa369a5b254168a24ae07f41020cf8fe71b98e76902b420fbf7a9db	tables.10903.tar
+data/radii/CZ3E6.xz	651376	bd37c75edde2fded042807e4c260b10713b540a78ee19d65515db9810916a2cb	tables.10903.tar
+data/radii/CZ3E7.xz	782108	1a68d488d6a28eee5d10f3eac4548cc95863341cea48b1ee9523248da462b215	tables.10903.tar
+data/radii/CZ3E8.xz	739080	437c84dc637c528e03fb870c49493dcf5e411bbbee28fde50fe6389e811a8da0	tables.10903.tar
+data/radii/CZ3F5.xz	1573132	60de890560e886eae413c8e46866c031319a5180e9d1389187bc951d435c06b3	tables.10903.tar
+data/radii/CZ3F6.xz	1233812	a5fa58ad1e0df1feb738656485beedfe4a0b0d7caf0d8b2453481357ff6ac9ef	tables.10903.tar
+data/radii/CZ3F7.xz	1303996	0b9e7d393b408b975c99cb0c3bface9ea3ad06a5f4819783c3bdf1e2aaf9e581	tables.10903.tar
+data/radii/CZ3F8.xz	925500	64932e2441e52c713ef6c6f411069abb678e45ea4fedc1e03e37c288a1fa5750	tables.10903.tar
+data/radii/CZ4E5h.xz	402196	3d592c89e71a1973446c4d68216039ca5d5d80453272acd7028665cdd7394c0d	tables.10903.tar
+data/radii/CZ4E7h.xz	333156	32cdb8878faa3f8fd6268b33b6067ecbe2a19548d06c3082fffb211a842cac11	tables.10903.tar
+data/radii/P1E.xz	480536	4c23e8e8dc225046cf0aa46956d98c6091feed1c2e113ececfec58db25724afa	tables.10903.tar
+data/radii/P1F.xz	662788	640792bd43644d4b52104a05eceb09bf7e5f01a9d16eeb66155c26acd98d89bf	tables.10903.tar
+data/seeds.xz	483100	469e2bb1cfc1b17a0ecb5713dbd74c5e9edd16425ef466ac49b13bee86b65532	tables.10903.tar

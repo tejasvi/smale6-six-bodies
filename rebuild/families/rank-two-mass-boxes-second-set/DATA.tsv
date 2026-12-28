@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/rank-two-mass-boxes-second-set`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/roots.tsv	360457	3c05af6bec3788a74c1bbbe8ec14be1e6ed65150b0306b9d2405801129a52643	tables.10309.tar
+data/sums.tsv.zst	10289696	15193ed0b7fc8712ad556f730742b9ea24dada72f74924cfe695b04835ccb147	tables.10309.tar
+program/search/asm/conv.s	496085	393773ae4b2fb4fd32e72e85c31c0d9a8285868d12709c4a82c59ebf7b3ef133	tables.10309.tar
+program/search/asm/prune.s	579820	0094a9eb0f2c0291951298ab11f199d16a85c819d6e738dcd4dd8ea9a6d66a2f	tables.10309.tar
+program/search/asm/v19.s	336542	3f95815b50ac9f940b0891eccc3cd1dae85606c4caca2c603aaeebaf35362e1d	tables.10309.tar
+program/search/asm/v20.s	420947	d9c6f896e23452c356622f8e30263bfb03706d5669d1edab43cce7fe68a4d77d	tables.10309.tar
+program/search/asm/v23.s	419885	60a69f6d810e1eed45bc5afc91d0cb830e9d31aa697c7c120d7e55ca31f303a4	tables.10309.tar
+program/search/asm/v24.s	431324	077dcfc2366e7c022b961bc8b161041ed7c90b0fa7247c94b32c57e28a504bdc	tables.10309.tar
+program/search/asm/v28.s	444917	242103676d7f534ab8e20edc9837b891a4a4a27cf6ddaf7193bb9446bd66fe75	tables.10309.tar
+program/search/asm/v29.s	490829	3d815cd5af015fd0a5a9b6f80c7c07630b1b8bb3e2ccd28a35b8f1bce39c00ed	tables.10309.tar

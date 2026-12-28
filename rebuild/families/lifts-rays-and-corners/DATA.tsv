@@ -1,0 +1,13 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/lifts-rays-and-corners`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/corners.book.zst	346313456	aa69fd64f9828279d72083222bccb20e8433255ad2b3c33c0d6b578ea477d895	tables.3401.tar
+data/index.tsv.zst	4566764	80b74ef04736f1c7946ab8c50969ee8ff2035dea38d7b6a894ae6f4dbb0aa97c	tables.3401.tar
+data/lift-box.book.zst	335480339	ab22cecd5685ad2264e8e3c0b55dcb838f5d42e4a02c192c809d71319a088bcb	tables.3401.tar
+data/lift-head.book.zst	16738582	13ac231ea13876e6013c8aa9de67d7f175f35a8f46c37b1835316ddbf4fcd82b	tables.3401.tar
+data/lift-pack.book.zst	769396796	745a5c4f5bdc4615a3bace42641900a9737ed7e72fda779893e1bfc53b947535	tables.3401.tar
+data/lift-rest.book.zst	545798	4f7a75002e5827b8fec0e1eab62b6859775f2e6bdbf940f14eda5770139c0e88	tables.3401.tar
+data/new_sums.tsv	3800219	5afc28cdafb7231626df28f738349ce03c69bab1392ae6f6b517b65abc3b9b72	tables.3401.tar
+data/others.book.zst	100918849	f03242a908c9ca3be4935178c7ccd63f64cff8b37c01a3d0fe445f7e5a35e34e	tables.3401.tar
+data/rays-1.book.zst	986635547	db99d245cfb51b2a353f593b332f6b6fb3f6404706acf7d7a3fac93a3ceafc87	tables.3501.tar
+data/rays-2.book.zst	546378591	461c0a27949e248bfb64c1fda37e0e758daf2b4157cc67d4946d8d20b7a7dc81	tables.3501.tar
+samples/REPOSL1/EP/M346/M3B0.lean	1699535	dd097c509b63310bb34503ad12bdffc00e6a26330ddd237eebd2a0db8526ac4d	tables.3401.tar

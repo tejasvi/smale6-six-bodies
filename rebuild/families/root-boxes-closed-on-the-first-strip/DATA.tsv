@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/root-boxes-closed-on-the-first-strip`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/B2FRLVT601L457G0S0E8C2502.lean	568832	91fb8e684f050ded02470380bd6ac64e34d288a70ca351dee4a765610d1c96a4	tables.10309.tar
+samples/B2FRLVT601L469G0S0E8C2502.lean	568848	beca0138bf8fae6801868ea3a34718e229c5e1a3fbe89f9cfc6fee573a5fbcff	tables.10309.tar

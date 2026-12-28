@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-with-groups-of-close-roots`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/T2C_C1XTm_xM11_tM19_h5_Final.lean	519966	e7f4f6af6f6735287e29b99560605743211e0d820a729fd30247f511ac066293	tables.10309.tar
+samples/T3C_C1XTm_xM13_tM25_h5_L10_D.lean	2124065	b6e7bdb9ad21c33877c81efda432500d1bf20e64101f58e9af1dfb626e8e89dd	tables.10309.tar

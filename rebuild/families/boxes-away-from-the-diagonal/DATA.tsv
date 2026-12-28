@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-away-from-the-diagonal`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tables-0000-1790.zip	1116845824	d57c48ab9169a803eb9ad982d47ca7162b284be172177879565bf63692c4e155	boxes-away-from-the-diagonal.tables-0000-1790.zip
+data/tables-1791-3285.zip	1449582088	c167e9625fbd45576cdffea0b54662ed900e3e66a250a9aac1dc151d1de8246d	boxes-away-from-the-diagonal.tables-1791-3285.zip
+data/tables-3286-4349.zip	1014919218	31dfde750283cfc2459e0d9c65aa5c24b93d208d40171f801e534024293c52f7	boxes-away-from-the-diagonal.tables-3286-4349.zip
+data/tables/1808.xz	930452	f74cb04cf383206a3008ef1e43ad760b09be6b0bda14923785180cf37f41b7e0	tables.10309.tar
+data/tables/1913.xz	815644	3dfd86393ee2b2cd343168f550fadd8d0c4bccb1fdf9629b1a389401ff001ff8	tables.10309.tar
+data/tables/2600.xz	3245484	f2bd29170a1778a13304a8ae84d37d9d36ba716285627ac4f4872037806d577b	tables.10309.tar

@@ -1,0 +1,4 @@
+# names	files	way	used by	options	what such a file says
+list:names/trees-alone-01.xz	40452	program	input 1, by way of NSTopBulkS11_C00, NSTopBulkS11_C01, NSTopBulkS11_C10 or NSTopBulkS11_C11 (one for each chart)	-DElab.async=false ?	the trees of a column of boxes, stored in long whole numbers, and the functions that read them
+list:names/trees-alone-with-a-warning-01.xz	131	program	input 1, by way of NSTopBulkS11_C00, NSTopBulkS11_C01, NSTopBulkS11_C10 or NSTopBulkS11_C11 (one for each chart)	-DElab.async=false ?; warning stored	the trees of a column of boxes, stored in long whole numbers, and the functions that read them
+list:names/statements-01.xz	40583	program	input 1, by way of NSTopBulkS11_C00, NSTopBulkS11_C01, NSTopBulkS11_C10 or NSTopBulkS11_C11 (one for each chart)	-DElab.async=false ?; warning stored	no point outside the regions lies in any box of the column: RootOK .. qc (bulkRootBox .. or rootBoxM ..)

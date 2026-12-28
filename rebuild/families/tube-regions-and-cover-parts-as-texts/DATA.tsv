@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tube-regions-and-cover-parts-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+tube-regions-and-cover-parts_00.table.tsv.zst	2513151	1dad319e25bf5ca049471b9dda3dec1617f7af339531e4f5e614123ab3e40bd9	tables.10309.tar

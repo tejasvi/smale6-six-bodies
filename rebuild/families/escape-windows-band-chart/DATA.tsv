@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/escape-windows-band-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tsv.zst	1111221	07cd892e75eac12419ffd559de420ce9fbe79128c48e36462e4ccdc627dbee34	tables.10309.tar
+data/records.tsv.zst	371083	b720347a433c94740fdfd2b295dfed018f5391c3906c1e57be967b1b56a62c6b	tables.10309.tar
+data/windows.tsv.zst	246851	59ba23df8677785b963028228bbb3416eabfa17e9bef9a598142ccf923d67ddf	tables.10309.tar
+program/cover/window_cover.py	92732	11cfc246026fd1242dbe313032bb95d505e61da9a1eb73822611a8669e683937	tables.10309.tar
+samples/RBCLEBW/Q03813/U4V8/E/Data.lean	331977	632ff55905ae8cc60dd5e8d48cab489cd105c3363fdca1a8825cac27bc1eca8a	tables.10309.tar
+samples/RBCLEBW/Q03813/U4V8/E/Hok2.lean	121041	1ac941a72ceeceaff2d247bf0d7ff4f3f93d93243e43dc6e69bf2c8419c82e56	tables.10309.tar
+samples/RBCLEBW/Q03813/U4V8/S1.lean	527048	20ca299bd3f3b1e736d2fb70fb13d25cff71dc51a8b766f8268053a5bf1a75ac	tables.10309.tar

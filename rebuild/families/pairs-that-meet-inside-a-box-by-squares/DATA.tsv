@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pairs-that-meet-inside-a-box-by-squares`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv	1121183	84645520da240dd512503103f71753e1a57e63ce4c2324008e3f12f880157335	tables.10309.tar
+data/index.tsv	624137	41fe8f45252d15bc59f58110c5b82a2438f78897084c0e934d82f00d3dff6f85	tables.10309.tar
+data/numbers.tsv.xz	15297088	d87d6c981b5efd3a62e89b89530dbc8d6a0ee90f6b527ee28ec12b1e94333f3d	tables.10309.tar
+samples/NPPRS/MpFpFW18161820Q86088708G1475615040all4245s0T4.lean	913545	9518f05ae6b00c824572721e2651e6bc4f78c0b13643a729510345189bb7b8d9	tables.10309.tar

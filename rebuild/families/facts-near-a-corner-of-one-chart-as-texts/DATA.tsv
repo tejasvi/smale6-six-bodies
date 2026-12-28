@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/facts-near-a-corner-of-one-chart-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+table.tsv.zst	1947318	e3e8d92934263ce6a0629c3b346f8bde46295acc65e84d3b494f712328ed49c6	tables.10309.tar

@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/seams-of-a-fold-between-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/seams.tsv.zst	13840428	714615a148082af31bcd2630a91079cf2ebe5cebfce44f57b89615784b683fd7	tables.10903.tar
+data/texts.tar.zst	28709549	f66bd1370346118ab2392a80ee68147ada1c2c33dfa50e829efcf4dd1fe82e2a	tables.10903.tar
+samples/C143MCH1W3/SM/DS1DSH1B576.lean	355026	0650274d2196bea77ab09e55ed2f81cc77b7edd9523f2939045f285e1cb7ea67	tables.10903.tar
+samples/C143MCH1W3/SM/DS1S1H2BB113.lean	826824	8aed4aa3065ee71b691ea2250afe7fa83cd9932d0d9ed3580f304147238e6bf2	tables.10903.tar
+samples/C143MCH1W3/SM/DS1S1V27CB110.lean	353580	790045e380754d11d620fa5342f62cf7f9ee73721d748e84b5645ac4657791b4	tables.10903.tar
+samples/C143MCH1W3/SM/DS1S2K18AB076.lean	812215	a7bc54f087732768851b5b5a3687844ef7cda57e7e27c9635fe0a2a2cb722965	tables.10903.tar
+samples/C143MCH1W3/SM/DS1S2V17QB018.lean	356720	9e9aa59d6a6b0c9ec80a15b75c5f53aba74acaf4d5884629ad8e6fa414e70cf5	tables.10903.tar
+samples/C143MCH1W3/SM/DS1S2V18TB056.lean	715665	dc707c97226896b7c62ce6ee2dd6cc3ba67f60906202cba16cee6c2dc9eff1e8	tables.10903.tar
+samples/C143MCHS1/SM/DS1S1B1B006.lean	330650	ae47f8617a1c86021d57eeb02c2bd8d7f0e39561d860124e62aee7bf656fb10f	tables.10903.tar

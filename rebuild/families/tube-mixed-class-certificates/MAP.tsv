@@ -1,0 +1,9 @@
+# names	files	way	used by	options	what such a file says
+EP1G1\.MRII3\.MRII3_[0-9]+_(11|1w|w1|ww|ww2)	97729	program	D3ASM1.LastThmR23 (input 33)	--threads=1 -DElab.async=false	one box in the parameters (q, w, p) and one choice of cube roots of unity: exact tests evaluated by the kernel: every record encloses one solution of the leading equations in its chart, the records of a family are pairwise disjoint, and the polynomial gE is not zero on any of them
+EP1G1\.MRII4\.MRII4_[0-9]+_(11|1w|w1|ww|ww2)	14300	program	D3ASM1.LastThmR23 (input 33)	--threads=1 -DElab.async=false	the same in the parameters (q, p, alpha), for |K| at most 2
+EP1G1\.WD\.W[A-Z0-9]+_[0-9]+_(11|1w|w1|ww|ww2)	6860	program	D3ASM1.LastThmR23 (input 33)	--threads=1 -DElab.async=false	the same for the whole count of the solutions over a box in (q, w, p)
+EP1G1\.MixD\.G1[A-Z]_[0-9]+_(11|1w|w1|ww|ww2)	4760	program	D3ASM1.LastThmR23 (input 33)	--threads=1 -DElab.async=false	the same for masses (c, alpha c, eta alpha c) with c = s^3, a box in (s, alpha, eta)
+EP1G1\.MRI\.MRI1_[0-9]+_(11|1w|w1|ww|ww2)	3370	program	D3ASM1.LastThmR23 (input 33)	--threads=1 -DElab.async=false	the same for the first region, a box in (q, p, alpha)
+list:names/box-lemmas.zst	14401	texts	D3ASM1.LastThmR23 (input 33)	--threads=1 -DElab.async=false	joins the certificates of a box: so many different solutions over the whole box, none with gE zero, each with one of the properties that the cover needs
+list:names/covers-and-joins.zst	433	texts	D3ASM1.LastThmR23 (input 33)	--threads=1 -DElab.async=false	the boxes cover the region: every point of the chart lies in one of them or is outside of the region; and the theorems that put the charts together
+list:names/certificates-in-other-charts.zst	326	texts	D3ASM1.LastThmR23 (input 33)	--threads=1 -DElab.async=false	the same kind of certificate in three further charts (written by other programs)

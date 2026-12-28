@@ -1,0 +1,25 @@
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+open Smale6AllMasses.CaseIpB2.NSVG25
+open Smale6AllMasses.CaseIpB2.NSTop
+
+def OK (B : Box) (A : Nat) : Prop :=
+  forall (Reg : NSDFormPoint -> Prop) (hReg : forall q : NSDFormPoint, G25Hand q -> Reg q), forall e, Nat.testBit A e = true -> KillOKG25 Reg B
+
+theorem ok_of (B : Box) (A : Nat) (t : NSTree) (L : List (Prod Box Nat))
+    (hc : tcK B A t = (true, L)) (hL : forall x, x ∈ L -> OK x.1 x.2) : OK B A :=
+  fun Reg hReg => Smale6AllMasses.CaseIpB2.NSVG25.BoxH.treeCheckH_sound Reg hReg 0 B A t L hc (fun x hx => hL x hx Reg hReg)
+
+{{all checks}}
+
+theorem root_{{name}} (Reg : NSDFormPoint -> Prop) (hReg : forall q : NSDFormPoint, G25Hand q -> Reg q) :
+    KillOKG25 Reg (boxK 0) :=
+  have ok_c0 : OK (boxK 0) (aK 0) := Smale6AllMasses.CaseIpB2.NSO2.SlabK.all_ok tcK boxK aK treeK kidsK NCH OK ok_of allK 0 (by decide)
+  ok_c0 Reg hReg 0 (by decide)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.root_{{name}}

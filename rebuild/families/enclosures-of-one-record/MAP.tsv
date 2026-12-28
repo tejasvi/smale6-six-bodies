@@ -1,0 +1,4 @@
+CCWA\.ccS(001s\.M[0-9]+(b|p[0-9]+)|L1\.M[0-9]+)	266	texts	files CCEB.Glue... and F2RWC..., in input 3	-DElab.async=false ?	on one small box of parameters, cut into 120 or 128 leaves, the results of certain steps of a fixed program lie in the enclosures of a table (theorems s1_<i>), checked in the kernel
+F2RS1\.[A-Z0-9]+\.M[0-9]+	3615	texts	files CCEB.Glue... and F2RWC..., in input 3	-DElab.async=false ?	the same with another fixed program and enclosures over 2^80 (Stage1SoundT4); most records have 5 leaves
+F2WA\.(V4C|WD1Q)\.M[0-9]+	22	texts	files CCEB.Glue... and F2RWC..., in input 3	-DElab.async=false ?	the same as in the first line for two small batches of records, 4 to 43 leaves
+CCZ3\.z[0-9]+[ab]\.M[0-9a-z]+	515	texts	files CCEB.Glue... and F2RWC..., in input 3	-DElab.async=false ?	the same as in the first line with a third fixed program, for records with the first parameter between 1.00 and 1.40

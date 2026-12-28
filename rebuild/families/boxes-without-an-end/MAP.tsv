@@ -1,0 +1,3 @@
+DJPCK\.[A-Za-z0-9]+\.R[0-9]+	1752	program	CoreTopFinalV41	-j 1 -DElab.async=false	the numbers of one record: eight complex functions on a box of three parameters, as polynomials with a radius
+DJPCK\.[A-Za-z0-9]+\.R[0-9]+\.U[0-9]+	23785	program	CoreTopFinalV41	-j 1 -DElab.async=false	pieces of the boxes of a record on which the two end equations do not hold together, by a mass test or a leaf in exact integers
+DJPCK\.[A-Za-z0-9]+\.R[0-9]+\.J	1752	program	CoreTopFinalV41	-j 1 -DElab.async=false	the pieces put together: no end on every whole box of the record (theorems h0, h1, ..)

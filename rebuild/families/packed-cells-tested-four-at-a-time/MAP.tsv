@@ -1,0 +1,5 @@
+R1CP\.C[0-9]+\.S[0-9]+	8500	program	HAL1.FaceALFinalV1 in input 35	--threads=1	up to 300 small boxes of a cell, each packed into one whole number: on every one the kernel computes the test of a tube about one zero of the equations (tileOk) and it answers yes
+R1CP\.C[0-9]+\.T[0-9]+	3548	texts	HAL1.FaceALFinalV1 in input 35	--threads=1	the trees of small boxes of some zeros of a cell: they fill the cell and fit together along their cuts, computed in the kernel (ptreeOk)
+R1CP\.C[0-9]+\.L	1077	texts	HAL1.FaceALFinalV1 in input 35	--threads=1	the list of the packed files of a cell, and that all their tests hold (ShardsOk, theorem hS)
+R1CP\.C[0-9]+\.Cell	1077	texts	HAL1.FaceALFinalV1 in input 35	--threads=1	a finished cell as a record MixCell: the box and the trees of all zeros that are followed over it
+R1CP\.ChunkV1	1	texts	HAL1.FaceALFinalV1 in input 35	--threads=1	the lemma that joins the tests of several small boxes that were computed in one step (all_chunkK)

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-in-the-corner-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.tsv	504404	7fe5de39cc581f43e4e8465bb6f794162f14ce2780695a8dc002212e817f0866	tables.10309.tar
+data/starts.tsv.zst	26226892	ab65b3b22a13a3af4e7a01b5c6443aa83d90573b4ffc9ef2b2278df5a3649b3b	tables.10309.tar

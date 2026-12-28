@@ -1,0 +1,10 @@
+#!/bin/bash
+# test.sh: builds everything in a new folder and asks two small modules and all planted ones; needs Lean 4.35.0 (lean, leanc, nanoda_bin in PATH), python3, g++ (or LOOKUP=<the built helper>). Takes about a minute. Last line: THE TEST IS AS EXPECTED
+set -u; H=$(cd "$(dirname "$0")" && pwd); W=${1:-$H/try}; mkdir -p "$W/bin" "$W/ex" || exit 1; cd "$W" || exit 1; ulimit -s unlimited; export LC_ALL=C.UTF-8 LEAN_BACKTRACE=0; cp "$H/SliceLogic.lean" "$H/planted.lean" "$H/example/ExampleBase.lean" "$H/example/Example.lean" .
+echo "1 the writer"; lean -c bin/SliceLogic.c SliceLogic.lean && leanc -O3 -DNDEBUG -rdynamic -o bin/slice_logic bin/SliceLogic.c || exit 2
+echo "2 the helper"; if [ -n "${LOOKUP:-}" ]; then cp "$LOOKUP" bin/lookup; else g++ -O2 -std=c++17 -pthread -o bin/lookup "$H/lookup.cpp"; fi || exit 3
+echo "3 the planted modules"; lean --run planted.lean planted || exit 4
+echo "4 the example"; export LEAN_PATH=$W/ex LEAN_SYSROOT=$(lean --print-prefix); for m in ExampleBase Example; do lean -o ex/$m.olean $m.lean || exit 5; done
+for m in ExampleBase Example; do printf '%s\t%s\n' $m "$W/ex/$m.olean"; done > list.tsv; for m in K1 K2; do printf '%s\t%s\n' $m "$W/planted/$m.olean"; done >> list.tsv; : > below.tsv
+export SLICE=$W/bin/slice_logic ASKD=$W/bin/lookup BASE=Init; for f in cut whole; do o=; [ $f = whole ] && o=--whole; echo "5 form $f"; python3 "$H/slices_through_nanoda.py" work_$f list.tsv below.tsv planted out_$f.tsv --procs=1 --group=1 --sha $o > log_$f.txt 2>&1; echo "  $(grep '^# modules' out_$f.tsv | cut -c1-260)"; done
+for f in cut whole; do grep -v '^#' out_$f.tsv | awk -F'\t' -v f=$f '{x=""; if(match($12,/unknown constant [^,]*/))x=substr($12,RSTART,RLENGTH); print f"\t"$1"\t"$4"\t"$9"\t"$11"\t"x}'; echo "$f	planted modules not as they must	$(grep '^# modules' out_$f.tsv | sed 's/.*not as they must in \([0-9]*\).*/\1/')"; done > got.tsv; cat got.tsv; cmp -s got.tsv "$H/expected.tsv" && echo "THE TEST IS AS EXPECTED" || { echo "THE TEST IS NOT AS EXPECTED"; diff got.tsv "$H/expected.tsv"; exit 6; }

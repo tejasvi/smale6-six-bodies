@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/window-kills-of-records`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv	2816511	7b5fc67470b7897c5afa2f20f8323554e867f172cdf3ebcb6a17a62bcd1bca03	tables.7701.tar
+data/records/N19.jsonl.zst	1277312	9a18592fb4a174d8e0ef3da142e0fcc6f118b18846f29846ab26b96bcf1fee0d	tables.7701.tar
+data/records/Q1A.jsonl.zst	1776396	7d2ee632315e6b849b38df67dc7d996d7a560101b345b7a1487b16313c1c60c7	tables.7701.tar
+data/records/Q1B.jsonl.zst	1851759	18fb66c482acbcdf18e93e7c8a9b531d02fb0e4b2a549f8afad3026c08ab97a1	tables.7701.tar
+data/records/Q1C.jsonl.zst	1733826	18776d2dbe1992f957d0f0941b8b017336c88120ed7bc743b8e168ed9f62864b	tables.7701.tar
+data/records/R6N.jsonl.zst	439917	bad2e7b5d9dd72c4144196579cb64ee658e2e82aa5eb204f7b5f8eb3261d5b79	tables.7701.tar
+samples/MUPOS1/EP/N19/M1587.lean	2011305	531a12146fb21a6c95141fd9561a6eed5b8aef3074fdf3b6a132acb077b00286	tables.7701.tar
+samples/MUPOS1/EP/Q1A/M3679.lean	2036022	b1392e1e68b8dffa222537ce89527cde18ab3e4a61b2b4925be5508530bee0b7	tables.7701.tar
+texts.sha256.tsv	1592756	e846704a672d9c73aa2a2fa261ab453ae7b6e868b2e93342c5fbcbde7a5686ce	tables.7701.tar

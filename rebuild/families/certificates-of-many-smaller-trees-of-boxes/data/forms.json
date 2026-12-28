@@ -1,0 +1,716 @@
+[
+ {
+  "before": "import NSHTRTreeUVOmr2w3m3_v20\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TUVOm.R2W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeUVOpr2w3m3_v20\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TUVOp.R2W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeXOmr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TXOm.R2W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeXOpr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TXOp.R2W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeXZmr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TXZm.R2W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeXZpr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TXZp.R2W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeOmr1w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TOm.R1W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeOpr1w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TOp.R1W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeZmr1w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TZm.R1W3M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHCBTreeBmr2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.CB.TBm.R2\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHCBTreeBmr1_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.CB.TBm.R1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHCBTreeBpr2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.CB.TBp.R2\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHCBTreeBpr1_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.CB.TBp.R1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHCBTreeCmr2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.CB.TCm.R2\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHCBTreeCpr2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.CB.TCp.R2\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkZTmTF_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkZTmTF\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkZTpTF_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkZTpTF\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkX12SZTmF_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkX12SZTmF\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkX12SZTpF_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkX12SZTpF\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTMmr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTMmr2w3m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTMpr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTMpr2w3m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTMmr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTMmr2w1m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTMpr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTMpr2w1m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTOmr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTOmr2w3m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTOpr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTOpr2w3m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTOmr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTOmr2w1m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTOpr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTOpr2w1m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTZmr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTZmr2w3m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTZpr2w3m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTZpr2w3m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTZmr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTZmr2w1m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2ChkH5HTZpr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkH5HTZpr2w1m3V1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeXOmr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TXOm.R2W1M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeXZmr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TXZm.R2W1M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTRTreeYVOmr2w1m3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.Q.TYVOm.R2W1M3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeOmr1_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TOm.R1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeOmr2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TOm.R2\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeOpr1_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TOp.R1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeOpr2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TOp.R2\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeZ5mr1_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TZ5m.R1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeZ5mr2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TZ5m.R2\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeZ5mr2M13_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TZ5m.R2M13\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeZ5pr1_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TZ5p.R1\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeZ5pr2_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TZ5p.R2\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHTUTreeZ5pr2M13_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.HT.U.TZ5p.R2M13\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FCT0Chk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSWV.PCT0.Chk5\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FCT1Chk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSWV.PCT1.Chk5\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FCT2Chk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSWV.PCT2.Chk5\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0YCT0XChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSWV.W0YCT0X.Chk5\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FCT1X12ORChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSWV.W0FCT1X12OR.Chk5\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FCT2X12ORChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.TreeG\nopen Smale6AllMasses.CaseIpB2.NSWV.W0FCT2X12OR.Chk5\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box6 := (Box6.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box6.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FQ1X12ORChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSWV.W0FQ1X12OR.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2W0FQ2X12ORChk_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSWV.W0FQ2X12OR.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := kdecide%\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import W8CMTreeAmU4_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.W8CM.TAmU4\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import W8CMTreeApU4_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.W8CM.TApU4\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHCBTreeZIBZm_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkZIBZmz8m0iV7\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSHCBTreeZIBZp_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ChkZIBZpz8m0iV7\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSZINsqZm12_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ZIN.Zm12\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSZINsqZp12_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ZIN.Zp12\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import W8CXTreeAmU3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.W8CX.TAmU3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import W8CXTreeApU3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.W8CX.TApU3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import W8CXTreeBZmT3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.W8CX.TBZm3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import W8CXTreeBZpT3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.W8CX.TBZp3\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import W8CXNsqZmK3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ZIN.Zm12\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import W8CXNsqZpK3_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.ZIN.Zp12\n\n",
+  "piece": "def box_c\u0001 : Box := (Box.mk \u0002)\ndef tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XAstd0xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XAstd0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XAstd0xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XAstd0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XAstd1xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XAstd1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XAstd1xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XAstd1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XBstd0xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XBstd0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XBstd0xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XBstd0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XWstd0xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XWstd0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XWstd0xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XWstd0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XWstd1xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XWstd1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XWstd1xChk_v2\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XWstd1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XAqhW0xChk_v5\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XAqhW0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XAqhW1xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XAqhW1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XAqhW2xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XAqhW2x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XBqhW0xChk_v5\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XBqhW0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XBqhW1xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XBqhW1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XBqhW2xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XBqhW2x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XCiqhW0xChk_v5\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XCiqhW0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XCiqhW1xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XCiqhW1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XCiqhW2xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XCiqhW2x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XCoqhW0xChk_v5\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XCoqhW0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XCoqhW1xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XCoqhW1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XCoqhW2xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XCoqhW2x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XWqhW0xChk_v5\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XWqhW0x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XWqhW1xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XWqhW1x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import NSO2XWd2XWqhW2xChk_v4\nimport NSO2PackDefs_v1\nimport KDecide_v3\n\nset_option maxHeartbeats 0\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.X12W0b.XWd2XWqhW2x.Chk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\nkdecide_theorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005])\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YRZ13pChk_v1\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YRZ13pChk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YCM13mChk_v2\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YCM13mChk2\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YCM13pChk_v2\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YCM13pChk2\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YCC13mChk_v2\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YCC13mChk2\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YCC13pChk_v2\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YCC13pChk2\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YCZ13mChk_v2\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YCZ13mChk2\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YCZ13pChk_v2\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YCZ13pChk2\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YJM13pNChk_v1\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YJM13pNChk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YJM13pPChk_v1\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YJM13pPChk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YJC13pNChk_v1\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YJC13pNChk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YJC13pPChk_v1\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YJC13pPChk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YJZ13pNChk_v1\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YJZ13pNChk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ },
+ {
+  "before": "import P3YJZ13pPChk_v1\nimport NSO2PackDefs_v1\n\nset_option autoImplicit false\nset_option maxRecDepth 100000\nset_option Elab.async false\nset_option maxHeartbeats 0\n\nnamespace Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n\nopen Smale6AllMasses.CaseIpB2.NSO2.Tree\nopen Smale6AllMasses.CaseIpB2.NSO2.P3YC.YJZ13pPChk\n\n",
+  "piece": "noncomputable def box_c\u0001 : Box := (Box.mk \u0002)\nnoncomputable def tree_c\u0001 : NSTree := \u0003\ntheorem cert_c\u0001 : treeCheck 0 box_c\u0001 \u0004 tree_c\u0001 = (true, [\u0005]) := by decide +kernel\n\n",
+  "tree": "unpackT",
+  "mk": "Box.mk",
+  "after": "end Smale6AllMasses.CaseIpB2.NSO2.Cert.@\n"
+ }
+]

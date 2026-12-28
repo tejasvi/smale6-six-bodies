@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/squares-near-a-zero-weight`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/sums.tsv	2754335	a0f3c7477190ec9130c54f151a7d21cc9e9b20c159eb44cee35a67d26a12bfe8	tables.9604.tar
+samples/C41T_PM_uP55_vP27_h6_q11_q01_q00_q10_q01_q01_q10_D2.lean	2136787	07290fac6bf4b7c72325d28b1f24f635388521ece2b674b21acbe18e1f22f5b2	tables.9604.tar

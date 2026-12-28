@@ -1,0 +1,4 @@
+HSHP\.C[0-9]+\.S[0-9]+	9997	program	HSHP.<cell>.L, the list of all tiles of the cell	--threads=1	up to 300 tiles; a tile is a small box in the two parameters with a cubic polynomial model of one solution of the seven equations over it, an approximate inverse and radii, all whole numbers; the kernel computes the test tileOk on every tile and it answers yes (theorem ok)
+HSHP\.C[0-9]+\.T[0-9]+	6751	program	HSHP.<cell>.Cell	--threads=1	the trees that cut the box of the cell into tiles, one for each solution: the tiles fill the box and fit together along common sides (theorems named <tree>_ok, test ptreeOk)
+HSHP\.C[0-9]+\.L	1126	program	HSHP.<cell>.T<k> and Cell	--threads=1	all tiles of the cell as one list, with the answer of all their tests
+HSHP\.C[0-9]+\.Cell	1126	program	HAL1.FaceALFinalV1 (input 35)	--threads=1	the cell as one object: its box in the two parameters and the sheets of solutions over it, one tree each

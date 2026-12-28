@@ -1,0 +1,21 @@
+NPCRB1\..+	15217	program	NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-j 1 -DElab.async=false	one box of masses near the neck and one root, in fifteen files: the numbers of its tubes and the answers of the tests on them, the cover of the box by regions, the box closed (BoxRoot2Q)
+N3BUKBP\..+	14565	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-j 1 -DElab.async=false	the kernel computes the tests of tubes in the charts X and V over parts of a box (ulb_ok, trans_ok, crossings with the tubes that stand before them), and they answer yes
+N3BUKB\..+	4721	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	653 of them hold tubes in the charts X and V over parts of a box and the kernel computes their tests, which answer yes; the others join the files N3BUKBP of a box
+N3BUKBXP\..+	18	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	the same tests as in N3BUKBP for further parts
+N3BUKBX\..+	6	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	joins the files N3BUKBXP of a box
+N3BMaskMergeP\..+	12451	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-j 1 -DElab.async=false	some regions of a box closed: every one of the 120 solutions lies in a tube of a record, the records are put together
+N3BMaskMergeB\..+	836	program	NPSOWN1.NPSClosedV1 and others (inputs 24 to 27)	-DElab.async=false	regions of a box closed, in one file
+N3BMaskMergeXP\..+	270	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	some regions of a box closed
+N3BPdlB\..+	3918	program	NPSOWN1.NPSClosedV1 and NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-j 1 -DElab.async=false	the kernel computes the test pdlRecOK of tubes in the chart (P, V, C12, C13, G) over parts of a box and their crossings with the other tubes of the box, and they answer yes
+N3BPdlBP\..+	6535	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	the same test for some parts of a box, and the test crossPHLany: tubes of this file lie apart from tubes of other files over the same part
+N3BPdlBXP\..+	11573	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	the same tests for further parts of a box
+N3BPdlBX\..+	260	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	joins the files N3BPdlBXP of a box
+N3BPdlXA\..+	19	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	the test crossPHLany: tubes of N3BPdlB lie apart from tubes of other files over the same part
+N3BMergeB\..+	2471	program	NPSOWN1.NPSClosedV1 and NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-j 1 -DElab.async=false	the regions of one box closed out of its records
+N3BOwnMW\..+	3368	program	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false	regions of one box closed (pieceM), each out of the tubes of several files: every solution lies in one of the tubes, and each tube is excluded
+N3BOwnPD\..+	2890	program	N3BOwnMW and N3BOwnMS (inputs 24 to 27)	-DElab.async=false	the kernel computes the test pdlRecOK of tubes in the chart (P, V, C12, C13, G) over parts of a box, and it answers yes
+N3BChildAB\..+	183	program	NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-j 1 -DElab.async=false	the kernel computes the test crecOK of further tubes in the first chart over parts of a box, and it answers yes
+N3BChildAXB\..+	183	program	NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-DElab.async=false	the tubes of N3BChildAB lie apart from the other tubes over the same part (crossPHLany)
+N3BChildBQ\..+	71	program	NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-DElab.async=false	tubes in the first chart over parts of a box near A = -1 with their tests, which the kernel computes and which answer yes
+N3BV4QP\..+	72	program	NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-j 1 -DElab.async=false	the same tests for tubes in the chart V, boxes near A = -1
+N3BRecsQ\..+	72	program	NPCOWN1.FILL.StageNPCV13 (inputs 24 to 27)	-j 1 -DElab.async=false	the record of one box and one root near A = -1, root equations in the second form: tubes of the root and of the solutions, pairwise distinct

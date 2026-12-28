@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/files-with-tiles-of-many-families`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+CHANGED.tsv	422387	735f5ded1cb0dbff3c7d2ee2cb08e5ac5107f4996776380d60b3951908e97530	tables.9702.tar
+data/blocks.xz	122438092	d675b7eec28bdce3293375ced8c9a1dd3a324c7f9556542e05794fb2ba35e786	tables.9702.tar
+data/sums.tsv.xz	708472	bc4fd73d95bb4811be7f990cdb50b17c9c5e5b37f82806d20b4f1326aca1883e	tables.9702.tar

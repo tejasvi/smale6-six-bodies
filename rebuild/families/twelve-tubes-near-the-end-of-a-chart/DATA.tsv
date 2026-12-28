@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/twelve-tubes-near-the-end-of-a-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv	1172614	0a353248be94e4980240af2b4000e9459331ba9ba680d9a5485fcea174c0c8bb	tables.10309.tar
+data/cells.tsv	2255942	c5da8f8f9cdb2771f364de0c4a74f6f8ecfb27757778601a78523020e051f44c	tables.10309.tar
+data/one_cell_as_texts.tar.zst	8278106	91752ebfa09120a2190b48fc83e02fca7bedcefe4a97dc6ca7a4392e89cc45c3	tables.10309.tar
+samples/MmInt1/EndData_m08m18_1_qmp2s.lean	361565	ea5feece8b6e09933ba9a0479a981ad6b9ef17de9a84fc764db8c804778296ee	tables.10309.tar
+samples/MmInt1/EndData_p03m02_2_w1.lean	363341	7c181e91a77350193550d65c7d1df72f86d3e532b658eda96801b2b394733a56	tables.10309.tar
+samples/MmInt1/EndData_p15m09_1_qpm2g.lean	360680	c77e58e52a3851bce013199ae9ba43d20e2c11aee05035094730c2904df166a4	tables.10309.tar

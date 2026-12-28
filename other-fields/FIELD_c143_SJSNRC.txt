@@ -1,0 +1,146 @@
+FIELD c143_SJSNRC OF ResidualAllMassesV18N
+definition E1C143.C143P1SJSharpNRC
+module C143CStar_eqline1_v1
+diagram 66 of Chang and Chen: cell 19: a solution that no symmetry makes real is not degenerate if it satisfies the relation of order one with m5 = m6 and 11 (m1 + m2 + m3) < 5 m4
+
+KIND of the first, printed by Lean out of the compiled file; its value stands below among the definitions:
+  Prop
+
+OWN DEFINITIONS THAT IT USES: 37; NAMES FROM LEAN AND MATHLIB: 48
+
+## C143CStar_eqline1_v1 | def | E1C143.C143P1SJSharpNRC : Prop
+   := ∀ (m1 m2 m3 m5 : ℝ),
+  0 < m1 →
+    0 < m2 →
+      0 < m3 →
+        0 < m5 →
+          11 * (m1 + m2 + m3) < 5 * m5 →
+            ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5),
+              ¬E1C143.CStarReal D →
+                ∀ (q1 q2 q3 t1 t2 t3 : ℂ),
+                  q1 ^ 2 * D.w1 = 1 →
+                    q2 ^ 2 * D.w2 = 1 →
+                      q3 ^ 2 * D.w3 = 1 →
+                        t1 = 1 ∨ t1 = -1 →
+                          t2 = 1 ∨ t2 = -1 →
+                            t3 = 1 ∨ t3 = -1 → (↑m1 * q1 + ↑m2 * q2 + ↑m3 * q3) ^ 2 + (↑m1 * t1 * q1 + ↑m2 * t2 * q2 + ↑m3 * t3 * q3) ^ 2 = 0 → E1C143.InnerJac11Nondeg D
+## C143CStar_eqline1_v1 | theorem | E1C143.C143P1SJSharpNRC._proof_1 : (10 + 1).AtLeastTwo
+## C143CStar_eqline1_v1 | theorem | E1C143.C143P1SJSharpNRC._proof_2 : (4 + 1).AtLeastTwo
+## C143CStar_eqline1_v1 | def | E1C143.CStarReal : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → Prop
+   := fun {m1 m2 m3 m5} D ↦ ∃ γ, ∃ (hγ : γ ≠ 0), E1C143.CeqReal (E1C143.cstar γ hγ D)
+## C143CStar_eqline1_v1 | def | E1C143.cstar : {m1 m2 m3 m5 : ℝ} → (γ : ℂ) → γ ≠ 0 → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5
+   := fun {m1 m2 m3 m5} γ hγ D ↦
+  { z1 := D.z1 / γ ^ 3, z2 := D.z2 / γ ^ 3, z3 := D.z3 / γ ^ 3, w1 := γ * D.w1, w2 := γ * D.w2, w3 := γ * D.w3, d12 := γ * D.d12, d13 := γ * D.d13, d23 := γ * D.d23,
+    d15 := γ * D.d15, d25 := γ * D.d25, d35 := γ * D.d35, hd12 := ⋯, hd13 := ⋯, hd23 := ⋯, hd15 := ⋯, hd25 := ⋯, hd35 := ⋯, hcw := ⋯, hfW1 := ⋯, hfW2 := ⋯, hfW3 := ⋯,
+    hfW5 := ⋯, hfZ1 := ⋯, hfZ2 := ⋯, hfZ3 := ⋯ }
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_1 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ),
+  γ ≠ 0 → ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5), (γ * D.d12) ^ 2 * (D.z1 / γ ^ 3 - D.z2 / γ ^ 3) * (γ * D.w1 - γ * D.w2) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_10 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ) (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5),
+  ↑m1 * (γ * D.d13) ^ 3 * (γ * D.w3 - γ * D.w1) + ↑m2 * (γ * D.d23) ^ 3 * (γ * D.w3 - γ * D.w2) + ↑m5 * (γ * D.d35) ^ 3 * (γ * D.w3) = 0
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_11 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ) (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5),
+  ↑m1 * (γ * D.d15) ^ 3 * (γ * D.w1) + ↑m2 * (γ * D.d25) ^ 3 * (γ * D.w2) + ↑m3 * (γ * D.d35) ^ 3 * (γ * D.w3) = 0
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_12 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ),
+  γ ≠ 0 →
+    ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5),
+      ↑m2 * (γ * D.d12) ^ 3 * (D.z1 / γ ^ 3 - D.z2 / γ ^ 3) + ↑m3 * (γ * D.d13) ^ 3 * (D.z1 / γ ^ 3 - D.z3 / γ ^ 3) + ↑m5 * (γ * D.d15) ^ 3 * (D.z1 / γ ^ 3) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_13 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ),
+  γ ≠ 0 →
+    ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5),
+      ↑m1 * (γ * D.d12) ^ 3 * (D.z2 / γ ^ 3 - D.z1 / γ ^ 3) + ↑m3 * (γ * D.d23) ^ 3 * (D.z2 / γ ^ 3 - D.z3 / γ ^ 3) + ↑m5 * (γ * D.d25) ^ 3 * (D.z2 / γ ^ 3) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_14 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ),
+  γ ≠ 0 →
+    ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5),
+      ↑m1 * (γ * D.d13) ^ 3 * (D.z3 / γ ^ 3 - D.z1 / γ ^ 3) + ↑m2 * (γ * D.d23) ^ 3 * (D.z3 / γ ^ 3 - D.z2 / γ ^ 3) + ↑m5 * (γ * D.d35) ^ 3 * (D.z3 / γ ^ 3) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_2 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ),
+  γ ≠ 0 → ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5), (γ * D.d13) ^ 2 * (D.z1 / γ ^ 3 - D.z3 / γ ^ 3) * (γ * D.w1 - γ * D.w3) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_3 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ),
+  γ ≠ 0 → ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5), (γ * D.d23) ^ 2 * (D.z2 / γ ^ 3 - D.z3 / γ ^ 3) * (γ * D.w2 - γ * D.w3) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_4 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ), γ ≠ 0 → ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5), (γ * D.d15) ^ 2 * (D.z1 / γ ^ 3) * (γ * D.w1) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_5 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ), γ ≠ 0 → ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5), (γ * D.d25) ^ 2 * (D.z2 / γ ^ 3) * (γ * D.w2) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_6 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ), γ ≠ 0 → ∀ (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5), (γ * D.d35) ^ 2 * (D.z3 / γ ^ 3) * (γ * D.w3) = 1
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_7 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ) (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5), ↑m1 * (γ * D.w1) + ↑m2 * (γ * D.w2) + ↑m3 * (γ * D.w3) = 0
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_8 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ) (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5),
+  ↑m2 * (γ * D.d12) ^ 3 * (γ * D.w1 - γ * D.w2) + ↑m3 * (γ * D.d13) ^ 3 * (γ * D.w1 - γ * D.w3) + ↑m5 * (γ * D.d15) ^ 3 * (γ * D.w1) = 0
+## C143CStar_eqline1_v1 | theorem | E1C143.cstar._proof_9 : ∀ {m1 m2 m3 m5 : ℝ} (γ : ℂ) (D : Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5),
+  ↑m1 * (γ * D.d12) ^ 3 * (γ * D.w2 - γ * D.w1) + ↑m3 * (γ * D.d23) ^ 3 * (γ * D.w2 - γ * D.w3) + ↑m5 * (γ * D.d25) ^ 3 * (γ * D.w2) = 0
+## C143Gate6_eqline1_v1 | def | E1C143.CeqReal : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → Prop
+   := fun {m1 m2 m3 m5} D ↦
+  D.z1.im = 0 ∧
+    D.z2.im = 0 ∧ D.z3.im = 0 ∧ D.w1.im = 0 ∧ D.w2.im = 0 ∧ D.w3.im = 0 ∧ D.d12.im = 0 ∧ D.d13.im = 0 ∧ D.d23.im = 0 ∧ D.d15.im = 0 ∧ D.d25.im = 0 ∧ D.d35.im = 0
+## C143Gate_eqline1_v1 | def | E1C143.InnerJac11Nondeg : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → Prop
+   := fun {m1 m2 m3 m5} D ↦
+  ∀ (ez1 ez2 ez3 ew2 ew3 ed12 ed13 ed23 ed15 ed25 ed35 : ℂ),
+    2 * D.d12 * (D.z1 - D.z2) * (D.w1 - D.w2) * ed12 + D.d12 ^ 2 * (D.w1 - D.w2) * (ez1 - ez2) + D.d12 ^ 2 * (D.z1 - D.z2) * -ew2 = 0 →
+      2 * D.d13 * (D.z1 - D.z3) * (D.w1 - D.w3) * ed13 + D.d13 ^ 2 * (D.w1 - D.w3) * (ez1 - ez3) + D.d13 ^ 2 * (D.z1 - D.z3) * -ew3 = 0 →
+        2 * D.d23 * (D.z2 - D.z3) * (D.w2 - D.w3) * ed23 + D.d23 ^ 2 * (D.w2 - D.w3) * (ez2 - ez3) + D.d23 ^ 2 * (D.z2 - D.z3) * (ew2 - ew3) = 0 →
+          2 * D.d15 * D.z1 * D.w1 * ed15 + D.d15 ^ 2 * D.w1 * ez1 = 0 →
+            2 * D.d25 * D.z2 * D.w2 * ed25 + D.d25 ^ 2 * D.w2 * ez2 + D.d25 ^ 2 * D.z2 * ew2 = 0 →
+              2 * D.d35 * D.z3 * D.w3 * ed35 + D.d35 ^ 2 * D.w3 * ez3 + D.d35 ^ 2 * D.z3 * ew3 = 0 →
+                ↑m2 * ew2 + ↑m3 * ew3 = 0 →
+                  ↑m2 * (3 * D.d12 ^ 2 * (D.w1 - D.w2) * ed12 + D.d12 ^ 3 * -ew2) + ↑m3 * (3 * D.d13 ^ 2 * (D.w1 - D.w3) * ed13 + D.d13 ^ 3 * -ew3) +
+                        ↑m5 * (3 * D.d15 ^ 2 * D.w1 * ed15) =
+                      0 →
+                    ↑m1 * (3 * D.d12 ^ 2 * (D.w2 - D.w1) * ed12 + D.d12 ^ 3 * ew2) + ↑m3 * (3 * D.d23 ^ 2 * (D.w2 - D.w3) * ed23 + D.d23 ^ 3 * (ew2 - ew3)) +
+                          ↑m5 * (3 * D.d25 ^ 2 * D.w2 * ed25 + D.d25 ^ 3 * ew2) =
+                        0 →
+                      ↑m1 * (3 * D.d13 ^ 2 * (D.w3 - D.w1) * ed13 + D.d13 ^ 3 * ew3) + ↑m2 * (3 * D.d23 ^ 2 * (D.w3 - D.w2) * ed23 + D.d23 ^ 3 * (ew3 - ew2)) +
+                            ↑m5 * (3 * D.d35 ^ 2 * D.w3 * ed35 + D.d35 ^ 3 * ew3) =
+                          0 →
+                        ↑m2 * (3 * D.d12 ^ 2 * (D.z1 - D.z2) * ed12 + D.d12 ^ 3 * (ez1 - ez2)) + ↑m3 * (3 * D.d13 ^ 2 * (D.z1 - D.z3) * ed13 + D.d13 ^ 3 * (ez1 - ez3)) +
+                              ↑m5 * (3 * D.d15 ^ 2 * D.z1 * ed15 + D.d15 ^ 3 * ez1) =
+                            0 →
+                          ↑m1 * (3 * D.d12 ^ 2 * (D.z2 - D.z1) * ed12 + D.d12 ^ 3 * (ez2 - ez1)) +
+                                  ↑m3 * (3 * D.d23 ^ 2 * (D.z2 - D.z3) * ed23 + D.d23 ^ 3 * (ez2 - ez3)) +
+                                ↑m5 * (3 * D.d25 ^ 2 * D.z2 * ed25 + D.d25 ^ 3 * ez2) =
+                              0 →
+                            ↑m1 * (3 * D.d13 ^ 2 * (D.z3 - D.z1) * ed13 + D.d13 ^ 3 * (ez3 - ez1)) +
+                                    ↑m2 * (3 * D.d23 ^ 2 * (D.z3 - D.z2) * ed23 + D.d23 ^ 3 * (ez3 - ez2)) +
+                                  ↑m5 * (3 * D.d35 ^ 2 * D.z3 * ed35 + D.d35 ^ 3 * ez3) =
+                                0 →
+                              ez1 = 0 ∧ ez2 = 0 ∧ ez3 = 0 ∧ ew2 = 0 ∧ ew3 = 0 ∧ ed12 = 0 ∧ ed13 = 0 ∧ ed23 = 0 ∧ ed15 = 0 ∧ ed25 = 0 ∧ ed35 = 0
+## C143Gate_eqline1_v1 | theorem | E1C143.InnerJac11Nondeg._proof_1 : (1 + 1).AtLeastTwo
+## C143Gate_eqline1_v1 | theorem | E1C143.InnerJac11Nondeg._proof_2 : (2 + 1).AtLeastTwo
+## CellO34T2R40Orb3CeqAlg_v1 | inductive | Smale6AllMasses.Open34Closures.R40.CeqInhomData : ℝ → ℝ → ℝ → ℝ → Type
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.d12 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.7
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.d13 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.8
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.d15 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.10
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.d23 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.9
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.d25 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.11
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.d35 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.12
+## CellO34T2R40Orb3CeqAlg_v1 | constructor | Smale6AllMasses.Open34Closures.R40.CeqInhomData.mk : {m1 m2 m3 m5 : ℝ} →
+  (z1 z2 z3 w1 w2 w3 d12 d13 d23 d15 d25 d35 : ℂ) →
+    d12 ^ 2 * (z1 - z2) * (w1 - w2) = 1 →
+      d13 ^ 2 * (z1 - z3) * (w1 - w3) = 1 →
+        d23 ^ 2 * (z2 - z3) * (w2 - w3) = 1 →
+          d15 ^ 2 * z1 * w1 = 1 →
+            d25 ^ 2 * z2 * w2 = 1 →
+              d35 ^ 2 * z3 * w3 = 1 →
+                ↑m1 * w1 + ↑m2 * w2 + ↑m3 * w3 = 0 →
+                  ↑m2 * d12 ^ 3 * (w1 - w2) + ↑m3 * d13 ^ 3 * (w1 - w3) + ↑m5 * d15 ^ 3 * w1 = 0 →
+                    ↑m1 * d12 ^ 3 * (w2 - w1) + ↑m3 * d23 ^ 3 * (w2 - w3) + ↑m5 * d25 ^ 3 * w2 = 0 →
+                      ↑m1 * d13 ^ 3 * (w3 - w1) + ↑m2 * d23 ^ 3 * (w3 - w2) + ↑m5 * d35 ^ 3 * w3 = 0 →
+                        ↑m1 * d15 ^ 3 * w1 + ↑m2 * d25 ^ 3 * w2 + ↑m3 * d35 ^ 3 * w3 = 0 →
+                          ↑m2 * d12 ^ 3 * (z1 - z2) + ↑m3 * d13 ^ 3 * (z1 - z3) + ↑m5 * d15 ^ 3 * z1 = 1 →
+                            ↑m1 * d12 ^ 3 * (z2 - z1) + ↑m3 * d23 ^ 3 * (z2 - z3) + ↑m5 * d25 ^ 3 * z2 = 1 →
+                              ↑m1 * d13 ^ 3 * (z3 - z1) + ↑m2 * d23 ^ 3 * (z3 - z2) + ↑m5 * d35 ^ 3 * z3 = 1 → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.w1 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.4
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.w2 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.5
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.w3 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.6
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.z1 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.1
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.z2 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.2
+## CellO34T2R40Orb3CeqAlg_v1 | def | Smale6AllMasses.Open34Closures.R40.CeqInhomData.z3 : {m1 m2 m3 m5 : ℝ} → Smale6AllMasses.Open34Closures.R40.CeqInhomData m1 m2 m3 m5 → ℂ
+   := fun m1 m2 m3 m5 self ↦ self.3
+
+NAMES FROM LEAN AND MATHLIB: [Real, instHDiv, HMul.hMul, Real.instZero, Complex.im, HSub.hSub, Complex.instZero, Real.instLT, Complex.instDivInvMonoid, Exists, Complex.instMul, HDiv.hDiv, Ne, instOfNatNat, Complex.instNatCast, Complex.ofReal, NPow.toPow, Real.instAdd, instHAdd, And, instHSub, HPow.hPow, HAdd.hAdd, Nat, Real.instMul, LT.lt, Semiring.toMonoid, DivInvMonoid.toDiv, One.toOfNat1, instAddNat, Zero.toOfNat0, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, OfNat.ofNat, Eq, instOfNatAtLeastTwo, Not, Complex.instOne, Monoid.toNPow, Complex.instNeg, Neg.neg, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Real.instNatCast]
+MODULES THAT HOLD THESE DEFINITIONS: [C143Gate6_eqline1_v1, CellO34T2R40Orb3CeqAlg_v1, C143Gate_eqline1_v1, C143CStar_eqline1_v1]

@@ -1,0 +1,8 @@
+NPGPML\.(?:PM|MP)m[rf]B[0-9m][0-9omx]*r[12]RecV1	23562	near-root-leaves-own-boxes	the line RU of the record of a leaf: the tube of the first unknown (centre streams and radii)	list:names/needs-own-boxes.tsv.zst
+NPGPML\.PM(?!m[rf]B)[A-Za-z0-9]*?[BX][0-9m][0-9omx]*r1RecV1	26912	near-pair-leaves	the same line of the records of these leaves	list:names/needs-pm-root-1.tsv.zst
+NPGPML\.MP(?!m[rf]B)[A-Za-z0-9]*?[BX][0-9m][0-9omx]*r2RecV1	16382	near-pair-leaves	the same line of the records of these leaves	list:names/needs-mp-root-2.tsv.zst
+NPGPML\.MPn[A-Za-z0-9]*?[BX][0-9m][0-9omx]*r1RecV1	24488	near-pair-leaves	the same line of the records of these leaves	list:names/needs-mp-root-1-n.tsv.zst
+NPGPML\.MP(?!n|m[rf]B)[A-Za-z0-9]*?[BX][0-9m][0-9omx]*r1RecV1	41333	near-pair-leaves	the same line of the records of these leaves	list:names/needs-mp-root-1.tsv.zst
+NPGPML\.PMn[crw][A-Za-z0-9]*?[BX][0-9m][0-9omx]*r2RecV1	29508	near-pair-leaves	the same line of the records of these leaves	list:names/needs-pm-root-2-ncrw.tsv.zst
+NPGPML\.PMn(?![crw])[A-Za-z0-9]*?[BX][0-9m][0-9omx]*r2RecV1	14723	near-pair-leaves	the same line of the records of these leaves	list:names/needs-pm-root-2-n.tsv.zst
+NPGPML\.PM(?!n|m[rf]B)[A-Za-z0-9]*?[BX][0-9m][0-9omx]*r2RecV1	51154	near-pair-leaves	the same line of the records of these leaves	list:names/needs-pm-root-2.tsv.zst

@@ -1,0 +1,40 @@
+/- {{name}}: {{roots}} trees of cuts in {{n}} portions (at most {{most}} leaves each), {{checks}} checks, {{leaves}} tree leaves.
+   The numbers of the trees and the functions that read them. -/
+import NSO2ChkX12OmF_v1
+import NSO2PackDefs_v2
+import HLQPackBox_v1
+import NSO2SlabK_v1
+import KDecide_v3
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSO2.ChkX12OmF
+
+def tslab : Nat := 0x{{tslab}}
+def bslab : Nat := 0x{{bslab}}
+def oslab : Nat := 0x{{oslab}}
+def aslab : Nat := 0x{{aslab}}
+def kslab : Nat := 0x{{kslab}}
+def koslab : Nat := 0x{{koslab}}
+def NCH : Nat := {{n}}
+
+def offK (k : Nat) : Nat := (oslab >>> (32 * k)) % 4294967296
+def aK (k : Nat) : Nat := (aslab >>> (8 * k)) % 256
+def boxK (k : Nat) : Box := boxOf bslab k
+def treeK (k : Nat) : NSTree := unpackT2 (tslab >>> (4 * offK k))
+def kidsK (k : Nat) : List Nat :=
+  let st := (koslab >>> (32 * k)) % 4294967296
+  let cnt := (kslab >>> (32 * st)) % 4294967296
+  (List.range cnt).map (fun i => (kslab >>> (32 * (st + 1 + i))) % 4294967296)
+noncomputable def tcK (B : Box) (A : Nat) (t : NSTree) : Prod Bool (List (Prod Box Nat)) := Smale6AllMasses.CaseIpB2.NSO2.ChkX12OmF.treeCheck 0 B A t
+noncomputable def okAt (k : Nat) : Bool := Smale6AllMasses.CaseIpB2.NSO2.SlabK.okAtG tcK boxK aK treeK kidsK NCH k
+
+{{lines}}
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}

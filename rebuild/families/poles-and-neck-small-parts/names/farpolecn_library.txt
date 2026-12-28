@@ -1,0 +1,9 @@
+FarPoleC2.Frame.RowsV1
+FarPoleC2.Hole.W1.RecsV1
+FarPoleC2.Hole.W1c.RecsV1
+FarPoleC2.Kit.JuncV1
+FarPoleC2.Kit.RecV1
+FarPoleC2.Param.LMBoxV1
+FarPoleC2.TSem.LMFcV1
+FarPoleC2.TSem.LMInstV1
+FarPoleC2.TSem.LMRowsV1

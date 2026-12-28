@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-light-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/blocks.tsv.zst	3607840	55b33b5f6e70244321780434beb92e3c987ee2445f05de57046b47b804b5eec8	tables.10309.tar
+data/certificates/GCPL/Qm38_4_31_900s86_p002_p1.lean	391003	cf63e6b56a43bd35fca56726c56fdacb894f9661277de87618e3bf09220c861f	tables.10309.tar
+names/certificates-read.txt.zst	327109	7735188fa9e0840020e8b52fe15075bde16169ea1a567465bc31e45aa30a583e	tables.10309.tar
+samples/E1FLD/DQ40_42_29_1314.lean	316208	bda88a8f2f7d6db69ca0e23e2b948e706d58ef938c0c9bb2b05ee238117fc5ca	tables.10309.tar
+samples/E1FLD/DQm38_4_31_1086.lean	316953	30392235f850120bd6af6d3be658606af61507760179aaee103b9fa2bcf2af08	tables.10309.tar

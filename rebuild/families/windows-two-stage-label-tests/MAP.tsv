@@ -1,0 +1,6 @@
+RHOES(H2?)?\.CLFB\.P[0-9_L]+_[GWF][0-9]+X	79134	texts	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	the integers that the second stage of one window reads: the rows of its first stage and the boxes of its leaves
+RHOES(H2?)?\.CLFB\.P[0-9_L]+_[GWF][0-9]+C[0-9]+	143279	texts	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	the test of the second stage, computed by the kernel on some boxes of one window: it answers yes (theorems chk_i_j)
+RHOES(H2?)?\.CLFB?\.P[0-9_L]+_[GWF][0-9]+D	82347	texts	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	one window: its box, the tree of the first stage, the results of the first stage and the tests that they are right
+RHOES(H2?)?\.CLFB?\.P[0-9_L]+_([GWF][0-9]+|WB|WSJ\.WM)	82351	texts	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	theorem kill: the window, over every base region with positive last coordinate, satisfies RestBoxKillAll for its labels
+RHOES\.CLF\.P[0-9_L]+_[GWF][0-9]+M[0-9]+_[0-9]+	16763	texts	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	an older form of the second stage: the test on some boxes of one window
+RHOE(S|SH|SH2|SB|T)?\.(?!CLFB?\.P).*	17411	texts	DTSBW.EdgeF1LastV13F (input 3)	-DElab.async=false ?	windows put together to lines and strips of the region (theorems of the form RestBoxKillAll for larger sets), and the small library of these files

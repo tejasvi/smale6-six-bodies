@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/order-four-records-from-starting-points`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/NPAMMF2/KTBN1W84R27/P0008Q0/B0.lean	1723028	0c35f92c77fa08da1121b7eb108fe9c6b1c62bb589e5ff26f9b028e78936b268	tables.10309.tar

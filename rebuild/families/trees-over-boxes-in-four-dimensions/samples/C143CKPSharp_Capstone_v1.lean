@@ -1,0 +1,104 @@
+import C143CKPSharp_Stitch0D_v3
+import C143CKPSharp_G000_R0A1B_v3
+import C143CKPSharp_G001_R0A1B_v3
+import C143CKPSharp_G002_R0A1B_v3
+import C143CKPSharp_G003_R0A2_v3
+import C143CKPSharp_G004_R0A2_v3
+import C143CKPSharp_G005_R0A2_v3
+import C143CKPSharp_G006_R0A2_v3
+import C143CKPSharp_G007_R0A2_v3
+import C143CKPSharp_G008_R0A2_v3
+import C143CKPSharp_G009_R0A2_v3
+import C143CKPSharp_G010_R0A2_v3
+import C143CKPSharp_G011_R0A2_v3
+import C143CKPSharp_G012_R0A2_v3
+import C143CKPSharp_G013_R0A2_v3
+import C143CKPSharp_G014_R0A3H_v3
+import C143CKPSharp_G015_R0A3H_v3
+import C143CKPSharp_G016_R0A3H_v3
+import C143CKPSharp_G017_R0A3H_v3
+import C143CKPSharp_G018_R0A3L_v3
+import C143CKPSharp_G019_R0A3L_v3
+import C143CKPSharp_G020_R0A3L_v3
+import C143CKPSharp_G021_R0A4H_v3
+import C143CKPSharp_G022_R0A4H_v3
+import C143CKPSharp_G023_R0A4L_v3
+import C143CKPSharp_G024_R0B1_v3
+import C143CKPSharp_G025_R0B2_v3
+import C143CKPSharp_G026_R0C1_v3
+import C143CKPSharp_G027_R0C2_v3
+import C143CKPSharp_G028_R0D1_v3
+import C143CKPSharp_G029_R0D2_v3
+import C143CKPSharp_G030_R0E1_v3
+import C143CKPSharp_G031_R0EQ4_v3
+import C143CKPSharp_G032_R1A1_v3
+import C143CKPSharp_G033_R1A1_v3
+import C143CKPSharp_G034_R1A1_v3
+import C143CKPSharp_G035_R1A1_v3
+import C143CKPSharp_G036_R1A1_v3
+import C143CKPSharp_G037_R1A1_v3
+import C143CKPSharp_G038_R1A1_v3
+import C143CKPSharp_G039_R1A1_v3
+import C143CKPSharp_G040_R1A1_v3
+import C143CKPSharp_G041_R1A1_v3
+import C143CKPSharp_G042_R1A1_v3
+import C143CKPSharp_G043_R1A1_v3
+import C143CKPSharp_G044_R1A1_v3
+import C143CKPSharp_G045_R1A1_v3
+import C143CKPSharp_G046_R1A1_v3
+import C143CKPSharp_G047_R1A2_v3
+import C143CKPSharp_G048_R1A2_v3
+import C143CKPSharp_G049_R1A2_v3
+import C143CKPSharp_G050_R1A2_v3
+import C143CKPSharp_G051_R1A2_v3
+import C143CKPSharp_G052_R1B1_v3
+import C143CKPSharp_G053_R1B2_v3
+import C143CKPSharp_G054_R1B3_v3
+import C143CKPSharp_G055_R1C1_v3
+import C143CKPSharp_G056_R1C2_v3
+
+/-!
+# C143CKPSharp_Capstone_v1: Complete Machine-Verified Proof of `E1C143.R19.C143CKPEmptySharp`
+
+Stitches all 21 Wave-2 4D rectangular regions (`R0EQ4..R0E1` and `R1A1..R1C2`) with
+`C143CKPSharp_Stitch0D_v3` (all analytic ends + 10 0D shards) and frozen `C143CKPSharp_Sym_v1`
+to prove `C143CKPSharp.C143CKPEmptySharpOrd` and `E1C143.R19.C143CKPEmptySharp`.
+-/
+
+set_option autoImplicit false
+set_option Elab.async false
+
+namespace C143CKPSharp.CapstoneV1
+
+open E1C143.CK E1C143.R19 C143CKPSharp C143CKPSharp.CoreCheckerV3 C143CKPSharp.StitchV3
+
+private theorem region_R0A1B_refuted : RegionRefuted false 7800593378193442 9007199254740992 45035996273 4503599627370496 :=
+  fun env hpy => (rect_splitP 8382213243684598 hpy (fun hpy => (rect_splitP 8086175679719768 hpy (fun hpy => (rect_splitY 14241632491865 hpy (fun hpy => (rect_splitY 800865848832 hpy (fun hpy => (tile_R0A1B_T00_refuted env hpy)) (fun hpy => (tile_R0A1B_T01_refuted env hpy)))) (fun hpy => (rect_splitY 253256018257238 hpy (fun hpy => (tile_R0A1B_T02_refuted env hpy)) (fun hpy => (tile_R0A1B_T03_refuted env hpy)))))) (fun hpy => (rect_splitY 14241632491865 hpy (fun hpy => (rect_splitY 800865848832 hpy (fun hpy => (tile_R0A1B_T04_refuted env hpy)) (fun hpy => (tile_R0A1B_T05_refuted env hpy)))) (fun hpy => (rect_splitY 253256018257238 hpy (fun hpy => (tile_R0A1B_T06_refuted env hpy)) (fun hpy => (tile_R0A1B_T07_refuted env hpy)))))))) (fun hpy => (rect_splitP 8689088840701077 hpy (fun hpy => (rect_splitY 14241632491865 hpy (fun hpy => (rect_splitY 800865848832 hpy (fun hpy => (tile_R0A1B_T08_refuted env hpy)) (fun hpy => (tile_R0A1B_T09_refuted env hpy)))) (fun hpy => (rect_splitY 253256018257238 hpy (fun hpy => (tile_R0A1B_T10_refuted env hpy)) (fun hpy => (tile_R0A1B_T11_refuted env hpy)))))) (fun hpy => (rect_splitY 14241632491865 hpy (fun hpy => (rect_splitY 800865848832 hpy (fun hpy => (tile_R0A1B_T12_refuted env hpy)) (fun hpy => (tile_R0A1B_T13_refuted env hpy)))) (fun hpy => (rect_splitY 253256018257238 hpy (fun hpy => (tile_R0A1B_T14_refuted env hpy)) (fun hpy => (tile_R0A1B_T15_refuted env hpy)))))))))
+
+private theorem region_R0A2_refuted : RegionRefuted false 9007199254740992 22517998136852480 45035996273 4503599627370496 :=
+  fun env hpy => (rect_splitP 14241632491976358 hpy (fun hpy => (rect_splitP 11325953450726546 hpy (fun hpy => (rect_splitP 10100253436454716 hpy (fun hpy => (rect_splitY 4503599627328 hpy (fun hpy => (rect_splitY 450359962731 hpy (fun hpy => (tile_R0A2_T00_refuted env hpy)) (fun hpy => (tile_R0A2_T01_refuted env hpy)))) (fun hpy => (rect_splitY 45035996273423 hpy (fun hpy => (tile_R0A2_T02_refuted env hpy)) (fun hpy => (rect_splitY 450359962735640 hpy (fun hpy => (tile_R0A2_T03_refuted env hpy)) (fun hpy => (tile_R0A2_T04_refuted env hpy)))))))) (fun hpy => (rect_splitY 4503599627328 hpy (fun hpy => (rect_splitY 450359962731 hpy (fun hpy => (tile_R0A2_T05_refuted env hpy)) (fun hpy => (tile_R0A2_T06_refuted env hpy)))) (fun hpy => (rect_splitY 45035996273423 hpy (fun hpy => (tile_R0A2_T07_refuted env hpy)) (fun hpy => (rect_splitY 450359962735640 hpy (fun hpy => (tile_R0A2_T08_refuted env hpy)) (fun hpy => (tile_R0A2_T09_refuted env hpy)))))))))) (fun hpy => (rect_splitP 12700396319268108 hpy (fun hpy => (rect_splitY 4503599627328 hpy (fun hpy => (rect_splitY 450359962731 hpy (fun hpy => (tile_R0A2_T10_refuted env hpy)) (fun hpy => (tile_R0A2_T11_refuted env hpy)))) (fun hpy => (rect_splitY 45035996273423 hpy (fun hpy => (tile_R0A2_T12_refuted env hpy)) (fun hpy => (rect_splitY 450359962735640 hpy (fun hpy => (tile_R0A2_T13_refuted env hpy)) (fun hpy => (tile_R0A2_T14_refuted env hpy)))))))) (fun hpy => (rect_splitY 4503599627328 hpy (fun hpy => (rect_splitY 450359962731 hpy (fun hpy => (tile_R0A2_T15_refuted env hpy)) (fun hpy => (tile_R0A2_T16_refuted env hpy)))) (fun hpy => (rect_splitY 45035996273423 hpy (fun hpy => (tile_R0A2_T17_refuted env hpy)) (fun hpy => (rect_splitY 450359962735640 hpy (fun hpy => (tile_R0A2_T18_refuted env hpy)) (fun hpy => (tile_R0A2_T19_refuted env hpy)))))))))))) (fun hpy => (rect_splitP 17907904788669760 hpy (fun hpy => (rect_splitP 15969902902069826 hpy (fun hpy => (rect_splitY 4503599627328 hpy (fun hpy => (rect_splitY 450359962731 hpy (fun hpy => (tile_R0A2_T20_refuted env hpy)) (fun hpy => (tile_R0A2_T21_refuted env hpy)))) (fun hpy => (rect_splitY 45035996273423 hpy (fun hpy => (tile_R0A2_T22_refuted env hpy)) (fun hpy => (rect_splitY 450359962735640 hpy (fun hpy => (tile_R0A2_T23_refuted env hpy)) (fun hpy => (tile_R0A2_T24_refuted env hpy)))))))) (fun hpy => (rect_splitY 4503599627328 hpy (fun hpy => (rect_splitY 450359962731 hpy (fun hpy => (tile_R0A2_T25_refuted env hpy)) (fun hpy => (tile_R0A2_T26_refuted env hpy)))) (fun hpy => (rect_splitY 45035996273423 hpy (fun hpy => (tile_R0A2_T27_refuted env hpy)) (fun hpy => (rect_splitY 450359962735640 hpy (fun hpy => (tile_R0A2_T28_refuted env hpy)) (fun hpy => (tile_R0A2_T29_refuted env hpy)))))))))) (fun hpy => (rect_splitP 20081089777853124 hpy (fun hpy => (rect_splitY 4503599627328 hpy (fun hpy => (rect_splitY 450359962731 hpy (fun hpy => (tile_R0A2_T30_refuted env hpy)) (fun hpy => (tile_R0A2_T31_refuted env hpy)))) (fun hpy => (rect_splitY 45035996273423 hpy (fun hpy => (tile_R0A2_T32_refuted env hpy)) (fun hpy => (rect_splitY 450359962735640 hpy (fun hpy => (tile_R0A2_T33_refuted env hpy)) (fun hpy => (tile_R0A2_T34_refuted env hpy)))))))) (fun hpy => (rect_splitY 4503599627328 hpy (fun hpy => (rect_splitY 450359962731 hpy (fun hpy => (tile_R0A2_T35_refuted env hpy)) (fun hpy => (tile_R0A2_T36_refuted env hpy)))) (fun hpy => (rect_splitY 45035996273423 hpy (fun hpy => (tile_R0A2_T37_refuted env hpy)) (fun hpy => (rect_splitY 450359962735640 hpy (fun hpy => (tile_R0A2_T38_refuted env hpy)) (fun hpy => (tile_R0A2_T39_refuted env hpy)))))))))))))
+
+private theorem region_R0A3L_refuted : RegionRefuted false 22517998136852480 54043195528445952 45035996273 3152519739159347 :=
+  fun env hpy => (rect_splitP 34884732709583720 hpy (fun hpy => (rect_splitP 28027385646167624 hpy (fun hpy => (rect_splitY 1856061894031 hpy (fun hpy => (tile_R0A3L_T00_refuted env hpy)) (fun hpy => (rect_splitY 76493605994454 hpy (fun hpy => (tile_R0A3L_T01_refuted env hpy)) (fun hpy => (tile_R0A3L_T02_refuted env hpy)))))) (fun hpy => (rect_splitY 1856061894031 hpy (fun hpy => (tile_R0A3L_T03_refuted env hpy)) (fun hpy => (rect_splitY 76493605994454 hpy (fun hpy => (tile_R0A3L_T04_refuted env hpy)) (fun hpy => (tile_R0A3L_T05_refuted env hpy)))))))) (fun hpy => (rect_splitP 43419839138136000 hpy (fun hpy => (rect_splitY 1856061894031 hpy (fun hpy => (tile_R0A3L_T06_refuted env hpy)) (fun hpy => (rect_splitY 76493605994454 hpy (fun hpy => (tile_R0A3L_T07_refuted env hpy)) (fun hpy => (tile_R0A3L_T08_refuted env hpy)))))) (fun hpy => (rect_splitY 1856061894031 hpy (fun hpy => (tile_R0A3L_T09_refuted env hpy)) (fun hpy => (rect_splitY 76493605994454 hpy (fun hpy => (tile_R0A3L_T10_refuted env hpy)) (fun hpy => (tile_R0A3L_T11_refuted env hpy)))))))))
+
+private theorem region_R0A3H_refuted : RegionRefuted false 22517998136852480 54043195528445952 3152519739159347 4503599627370496 :=
+  fun env hpy => (rect_splitP 34884732709583720 hpy (fun hpy => (rect_splitP 28027385646167624 hpy (fun hpy => (rect_splitY 3767981783734652 hpy (fun hpy => (tile_R0A3H_T00_refuted env hpy)) (fun hpy => (tile_R0A3H_T01_refuted env hpy)))) (fun hpy => (rect_splitY 3767981783734652 hpy (fun hpy => (tile_R0A3H_T02_refuted env hpy)) (fun hpy => (tile_R0A3H_T03_refuted env hpy)))))) (fun hpy => (rect_splitP 43419839138136000 hpy (fun hpy => (rect_splitY 3767981783734652 hpy (fun hpy => (tile_R0A3H_T04_refuted env hpy)) (fun hpy => (tile_R0A3H_T05_refuted env hpy)))) (fun hpy => (rect_splitY 3767981783734652 hpy (fun hpy => (tile_R0A3H_T06_refuted env hpy)) (fun hpy => (tile_R0A3H_T07_refuted env hpy)))))))
+
+private theorem region_R0A4H_refuted : RegionRefuted false 54043195528445952 112589990684262400 3152519739159347 4503599627370496 :=
+  fun env hpy => (rect_splitP 78004633715539632 hpy (fun hpy => (rect_splitP 64927803536033120 hpy (fun hpy => (rect_splitY 3767981783734652 hpy (fun hpy => (tile_R0A4H_T00_refuted env hpy)) (fun hpy => (tile_R0A4H_T01_refuted env hpy)))) (fun hpy => (rect_splitY 3767981783734652 hpy (fun hpy => (tile_R0A4H_T02_refuted env hpy)) (fun hpy => (tile_R0A4H_T03_refuted env hpy)))))) (fun hpy => (rect_splitP 93715212123549648 hpy (fun hpy => (rect_splitY 3767981783734652 hpy (fun hpy => (tile_R0A4H_T04_refuted env hpy)) (fun hpy => (tile_R0A4H_T05_refuted env hpy)))) (fun hpy => (rect_splitY 3767981783734652 hpy (fun hpy => (tile_R0A4H_T06_refuted env hpy)) (fun hpy => (tile_R0A4H_T07_refuted env hpy)))))))
+
+private theorem region_R1A1_refuted : RegionRefuted true 4504049987333233 9007199254740992 450359962737 9007199254740992 :=
+  fun env hpy => (rect_splitP 7574310910726424 hpy (fun hpy => (rect_splitY 1242749997845723 hpy (fun hpy => (rect_splitY 23657659282381 hpy (fun hpy => (rect_splitY 3264117423264 hpy (fun hpy => (rect_splitP 5356114393425825 hpy (fun hpy => (tile_R1A1_T00_refuted env hpy)) (fun hpy => (rect_splitP 6369370117148482 hpy (fun hpy => (tile_R1A1_T05_refuted env hpy)) (fun hpy => (tile_R1A1_T10_refuted env hpy)))))) (fun hpy => (rect_splitP 5356114393425825 hpy (fun hpy => (tile_R1A1_T01_refuted env hpy)) (fun hpy => (rect_splitP 6369370117148482 hpy (fun hpy => (tile_R1A1_T06_refuted env hpy)) (fun hpy => (tile_R1A1_T11_refuted env hpy)))))))) (fun hpy => (rect_splitY 171465903380857 hpy (fun hpy => (rect_splitP 5356114393425825 hpy (fun hpy => (tile_R1A1_T02_refuted env hpy)) (fun hpy => (rect_splitP 6369370117148482 hpy (fun hpy => (tile_R1A1_T07_refuted env hpy)) (fun hpy => (tile_R1A1_T12_refuted env hpy)))))) (fun hpy => (rect_splitP 5356114393425825 hpy (fun hpy => (tile_R1A1_T03_refuted env hpy)) (fun hpy => (rect_splitP 6369370117148482 hpy (fun hpy => (tile_R1A1_T08_refuted env hpy)) (fun hpy => (tile_R1A1_T13_refuted env hpy)))))))))) (fun hpy => (rect_splitP 6945760546748829 hpy (fun hpy => (rect_splitP 6651324655084195 hpy (fun hpy => (rect_splitP 6369370117148482 hpy (fun hpy => (rect_splitP 5356114393425825 hpy (fun hpy => (tile_R1A1_T04_refuted env hpy)) (fun hpy => (tile_R1A1_T09_refuted env hpy)))) (fun hpy => (rect_splitY 3345698261114616 hpy (fun hpy => (rect_splitY 2039084722808895 hpy (fun hpy => (tile_R1A1_T14_T00_refuted env hpy)) (fun hpy => (tile_R1A1_T14_T01_refuted env hpy)))) (fun hpy => (rect_splitY 5489569280380730 hpy (fun hpy => (tile_R1A1_T14_T02_refuted env hpy)) (fun hpy => (tile_R1A1_T14_T03_refuted env hpy)))))))) (fun hpy => (rect_splitY 3345698261114616 hpy (fun hpy => (rect_splitY 2039084722808895 hpy (fun hpy => (tile_R1A1_T14_T04_refuted env hpy)) (fun hpy => (tile_R1A1_T14_T05_refuted env hpy)))) (fun hpy => (rect_splitY 5489569280380730 hpy (fun hpy => (tile_R1A1_T14_T06_refuted env hpy)) (fun hpy => (tile_R1A1_T14_T07_refuted env hpy)))))))) (fun hpy => (rect_splitP 7253230307423913 hpy (fun hpy => (rect_splitY 3345698261114616 hpy (fun hpy => (rect_splitY 2039084722808895 hpy (fun hpy => (tile_R1A1_T14_T08_refuted env hpy)) (fun hpy => (tile_R1A1_T14_T09_refuted env hpy)))) (fun hpy => (rect_splitY 5489569280380730 hpy (fun hpy => (tile_R1A1_T14_T10_refuted env hpy)) (fun hpy => (tile_R1A1_T14_T11_refuted env hpy)))))) (fun hpy => (rect_splitY 3345698261114616 hpy (fun hpy => (rect_splitY 2039084722808895 hpy (fun hpy => (tile_R1A1_T14_T12_refuted env hpy)) (fun hpy => (tile_R1A1_T14_T13_refuted env hpy)))) (fun hpy => (rect_splitY 5489569280380730 hpy (fun hpy => (tile_R1A1_T14_T14_refuted env hpy)) (fun hpy => (tile_R1A1_T14_T15_refuted env hpy)))))))))))) (fun hpy => (rect_splitY 2039084722808895 hpy (fun hpy => (rect_splitY 1242749997845723 hpy (fun hpy => (rect_splitY 23657659282381 hpy (fun hpy => (rect_splitY 3264117423264 hpy (fun hpy => (tile_R1A1_T15_refuted env hpy)) (fun hpy => (tile_R1A1_T16_refuted env hpy)))) (fun hpy => (rect_splitY 171465903380857 hpy (fun hpy => (tile_R1A1_T17_refuted env hpy)) (fun hpy => (tile_R1A1_T18_refuted env hpy)))))) (fun hpy => (rect_splitP 8259741375507565 hpy (fun hpy => (rect_splitP 7909604871312184 hpy (fun hpy => (tile_R1A1_T19_T00_refuted env hpy)) (fun hpy => (tile_R1A1_T19_T04_refuted env hpy)))) (fun hpy => (rect_splitP 8625377461991161 hpy (fun hpy => (tile_R1A1_T19_T08_refuted env hpy)) (fun hpy => (tile_R1A1_T19_T12_refuted env hpy)))))))) (fun hpy => (rect_splitP 8259741375507565 hpy (fun hpy => (rect_splitP 7909604871312184 hpy (fun hpy => (rect_splitY 3345698261114616 hpy (fun hpy => (tile_R1A1_T19_T01_refuted env hpy)) (fun hpy => (rect_splitY 5489569280380730 hpy (fun hpy => (tile_R1A1_T19_T02_refuted env hpy)) (fun hpy => (tile_R1A1_T19_T03_refuted env hpy)))))) (fun hpy => (rect_splitY 3345698261114616 hpy (fun hpy => (tile_R1A1_T19_T05_refuted env hpy)) (fun hpy => (rect_splitY 5489569280380730 hpy (fun hpy => (tile_R1A1_T19_T06_refuted env hpy)) (fun hpy => (tile_R1A1_T19_T07_refuted env hpy)))))))) (fun hpy => (rect_splitP 8625377461991161 hpy (fun hpy => (rect_splitY 3345698261114616 hpy (fun hpy => (tile_R1A1_T19_T09_refuted env hpy)) (fun hpy => (rect_splitY 5489569280380730 hpy (fun hpy => (tile_R1A1_T19_T10_refuted env hpy)) (fun hpy => (tile_R1A1_T19_T11_refuted env hpy)))))) (fun hpy => (rect_splitY 3345698261114616 hpy (fun hpy => (tile_R1A1_T19_T13_refuted env hpy)) (fun hpy => (rect_splitY 5489569280380730 hpy (fun hpy => (tile_R1A1_T19_T14_refuted env hpy)) (fun hpy => (tile_R1A1_T19_T15_refuted env hpy)))))))))))))
+
+private theorem region_R1A2_refuted : RegionRefuted true 9007199254740992 45035996273704960 1125899906842 9007199254740992 :=
+  fun env hpy => (rect_splitP 20140709820486304 hpy (fun hpy => (rect_splitP 13468904427793628 hpy (fun hpy => (rect_splitP 11014404474332710 hpy (fun hpy => (rect_splitY 100703549102404 hpy (fun hpy => (rect_splitY 5035177455119 hpy (fun hpy => (tile_R1A2_T00_refuted env hpy)) (fun hpy => (rect_splitY 22517998136844 hpy (fun hpy => (tile_R1A2_T01_refuted env hpy)) (fun hpy => (tile_R1A2_T02_refuted env hpy)))))) (fun hpy => (rect_splitY 450359962736966 hpy (fun hpy => (tile_R1A2_T03_refuted env hpy)) (fun hpy => (rect_splitY 2014070982048445 hpy (fun hpy => (tile_R1A2_T04_refuted env hpy)) (fun hpy => (tile_R1A2_T05_refuted env hpy)))))))) (fun hpy => (rect_splitY 100703549102404 hpy (fun hpy => (rect_splitY 5035177455119 hpy (fun hpy => (tile_R1A2_T06_refuted env hpy)) (fun hpy => (rect_splitY 22517998136844 hpy (fun hpy => (tile_R1A2_T07_refuted env hpy)) (fun hpy => (tile_R1A2_T08_refuted env hpy)))))) (fun hpy => (rect_splitY 450359962736966 hpy (fun hpy => (tile_R1A2_T09_refuted env hpy)) (fun hpy => (rect_splitY 2014070982048445 hpy (fun hpy => (tile_R1A2_T10_refuted env hpy)) (fun hpy => (tile_R1A2_T11_refuted env hpy)))))))))) (fun hpy => (rect_splitP 16470376306570976 hpy (fun hpy => (rect_splitY 100703549102404 hpy (fun hpy => (rect_splitY 5035177455119 hpy (fun hpy => (tile_R1A2_T12_refuted env hpy)) (fun hpy => (rect_splitY 22517998136844 hpy (fun hpy => (tile_R1A2_T13_refuted env hpy)) (fun hpy => (tile_R1A2_T14_refuted env hpy)))))) (fun hpy => (rect_splitY 450359962736966 hpy (fun hpy => (tile_R1A2_T15_refuted env hpy)) (fun hpy => (rect_splitY 2014070982048445 hpy (fun hpy => (tile_R1A2_T16_refuted env hpy)) (fun hpy => (tile_R1A2_T17_refuted env hpy)))))))) (fun hpy => (rect_splitY 100703549102404 hpy (fun hpy => (rect_splitY 5035177455119 hpy (fun hpy => (tile_R1A2_T18_refuted env hpy)) (fun hpy => (rect_splitY 22517998136844 hpy (fun hpy => (tile_R1A2_T19_refuted env hpy)) (fun hpy => (tile_R1A2_T20_refuted env hpy)))))) (fun hpy => (rect_splitY 450359962736966 hpy (fun hpy => (tile_R1A2_T21_refuted env hpy)) (fun hpy => (rect_splitY 2014070982048445 hpy (fun hpy => (tile_R1A2_T22_refuted env hpy)) (fun hpy => (tile_R1A2_T23_refuted env hpy)))))))))))) (fun hpy => (rect_splitP 30117385882994460 hpy (fun hpy => (rect_splitP 24628957136285776 hpy (fun hpy => (rect_splitY 100703549102404 hpy (fun hpy => (rect_splitY 5035177455119 hpy (fun hpy => (tile_R1A2_T24_refuted env hpy)) (fun hpy => (rect_splitY 22517998136844 hpy (fun hpy => (tile_R1A2_T25_refuted env hpy)) (fun hpy => (tile_R1A2_T26_refuted env hpy)))))) (fun hpy => (rect_splitY 450359962736966 hpy (fun hpy => (tile_R1A2_T27_refuted env hpy)) (fun hpy => (rect_splitY 2014070982048445 hpy (fun hpy => (tile_R1A2_T28_refuted env hpy)) (fun hpy => (tile_R1A2_T29_refuted env hpy)))))))) (fun hpy => (rect_splitY 100703549102404 hpy (fun hpy => (rect_splitY 5035177455119 hpy (fun hpy => (tile_R1A2_T30_refuted env hpy)) (fun hpy => (rect_splitY 22517998136844 hpy (fun hpy => (tile_R1A2_T31_refuted env hpy)) (fun hpy => (tile_R1A2_T32_refuted env hpy)))))) (fun hpy => (rect_splitY 450359962736966 hpy (fun hpy => (tile_R1A2_T33_refuted env hpy)) (fun hpy => (rect_splitY 2014070982048445 hpy (fun hpy => (tile_R1A2_T34_refuted env hpy)) (fun hpy => (tile_R1A2_T35_refuted env hpy)))))))))) (fun hpy => (rect_splitP 36828881036494616 hpy (fun hpy => (rect_splitY 100703549102404 hpy (fun hpy => (rect_splitY 5035177455119 hpy (fun hpy => (tile_R1A2_T36_refuted env hpy)) (fun hpy => (rect_splitY 22517998136844 hpy (fun hpy => (tile_R1A2_T37_refuted env hpy)) (fun hpy => (tile_R1A2_T38_refuted env hpy)))))) (fun hpy => (rect_splitY 450359962736966 hpy (fun hpy => (tile_R1A2_T39_refuted env hpy)) (fun hpy => (rect_splitY 2014070982048445 hpy (fun hpy => (tile_R1A2_T40_refuted env hpy)) (fun hpy => (tile_R1A2_T41_refuted env hpy)))))))) (fun hpy => (rect_splitY 100703549102404 hpy (fun hpy => (rect_splitY 5035177455119 hpy (fun hpy => (tile_R1A2_T42_refuted env hpy)) (fun hpy => (rect_splitY 22517998136844 hpy (fun hpy => (tile_R1A2_T43_refuted env hpy)) (fun hpy => (tile_R1A2_T44_refuted env hpy)))))) (fun hpy => (rect_splitY 450359962736966 hpy (fun hpy => (tile_R1A2_T45_refuted env hpy)) (fun hpy => (rect_splitY 2014070982048445 hpy (fun hpy => (tile_R1A2_T46_refuted env hpy)) (fun hpy => (tile_R1A2_T47_refuted env hpy)))))))))))))
+
+/-- Ordered upper-half-plane sharp CKP nonexistence theorem. -/
+theorem c143CKPEmptySharpOrd_proved : C143CKPSharp.C143CKPEmptySharpOrd :=
+  ckp_ord_of_21_regions region_R0EQ4_refuted region_R0A1B_refuted region_R0A2_refuted region_R0A3L_refuted region_R0A3H_refuted region_R0A4L_refuted region_R0A4H_refuted region_R0B1_refuted region_R0B2_refuted region_R0C1_refuted region_R0C2_refuted region_R0D1_refuted region_R0D2_refuted region_R0E1_refuted region_R1A1_refuted region_R1A2_refuted region_R1B1_refuted region_R1B2_refuted region_R1B3_refuted region_R1C1_refuted region_R1C2_refuted
+
+/-- **Main Theorem**: Complete machine-verified proof of `E1C143.R19.C143CKPEmptySharp`. -/
+theorem c143CKPEmptySharp_proved : E1C143.R19.C143CKPEmptySharp :=
+  c143CKPEmptySharp_of_ord c143CKPEmptySharpOrd_proved
+
+end C143CKPSharp.CapstoneV1

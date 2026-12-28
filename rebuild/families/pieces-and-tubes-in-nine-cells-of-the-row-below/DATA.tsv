@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pieces-and-tubes-in-nine-cells-of-the-row-below`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tubes.xz	2717116	8e2c658518cfbe98d653e691551a4e48bf2de49f0230240ca229eb1c96dc2724	tables.10309.tar
+samples/SlotA1/F5C48/T44i1j3D.lean	987757	4c01478b8d3f74591c882287a478253f29544ac8bba03e653f73c16a6072aa2a	tables.10309.tar

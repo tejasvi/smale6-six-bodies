@@ -1,0 +1,23 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/exclusion-trees-in-zoom-charts-with-many-roots`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv.xz	1690056	c695734dcf7d9ed33df4cae61f928677cb77cb86c5184fd4381b72f138a83cc8	tables.11004.tar
+data/trees-001.xz	410168	fd05bfb9c50f99a470c531f1f31429f7327c1ebc0d80180d0ab931ae4dc9ca12	tables.11004.tar
+data/trees-002.xz	916972	45b271795ba0db965eb059ed4a66170fb70ff37b7ab9938984adce2cf2c0780c	tables.11004.tar
+data/trees-003.xz	457184	c87a8c8e0a5ffc9cee39b17d924ede146843bae2233c23d6718ea1ecaede1b9e	tables.11004.tar
+data/trees-004.xz	917908	03db8e54d0ef9d4818b7fe1e458f741b3899de95d2c5ad9335b4e98b84251246	tables.11004.tar
+data/trees-005.xz	482928	75a8167f7d7cb9e6656b9c511de5a06b3050ccbd37e83ed31d3aa353c41b1422	tables.11004.tar
+data/trees-006.xz	882876	acb865cfd624701fe659ac814c687000bb3f882bb796f946664127784e4843e8	tables.11004.tar
+data/trees-007.xz	791244	cec91e75f81b53554cd1d6288297c6f76d2b5ef6dc2bcc2c39a9d12bcffc2636	tables.11004.tar
+data/trees-008.xz	775012	1962c87aae82c1e912d179c217235c74892f4562dba05a7a74c8a7c6d9b58500	tables.11004.tar
+data/trees-009.xz	885264	3ded9185f70fceba0f8cafe9ba0c2f73e57f7d73b36c16a1811b712f81ca0732	tables.11004.tar
+data/trees-010.xz	902964	cc391790ff91b44bc2c1f591a6e78970eaad56e3134289f7f17df58d721e832f	tables.11004.tar
+data/trees-011.xz	774404	e7a9d5a276f4b2c9d86dc883a3c5da83825652a85b13c1487f8488803730567f	tables.11004.tar
+data/trees-012.xz	595436	38f01531227af849550bcfcfeccdff723e6374cd469664f69ab378a01b0d3e8c	tables.11004.tar
+data/trees-013.xz	364176	ff30edf74aee7a1ab6cb22ed61f3f8388dd2fd19a62459a98ef59f7911f3fbeb	tables.11004.tar
+data/trees-014.xz	968956	caaa0d2bed07421ccca0456802b444a601ca525ba505250c01f96105d9c6bc54	tables.11004.tar
+data/trees-015.xz	887660	66037916fd534f2890666d834c24f2a3c06f1fd7709237094d3c1a864f881949	tables.11004.tar
+data/trees-016.xz	901232	b38fd17321e969ec85b02990b0ffaae55416fab956c02086d0a57ab5d812e847	tables.11004.tar
+data/trees-017.xz	776800	837c91e2e6b9abe4b6fe46505ffbe6bcbca68f857f271ac18d2224d510cfc2f4	tables.11004.tar
+data/trees-018.xz	474724	4c83b11a14c05ab1698d98d827f889322fcd6e25fd6168deddad8c0ab4f4b45a	tables.11004.tar
+data/trees-019.xz	441284	3087a07a09e8cc8fea177daadc19211acbf4b2ca32a9f5c9e4c9797913e2354d	tables.11004.tar
+samples/GSC1Z48U2ZM48mB00.lean	366920	f2102ddac02931e6ff8b63c348be13529258d9babcdfaedab280b0937746e2a7	tables.11004.tar

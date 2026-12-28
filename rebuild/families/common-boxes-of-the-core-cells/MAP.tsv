@@ -1,0 +1,8 @@
+P1CG\.[A-Za-z0-9_]+\.G[0-9]+	307190	program	CoreTopFinalV41	-DElab.async=false ?	for up to eight common boxes: the certified solutions over the box, 120 of them with their weights, lie in rectangles that are pairwise apart, so that no further solution is left there (P1CJ.Lt.grid2)
+P1CG\.[A-Za-z0-9_]+\.Cov[0-9]+	113904	program	CoreTopFinalV41	-DElab.async=false ?	a piece of the cover: every point of a part of the region lies in one of the common boxes, or belongs to other masses or to another root (cov2, cov3)
+P1CG\.[A-Za-z0-9_]+\.Good[0-9]+	57395	program	CoreTopFinalV41	-DElab.async=false ?	for up to sixty certified solutions: each one exists in its rectangles and is excluded (P1CJ.GoodC, P1CJ.GoodS)
+P1CG\.[A-Za-z0-9_]+\.Sg[0-9]+	7493	program	CoreTopFinalV41	-DElab.async=false ?	the sign that the mass lemma needs, for a run of common boxes
+P1CG\.[A-Za-z0-9_]+\.Data(?:P[0-9]+)?	3187	program	CoreTopFinalV41	-DElab.async=false ?	definitions of the package: certified solutions with their rectangles, groups, common boxes, lists
+P1CG\.[A-Za-z0-9_]+\.Cell	386	program	CoreTopFinalV41	-DElab.async=false ?	over a small box of the three parameters every point over one root (the special root) lies in a set that is dealt with, with the solutions and groups of the package as hypotheses (HREST.Light.LeafKill)
+P1CG\.[A-Za-z0-9_]+\.Top	387	program	CoreTopFinalV41	-DElab.async=false ?	the same as Cell without any hypothesis: every point over the special root of the box lies in a set that is dealt with (HREST.Light.LeafKill)
+P1CG\.[A-Za-z0-9_]+\.(?!(?:G|Cov|Good|Sg)[0-9]+$|Data(?:P[0-9]+)?$|Cell$|Top$)[A-Za-z0-9]+	49	program	CoreTopFinalV41	-DElab.async=false ?	parts, lists and joins of the one package that is proved in several pieces, and the same at other names

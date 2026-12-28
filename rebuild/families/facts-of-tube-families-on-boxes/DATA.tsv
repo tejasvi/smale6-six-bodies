@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/facts-of-tube-families-on-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv	2476875	dec22376547e481dbd1cef0e6986065243db11bd328f920d5f33fb08dd0c34f3	tables.10309.tar
+data/records.tsv	655427	f807bb5852548a42206dc7fad5ea36951a933dfb357250a9b74e0628f51b5140	tables.10309.tar

@@ -1,0 +1,26 @@
+# way	program	digits
+0	ea_cbatch_v10f	a
+1	ea_cbatch_v10f	b
+2	ea_cbatch_v2	a
+3	ea_cbatch_v1	a
+4	ea_cbatch_v2	b
+5	ea_cbatch_v6	a
+6	ea_cbatch_v10	b
+7	ea_cbatch_v5	a
+8	ea_cbatch_v10	a
+9	ea_cbatch_v10d	a
+10	ea_cbatch_v10d	b
+11	ea_cbatch_v7	a
+12	ea_cbatch_v8	a
+13	ea_cbatch_v3	a
+14	ea_par_v12	a
+15	ea_par_v13	a
+16	ea_par_v15	a
+17	ea_par_v12	b
+18	ea_par_v13	b
+19	ea_par_v15	d
+20	ea_par_v15k	a
+21	ea_par_v15k	d
+22	ea_par_v15	b
+23	ea_par_v15k	b
+24	ea_par_v15n	d

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-of-the-low-corner`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/part1_boxes.tsv	389131	c20efef1edd1d24714587e7941d5ced7c1e2fe444adfa89a6f4c948ad7c587e2	tables.10309.tar
+data/tree_main_w1.tsv	2330212	fec4b2df7f508d98503b194ddd9695a4e08528b284bc21281283bcdaaefc169c	tables.10309.tar

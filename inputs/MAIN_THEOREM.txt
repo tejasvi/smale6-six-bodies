@@ -1,0 +1,24 @@
+THE MAIN THEOREM
+definition C133N6.MainTheorem6
+module C133N6.StatementV1
+
+KIND:
+  Prop
+
+OWN DEFINITIONS THAT IT USES: 6; NAMES FROM LEAN AND MATHLIB: 56
+
+## C133N6.StatementV1 | def | C133N6.CollisionFree : {n : ℕ} → C133N6.Conf n → Prop
+   := fun {n} q ↦ ∀ (i j : Fin n), i ≠ j → q i ≠ q j
+## C133N6.StatementV1 | def | C133N6.Conf : ℕ → Type
+   := fun n ↦ Fin n → ℂ
+## C133N6.StatementV1 | def | C133N6.FinitelyManyCC : {n : ℕ} → (Fin n → ℝ) → Prop
+   := fun {n} m ↦ ∃ F, ∀ (q : C133N6.Conf n), C133N6.IsCC m q → ∃ q' ∈ F, C133N6.Similar q' q
+## C133N6.StatementV1 | def | C133N6.IsCC : {n : ℕ} → (Fin n → ℝ) → C133N6.Conf n → Prop
+   := fun {n} m q ↦ C133N6.CollisionFree q ∧ ∃ lam c, ∀ (i : Fin n), ↑(lam * m i) * (q i - c) = ∑ j ∈ Finset.univ.erase i, ↑(m i * m j / ‖q i - q j‖ ^ 3) * (q i - q j)
+## C133N6.StatementV1 | def | C133N6.MainTheorem6 : Prop
+   := ∀ (m : Fin 6 → ℝ), (∀ (i : Fin 6), 0 < m i) → C133N6.FinitelyManyCC m
+## C133N6.StatementV1 | def | C133N6.Similar : {n : ℕ} → C133N6.Conf n → C133N6.Conf n → Prop
+   := fun {n} q q' ↦ ∃ a b, a ≠ 0 ∧ ((∀ (i : Fin n), q' i = a * q i + b) ∨ ∀ (i : Fin n), q' i = a * (starRingEnd ℂ) (q i) + b)
+
+NAMES FROM LEAN AND MATHLIB: [Norm.norm, Real, instHDiv, HMul.hMul, Finset.univ, Real.instZero, CommSemiring.toSemiring, Finset, Real.instDivInvMonoid, instDecidableEqFin, HSub.hSub, Complex.instZero, Real.instLT, RingHom, Membership.mem, Exists, Complex.instMul, Complex.instNorm, HDiv.hDiv, Ne, instOfNatNat, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instMonoid, instHAdd, And, RingHom.instFunLike, instHSub, HPow.hPow, Finset.instSetLike, HAdd.hAdd, Complex.instCommSemiring, Nat, Real.instMul, LT.lt, Complex.instStarRing, DivInvMonoid.toDiv, Zero.toOfNat0, Or, Complex.instSub, instHPow, Complex.instAdd, Complex, starRingEnd, OfNat.ofNat, Finset.erase, Fin, Semiring.toNonAssocSemiring, Eq, DFunLike.coe, Complex.instAddCommMonoid, Monoid.toNPow, SetLike.instMembership, Finset.sum, instHMul]
+MODULES THAT HOLD THESE DEFINITIONS: [C133N6.StatementV1]

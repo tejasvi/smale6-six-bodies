@@ -1,0 +1,16 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/kills-of-single-tubes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.zst	1955203	40304001a3f2f46011f33932c62b6e5b7ef7b01266b24176cb1c17e6d65c3c4a	tables.7001.tar
+data/other-kinds.book.zst	737223517	af50fab6faae6994bd21500d3ab6eb503a2b2458a9327bda66f0cd4cb05e2d7a	tables.7001.tar
+data/tubes-AG1.book.zst	111702705	696d79e53104f7144d68f6ebdde307db721988678c4ff27a12664b299cf6da4f	tables.7001.tar
+data/tubes-AG2.book.zst	205521442	b31a81bc5216adb0a7153ac8e04d62faa9786e932d544302371338d1d5c9659b	tables.7001.tar
+data/tubes-AG3m.book.zst	67211794	f33742a8f1a860c07ce3cfa979231c2bdcd5ce488cae04b1dd32db2255473899	tables.7001.tar
+data/tubes-AG3p.book.zst	45344344	f4849a2e6321aa063dda872c3edc01924a1f1c44f3b60b462be89dcb934df5eb	tables.7001.tar
+data/tubes-AG5a.book.zst	46552193	b22cb03b33566c7f878339fc121eab5c0b391efd0644d45c647cd57a92cc4ff6	tables.7001.tar
+data/tubes-CG1.book.zst	112422992	f39f324445bf800183ead821374cd318e325eca84c1ed31560f23569ee05a8dc	tables.7001.tar
+data/tubes-CG2.book.zst	64372204	e7814a36db4dbce0dad5fb84451366d8a00ff3f6ec58b107f18585d4721a32e0	tables.7001.tar
+data/tubes-CG3m.book.zst	17980775	1eab2153139765ed428b6a567697b72fe11fae1a07398525c68a58642942af41	tables.7001.tar
+data/tubes-CG3p.book.zst	26471935	ce36768e29a9778cf2f416a1ee5373ccd76e9bac4fc30d7b182be732b264395a	tables.7001.tar
+data/tubes-CG5a.book.zst	16201726	5c0895ca114f96364a0a96893530a2d460c636dbd7b22c59b16f7fcd30564cc9	tables.7001.tar
+samples/P1S/F1AG1t/FJw10yAG1k204d0_t1.lean	337589	5876bfc7e2ae81c10ba253841af48c2c37a7cb9db6be6741187bc562943becc3	tables.7001.tar
+samples/P1S/F1AG1t/GQw05yxAG1k088d0_t6c.lean	394257	3cce34fbe03587503d676ea1e280b192845b2cc59634c50f0c6c3088c779fbf2	tables.7001.tar

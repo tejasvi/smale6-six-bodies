@@ -1,0 +1,13 @@
+theorem okRange_app_c{{i}} (KN KD R12 RQ TR TK : Int) (ts bs ks cs M s a b : Nat)
+    (h1 : okRange KN KD R12 RQ TR TK ts bs ks cs M s a = true) (h2 : okRange KN KD R12 RQ TR TK ts bs ks cs M (s + a) b = true) :
+    okRange KN KD R12 RQ TR TK ts bs ks cs M s (a + b) = true := by
+  unfold okRange at h1 h2 ⊢
+  rw [List.all_eq_true] at h1 h2 ⊢
+  intro i hi
+  rw [List.mem_range] at hi
+  by_cases hia : i < a
+  · exact h1 i (List.mem_range.mpr hia)
+  · have h3 := h2 (i - a) (List.mem_range.mpr (by omega))
+    rw [show s + a + (i - a) = s + i by omega] at h3
+    exact h3
+

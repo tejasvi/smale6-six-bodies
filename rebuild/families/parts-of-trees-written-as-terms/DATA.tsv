@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/parts-of-trees-written-as-terms`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/files.xz	11813280	25b09be8f7807f6921e6f27967294bcaf727592e81428651d3f5a13eb4c668f7	tables.11004.tar
+data/forms.json	447218	9ade373c1ce80ff88ba616e2be4200f508ede253e71165c7c679e0b085981ce1	tables.11004.tar

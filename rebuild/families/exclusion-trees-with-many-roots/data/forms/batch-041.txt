@@ -1,0 +1,10 @@
+/- {{name}}: from the checks of {{count}} modules to the statement about the box
+   of each of them. -/
+import NSVBoxAllSQhR1FLo_v2
+import NSVSQhHU1TreeR1FLo_v2
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+
+{{units 3}}

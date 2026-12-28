@@ -1,0 +1,3 @@
+RefA1C\.Z10[RT]\d+(?:C\d+)?	33220	program	RefA1L, RefD1S1 (chains joined, reference mass)	--threads=1 -DElab.async=false	ten interval Newton records of one zero followed along a line of masses, or the list of all records of the chain
+RefA1C\.Z10[KQS]b\d+(?:C\d+|Sides)?	1512	program	RefA1L, RefD1S1 (chains joined, reference mass)	--threads=1 -DElab.async=false	the same in scaled coordinates for zeros that grow or shrink with the mass; Sides = side conditions of the slabs
+RefA1C\.(?:Z10RowsV2|Z10CChRowsV1|Z10Far2RowsV1|Z10A2SRowsV1|LegRowsV1)	5	program	all chains	--threads=1 -DElab.async=false	the ten equations as expressions of the checker

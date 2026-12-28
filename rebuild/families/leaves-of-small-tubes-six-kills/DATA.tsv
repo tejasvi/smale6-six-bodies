@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-of-small-tubes-six-kills`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates/BKXA0033P007C/C000.lean	367971	67d99401869d839b87e411c902d1cc4ea3ba74499a6cb8dff37b1235070f2273	tables.10309.tar
+data/certificates/BKXD0068P005C/V000.lean	459021	1baa2641ec3d3acb4be5115783e414350fc86d9a138acb475f3df8ff3dda5f31	tables.10309.tar
+data/packages.tsv	915030	c9e46efe112904f078a0912642ea7b780380d27eaeccfbd73cedd5ca49ee3058	tables.10309.tar

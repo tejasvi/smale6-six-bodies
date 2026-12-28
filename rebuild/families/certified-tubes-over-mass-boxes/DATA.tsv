@@ -1,0 +1,12 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certified-tubes-over-mass-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/numbers/01.zst	399897566	1f812898c6939ea00b7ef061d98688b30e9b275d073294153468f9e778af6b5c	tables.8601.tar
+data/numbers/02.zst	343666785	5907a948308746ac79eb5cdee45f51d5e6fd8e10d76b2771b2d430112e716639	tables.8601.tar
+data/text/004.zst	421589	d45b229476d16b9665ccf7afcaf9003ddf870539abbe3a855d091ef7c3e69d06	tables.8601.tar
+data/text/005.zst	422752	bdecad03322a0acb0a04e04302ec61b52d1445ac3f5d92d93a9db1b6c7aa7841	tables.8601.tar
+data/text/006.zst	410278	7643428aafe93c42726482aa4e99f7f5c0a2c8e37cb518a96f020984ee620f53	tables.8601.tar
+data/text/012.zst	430512	9581910c2ca47ba4356f5ef8c3639d22078dbb88cb34c6464c5328e046f849b1	tables.8601.tar
+data/text/021.zst	1011134	0d76b18f45972d03b76eb34f2568076ca9069b596ae942392d088ded0350c280	tables.8601.tar
+data/text/022.zst	1053112	c8e1f1bc1808e6abc8ab6adc77bdd625b9ea93ec6b75479a65694510c35448f0	tables.8601.tar
+data/text/023.zst	486069	16fba7d7aecb6d24d7488e9d46381eec2d4deec31264ec9b512bdfd8983926ec	tables.8601.tar
+samples/EQTU/EQG2z300013LG.lean	451639	f1abfc71b518441bc9fb51d3236abbd59e2c13cd147b244ad098f4240a618890	tables.8601.tar

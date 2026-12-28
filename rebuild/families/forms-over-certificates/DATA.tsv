@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/forms-over-certificates`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/ChartCore.tsv.zst	1665507	ab19847d046d0256549fd9d3aaac8b5849839384fdd35c874b5d9ba43f65f270	tables.10309.tar
+data/LinCore.tsv.zst	9520170	846a0db0ca5cc18c728f97a1e298427df04ca63fb4c7aa4d5048b1021cd11137	tables.10309.tar
+data/PaiCore.tsv.zst	5135814	15468661c47682db75f39b38ba107239996e4a9ef1a8f9cd223b0459002a7002	tables.10309.tar
+data/QuaCore.tsv.zst	4359035	172f8aba54c56b364dcac4d0d13e0f1f35825db89d203b33db09bb453b2f1c3b	tables.10309.tar
+data/certificates/MixTMCensusCH1KLP52n77W192p12_2.lean	1891256	f6cac70027fddcfbdbe15a3e32df144aa44a0852201d24b3e2672103fe538262	tables.10309.tar
+data/certificates/MixTMCensusHCH1KLP320n19W192p4_1.lean	636910	7cea3e72421ad12858709ccba4c7251d9c6de5e83aa9ffd1d50c38c4b84471a4	tables.10309.tar
+data/certificates/MixTMCensusHCH1KLP61n116W192p10_1.lean	1317402	7f4964f23ce2c234254df070eccdf8e649349bb56d52df74342d4827d911f171	tables.10309.tar

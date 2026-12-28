@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tight-enclosures-over-finer-grids`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates-e1_edge_split_CLbr_k0_v2m.xz	480180	4aa9fca7deaa3a9f239146f81a7e8d97f4efc34db044fec70bc55af7ebaa89aa	tables.9604.tar
+data/certificates-k1fine_split_CLwr_k12_v1.xz	1522752	8328c0011c834d36949ba10b4db2848fd25542d55b38e4816c09be2d8fb8fe4a	tables.9604.tar
+data/certificates-regS_CL_final_v1.xz	702512	0ca61820a789686ba8b66e84b7fd6dd8db7278dbffd273b47cb85fa1419c4a05	tables.9604.tar
+data/certificates-regS_S1_final_v1.xz	2190924	7793e05f86a6c61cba7ccf947264dcf28aacd24238c41f5966b6f029b3d49c19	tables.9604.tar
+data/certificates-regS_S3_final_v1.xz	656016	b0110262e3af253c7dae64c1ca1d0634ee1a5036d2a3fd85c3820405f8c2143a	tables.9604.tar
+data/stored.xz	2087332	658c5a8d00d2a8412565a2752448a71c0c1482196cca6fbfa9a94dff75a8779b	tables.9604.tar

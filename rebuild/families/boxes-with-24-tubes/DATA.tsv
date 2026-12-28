@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-with-24-tubes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/forms.tsv	1146930	9a5768dd4b6904d2b2e2334a311626a10bec69e98b02162f1c9e9bf6c88c0b46	tables.10309.tar
+samples/NPKSE/TkU17o128xm5o32x19o256x1o128x3o32x1o256r1RecV1.lean	2955939	b42ff6144f1c55716e11bd4fde2ab0ad9aaebe7416274be39bfe6ff61fefa2ba	tables.10309.tar

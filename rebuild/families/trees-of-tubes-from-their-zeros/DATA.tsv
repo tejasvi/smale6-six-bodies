@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-of-tubes-from-their-zeros`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/small_texts.zst	552147	220d26c0f3e447e533fd4b791586aaed395554357d26dc89ea28dcee7bf528d9	tables.9201.tar
+data/zeros.txt.zst	37956968	3ca69aa5ea57b1aaf7118950fb25ba9797a522e945e7b802a43efad1cfe6b702	tables.9201.tar

@@ -1,0 +1,13 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-where-two-solutions-meet-other-mass-orders`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/frames/000.txt.zst	443012	cd76a736e57a10e053e2baaa88591715d8e284ddff8801d72ab7c659e89a19c5	tables.10309.tar
+data/frames/001.txt.zst	927622	2eeac85686976821e01ab10e95fe75a7a32385ffd45149c13ab73caa91ad3835	tables.10309.tar
+data/frames/002.txt.zst	722887	07cc5b4ecea3f4ee7d5b1d538f3ac00961b977bc1a505eed61e3f146e6365796	tables.10309.tar
+data/frames/003.txt.zst	1270132	618fe53a65be5bb11e5ad455674941dd3b5ed0ff3d56eb203794a5429a289d8d	tables.10309.tar
+data/frames/004.txt.zst	1250873	4a48cace2fe2c07c0b28baf1806f2bd6b20f5a936502ef4a6dc2170000b11b03	tables.10309.tar
+data/frames/005.txt.zst	1141011	3dc8006887e683c34672d371c6125dab5011d35fe5ca2925c276230d8205c341	tables.10309.tar
+data/frames/006.txt.zst	590748	8ac77ef15efc5f8d89d6b16d5d88f0f36158885deb74f2a930f75ebd1da7b000	tables.10309.tar
+data/frames/007.txt.zst	2170228	e14c74ed69221d520c54f74edefe09d06fd40bc789ad561a69da4321e7eb02b6	tables.10309.tar
+samples/F2FBH2/CL/c306_l/mx2/R2_72App_em_f0.lean	2576252	a86e5102b24494cb30405b98fef04c4b4eebaf6311be007b408df4bf5f0d3819	tables.10309.tar
+samples/F2FBH2/CL/c306_l/mx3/R2_72App_ep_f8.lean	2811333	fe98a506efaa6971d48a8ffd4de4754b4bf8ce1713c54e015530d46f39fd0b5b	tables.10309.tar
+samples/F2FBH2/CTF/c312_l/mx3/R2_72App_ep_f9.lean	844109	fec43714d319282f32e9ca76ae2194a4ba0edb8fd877eb0c2313f0c0131efe6a	tables.10309.tar

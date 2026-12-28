@@ -1,0 +1,10 @@
+HpH2TF\.\w+\.S\d+	8649	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	600 tiles: on each tile, a small rectangle of the two parameters x2, x3, one solution of the equations is enclosed; every tile is checked in the kernel
+HpH2TF\.\w+\.F\d+	15042	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	128 fold certificates: on each small rectangle the two solutions that meet there are enclosed together; every certificate is checked in the kernel
+HpH2TF\.\w+\.L	847	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	the list of all tiles of a tube, all of them checked
+HpH2TF\.\w+\.QF	847	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	the list of all fold certificates of a tube, all of them checked
+HpH2TF\.\w+\.Q_\d+	12361	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	a part of the splitting tree with at most 640 leaves: the leaves cover their rectangle and neighbouring leaves fit along their common sides
+HpH2TF\.\w+\.QD	832	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	the upper nodes of the splitting tree of a tube (definitions)
+HpH2TF\.\w+\.QS\d+	11127	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	the two halves of one upper node fit along their common side
+HpH2TF\.\w+\.QR\d+	24	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	the references of the leaves of one large tube are in range, block by block
+HpH2TF\.\w+\.Q	847	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	the whole splitting tree of a tube passes the test, and the tube is valid
+HpH2TF\.\w+\.Tube	847	program	H2bP2FinalV1, in input 35, by way of the tables of the cells	--threads=1 -DElab.async=false	the theorem tube_ok: over its box the enclosed set is a valid tube around the two solutions that meet there

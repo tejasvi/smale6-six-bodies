@@ -1,0 +1,41 @@
+%IMPORTS%
+import WallTubeColN3c_p1hE1f1_v1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 8000000
+
+/-! WNP_%NAME% (p1hE1f1, py/emit_colpf_n1.py): column facts (N orientation) of h4s2port class-1 E1 escape tube column %TABLE% row %ROW%:
+tile / face records (h4s2port WUD literals) with `chkRecN` from the emitted check theorems, decided arm checks, `colFacts : ColFactsN arms LO HI KA KB`
+(closed, bounded zero fibres, cover off `E_innerN arms`). -/
+
+noncomputable section
+
+namespace WNP_%NAME%
+
+open HpureE3Zone2 WallCE WallE1 WallTube WallTube2 WallTube3 WallTubeE1 WallTubeColX WallTubeColX3
+
+theorem andL {a b : Bool} (h : (a && b) = true) : a = true := by cases a <;> simp_all
+theorem andR {a b : Bool} (h : (a && b) = true) : b = true := by cases a <;> cases b <;> simp_all
+
+%BODY%
+
+noncomputable def arms : List ArmRec := [arm_rp, arm_rm, arm_ip, arm_im]
+
+theorem hchk : ∀ A ∈ arms, chkArm A %BOX% = true :=
+  List.forall_mem_cons.2 ⟨chk_rp, List.forall_mem_cons.2 ⟨chk_rm, List.forall_mem_cons.2 ⟨chk_ip, List.forall_mem_cons.2 ⟨chk_im, forall_nil'⟩⟩⟩⟩
+
+theorem hrows : ∀ A ∈ arms, ∀ row ∈ A.rows, ∀ r ∈ row, chkRecN (%LO%) (%HI%) r = true :=
+  List.forall_mem_cons.2 ⟨rp_rows_ok, List.forall_mem_cons.2 ⟨rm_rows_ok, List.forall_mem_cons.2 ⟨ip_rows_ok, List.forall_mem_cons.2 ⟨im_rows_ok, forall_nil'⟩⟩⟩⟩
+
+theorem hfaces : ∀ A ∈ arms, ∀ f ∈ A.faces, chkRecN (%LO%) (%HI%) f = true :=
+  List.forall_mem_cons.2 ⟨rp_faces_ok, List.forall_mem_cons.2 ⟨rm_faces_ok, List.forall_mem_cons.2 ⟨ip_faces_ok, List.forall_mem_cons.2 ⟨im_faces_ok, forall_nil'⟩⟩⟩⟩
+
+/-- **the column facts** (N) of %TABLE% row %ROW% (x2 in [%KA%, %KB%], x3 D_near [%LO%, %HI%], HMIN %HMIN%; scale 2^36) -/
+
+theorem colFacts : ColFactsN arms (%LO%) (%HI%) (%KA%) (%KB%) :=
+  colFactsN_of arms %BOX% (%LO%) (%HI%) (by decide) hchk (fun A hA => hrec_of_rows (hrows A hA)) hfaces
+
+end WNP_%NAME%
+
+#print axioms WNP_%NAME%.colFacts

@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-over-tube-pieces`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tables_00.xz	498465964	705d4bad013eb9ab2c3277c5350d5f0f9f0d25dda74594fdf8389d721445525c	tables.3001.tar
+data/tables_01.xz	499951920	3864b0424d9485a91f98e76fa88f7bdc187ff8cd1c0b9578a4fdf5b8b4ba95dc	tables.3001.tar
+data/tables_02.xz	490863620	fa3cc2db5efd9ee2c2af7501bff56c14016c757325aa7dea008946f8c4c71131	tables.3001.tar
+data/tables_03.xz	492632992	f01d0594e6716fe45921cf4253a34d431d88a67b01b81f9a94ce46c45d4b7d2c	tables.3101.tar
+data/tables_04.xz	331406620	cfb800bb384c5057bcfc78555db1c6d057a9a4bd3b582b5937f06aa64d771b1a	tables.3001.tar
+samples/SG54LQ/V10YM6Y9B00.lean	1640373	2fb77c42d9564279723a63b11b5ef9e93e10dc5228c77b027cb1aeb13f1b708b	tables.3001.tar
+samples/SG54OK/V10YM6Y9R108.lean	412371	4cbe9a6616181f884bbe4effebc0f2d26513c0859ad46f9b6431df51651f5789	tables.3001.tar
+samples/SG54OO/V8YM6Y9R1079.lean	1129816	83103815bf11c8f3b4d845f3b28aea4d73a90af5646ef79f1b6a06d09ad80595	tables.3001.tar

@@ -1,0 +1,1 @@
+{"kit": "RCIFOLD1.LBCQ.SW.kitLBCQ", "kit_module": "RCIFOLD1.LBCQ.SwKitV1", "data_modules": ["LBCQH.RowsV1", "LBCQH.ChecksCEV2"], "R": "RCI2H1.C147.LBCQ.F", "kC": 3, "nC": 9, "ps": 1, "xs": 8, "checks": ["RCI2H1.C147.LBCQL.h1C", "RCI2H1.C147.LBCQL.d0C", "(RCI2H1.C147.LBCQL.ballC R2t)"], "psi1": "RCI2H1.C147.LBCQ.psiQ", "psi2": "RCI2H1.C147.LBCQ.psiQ"}

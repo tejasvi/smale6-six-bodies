@@ -1,0 +1,34 @@
+import AL2E3Glue3V1
+import E3ZPGlueV2_e3union1
+import WE3P%BOX%
+import AL2E3ZP%BOX%c0
+
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+
+/-! %NAME% (e3union1, py/e3x_glue_gen_k2_v1.py; quadtree-G6 tree): hE3 on the box x2 in [%QX0%, %QX1%], x3 in [%QY0%, %QY1%]: pinned E3 strip `WE3P%BOX%.P0` (mode 4)
++ zeta-Pellet tree with the same K; `K3R = K3 WE3P%BOX%.P0.S.Kset` (compact). Std axioms only. -/
+
+noncomputable section
+
+namespace %NAME%
+
+open Complex HpureE3Zone2 WallE1 AL2E3ZP AL2E3ZPSound AL2E3Glue E3ZPG2
+
+def K3R : Set (Fin 6 → ℂ) := K3 WE3P%BOX%.P0.S.Kset
+
+theorem isCompact_K3R : IsCompact K3R := isCompact_K3 (WStrip.Kset_compact _)
+
+theorem hE3 (x2 x3 : ℝ) (h1 : (%SX0% : ℝ) ≤ x2) (h2 : x2 ≤ (%SX1% : ℝ)) (h3 : (%SY0% : ℝ) ≤ x3) (h4 : x3 ≤ (%SY1% : ℝ)) (Y : Fin 6 → ℂ)
+    (hG : ∀ k, H2E3ChartV1.e3G x2 x3 0 Y k = 0) : Y ∈ interior K3R := by
+  have hsc := scR_eq
+  exact col_tree_interior4_2 WE3P%BOX%.P0 WE3P%BOX%.P0_ok WE3P%BOX%.P0_int AL2E3ZP%BOX%c0.T_ok (by decide) (by decide) (by decide) x2 x3 (by rw [hsc]; push_cast; linarith) (by rw [hsc]; push_cast; linarith) (by rw [hsc]; push_cast; linarith) (by rw [hsc]; push_cast; linarith) Y hG
+
+theorem hE3_V4 : ∀ p ∈ DBox (%SX0% : ℝ) (%SX1% : ℝ) (%SY0% : ℝ) (%SY1% : ℝ), HpureHRProjLimitV1.NoE3 p.1 p.2 ∨
+    ∀ Y : Fin 6 → ℂ, (∀ k, H2E3ChartV1.e3G p.1 p.2 0 Y k = 0) → Y ∈ interior K3R :=
+  hE3_V4_box_of hE3
+
+end %NAME%
+
+#print axioms %NAME%.hE3_V4
+#print axioms %NAME%.isCompact_K3R

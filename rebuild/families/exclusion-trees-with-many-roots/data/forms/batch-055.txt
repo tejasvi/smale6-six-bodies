@@ -1,0 +1,59 @@
+/- {{name}}: from the checks of {{count}} modules to the statement about the box
+   of each of them. -/
+import NSVSelSQhR1SelLo_v2
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+
+{{units 3}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

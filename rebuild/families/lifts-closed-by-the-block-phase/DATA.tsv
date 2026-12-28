@@ -1,0 +1,16 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/lifts-closed-by-the-block-phase`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+blocks_1.tar	1188638720	58e343fbde13041e1645d9393c170cceb31a9ac706f538f140f526ae2c420672	lifts-closed-by-the-block-phase.blocks_1.tar
+blocks_2.tar	1188648960	ae849edfff8bccbc67ed6a2cf6b77c345db30cee56c63d26ffde55146755fa80	lifts-closed-by-the-block-phase.blocks_2.tar
+blocks_3.tar	1181870080	f4401e348c6fc780ec27c1b1bf32f17113f926b948b85e5023435e16f7bd5238	lifts-closed-by-the-block-phase.blocks_3.tar
+blocks_4.tar	1186508800	6e93220b217c2f7f8b2fc474781a21fb5ea87d94cc472ec7881067f9fcad8ed8	lifts-closed-by-the-block-phase.blocks_4.tar
+blocks_5.tar	1186099200	f008a8a51578f7a40ba5685fa83df41ff7ff2ba2d6cd36fb9902a0c562294761	lifts-closed-by-the-block-phase.blocks_5.tar
+blocks_6.tar	415293440	95c33fa757d18e8f078c79ef2afbecfd2f0a5668630e6b9d33f9aa906877606a	lifts-closed-by-the-block-phase.blocks_6.tar
+blocks_7.tar	1043056640	4439b09022b8e125dac0f63e6cd4b4e646d4e12a6142c2c5c7d4652e6c1476a8	lifts-closed-by-the-block-phase.blocks_7.tar
+data/b0297.xz	2217924	f4e7a9a38f825a9cb28b49b9b5bf040d1bc6692281976b1fffa77d4b0a20f8b1	tables.10309.tar
+data/b0769.xz	398648	747194c7f448731c6c5a9f86b9da125a3418ba73f92e3585a6b23162378eda21	tables.10309.tar
+data/index.tsv.xz	2752424	0b86d271893f1ade71e7efc3f9817bcf45b40b45d7685855185c8291204283bd	tables.10309.tar
+samples/CS1H08550G001/G001.lean	2166938	780b8da7cf7a090193ca56ea19d8631ebe93574c43233d1def27db39f9cb20ae	tables.10309.tar
+samples/CS1H08599H001/G003.lean	1755786	54f51728cba8dfc65af58933e687ce884d772c82c4ce7e88b64b77b9fbc813c7	tables.10309.tar
+samples/CS1VL174/L001K69.lean	396729	c0bb14e31cce3981471765e9e68cf9e2412ebdb4c731c3f6cc4aeccdbc0fd972	tables.10309.tar
+samples/RCHW7823H001/G006.lean	3943056	38da43e636217ae5e3c0486e10a65c9d2bcf164bdbf3cb20c93ecd666ebd16dc	tables.10309.tar

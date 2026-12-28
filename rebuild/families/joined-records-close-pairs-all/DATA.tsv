@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/joined-records-close-pairs-all`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.jsonl.zst	336421	2009bd1de46fc28139fdb4be99304bb0adea90560266dae9052e1956304f10f6	tables.10309.tar
+data/records.jsonl.zst	4404599	d58323b5d4025205b354849490335e519938e796d08148e280357f22e96f9096	tables.10309.tar

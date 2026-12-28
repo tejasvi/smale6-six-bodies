@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/one-zero-boxes-in-layer-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/e-layers.book.zst	248475555	ae9d73037b37080df0bcde106f547e69f14139422fce35131421a0db043be54f	tables.8302.tar
+data/joins.book.zst	26824729	8391b2e340b1d0f4123e388261c6e257cceea6abe69a40b90de95b757aa302a8	tables.8302.tar
+data/k-charts.book.zst	207875547	6e9992d698e4ade470355cddb87247800cc5b443dc8b95235038596795956126	tables.8302.tar
+data/layers.book.zst	340510410	94755e1f385087140cad5770c786dd18259955ec0b58448711e778d7e230d0e9	tables.8302.tar

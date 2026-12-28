@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/corner-cells-roots-tiles-and-checks`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/GBQ1E1C.C5.LP.xz	2202292	eb722d02f6f56c2fed2ba1a5d27ffac63fd7761899e5f6fb69abc92cca30af26	tables.10206.tar
+data/GBQ1E1C.C5.Rt.xz	10533884	e21955741bd2fa416f156a9c75cfeed98c497e2af8fa980e9e9af31cccf1e695	tables.10206.tar
+data/GBQ1E1C.C7.L.xz	1090280	2cef116f48ef38ea3b85649a76e70b92629e5a5ca7ee9c9db9fad84143b71514	tables.10206.tar
+data/GBQ1E1C.C8.L.xz	537340	0b150c136b152a12f05cfcc29daac5acf3290df7a6f73a0de34db3468a6a52bc	tables.10206.tar
+data/GBQ1E1C.C8.LPC.xz	1956180	b6e7eb8115b71d119a16536489933a89839f59c1725d388f4206e5d417f33567	tables.10206.tar
+data/GBQ1E1C.C8.RC.xz	3099272	3a31bc59d1320f616a64dc0ae34d14b39aed99e9e00934ab73c9c772a683e948	tables.10206.tar
+data/GBQ1E1C.C9.Rt.xz	10353092	8dba4fa410eda4c941e43bbd07d1fe3a280e3851292fdfe4aefdc406ee46ad15	tables.10206.tar
+data/GBQ1E1C.C9F21.Rt.xz	455424	e6f742ed50061e25382a15ecc43ee6e2efb54db02f593f5f00cbb5b8af0b66c6	tables.10206.tar
+data/GBQ1E1C.C9W12.Rt.xz	449340	b7e9c86435a0b0029982dfb1ef4616397a32e757fa1ee00adbd9ac001dc084f1	tables.10206.tar

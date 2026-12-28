@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-of-one-zero-from-packed-rows`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/blocks.xz	467074708	d69e1c8bfb83c0eeb904b68198e3ec4f5a41615f3e68195f6e68b8ccec0d4ee9	tables.9001.tar
+data/index.tsv	361785	aa6ac5cd190ff8ed34dc66bf15a77e6a93f6d068d65c62f3bfb1627961b0ec17	tables.9001.tar
+data/sums.tsv.xz	495096	95c48286aa8feaa5715be00966827a467ee6cc1f8540001fee4df831fa1726db	tables.9001.tar

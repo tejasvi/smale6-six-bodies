@@ -1,0 +1,17 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/finer-certificates-far-region`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/b0061.xz	52096	73d038e9c12abe3cc06136d5e23f455bff0b2019f5744f142fa66c8210b17007	tables.8302.tar
+data/b0064.xz	53840	4f10415b1eaf112b9a36051e3f29a7adb2d1907de27802288fbfba899a794b66	tables.8302.tar
+data/b0065.xz	52520	f2aa896eaae1bc05a507660011cc01bb3474b3206e89d7b3b5a4ad3d632b377b	tables.8302.tar
+data/b0070.xz	52744	b6478066a5f301c27fc3e1a9e7009c45323f6367ef85bede8affa621cfdd8aba	tables.8302.tar
+data/b0082.xz	56076	25bac2ca2be5c16a049e2aa6de33bd07584b70d2072bee54874011a34efe3ec8	tables.8302.tar
+data/b0097.xz	50964	c9b9d16dd011ed98ad756651790faf6c1c461016c52d075ddb940bb3e01789c5	tables.8302.tar
+data/b0099.xz	113076	b3dbf5bfd5a1417b081e8599ec124216359c5bbdc28a14a390241e2084dc9f03	tables.8302.tar
+data/b0132.xz	50800	ee58ccbc53c8ab17c4752dd99d4da9ac9cf6b06d96a7f3e4ccf2805962e291e1	tables.8302.tar
+data/b0152.xz	91780	05f56d4a6b6a7578cf1d4de0622bab75f66a5d19dd5ba17127c19b870b5306ed	tables.8302.tar
+data/b0166.xz	72660	2e85e958aa437190c1a48a844cf7ee914bbc8a83d632749129e4827b813f4f19	tables.8302.tar
+data/b0172.xz	53780	60fd591847a9c89f91f79c385e0e58c6d0123ff5a59e01135df28d213a4a0236	tables.8302.tar
+data/index.tsv.xz	1590212	088bb75e18811ee87a4edba79839637200a50879c4caf78613d570673c353cde	tables.8302.tar
+samples/FARF/C11C2N_c1LM47.lean	228996	6a0082aa2c6a4b1b74b29e4d45ab510381f2da4192602fac83150210e362f0b4	tables.8302.tar
+samples/FARF/KAC6N_c1MM1.lean	600373	8930796ad68d5b336cca4462572516f268e887d4abc127bf76b83548b61003a4	tables.8302.tar
+samples/FARF/RAKM1M1.lean	229824	f08159e357e06501be5c49158f9845cadc7cdc4d70f46f9572ebfeb6f83828ce	tables.8302.tar

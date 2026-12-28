@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/small-boxes-light-pair-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.xz	38260904	afa22d92fa7b6e243ba4f32f62d0aacea3263c0bd7d3f0c38033ff5a9dc5af05	tables.8801.tar
+data/certs-1.xz	457231264	d4ac263b36058fd972b5cad36c12064c9389b422e99473c07a29110460af3c03	tables.8801.tar
+data/certs-2.xz	1786324	05d5fac500b95f98891991201d07353ba1ad7dcfda8fe5390e5d006cff347fd2	tables.8801.tar
+data/marks-1.xz	59034764	639f7bd13f1044cd4f370e26da7318b7fdb025c171bd08f1858126f6ae0295bf	tables.8801.tar
+data/texts.xz	89127952	a122a3f42ed71f9daabccf3c9d976d977d128a6a300a0bc974cede0d894a6bf1	tables.8801.tar
+samples/EKP3QN/KT2aq000pmmn0006C0079S1.lean	528048	6dc97c0cd8a61078bb360ed9093195550d963a6942c360ca472dbbcca6c7987e	tables.8801.tar

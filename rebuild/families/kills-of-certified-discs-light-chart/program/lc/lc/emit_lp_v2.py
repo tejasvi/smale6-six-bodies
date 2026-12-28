@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""emit_lp_v2.py (= v1 with one more leaf: a grid of squares over the place where the two solutions meet, CBLP.LeafP2, treeP2, theorem CBLP.killP_of2; env GRD, GMX) OUTDIR PKG CELLFILE PER PAIRTEXT.lean.. (maker05, 2026-12-24; input 3, light cells): KILLS OF THE PAIR CERTIFICATES OF THE LIGHT CHART (maker01's modules GCPL.* with `pair i, j`), Lean leaf CBLP.LeafP1 (treeP), theorem CBLP.killP_of.
+A pair certificate holds twelve numbers a2, rho3, M (5), V (4, V_vi = 1), SIG; its two solutions are M + d V, d^2 = SIG.  On a sub-box: a root model of SIG (or of -SIG, turned by i) near a polynomial of degree <= 3 of the sub-box, one test for each root; where SIG has no root model, a ball that holds both roots and one test.
+The five plain numbers of a solution go through a kind (C, D2, D1, both signs; the one that closes with the smallest tree) into maker11's ten models and tests (functions of emit_lc_v7.py, taken over by exec; no Newton steps).  LIFTS = file of wanted `text prefix p|m` lines; env as there."""
+import os, sys, json
+_D = os.path.dirname(os.path.abspath(__file__)) + '/'; _t = open(_D + 'emit_lc_c7.py').read(); exec(compile(_t[:_t.index("if __name__ == '__main__':")], _D + 'emit_lc_c7.py', 'exec'))
+PIV = {int(k): ([tuple(x) for x in v[0]], v[1]) for k, v in json.load(open(LC + 'progsiv.json')).items()}; KDS = ['Cp', 'Cm', 'D2p', 'D2m', 'D1p', 'D1m']; CURZ = [None]; lmodels0 = lmodels
+GRD = [int(x) for x in os.environ.get("GRD", "2,3,4").split(",") if x]; GMX = float(os.environ.get("GMX", ".2"))      # grids of n x n squares over the square that holds both roots; largest half width of a square
+def certsP(f):
+    t = open(f).read(); mod = re.search(r'^namespace (\S+)$', t, re.M).group(1); o = []; lit = lambda s: ast.literal_eval(s)
+    for m in re.finditer(r'^/-! pair (\d+), (\d+) \(sign ([+-]\d)\), V_(\d) = 1, box [^\n]*\n(?:noncomputable )?def (c\d+)_pc', t, re.M):
+        c = m.group(5); g = {k: lit(re.search(r'^(?:noncomputable )?def %s_%s : [^:]*:= (.*)$' % (c, k), t, re.M).group(1)) for k in ('pc', 'h', 'x0', 'y0', 'rR', 'rI')}; ck = re.search(r'^theorem %s_ok : \(checkE K(\d+) K(\d+) K(\d+) K(\d+) K\d+_lok K\d+_lok 3 12 GCPP.progIV(\d)' % c, t, re.M); assert int(ck.group(5)) == int(m.group(4))
+        o.append(dict(mod=mod, c=c, vi=int(m.group(4)), root=int(m.group(1)), part=int(m.group(2)), sg=int(m.group(3)), gR=int(ck.group(1)), gM=int(ck.group(2)), cd=int(ck.group(3)), yd=int(ck.group(4)), **g))
+    return o
+def polysP(q):
+    n = max(q['cd'], q['yd'], q['gR'], q['gM']) + 1; Ks = kits(n); PG, OU = PIV[q['vi']]; X, Y = CC.newton(Ks, 3, 12, q['cd'], q['yd'], [int(v) for v in q['pc']], [int(v) for v in q['h']], [tuple(x) for x in q['x0']], [[tuple(y) for y in r] for r in q['y0']], [tuple(t) for t in PG], list(OU)); K = Ks[q['cd']]
+    assert all(x[0].e == 0 and x[1].e == 0 for x in X); return [(T4.digits(K, x[0]), T4.digits(K, x[1])) for x in X]
+def startP(d, Y):
+    n = len(Y); C = np.zeros((n, len(M6)), complex); r = np.zeros(n)
+    for i, (a, b, rr) in enumerate(Y):
+        for m, v in dict(a).items(): C[i, I6[tuple(m)]] += int(v) / S64
+        for m, v in dict(b).items(): C[i, I6[tuple(m)]] += 1j * int(v) / S64
+        r[i] = int(rr) / S64
+    rr = np.stack([r + np.abs(C[:, HI].real).sum(1), r + np.abs(C[:, HI].imag).sum(1)], 1); C[:, HI] = 0.; return C, rr, ([int(x) / S64 for x in d['pc']], [int(x) / S64 for x in d['h']])
+def kmsP(C, r):
+    o = []
+    for i in range(len(C)): c = np.zeros(N, complex); c[MB] = C[i, MA]; o.append(KM(c, r[i][0], r[i][1]))
+    return o
+def tenm(kd, C, r, box, nst=0):
+    """the ten models from the seven in CURZ (text of lmodels)"""
+    Z = CURZ[0]; pc, h = box; p = klin(pc[0], h[0], 0) + klin(pc[1], h[1], 1).mI(); nu = klin(pc[2], h[2], 2); p2 = p * p; K1 = kone(1.) + p2; K2 = kone(1.) - p2; i2 = K2.inv(); W = kscale(Z[0] * K1, .5); I = W.inv(); B = -((Z[0] * K1) * i2)
+    r3 = reK(Z[1]); Am = Z[0] * (r3 * (nu * K2 - K1)); t = reK(((Am + K2) * (K2 - Am).inv()).mI()); S = kone((S0_ + S1_) / 2); S.er = (S1_ - S0_) / 2
+    for _ in range(3): S = reK(rcubK(S, t))
+    q = p * I; k = NMK[kd][0]; w2 = W * W; y2 = Z[0] * Z[2]; y2 = w2 * y2 if k == 'C' else y2; y3 = B * Z[3]; y3 = w2 * y3 if k == 'D2' else w2 * (Z[0] * y3) if k == 'D1' else y3
+    y4 = Z[4] * I if k == 'C' else Z[4]; y5 = Z[5] * I if k == 'D2' else Z[5]; y6 = Z[6] * I * I if k == 'D1' else Z[6] * I
+    return reK(nu * r3), r3, S, [Z[0], q * q, y2, y3, y4, y5, y6], q
+lmodels = tenm
+def leafQ(kd, box, lift):
+    try: return leafN(kd, None, None, box, lift, 0)
+    except Bad: return None, None
+def rootP(S):
+    """(turned, digits re, digits im, model of a root of S) or None: Lean rtT"""
+    b = None
+    for e, x in ((False, S), (True, -S)):
+        z0 = np.sqrt(x.c[0] + 0j); z0 = z0 if z0.real >= 0 else -z0
+        if abs(z0) < 1e-12 or float(np.abs(x.c[1:]).sum()) > .8 * abs(x.c[0]): continue
+        try:
+            q, _ = root(TM(x.c), 2, z0); D = [(m, int(round(q.c[i].real * S64)), int(round(q.c[i].imag * S64))) for m, i in sorted(IX.items(), key=lambda t: t[1]) if sum(m) <= 3]; c = np.zeros(N, complex)
+            for m, a, b_ in D: c[IX[m]] = (a + 1j * b_) / S64
+            R = kroot(x, c)
+        except (Bad, ZeroDivisionError, FloatingPointError): continue
+        lo = 2 * c[0].real - float(np.abs(c.real).sum())
+        if b is None or lo > b[0]: b = (lo, e, [(m, a) for m, a, _ in D if a], [(m, a) for m, _, a in D if a], R.mI() if e else R)
+    return b and b[1:]
+def zP(kd, p, ip2, m0, m1, U):
+    k, sg = NMK[kd]; sT = kone(float(sg)); return [m0, m1, (U[0] - sT) * ip2 if k == 'C' else U[0], (U[1] - sT) * ip2 if k == 'D2' else (U[1] - sT * U[0]) * ip2 if k == 'D1' else U[1], p * U[2] if k == 'C' else U[2], p * U[3] if k == 'D2' else U[3], (p * p) * U[4] if k == 'D1' else p * U[4]]
+def leafP(kd, vi, C, r, box, lift):
+    M = kmsP(C, r); pc, h = box; p = klin(pc[0], h[0], 0) + klin(pc[1], h[1], 1).mI(); ip2 = (p * p).inv(); V = lambda i: kone(1.) if i == vi else M[7 + i] if i < vi else M[6 + i]
+    def tst(D): U = [M[2 + i] + V(i) * D for i in range(5)]; CURZ[0] = zP(kd, p, ip2, M[0], M[1], U); return leafQ(kd, box, lift)
+    S = M[11]; rt = rootP(S); ax = None; mg = S.mag(); rb = int(math.sqrt(mg * 1.0002) * S64) + 2
+    if rt:
+        o = []
+        for D in (rt[3], -rt[3]):
+            x, c = tst(D)
+            if x is None: ax = c; break
+            o.append(x)
+        if len(o) == 2: return dict(m='r', e=rt[0], q1=rt[1], q2=rt[2], s=o, ratio=min(x['ratio'] for x in o)), None
+    if not rt or rb / S64 < .02:
+        z = np.zeros(N, complex); x, c = tst(KM(z, rb / S64, rb / S64))
+        if x is not None: return dict(m="b", r=rb, s=[x], ratio=x["ratio"]), None
+        for n in GRD:
+            if rb / S64 / n > GMX: continue
+            o, rn = [], -(-rb // n)
+            for i in range(n):
+                for j in range(n):
+                    w = kone(complex((2 * i + 1 - n) * rn, (2 * j + 1 - n) * rn) / S64); w.er = w.ei = rn / S64; x, _ = tst(w)
+                    if x is None: break
+                    o.append(x)
+                if x is None: break
+            if len(o) == n * n: return dict(m="g", r=rn, n=n, s=o, ratio=min(x["ratio"] for x in o)), None
+    return None, ax if rt else 1j * np.abs(S.c)
+def growP(kd, vi, C, r, box, l, cap):
+    st = collections.Counter()
+    def go(C, box, k, na=(0, 0, 0)):
+        st['tried'] += 1
+        if st['open'] or st['tried'] > 3 * cap or st['leaves'] >= cap: st['open'] += 1; return None
+        try: o, c = leafP(kd, vi, C, r, box, l)
+        except Exception as ex:
+            o, c = None, None; st[type(ex).__name__] += 1
+            if os.environ.get('TRACE') and st[type(ex).__name__] == 1: import traceback; traceback.print_exc()
+        if o: st['leaves'] += 1; st['least'] = min(st['least'] or 9., o['ratio']); return o
+        if k >= DMX: st['open'] += 1; return None
+        ax = axis_of(c, C)
+        if na[ax] >= KAX: ax = min(range(3), key=lambda j: na[j])
+        if na[ax] >= KAX: st['open'] += 1; return None
+        nb = tuple(v + (j == ax) for j, v in enumerate(na)); q = []
+        for sg_ in (-1, 1): c2, h2 = list(box[0]), list(box[1]); h2[ax] /= 2; c2[ax] += sg_ * h2[ax]; q.append(go(C @ HM[ax, sg_].T, (c2, h2), k + 1, nb))
+        return [ax] + q
+    t = go(C, box, 0); return t, st
+def digl(D): return '[' + ', '.join('((%d, %d, %d), %s)' % (m + (z_(v),)) for m, v in D) + ']'
+def lfP(t): return ".g %d %d [%s]" % (t["n"], t["r"], ", ".join(swt(x) for x in t["s"])) if t["m"] == "g" else ".o (.b %d %s)" % (t["r"], swt(t["s"][0])) if t["m"] == "b" else ".o (.r %s %s %s %s %s)" % ("true" if t["e"] else "false", digl(t["q1"]), digl(t["q2"]), swt(t["s"][0]), swt(t["s"][1]))
+def treeTP(t): return '.lf (%s)' % lfP(t) if isinstance(t, dict) else '.nd %d (%s) (%s)' % (t[0], treeTP(t[1]), treeTP(t[2]))
+def costP(t): return .3 + sum(costL(x) for x in t['s']) if isinstance(t, dict) else costP(t[1]) + costP(t[2])
+def piecesP(t, r, l, b, lk, vi):
+    B, k = [], [0]; T_ = 'lfP2 %s_d %s %d %s_pd cb %s' % (r, lk, vi, r, b)
+    def go(t, s):
+        if isinstance(t, dict) or costP(t) <= PC:
+            n = k[0]; k[0] += 1; B.append('def %s_t%s%d : Tr CBLP.PL2 := %s' % (r, l, n, treeTP(t))); B.append('kchk %s_%s%d : genB (%s) %s_t%s%d %s' % (r, l, n, T_, r, l, n, s)); return '%s_t%s%d' % (r, l, n), '%s_%s%d' % (r, l, n)
+        a, p = go(t[1], '(S3.L %s %d)' % (s, t[0])); c, q = go(t[2], '(S3.R %s %d)' % (s, t[0])); return '(.nd %d %s %s)' % (t[0], a, c), '(nd_ok %s %s)' % (p, q)
+    a, p = go(t, 'S3.root'); return B + ['def %s_t%s : Tr CBLP.PL2 := %s' % (r, l, a), 'kjoin %s_%s : treeP2 %s_d %s %d %s_pd cb %s %s_t%s := treeP2_of (t := %s_t%s) %s_h (show genB (%s) %s_t%s S3.root = true from %s)' % (r, l, r, lk, vi, r, b, r, l, r, l, r, T_, r, l, p)]
+def order(C):
+    """the kinds, nearest first: E = +-1, F = +-1, F = +-E at the centre"""
+    E, F = C[2, 0], C[3, 0]; return [k for _, k in sorted([(abs(E - 1), 'Cp'), (abs(E + 1), 'Cm'), (abs(F - 1), 'D2p'), (abs(F + 1), 'D2m'), (abs(F - E), 'D1p'), (abs(F + E), 'D1m')])]
+if __name__ == '__main__':
+    LSET = set(open(ONLYL).read().split('\n')) if ONLYL else (); t0 = time.time(); LEFT, keep, H, CO, KU, MD_ = [], [], collections.Counter(), 0., collections.Counter(), collections.Counter()
+    def modes(t): return collections.Counter([t['m']]) if isinstance(t, dict) else modes(t[1]) + modes(t[2])
+    for f in FILES:
+        for q in certsP(f):
+            w = [not ONLYL or '%s %s %s' % (q['mod'].split('.')[-1], q['c'], l) in LSET for l in 'pm']
+            if not any(w): continue
+            P = polysP(q); E = [G1.entry(P[j], int(q['rR'][j]), int(q['rI'][j])) for j in range(12)]; C, r, box = startP(q, E); best = None
+            for cap in [int(x) for x in os.environ.get("CAPS", "1,8,%d" % MAXL).split(",")]:
+                for kd in order(C)[:6 if cap == 1 else 4]:
+                    T = []
+                    for l in (1, -1):
+                        t, st = growP(kd, q['vi'], C, r, box, l, cap); T.append(None if st['open'] else (t, st['leaves'], st['least'], costP(t)))
+                    sc = (sum(x is None for x in T), sum(x[3] for x in T if x))
+                    if best is None or sc < best[0]: best = (sc, kd, T, st)
+                    if best[0][0] == 0 and cap == 1 and min(x[2] for x in best[2]) > 1.5: break
+                if best[0][0] == 0: break
+            _, kd, T, st = best; KU[kd] += 1
+            for l, t in zip('pm', T):
+                if t: H[t[1]] += 1; CO += t[3]; MD_ += modes(t[0])
+                else: LEFT.append((q['mod'], q['c'], q['root'], q['part'], kd, l, 'box %s' % ' '.join('%.6f' % x for x in box[0] + box[1]), 'SIG %.3e' % abs(C[11, 0]), ' '.join('%s:%s' % (k, v) for k, v in st.items())))
+            if any(T): keep.append((q, E, C, r, box, kd, T))
+    nm = os.path.basename(FILES[0])[:-5]; print(nm, 'certificates', len(keep), 'lifts closed', sum(H.values()), 'left', len(LEFT), 'by leaves', dict(sorted(H.items())), 'cost %.0f' % CO, 'kinds', dict(KU), 'modes', dict(MD_), 'secs %.0f' % (time.time() - t0), flush=True)
+    if os.environ.get('SHOW'): print('\n'.join(map(str, LEFT[:int(os.environ['SHOW'])])))
+    os.makedirs(LOUT + '/' + LPK, exist_ok=True); open('%s/%s.left.tsv' % (LOUT, nm), 'w').write(''.join('\t'.join(map(str, x)) + '\n' for x in LEFT))
+    if not ONLY:
+        G, cur, k = [], [], 0.
+        for x in keep:
+            n = sum(t[3] for t in x[6] if t)
+            if cur and k + n > LPER: G.append(cur); cur, k = [], 0.
+            cur.append(x); k += n
+        if cur: G.append(cur)
+        for n, grp in enumerate(G):
+            NM_ = '%s_%s%d' % (nm, os.environ.get('SUF', ''), n); B, info = [], []
+            for q, E, C, r, box, kd, T in grp:
+                c = q['c']; M = kmsP(C, r); CURZ[0] = [M[0], M[1]] + [kone(0.)] * 5; wr, wi = rootpoly(kd, C, r, box); z = lambda v: str(v) if v >= 0 else '(%d)' % v; lk = LK[kd]
+                B += ['/-- pair certificate %s.%s, solutions %d and %d, V_%d = 1, in the kind %s -/' % (q['mod'], c, q['root'], q['part'], q['vi'], kd), 'def %s_pd : PD := ⟨%s, unpY [%s]⟩' % (c, ', '.join(z(int(v)) for ab in zip(q['pc'], q['h']) for v in ab), ', '.join('(%s, %s, %d)' % (pack(e[0], 96), pack(e[1], 96), e[2]) for e in E)),
+                      'def %s_d : QX := d%s (unp 160 mon6 %s) (unp 160 mon6 %s)' % (c, kd, pack(wr, 160), pack(wi, 160)), 'kchk %s_h : headP %s_d %s_pd' % (c, c, c)]
+                for l, b, t in (('p', 'false', T[0]), ('m', 'true', T[1])):
+                    if t: B += piecesP(t[0], c, l, b, lk, q['vi'])
+                B.append(''); info.append(dict(tree='P', leaf=2, mod=q['mod'], c=c, root=q['root'], part=q['part'], vi=q['vi'], kind=kd, p=bool(T[0]), m=bool(T[1]), leaves=[t[1] if t else 0 for t in T], ratio=[round(t[2], 2) if t else 0 for t in T], cost=[round(t[3], 1) if t else 0 for t in T], Y=[[pack(e[0], 96), pack(e[1], 96), e[2]] for e in E]))
+            X = ['import CBLP.LeafP2', 'import E1FLC.DatV1', 'import CSL1.KthV1', '', 'set_option autoImplicit false', 'set_option maxRecDepth 1000000', 'set_option maxHeartbeats 0', '', '/-! # %s.%s (emit_lp_v2.py, maker05, 2026-12-24): kills of pair certificates of the light chart gcp (%s), both solutions, both lifts, trees CBLP.treeP2 -/' % (LPK, NM_, grp[0][0]['mod']), '', 'noncomputable section', '', 'namespace %s.%s' % (LPK, NM_), 'open CBLP E1FLC CSL1 ZQK R0SC.Box MixTM5 KGT KGS', '', '/-- the cell %s: ranges of rho2, rho3, s, re a2, im a2 in units 2^-64 -/' % CNM, 'def cb : CB := ⟨%s⟩' % ', '.join(z(v) for v in CBX), '']
+            open('%s/%s/%s.lean' % (LOUT, LPK, NM_), 'w').write('\n'.join(X + B + ['end %s.%s' % (LPK, NM_), '', 'end', ''])); json.dump(info, open('%s/%s/%s.json' % (LOUT, LPK, NM_), 'w'))

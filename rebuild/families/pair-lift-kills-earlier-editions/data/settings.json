@@ -1,0 +1,294 @@
+{
+ "editions": {
+  "c38": {
+   "env": {
+    "PK_PARTS": "24"
+   },
+   "old": true,
+   "writer": "v38"
+  },
+  "c38l": {
+   "env": {
+    "PK_PARTS": "24"
+   },
+   "old": true,
+   "writer": "v38l"
+  },
+  "c38t": {
+   "env": {
+    "PK_PARTS": "24"
+   },
+   "old": true,
+   "writer": "v38t"
+  },
+  "f32": {
+   "old": true,
+   "writer": "v32"
+  },
+  "p16": {
+   "again": true,
+   "old": true,
+   "writer": "v16"
+  },
+  "p17": {
+   "again": true,
+   "old": true,
+   "writer": "v17"
+  },
+  "p18": {
+   "again": true,
+   "old": true,
+   "writer": "v18"
+  },
+  "p20": {
+   "again": true,
+   "old": true,
+   "writer": "v20"
+  },
+  "p22": {
+   "again": true,
+   "old": true,
+   "writer": "v22"
+  },
+  "q38": {
+   "env": {
+    "PK_PARTS": "16"
+   },
+   "old": true,
+   "writer": "v38"
+  },
+  "q38t": {
+   "env": {
+    "PK_PARTS": "16"
+   },
+   "old": true,
+   "writer": "v38t"
+  },
+  "r52": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16",
+    "PK_ROWS": "1"
+   },
+   "writer": "v52"
+  },
+  "r54zA3": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16",
+    "PK_ROWS": "1",
+    "PK_TOK": "40",
+    "PK_TPLEAF3": "@KIT@/kb/pm/tpq/ep/tp_leaf_multi_v1.py"
+   },
+   "writer": "v54zA"
+  },
+  "s14": {
+   "again": true,
+   "old": true,
+   "sz": true,
+   "writer": "v14"
+  },
+  "s15": {
+   "again": true,
+   "old": true,
+   "sz": true,
+   "writer": "v15"
+  },
+  "s16": {
+   "again": true,
+   "old": true,
+   "sz": true,
+   "writer": "v16"
+  },
+  "s17": {
+   "again": true,
+   "old": true,
+   "sz": true,
+   "writer": "v17"
+  },
+  "s18": {
+   "again": true,
+   "old": true,
+   "sz": true,
+   "writer": "v18"
+  },
+  "s20": {
+   "again": true,
+   "old": true,
+   "sz": true,
+   "writer": "v20"
+  },
+  "s22": {
+   "again": true,
+   "old": true,
+   "sz": true,
+   "writer": "v22"
+  },
+  "v41": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "old": true,
+   "writer": "v41"
+  },
+  "v43": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "old": true,
+   "writer": "v43"
+  },
+  "v45": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "old": true,
+   "writer": "v45"
+  },
+  "v46cfA": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v46cfA"
+  },
+  "v46cfz": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v46cfz"
+  },
+  "v48": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v48"
+  },
+  "v48z": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v48z"
+  },
+  "v49": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v49"
+  },
+  "v52": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v52"
+  },
+  "v52z": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v52z"
+  },
+  "v52ztA40": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16",
+    "PK_TOK": "40"
+   },
+   "writer": "v52ztA"
+  },
+  "v53z": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v53z"
+  },
+  "v54zA3": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16",
+    "PK_TOK": "40",
+    "PK_TPLEAF3": "@KIT@/kb/pm/tpq/ep/tp_leaf_multi_v1.py"
+   },
+   "writer": "v54zA"
+  },
+  "v55": {
+   "env": {
+    "PK_FPARTS": "6",
+    "PK_PARTS": "16"
+   },
+   "writer": "v55"
+  },
+  "y38": {
+   "env": {
+    "PK_PARTS": "16"
+   },
+   "old": true,
+   "sz": true,
+   "writer": "v38"
+  },
+  "z38": {
+   "env": {
+    "PK_PARTS": "24"
+   },
+   "old": true,
+   "sz": true,
+   "writer": "v38"
+  }
+ },
+ "steps": [
+  "0 - -",
+  "0 subtrees2:200 -",
+  "0 subtrees3:100 -",
+  "2g subtrees3:100 -"
+ ],
+ "keys": [
+  {
+   "frcf": 1,
+   "rule": 1
+  },
+  {
+   "frcf": 1
+  },
+  {
+   "cf": 1
+  },
+  {
+   "cf": 1,
+   "rule": 1
+  },
+  {
+   "fr": 1
+  },
+  {
+   "cf": 1,
+   "fr": 1,
+   "gd": 27,
+   "gmx": 3,
+   "gst": 3
+  },
+  {
+   "fr": 1,
+   "gd": 27,
+   "gmx": 3,
+   "gst": 3
+  },
+  {},
+  {
+   "cf": 1,
+   "fr": 1,
+   "gd": 45,
+   "gmx": 3,
+   "gst": 3
+  }
+ ]
+}

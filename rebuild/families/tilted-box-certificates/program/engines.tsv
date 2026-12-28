@@ -1,0 +1,16 @@
+# engine	options of g++ (15 programs, each in two kinds: -march=x86-64-v4 for AVX-512 and -march=x86-64-v3 for AVX2); with them g++ 15.2.0 wrote the assembler text in engines/asm.tar.xz
+tiltP5	-O2 -DNDR=384 -fopenmp -static
+tiltP7	-O2 -DNDR=384 -fopenmp -static
+tiltP8	-O2 -DNDR=384 -fopenmp -static
+tiltP9	-O2 -DNDR=384 -fopenmp -static
+tiltP10	-O2 -DNDR=384 -fopenmp -static
+tiltP12	-O2 -DNDR=384 -fopenmp -static
+tiltP13	-O2 -DNDR=384 -fopenmp -static
+foldmr	-O3 -std=c++17 -include array -include memory -DNDR=384 -fopenmp -static
+foldx	-O2 -std=c++17 -include array -include memory -DNDR=384 -fopenmp -static
+foldn	-O3 -std=c++17 -include array -include memory -DNDR=384 -fopenmp -static
+foldt	-O3 -std=c++17 -include array -include memory -DNDR=384 -fopenmp -static
+fold16	-O3 -std=c++17 -include array -include memory -DNDR=384 -fopenmp -static
+fold18	-O3 -std=c++17 -include array -include memory -DNDR=384 -fopenmp -static
+foldb	-O3 -std=c++17 -include array -include memory -DNDR=384 -fopenmp -static
+foldc	-O3 -std=c++17 -include array -include memory -DNDR=384 -fopenmp -static

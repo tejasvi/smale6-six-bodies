@@ -1,0 +1,4 @@
+PPBFace1\.NPB\.OwnT\..*	2316	texts	RCCOV1L.NPBPM.AllV5, RCCOV1L.NPBMP.AllV4, D3ASM1.Stage.PBV1	-DElab.async=false ?	the owners of one group of band records, in the form that the covering theorem reads
+PPBFace1\.NPB\.BH\..*	9819	texts	RCCOV1L.NPBPM.AllV5, RCCOV1L.NPBMP.AllV4, D3ASM1.Stage.PBV1	-DElab.async=false ?	the half-plane lemma of one band piece: its last unknown stays on one side of a line
+PPBFace1\.NPB\.Rot\..*	840	texts	RCCOV1L.NPBPM.AllV5, RCCOV1L.NPBMP.AllV4, D3ASM1.Stage.PBV1	-DElab.async=false ?	the groups of a block of band records after a rotation
+PPBFace1\.(?!NPB\.OwnT\.|NPB\.BH\.|NPB\.Rot\.).*	2252	texts	RCCOV1L.NPBPM.AllV5, RCCOV1L.NPBMP.AllV4, D3ASM1.Stage.PBV1	-DElab.async=false ?	face pieces, their tests and the glue between the files above

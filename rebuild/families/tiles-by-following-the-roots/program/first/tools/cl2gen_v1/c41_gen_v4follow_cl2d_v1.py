@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""program text"""
+import hashlib, importlib.util, os, sys
+_d = os.path.dirname(os.path.abspath(__file__))
+def _load(fn, sha, name):
+    p = os.path.join(_d, fn)
+    with open(p, "rb") as fh: h = hashlib.sha256(fh.read()).hexdigest()[:16]
+    if h != sha: sys.exit("REFUSED: %s sha256 prefix %s, expected %s" % (p, h, sha))
+    s = importlib.util.spec_from_file_location(name, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
+_B = _load("c41_gen_v4follow_cl2_v1.py", "4e8b6d14821a9ec0", "c41_gen_base")      # installs the follower, holds the pair rule
+_C = _B._C; sign_pair = _B.sign_pair; N = _B.N; ND = dict(direct_squares=0, direct_leaves=0)
+_orig_cell, _orig_fbr, _orig_ll, _orig_make = _C.cell_try, _C.fbr, _C.leaf_lean, _C.make_cl2
+
+def cell_try(Kv, D0, bmC, org, z, h, vguess):
+    r = _orig_cell(Kv, D0, bmC, org, z, h, vguess)
+    if r[0] is not None: return r
+    if not str(r[1]).startswith("branch") or not str(r[1]).endswith("u 111"): return r
+    #
+    G, TK, mp = _C.G, _C.TK, _C.mp; add, sub, neg = _C.add, _C.sub, _C.neg; tcb, nz, imnz, up, lo2 = _C.tcb, _C.cb_nz, _C.cb_imNz, _C.cb_up, _C.cb_lo2
+    P = G.P; D = _C.cell_dev(D0, h); o = _C.Ops(Kv, D); mul, sq, cu = o.mul, o.sq, o.cu; s = add(org, TK.tk_ofPt(z)); s = add(s, ([], [(1 << P, 0, 0, 0)], 0)); val = lambda f: _C.ptv(TK.cen(f))
+    def rs(T):
+        w = val(T)
+        if w == 0: return None, None
+        c = G.make_rsqrt_cand(Kv, T, 1 / mp.sqrt(w)); return c, G.cert_rsqrt(Kv, D, T, c)
+    rho = G.eval_rhoS(Kv, D, bmC, s); w = val(rho)
+    if w == 0: return None, "v0"
+    c0 = mp.cbrt(w); c0 = min([c0 * G.W1C ** k for k in range(3)], key=lambda x: abs(x - vguess)); vC = G.make_cbrt_cand(Kv, rho, c0); v0 = G.cert_cbrt(Kv, D, rho, vC)
+    if v0 is None: return None, "v"
+    A2, A3, a2, a3 = bmC["A2"], bmC["A3"], bmC["a2"], bmC["a3"]; A22 = sq(A2); A32 = sq(A3); s2 = sq(s); T23 = G.eval_T23(Kv, D, bmC, s); c23, u23 = rs(T23)
+    if u23 is None: c23 = None
+    e0A = mul(s, sub(A32, mul(A22, s2))); A = mul(e0A, cu(u23)) if u23 is not None else None; brs = []; st = []; nd = 0
+    def big(a, b, p, T):
+        ss = up(tcb(D, a)) + up(tcb(D, b)); t = up(tcb(D, T)); return ss * ss * (t * (t * t)) < lo2(tcb(D, p)) << (3 * P)
+    for m, om in enumerate((None, G.tk_omg(), G.tk_omg2())):
+        v = v0 if om is None else mul(om, v0); v2 = sq(v); T12 = G.eval_T12(Kv, D, bmC, s, v); T13 = G.eval_T13(Kv, D, bmC, v); (c12, u12), (c13, u13) = rs(T12), rs(T13)
+        e0B = mul(mul(a3, mul(v, s)), sub(mul(A22, s2), v2)); e0C = mul(mul(a2, v), sub(A32, v2))
+        B = mul(e0B, cu(u12)) if u12 is not None else None; C = mul(e0C, cu(u13)) if u13 is not None else None
+        if u23 is not None and u12 is not None and u13 is not None:
+            n3 = G.eval_N3h(Kv, D, bmC, s, v); den = mul(mul(a2, sub(A32, v2)), n3); fac = mul(mul(s, mul(A2, A3)), G.eval_DeltaNh(Kv, D, bmC, s, v)); v3 = cu(v); xc = mul(cu(a3), cu(u23)); done = False
+            for kind, q in (("im", den), ("sg", n3)):
+                w3 = val(q); c3 = ([[(0, 0, 0, 0)]], [], 0); i3 = None
+                if w3 != 0: c3 = G.make_inv_cand(Kv, D, q); i3 = G.cert_inv(Kv, D, q, c3)
+                ks = []
+                for t12, t13 in ((1, 1), (1, -1), (-1, 1), (-1, -1)):
+                    e = add(A, B) if t12 > 0 else sub(A, B); e = sub(e, C) if t13 > 0 else add(e, C)
+                    if nz(tcb(D, e)): ks.append("ew"); continue
+                    ua, ub = (u12 if t12 > 0 else neg(u12)), (u13 if t13 > 0 else neg(u13))
+                    if i3 is not None and kind == "im" and imnz(tcb(D, mul(mul(fac, sub(mul(v3, cu(ua)), xc)), i3))): ks.append("im"); continue
+                    if i3 is not None and kind == "sg" and imnz(tcb(D, mul(G.eval_N5h(Kv, D, bmC, s, v, ua, ub, u23), i3))): ks.append("sg"); continue
+                    ks = None; break
+                if ks is not None:
+                    brs.append(("pats", c12, c13, c3, ks)); st.append("".join(k[0] for k in ks)); done = True; nd += "sg" in ks; break
+            if done: continue
+        if u12 is not None and u13 is not None and big(B, C, e0A, T23): brs.append(("big23", c12, c13)); st.append("b23"); continue
+        if u23 is not None and u13 is not None and big(A, C, e0B, T12): brs.append(("big12", c13)); st.append("b12"); continue
+        if u23 is not None and u12 is not None and big(A, B, e0C, T13): brs.append(("big13", c12)); st.append("b13"); continue
+        return None, "branch %d u %s (direct kill tried)" % (m, "".join("01"[x is not None] for x in (u12, u13, u23)))
+    ND["direct_squares"] += 1 if nd else 0
+    return dict(vC=vC, c23=c23, br=brs, st=st), None
+
+_SG = "(TTRFar1.CL2.PatKill.sg TTRFar1.CL2.SgKill.e3 TTRFar1.CL2.SgKill.e3)"
+def fbr(b):
+    if b[0] == "pats" and "sg" in b[4]:
+        return "(TTRFar1.CL2.BrCert.pats %s %s %s %s)" % (_C.ftk(b[1]), _C.ftk(b[2]), _C.ftk(b[3]), " ".join(_SG if k == "sg" else "TTRFar1.CL2.PatKill." + k for k in b[4]))
+    return _orig_fbr(b)
+
+_last = dict(d=False)
+def leaf_lean(L, nid, nm, rows=5):
+    T = _orig_ll(L, nid, nm, rows); _last["d"] = any("PatKill.sg" in x for x in T["defs"])
+    if _last["d"]:
+        n0 = sum(c[1].count("TTRRow5.C2.checkC2Tree ") for c in T["checks"]); assert n0 >= 1 and T["term"].count("TTRRow5.C2.disc_of2 ") == n0, "text anchors of ttrRow5a's leaf changed"
+        T["checks"] = [(a, b.replace("TTRRow5.C2.checkC2Tree ", "C41T1.C2D.checkC2TreeD "), c) for a, b, c in T["checks"]]; T["term"] = T["term"].replace("TTRRow5.C2.disc_of2 ", "C41T1.C2D.disc_of2D ")
+    return T
+
+_C.cell_try, _C.fbr, _C.leaf_lean = cell_try, fbr, leaf_lean
+def make_cl2(node):
+    c = _B.make_cl2(node)
+    if c is not None and _last["d"]:
+        ND["direct_leaves"] += 1; c["imports"] = list(c["imports"]) + ["C41T1.C2D.OpsV1"]; c["final_imports"] = list(c["final_imports"]) + ["C41T1.C2D.LeafV1"]
+    return c
+import atexit; atexit.register(lambda: print("[PAIR] direct kill: %s" % ND, flush=True))

@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/eleven-small-families-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv	7118592	f92667ef20e66295262dcca34934731663e6413005f4326d15588a5a0e4a745d	tables.10309.tar

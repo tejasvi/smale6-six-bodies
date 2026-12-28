@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/zeros-bounded-over-boxes-by-seven-tests`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv	1688517	545cbdd279d87a7e6337dd91a888db4fa74af4f1e02a03e6024b75ec2d17be67	tables.10309.tar

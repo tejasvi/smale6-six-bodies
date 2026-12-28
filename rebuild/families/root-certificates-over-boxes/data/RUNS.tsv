@@ -1,0 +1,21 @@
+# run	kind	parts	leaves a module	greatest depth
+F51	pairs	48	60	8
+F51	roots	48	60	8
+F51B	pairs	40	60	14
+F51B	roots	40	60	14
+F106E	pairs	48	60	14
+F106E	roots	48	60	14
+FA1	pairs	4	100	8
+FA1	roots	4	100	8
+FB1	pairs	4	100	8
+FB1	roots	4	100	8
+EN1	roots	24	20	8
+EN2	roots	24	60	16
+PC1	roots	24	60	12
+PD1	roots	24	60	12
+PO4	roots	12	60	12
+FCQ1	pairs	20	10	8
+FCQ2	pairs	14	10	8
+LC1	roots	24	8	8
+LC2	roots	2	8	12
+LI3	roots	1	1	8

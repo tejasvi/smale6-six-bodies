@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-along-1800-curves-of-zeros`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/zeros.tsv	1024392	ccca6de2a852d6d0ea82ade44a32e58c30995a7134107eeebb4af95ffeb59e18	tables.10309.tar
+program/charts/PT07_chart_em_h147c_v3_slp.py	381210	2a10195e349a80734c672adb496a14893bda82a78775700a9268de8003b596e9	tables.10309.tar
+program/charts/PT07_chart_ep_h147c_v3_slp.py	384182	ab5b2333b5812e6389f11f0217bcd3c10556dfb011dcd1831473ea0e75bde8ec	tables.10309.tar
+program/charts/chW_T09A2_v1.py	395704	a31a59e0823392bb2ba6bd89dbf1b9a2965bd99628023dfc8b64808742c635e0	tables.10309.tar

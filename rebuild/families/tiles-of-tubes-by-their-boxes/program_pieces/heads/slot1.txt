@@ -1,0 +1,29 @@
+import E3UWinKit_e3union1
+import E3U_%BOX%
+import AL2E3B%BOX%V1
+
+set_option autoImplicit false
+
+/-! E3UH_%BOX% (e3union1, py/e3u_heu3_emit_v1.py): the E3 escape slot `hEU3` of union node %BOX% over x2 in [%QX0%, %QX1%], x3 in [%QY0%, %QY1%]
+for hpH2's `hR_outside_of_pieces4` two-slot leaves: every `((p.1, p.2), e3chartMap h Y)` with `p` in the node box, `0 < |h| <= h1 <= 2^-8`
+and `Y ∈ AL2E3B%BOX%V1.K3R` (the K3 of `AL2E3B%BOX%V1.hE3_V4`) lies in `E3U_%BOX%.piece`.  Standard axioms only. -/
+
+noncomputable section
+
+namespace E3UH_%BOX%
+
+open Complex HpureE3Zone2 WallE1 AL2E3ZP AL2E3ZPSound AL2E3Glue E3UWinKit
+
+theorem hEU3 (h1 : ℝ) (hle : h1 ≤ %R%) : ∀ p ∈ DBox (%SX0% : ℝ) (%SX1% : ℝ) (%SY0% : ℝ) (%SY1% : ℝ), ∀ (h : ℂ) (Y : Fin 6 → ℂ), h ≠ 0 → ‖h‖ ≤ h1 →
+    Y ∈ AL2E3B%BOX%V1.K3R → ((p.1, p.2), H2E3ChartV1.e3chartMap h Y) ∈ E3U_%BOX%.piece := by
+  intro p _ h Y hh0 hn hY
+  refine Or.inl ⟨h, Y, hh0, ?_, hY, rfl⟩
+  rw [E3U_%BOX%.hB_eq]
+  exact %LEMMA% (le_trans hn hle)
+
+end E3UH_%BOX%
+
+end
+
+#print axioms E3UH_%BOX%.hEU3
+#print axioms AL2E3B%BOX%V1.hE3_V4

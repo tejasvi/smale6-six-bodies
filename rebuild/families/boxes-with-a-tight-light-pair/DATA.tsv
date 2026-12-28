@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-with-a-tight-light-pair`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tar.xz	2621748	1406f13e5b8ab4c24e5cb60c710f062e856965c31c5833e8e1827c1be4e1df6b	tables.10309.tar
+data/fit.xz	738856	9a9000e81fc595108d5b52bb749c0997c719672cb4cc8144faa945361f282e2b	tables.10309.tar
+data/joins.tar.xz	638892	a1b9aa103fe32b411a2f9a31651b35962d0954a580e3fcc6064d56139db0f022	tables.10309.tar

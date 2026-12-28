@@ -1,0 +1,3 @@
+C143DS1S1\..*	487326	program	C143NRS1J.ChainV1, C143NRS2J.ChainV1	-	one box in the masses m2, m3 with m2 between .047 and .156 and m3 up to .051: over the box every listed solution of the system is enclosed by a tree of quadratic polynomials with radii, and each enclosure passes an exclusion test (P: part of the trees, Q: upper nodes of one large tree, without letter: all trees of the box, boxTrees_ok)
+C143DS1CC\..*	235488	program	C143NRS2J.ChainV1	-	the same for boxes with m2 between .094 and .156
+C143CR\..*	105263	program	C143NRTOP.SkelV7	-	the same for boxes with m2 between .22 and .84 (names MD<column>_<chart>_<place>; in chart 8 the second coordinate of the box is the square root of m3)

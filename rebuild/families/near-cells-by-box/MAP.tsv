@@ -1,0 +1,7 @@
+MACWR\.[A-Za-z0-9_]+\.P	2046	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	the expression of a test quantity for each group of solutions of a polynomial system (definitions only)
+MACWR\.[A-Za-z0-9_]+\.UD	2046	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	over a box in three parameters the tube around u holds at most one root of the equation for u
+MACWR\.[A-Za-z0-9_]+\.L[0-9]+	32736	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	up to ten of 120 solutions of a polynomial system: a tube around the solution over the whole box, and the integer tests on it
+MACWR\.[A-Za-z0-9_]+\.(G|G_L|H)[0-9]+	9172	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	over the whole box each of these solutions exists in its tube, and at every point of the tube one of the test quantities is positive
+MACWR\.[A-Za-z0-9_]+\.G?_?N[0-9]+_[0-9]+	1196	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	the same for solutions that need smaller boxes
+MACWR\.[A-Za-z0-9_]+\.X[0-9]+(C|E|R|T[0-9]+)	2047	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	a pair of solutions that come close to each other, in common tubes over parts of the box
+MACWR\.[A-Za-z0-9_]+\.(S[0-9]+\.)?(E|Piece)	3396	program	G1NPA.TOP.MAV1, in inputs 24 to 27	-DElab.async=false	no point of the chart with both signs -1 has its parameters in the box and its root u in the tube (from 120 solutions of a polynomial system and a test of all their pairs); E: the list of the records for a smaller box

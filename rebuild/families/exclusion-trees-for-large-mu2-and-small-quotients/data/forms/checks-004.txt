@@ -1,0 +1,18 @@
+/- {{name}}: part {{p}} of {{pieces}} of its checks: {{first check}} to {{last check}}, that is portions {{from}} to {{to}} of {{n}}. -/
+import {{name}}
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option profiler true
+set_option profiler.threshold 100
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSG48S2.ChkAllC11
+
+{{lines}}
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}

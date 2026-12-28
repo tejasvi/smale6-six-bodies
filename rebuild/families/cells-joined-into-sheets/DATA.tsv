@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-joined-into-sheets`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/P0.xz	455108	38cee04134299ec88a971873840a66991b5c09e98035d5066153ea6a42cd248e	tables.10006.tar
+data/P1.xz	1644680	39f7f6b9bf3732ce1089edc1153cc6e184b5cd533a2276a8dc2959545970019c	tables.10006.tar
+data/U2.xz	1907124	8384422f1d281fe4255470e725b2107b26f94e9371d2c6cf195aae5695ccd2b2	tables.10006.tar

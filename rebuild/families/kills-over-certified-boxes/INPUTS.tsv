@@ -1,0 +1,2 @@
+FLW494\.KS\.P.*	165038	root-certificates-in-three-parameters	certificates of single solutions: boxes, radii and polynomials are read out of them (data/groups.tsv.zst names those that are read)	HDP1\.KD\.KS\.(P[^.]*\.M[0-9]+).* -> FLW494\.KS\.\1
+FLW494\.K\.P.*	35689	root-certificates-in-three-parameters	certificates of pairs of solutions close to each other, read in the same way	HDP1\.KD\.K\.(P[^.]*\.M[0-9]+).* -> FLW494\.K\.\1

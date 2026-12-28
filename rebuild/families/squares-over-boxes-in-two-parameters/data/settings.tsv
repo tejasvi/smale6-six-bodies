@@ -1,0 +1,26 @@
+a	edition=6 order=1 end2=1 phase=1 cuts=12 squares=14	451
+b	edition=12 order=2 end2=1 phase=1 cuts=13 squares=14	220
+c	edition=1 order=1 end2=0 phase=0	219
+d	edition=2 order=1 end2=1 phase=1	207
+e	edition=6 order=1 end2=1 phase=1 cuts=12 squares=14 nolimit=1	198
+f	edition=16 order=2 end2=1 phase=1 cuts=13 squares=14	144
+g	edition=4 order=1 end2=1 phase=1	133
+h	edition=4 order=1 end2=1 phase=1 nolimit=1	129
+i	edition=13 order=2 end2=1 phase=1 cuts=13 squares=14	118
+j	edition=17 order=2 end2=1 phase=1 cuts=13 squares=14 radius=0.67 wpieces=4 nolimit=1	80
+k	edition=1 order=1 end2=1 phase=0	78
+l	edition=12 order=2 end2=1 phase=1 cuts=13 squares=14 nolimit=1	71
+m	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=0.67 wpieces=4 nolimit=1	40
+n	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=0.67	33
+o	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=auto	16
+p	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=auto last=1 leaves=120 fused=1	15
+q	edition=17 order=2 end2=1 phase=1 cuts=13 squares=14 radius=auto wpieces=4 nolimit=1	8
+r	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=auto nolimit=1	7
+s	edition=1 order=1 end2=0 phase=0 ends=6,32,1/5,32,0	6
+t	edition=6 order=1 end2=1 phase=1 cuts=14 squares=14	5
+u	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=auto nolimit=1 last=1	5
+v	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=auto nolimit=1 last=1 wpieces=4	4
+w	edition=1 order=1 end2=0 phase=0 ends=5,32,0/5,32,0	2
+x	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=0.44,auto last=1 leaves=120 fused=1	1
+y	edition=17 order=2 end2=1 phase=1 cuts=13 squares=16 radius=auto wpieces=4	1
+z	edition=6 order=1 end2=1 phase=1 cuts=14 squares=14 nolimit=1	1

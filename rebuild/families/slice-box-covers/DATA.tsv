@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/slice-box-covers`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/modules.tsv	2153637	7c0d0dd74808fcdeb63569e0b7c2448d2b5444d9921626af8603c0ab49637854	tables.10309.tar
+data/new_sums.tsv	1690071	421d7666ef39729929911a10473ac6379e39747f07d0fec815b7c001664ca7c5	tables.10309.tar
+data/settings.tsv	2666086	6ee5b1d31b26fb03a4e8122f175ea25af1a54167a84ff327ad2717a2dc3d8dd0	tables.10309.tar

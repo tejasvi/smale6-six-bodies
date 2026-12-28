@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/fold-rows-leaves-and-separations`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/index.tsv.zst	387015	3154cd7e4a97bec1d6ef722126dda9f04df7eb8c7192045c4bbb1aa844bfc1f8	tables.10206.tar
+data/new_sums.tsv	732377	552ac0c98f2ff129c6e5acd27e77bf4c64318fc58c464eb4cba2611a4782eb58	tables.10206.tar
+data/numbers-00.zst	23253882	a0780eb9eb8e45ce2d400aa186e91e4a0837c49991ca67a0d6abae9057e6e14f	tables.10206.tar
+data/numbers-01.zst	1499666067	37a96d637d385335bdd592093613b3cba8bfb348378997c38c2669e99c71877e	fold-rows-leaves-and-separations.numbers-01.zst
+data/numbers-02.zst	1499496983	4e4af859d02762c0a18b2f7808eaa07c85f28ec425eb747dafe8513188b7f151	fold-rows-leaves-and-separations.numbers-02.zst
+data/numbers-03.zst	534575937	ebed9f9ad9567e0f1916eb8d82b16ff6f5b69a5190246af170d168bde313e66b	fold-rows-leaves-and-separations.numbers-03.zst
+samples/A2FL2/T0B/L/C2B31M21.lean	5380830	9b5606b72e972e6194bc99c5d920143a57b6dc69dd9f9832b2aee027dd64e330	tables.10206.tar
+samples/A2FL2/T0B/XS706170.lean	447819	a77387f0b7ac21a31555f8792d4333cce0c55f9249d28f1c5deb4b6bec0cba43	tables.10206.tar

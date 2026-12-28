@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/regions-of-tip-cells`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells.tsv.zst	8568744	6555d79ca84bfc7c4b58f85cd21550c7e89c60ffdb817711e3c63ee107cd67fb	tables.10309.tar

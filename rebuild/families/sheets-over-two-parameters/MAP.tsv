@@ -1,0 +1,10 @@
+^Diag2D_.*_b[0-9]+$	60539	program	the sheet of the same name (se, Agg)	-DElab.async=false ?	up to 10 (some bands 100) tiles of one sheet: small boxes in two parameters, on each of which one zero of a system of seven equations is certified; the kernel runs the whole test of every tile (diagTileBatchOk or diagTileOk2D) and it answers yes
+^Diag2D_.*_se[0-9]+$	42826	program	the Agg file of the same sheet	-DElab.async=false ?	a part of a sheet as a tree of tiles: the tiles fill its box (hBox) and fit together along all their edges (hSeams)
+(?!(?:Diag2D_HX1TA_CppS_sh10_Agg|Diag2D_HX1TA_CppS_sh11_Agg)$)Diag2D_.*_Agg$	16673	program	the Band file of the same band; covers of input 35	-DElab.async=false ?	a whole sheet (tr_ok): the tiles fill the region, fit at every seam, each passes its test, none has width 0 or stays without a test
+^Diag2D_.*_s[0-9]+$	16671	program	the Band file of the same band; covers of input 35	-DElab.async=false ?	one or several small sheets, tiles and tree in one file: checkDiagSheetFull answers yes for each
+^Diag2D_.*_T[0-9]+$	10256	program	the G files of the same band	-DElab.async=false ?	up to 40 tiles of several sheets, each with its own test (diagTileOk2D answers yes)
+^Diag2D_.*_B[0-9]+$	4636	program	the sheet of the same name (S, Agg)	-DElab.async=false ?	four files of the kind b in one, each in its own namespace, every tile with its own test
+^Diag2D_.*_G[0-9]+$	3988	program	the Band file of the same band; covers of input 35	-DElab.async=false ?	several whole sheets as trees over the tiles of the T files: box, seams and tests of every sheet
+^Diag2D_.*_S[0-9]+$	1957	program	the Agg file of the same sheet	-DElab.async=false ?	four files of the kind se in one, each in its own namespace
+^Diag2D_.*_Band$	569	program	Anchor and cover files of input 35 (GBC127B1.HpPkg1FinalV2, HAL1.FaceALFinalV1, GBC127B1.HpS2AllV1)	-DElab.async=false ?	the list of all sheets of a band, with the proof that each passed
+^Diag2D_.*_M[0-9]+$	212	program	the Band file of the same band; covers of input 35	-DElab.async=false ?	four files of the kind s in one, each in its own namespace

@@ -1,0 +1,13 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/escape-windows-first-chart`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+SUMS_OF_WM_FILES.tsv.zst	1079409	eb5c3cd2eef86d7404f5e483868682f948f595d456d499285d278c7822783d33	tables.7902.tar
+data/boxes.tsv.zst	6441250	8ee9ff336f5ab31875b60066cf22c3a0c0f2d5df6ae1f92f9cef7f28e8f157f0	tables.7902.tar
+data/k1npq_r5f_v2.json	159291	79c75627c08d1d4a32434850e19f9691d221d1448cc9926a0d28f31adfeaecd8	tables.7902.tar
+data/qtail_r5_v4.json	94379	1f6163b8b0cb7e2b3cbae1d3b6bcec9f365754c4451a95fffee4b05a047fe357	tables.7902.tar
+data/qtail_r5_v4h2.json	103881	9ced77cdcc5c9c729c2de21d10a3d7fa9766814ee90d614e330f48a545a70418	tables.7902.tar
+data/records.tsv.zst	2155950	ef1d6f07f9e6aba3935cb2210bbc7c3faa0e24eedbcf38183cf5805f2aa49925	tables.7902.tar
+data/windows.tsv.zst	255471	c8793c7cdd358d2ca3b098fc36b20a78b667cbd7b11974cb82853e5ccb12df41	tables.7902.tar
+program/window_cover.py	96617	fca325f815486900ba5dee93d8f9cff189c25b09aa39fcdb8fa2594accbf8a37	tables.7902.tar
+program/window_stage_one.py	75645	e4bdf917beab1525f391e89d2bf8207bba9125eb20696670d06d0f2c5749d624	tables.7902.tar
+samples/EBGTLC1/W/L07443R/B20/S13p1/E/Data.lean	719921	008bd2a35a88818d9f33bf49aefe1b7ae8503ba1b2275a7a42382666d824c652	tables.7902.tar
+samples/EBGTLC1/W/L07443R/B20/S13p1/E/Hok2.lean	58166	53f3d33fcd6092f38bb7a620778f5e3626c5bb2b2ddca632ebec7b65a0b8b58e	tables.7902.tar

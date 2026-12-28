@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pieces-of-the-far-region`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.tsv	2990558	205707ec39b14a32e8ca6d4206eeaab2f9badd500fc739f0bab81c1ce2e1f27a	tables.10309.tar
+samples/FarS0W1H1/FoldNU/NU100424.lean	337615	0c8047ad1a1400a998c8d4a715029872006e74fc80ead240d6be7d45b4299914	tables.10309.tar
+samples/FarS0W1H1/LawD/Sg0001.lean	341944	7de50000c03cde4633bb6ad88679bf75574fa1479c27a3fcbf47989e101f80f0	tables.10309.tar

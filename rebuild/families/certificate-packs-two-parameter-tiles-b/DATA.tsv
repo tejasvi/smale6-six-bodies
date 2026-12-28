@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificate-packs-two-parameter-tiles-b`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/numbers_p01.zst	717374	7b01591c451a5dea122706083167572aeb1def81364174370244c5a9a6f46148	tables.10309.tar
+data/numbers_p02.zst	1253209	b6e4a4bc9246757720f502f6c68d42852737b9d9ce9983649110c4be694b746b	tables.10309.tar
+data/numbers_p03.zst	1670852	07d52651a42e6831a4419af24c88d7ea0ecd7a31b786115e464021df904d55b0	tables.10309.tar
+data/numbers_p04.zst	1709793	eed22c0a3938122699f9b37cb839b2237fdca12b41564d33839c22ffbdd17d32	tables.10309.tar
+data/numbers_p05.zst	1444185	679758be55b4d08b7fb8d070ac52c0fc1c5f9313ca8bb3de3ae7d85069d12c43	tables.10309.tar
+samples/KCPH1/Prod/c23_23_b2_d5p_k1.lean	1980941	6f249ac2cd01db9d24d42aa1be0652f454ee4acb0cabdde55fc4c9efeaf8293f	tables.10309.tar
+samples/KCPH1/Prod/c8_8_b2_r63x63_mu6_k4.lean	1225604	2df42cf5c74bca3eeedd3d17c2ddc72000df8bad128ddbdcc9a54acc3c4e3c1b	tables.10309.tar

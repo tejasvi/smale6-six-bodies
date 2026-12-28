@@ -1,0 +1,7 @@
+HpH2P\.[^.]+\.T[0-9]+	18766	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	the trees of small boxes of up to some twenty zeros of a cell: they fill the cell and fit together along their cuts, computed in the kernel
+HpH2P\.[^.]+\.L	711	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	the list of the packed files of a cell or of a group of cells, and that all their tests hold (theorem hS)
+HpH2P\.[^.]+\.(?:C[0-9]+|Cell)	762	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	finished cells as records MixCell: the box and the trees of all zeros that are followed over it
+HpH2P\.E\..*	14262	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	a step from one cell to the next (record EdgeOK): at one common point every zero in the tubes of the first cell lies in the tubes of the second
+HpH2P\.EL\..*	7664	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	the same test for a step in which some zeros of the first cell pass into further tubes beside the second (checkMixEdgeL), computed in the kernel
+list:names/cut-6.txt.zst	48	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?	such steps at points that need not be exact in the numbers of both cells
+HpH2P\.(?!E\.|EL\.|ELL\.)(?![^.]+\.(?:S[0-9]+|T[0-9]+|L|C[0-9]+|Cell)$).*	447	texts	H2bP2FinalV1 in input 35	-DElab.async=false ?; stored head changed	steps into tubes of pairs of zeros and out of them, and the lemmas for such steps

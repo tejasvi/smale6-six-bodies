@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/wide-leaves-of-the-corner-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/wide-leaves.book.zst	1042586283	15fb02f68b6200b06a3b3f6bef4bfca567b60d282eaa7909ba3beb0709c11dff	wide-leaves-of-the-corner-charts.wide-leaves.book.zst
+samples/LBHB12W/K10/LK10Cpb14_77.lean	2876935	86858f6dddddfee76909bd3c17ee47eda49a6561baceb6236f8d79d331c6f140	tables.6703.tar

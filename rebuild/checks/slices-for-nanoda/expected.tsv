@@ -1,0 +1,10 @@
+cut	ExampleBase	2	1	ok	
+cut	Example	2	1	ok	
+cut	K1	-	-	NOT WRITTEN	unknown constant t.cut.0
+cut	K2	-	-	NOT WRITTEN	unknown constant t.cut.0
+cut	planted modules not as they must	0
+whole	ExampleBase	2	0	ok	
+whole	Example	2	0	ok	
+whole	K1	-	-	NOT WRITTEN	unknown constant t.cut.0
+whole	K2	-	-	NOT WRITTEN	unknown constant t.cut.0
+whole	planted modules not as they must	0

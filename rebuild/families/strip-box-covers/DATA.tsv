@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/strip-box-covers`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/files.tsv	4369546	eeeb6a6544fc6ad4172c77b6a8d9131ebe33ac890b45e048e173d7bede06a51d	tables.10309.tar
+data/new_sums.tsv	1554728	40c25f487e3889acb1fa1f36cda7c6e32783c4a123770ff1b862d81ff125f293	tables.10309.tar

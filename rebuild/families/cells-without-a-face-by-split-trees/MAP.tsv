@@ -1,0 +1,3 @@
+HE5W\.[A-Za-z0-9_]+_M[0-9]{3,4}	120210	program	the file HE5W.NAME of the same box	--threads=1 -DElab.async=false	up to 80 leaves of the tree of one box: the kernel computes the test chkFT2 (in 87 boxes chkFT) on the numbers of this file and it answers yes
+HE5W\.[A-Za-z0-9_]+_D	1018	program	the other files of the same box	--threads=1 -DElab.async=false	the whole numbers of one box
+list:names/cells.zst	1018	program	H2bP2FinalV1, HAL1.FaceALFinalV1 and others (input 35)	--threads=1 -DElab.async=false	E5NoFaceC for one box and one cell of (x2, x3): a zero of the seven equations in the box over this cell lies strictly inside of it, so none lies on a face; put together from the leaves of its tree

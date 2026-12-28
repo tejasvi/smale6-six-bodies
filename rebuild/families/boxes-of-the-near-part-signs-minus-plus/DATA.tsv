@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-of-the-near-part-signs-minus-plus`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/boxes.tsv	314935	8f6175abb056d4ba4aa6f09c428c3ad607a6833859ec18023b161c064185c73a	tables.10309.tar
+data/ends.tsv.xz	1075124	163f340a4d2baafadcf70e1ff0f2c860985f1c33cf13d6fcd45538923de4194f	tables.10309.tar
+data/gen_NP_MP_K3.json	1643789	8911b9e76c2bb25c41bab17777efc7334462d362938c6e801c275f154b213adf	tables.10309.tar

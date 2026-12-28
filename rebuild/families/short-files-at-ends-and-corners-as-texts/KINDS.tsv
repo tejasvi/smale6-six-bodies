@@ -1,0 +1,3 @@
+# kind: first part of the module names, every run of digits written #	files in this folder	the statements (inputs) whose proof needs them	a theorem or module above them	what such a file says, one example	an example file
+RCN#P	2643	input 3	HREST.ClosedAllV1	the stated assumptions contradict each other (False)	RCN1P.A15BridgeLemV1
+T#ZW	217	beside the 39	P92H1.H1LowV7fV1	the kernel computes the test form2Check on the numbers of this file and it answers yes; the test: The FORM 2 checker: layout, degree box, slot width and the packed identity (in this order).	T141ZW.DaK_DaV1

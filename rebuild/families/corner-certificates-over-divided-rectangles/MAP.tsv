@@ -1,0 +1,5 @@
+MinkW1C\.[A-Za-z0-9]+\.[A-Za-z]+[0-9]+\.K[0-9]+	48872	program	HREST.ClosedAllV1 (input 3)	--threads=1 -DElab.async=false	certificates over the parts of a rectangle of parameters, one long number each, checked in the kernel
+MinkW1C\.[A-Za-z0-9]+\.[A-Za-z]+[0-9]+\.D[0-9]+	8543	program	HREST.ClosedAllV1 (input 3)	--threads=1 -DElab.async=false	every block that a certificate near the corner encloses is dead: it does not satisfy its relations with a real and positive ratio of the masses m5 / m1
+MinkW1C\.[A-Za-z0-9]+\.[A-Za-z]+[0-9]+\.Q[0-9]+_[0-9]+_[0-9]+	3708	program	HREST.ClosedAllV1 (input 3)	--threads=1 -DElab.async=false	the parts of one block cover its rectangle
+MinkW1C\.[A-Za-z0-9]+\.C[0-9]+	469	program	HREST.ClosedAllV1 (input 3)	--threads=1 -DElab.async=false	the same for blocks with 1 <= rho2 <= rho3, for certificates whose boxes lie outside of this chamber
+MinkW1C\.(CEn|STb)\.P[0-9]+	38	program	HREST.ClosedAllV1 (input 3)	--threads=1 -DElab.async=false	outside of some rectangles every block is dead (STb), in the parts of these rectangles the solution is enclosed (CEn)

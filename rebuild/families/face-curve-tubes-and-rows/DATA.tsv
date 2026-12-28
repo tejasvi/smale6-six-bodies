@@ -1,0 +1,8 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/face-curve-tubes-and-rows`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/core-00.zip	1039649593	6172ce27449acf991dd84a56d9a602824b5f5fb3741acdea86e0d863c830094f	face-curve-tubes-and-rows.edition2-data-core-00.zip
+data/heads.txt.xz	416840	2891da443b09c2669383647d1dff934bebee36457594ff37f2cc375d1084d5e8	tables.10104.tar
+data/second-00.zip	1764230130	1e8a2f1367a5e4c1d91b11fe6123229abff1f9b6d2d33a715641c9de8629f3e6	face-curve-tubes-and-rows.edition2-data-second-00.zip
+samples/FCPC/Tub/T1/C603.lean	368525	5c92be4a001d6e3c15fe556cb18760af53693e46d81d8a8841864d591cbb2d53	tables.10104.tar
+samples/FCPQ/Box/S06m/tc3041/KAT02.lean	480615	003f93d765e8201c8f6a39f747134512fe0d41cb4b221c2131e37d8a33406e91	tables.10104.tar
+samples/FCPX/Box/W10AG1k194AG4k226n233/YG34.lean	477936	2bbce902cf1ba3004098380a2c4c54a06c42edbaba29c2fe25ede1d8630c9a15	tables.10104.tar

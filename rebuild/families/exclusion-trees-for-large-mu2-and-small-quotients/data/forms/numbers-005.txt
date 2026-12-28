@@ -1,0 +1,49 @@
+/- {{name}}: {{roots}} trees of cuts in {{n}} portions (at most {{most}} leaves each), {{checks}} checks, {{leaves}} tree leaves.
+   The numbers of the trees and the functions that read them. -/
+import NSG48TreeHW3C01Defs_v1
+import NSO2PackDefs_v2
+import HLQPackBox_v1
+import NSO2SlabK_v2
+import KDecide_v3
+import NSG48Slot_v2
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+set_option Elab.async false
+set_option profiler true
+set_option profiler.threshold 100
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSG48.ChkAllC01
+open Smale6AllMasses.CaseIpB2.NSG48.TreeHW3C01
+
+{{numbers}}def NCH : Nat := {{n}}
+def NR : Nat := {{roots}}
+
+def aK (k : Nat) : Nat := (aslabG (k / 512) >>> (8 * (k % 512))) % 256
+def boxK (k : Nat) : Box := boxOf (bslabG (k / 512)) (k % 512)
+def treeK (k : Nat) : NSTree :=
+  let m := k / 512
+  let i := k % 512
+  let o0 := (oslabG m >>> (32 * i)) % 4294967296
+  let o1 := (oslabG m >>> (32 * (i + 1))) % 4294967296
+  unpackT2 ((tslabG m >>> (4 * o0)) % 2 ^ (4 * (o1 - o0)))
+def kidsK (k : Nat) : List Nat :=
+  let m := k / 512
+  let st := (koslabG m >>> (32 * (k % 512))) % 4294967296
+  let cnt := (kslabG m >>> (32 * st)) % 4294967296
+  (List.range cnt).map (fun i => (kslabG m >>> (32 * (st + 1 + i))) % 4294967296)
+def rK (i : Nat) : Nat := (rslab >>> (32 * i)) % 4294967296
+def idxT : List Nat := {{index}}
+def posT : List Nat := {{places}}
+def rootBoxR (p : Nat) : Box := Smale6AllMasses.CaseIpB2.NSG48.Slot2.recvRootBoxS 566935683072 0 1 (idxT.getD p 0)
+noncomputable def tcK (B : Box) (A : Nat) (t : NSTree) : Prod Bool (List (Prod Box Nat)) := treeCheckHW3 0 B A t
+noncomputable def okAt (k : Nat) : Bool := Smale6AllMasses.CaseIpB2.NSO2.SlabK.okAtG tcK boxK aK treeK kidsK NCH k
+def okRoot (i : Nat) : Bool := Smale6AllMasses.CaseIpB2.NSO2.SlabK.okRootG boxK aK rK rootBoxR NCH NR i
+
+{{lines}}
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}

@@ -1,0 +1,232 @@
+FIELD c133_D2ResAx OF ResidualAllMassesV18N
+definition C133D2.D2ResA_GIx
+module C133D2HEGI_l6e8e_v2
+diagram 98 of Chang and Chen: one triangle has a complex shape, the cases that no general argument excludes
+
+KIND of the first, printed by Lean out of the compiled file; its value stands below among the definitions:
+  Prop
+
+OWN DEFINITIONS THAT IT USES: 35; NAMES FROM LEAN AND MATHLIB: 122
+
+## C133Class6_l6e8e_v1 | def | Smale6AllMasses.Open34Closures.R133X.R133IsK3 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun z1 z2 z3 w1 w2 w3 ↦ ¬(z3 - z1) * (w2 - w1) = (z2 - z1) * (w3 - w1) ∧ ¬Smale6Cell133L98.Llag ((z3 - z1) / (z2 - z1)) = 0
+## C133D2HEGI_l6e8e_v1 | def | C133D2.GenC : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun Z1 Z2 Z3 W1 W2 W3 ↦ (Z3 - Z1) * (W2 - W1) = (Z2 - Z1) * (W3 - W1) ∧ ((Z3 - Z2) / (Z2 - Z1)).im ≠ 0
+## C133D2HEGI_l6e8e_v2 | theorem | C133D2.D2CK_A_GIx._proof_1 : NeZero (5 + 1)
+## C133D2HEGI_l6e8e_v2 | def | C133D2.D2ResA_GIx : Prop
+   := ∀ {b0 m1 m2 m3 b1 b2 : ℝ},
+  0 < b0 →
+    0 < b1 →
+      0 < b2 →
+        0 < m1 →
+          0 < m2 →
+            0 < m3 →
+              ∀ (D : Smale6AllMasses.Open34Closures.R47.Cell133PSData b0 m1 m2 m3 b1 b2),
+                C133D2.HEctx D →
+                  C133D2.GenCx m1 m2 m3 ((PowerSeries.coeff 0) (D.z 1)) ((PowerSeries.coeff 0) (D.z 2)) ((PowerSeries.coeff 0) (D.z 3)) ((PowerSeries.coeff 0) (D.w 1))
+                        ((PowerSeries.coeff 0) (D.w 2)) ((PowerSeries.coeff 0) (D.w 3)) ((PowerSeries.coeff 0) (D.p 1 2)) ((PowerSeries.coeff 0) (D.p 1 3))
+                        ((PowerSeries.coeff 0) (D.p 2 3)) ∨
+                      Smale6AllMasses.Open34Closures.R133X.R133IsK3 ((PowerSeries.coeff 0) (D.z 1)) ((PowerSeries.coeff 0) (D.z 2)) ((PowerSeries.coeff 0) (D.z 3))
+                        ((PowerSeries.coeff 0) (D.w 1)) ((PowerSeries.coeff 0) (D.w 2)) ((PowerSeries.coeff 0) (D.w 3)) →
+                    Smale6AllMasses.Open34Closures.R51.R51NonDeg3BodyJac (↑b0) (↑b1) (↑b2) ((PowerSeries.coeff 0) (D.w 0)) ((PowerSeries.coeff 0) (D.w 4))
+                        ((PowerSeries.coeff 0) (D.w 5)) ((PowerSeries.coeff 0) (D.z 0)) ((PowerSeries.coeff 0) (D.z 4)) ((PowerSeries.coeff 0) (D.z 5))
+                        ((PowerSeries.coeff 0) (D.p 0 4)) ((PowerSeries.coeff 0) (D.p 0 5)) ((PowerSeries.coeff 0) (D.p 4 5)) →
+                      ¬Smale6AllMasses.Open34Closures.R55.R55Rank1Cross D → C133D2.PhysB D → False
+## C133D2HEGI_l6e8e_v2 | def | C133D2.GenCx : ℝ → ℝ → ℝ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 Z1 Z2 Z3 W1 W2 W3 P12 P13 P23 ↦
+  C133D2.GenC Z1 Z2 Z3 W1 W2 W3 ∧
+    ¬Smale6AllMasses.Open34Closures.R55.R55IsLagCol3 Z1 Z2 Z3 W1 W2 W3 ∧
+      ¬Smale6AllMasses.Open34Closures.R52.R52IsColNonLagLam2 (↑m1) (↑m2) (↑m3) Z1 Z2 Z3 W1 W2 W3 P12 P13 P23
+## C133D2HERed_l6e8e_v1 | def | C133D2.HEctx : {b0 m1 m2 m3 b1 b2 : ℝ} → Smale6AllMasses.Open34Closures.R47.Cell133PSData b0 m1 m2 m3 b1 b2 → Prop
+   := fun {b0 m1 m2 m3 b1 b2} D ↦
+  ∃ e,
+    0 < e ∧
+      ↑e =
+          ↑m1 * ↑m2 * (PowerSeries.coeff 0) (D.p 1 2) + ↑m1 * ↑m3 * (PowerSeries.coeff 0) (D.p 1 3) + ↑m2 * ↑m3 * (PowerSeries.coeff 0) (D.p 2 3) +
+                ↑b0 * ↑b1 * (PowerSeries.coeff 0) (D.p 0 4) +
+              ↑b0 * ↑b2 * (PowerSeries.coeff 0) (D.p 0 5) +
+            ↑b1 * ↑b2 * (PowerSeries.coeff 0) (D.p 4 5) ∧
+        (b0 * m1 + b0 * m2 + b0 * m3 + b0 * b1 + b0 * b2 + m1 * m2 + m1 * m3 + m1 * b1 + m1 * b2 + m2 * m3 + m2 * b1 + m2 * b2 + m3 * b1 + m3 * b2 + b1 * b2) ^ 3 ≤
+          (b0 + m1 + m2 + m3 + b1 + b2) * e ^ 3
+## C133D2HERed_l6e8e_v1 | theorem | C133D2.HEctx._proof_1 : NeZero (5 + 1)
+## C133D2HERed_l6e8e_v1 | def | C133D2.PhysB : {b0 m1 m2 m3 b1 b2 : ℝ} → Smale6AllMasses.Open34Closures.R47.Cell133PSData b0 m1 m2 m3 b1 b2 → Prop
+   := fun {b0 m1 m2 m3 b1 b2} D ↦
+  C133HE.PhysBlk ((PowerSeries.coeff 0) (D.w 0)) ((PowerSeries.coeff 0) (D.w 4)) ((PowerSeries.coeff 0) (D.w 5)) ((PowerSeries.coeff 0) (D.z 0))
+    ((PowerSeries.coeff 0) (D.z 4)) ((PowerSeries.coeff 0) (D.z 5)) ((PowerSeries.coeff 0) (D.p 0 4)) ((PowerSeries.coeff 0) (D.p 0 5)) ((PowerSeries.coeff 0) (D.p 4 5))
+## C133HEBlk_l6e8e_v1 | def | C133HE.PhysBlk : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun Z1 Z2 Z3 W1 W2 W3 P12 P13 P23 ↦ (Z3 - Z1) * (W2 - W1) = (Z2 - Z1) * (W3 - W1) ∧ ∃ a b c, 0 < a ∧ 0 < b ∧ 0 < c ∧ P12 = ↑a ∧ P13 = ↑b ∧ P23 = ↑c
+## Cell133_17CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.cell133MassO : {K : Type u_1} → {O_p : Type u_2} → [inst : CommRing K] → [inst_1 : CommRing O_p] → [Algebra K O_p] → K → K → K → K → K → K → Fin 6 → O_p
+   := fun {K} {O_p} [CommRing K] [CommRing O_p] [Algebra K O_p] m0 m1 m2 m3 m4 m5 ↦
+  have cO := Algebra.algebraMap K O_p;
+  Smale6AllMasses.Cell147PsubDeduction.vec6 (cO m0) (cO m1) (cO m2) (cO m3) (cO m4) (cO m5)
+## Cell133_17CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.cell133PO : {O_p : Type u_1} → [CommRing O_p] → O_p → ℕ → (Fin 6 → Fin 6 → O_p) → Fin 6 → Fin 6 → O_p
+   := fun {O_p} [CommRing O_p] pi_u g1 up i j ↦ if Smale6Cell133L98.cell133IsCross i j = Bool.true then pi_u ^ (g1 + 1) * up i j else up i j
+## Cell133_17CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.cell133WsO : {O_p : Type u_1} → [CommRing O_p] → O_p → ℕ → (Fin 6 → O_p) → Fin 6 → O_p
+   := fun {O_p} [CommRing O_p] pi_u g1 uw ↦
+  have g := g1 + 1;
+  Smale6AllMasses.Cell147PsubDeduction.vec6 (uw 0) (pi_u ^ (2 * g) * uw 1) (pi_u ^ (2 * g) * uw 2) (pi_u ^ (2 * g) * uw 3) (uw 4) (uw 5)
+## Cell133_17CurveEndShift_v1 | def | Smale6AllMasses.CurveEndToSeriesBridge.cell133ZO : {O_p : Type u_1} → [CommRing O_p] → O_p → ℕ → (Fin 6 → O_p) → Fin 6 → O_p
+   := fun {O_p} [CommRing O_p] pi_u g1 uz ↦
+  have g := g1 + 1;
+  Smale6AllMasses.Cell147PsubDeduction.vec6 (pi_u ^ (2 * g) * uz 0) (uz 1) (uz 2) (uz 3) (pi_u ^ (2 * g) * uz 4) (pi_u ^ (2 * g) * uz 5)
+## Cell133_17CurveEndShift_v1 | theorem | Smale6AllMasses.CurveEndToSeriesBridge.cell133ZO._proof_1 : NeZero (5 + 1)
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.acForce6 : {L : Type u_1} → [CommRing L] → (Fin 6 → L) → (Fin 6 → L) → (Fin 6 → Fin 6 → L) → Fin 6 → L
+   := fun {L} [CommRing L] m U D i ↦
+  m i * U i -
+    ((((((if ↑i = 0 then 0 else m i * m 0 * D i 0 ^ 3 * (U i - U 0)) + if ↑i = 1 then 0 else m i * m 1 * D i 1 ^ 3 * (U i - U 1)) +
+            if ↑i = 2 then 0 else m i * m 2 * D i 2 ^ 3 * (U i - U 2)) +
+          if ↑i = 3 then 0 else m i * m 3 * D i 3 ^ 3 * (U i - U 3)) +
+        if ↑i = 4 then 0 else m i * m 4 * D i 4 ^ 3 * (U i - U 4)) +
+      if ↑i = 5 then 0 else m i * m 5 * D i 5 ^ 3 * (U i - U 5))
+## Cell147PsubArbitraryTailDeduction_v1 | theorem | Smale6AllMasses.Cell147PsubDeduction.acForce6._proof_1 : NeZero (5 + 1)
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6 : {A : Type u_1} → A → A → A → A → A → A → Fin 6 → A
+   := fun {A} a0 a1 a2 a3 a4 a5 i ↦
+  match ↑i with
+  | 0 => a0
+  | 1 => a1
+  | 2 => a2
+  | 3 => a3
+  | 4 => a4
+  | x => a5
+## Cell147PsubArbitraryTailDeduction_v1 | def | Smale6AllMasses.Cell147PsubDeduction.vec6.match_1 : (motive : ℕ → Sort u_1) → (x : ℕ) → (Unit → motive 0) → (Unit → motive 1) → (Unit → motive 2) → (Unit → motive 3) → (Unit → motive 4) → ((x : ℕ) → motive x) → motive x
+   := fun motive x h_1 h_2 h_3 h_4 h_5 h_6 ↦
+  dite (x = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦
+    dite (x = 1) (Eq.ndrec_symm (h_2 ())) fun h_2 ↦
+      dite (x = 2) (Eq.ndrec_symm (h_3 ())) fun h_3 ↦ dite (x = 3) (Eq.ndrec_symm (h_4 ())) fun h_4 ↦ dite (x = 4) (Eq.ndrec_symm (h_5 ())) fun h_5 ↦ h_6 x
+## CellO34T2R47Cell133TorqueSeries_v1 | inductive | Smale6AllMasses.Open34Closures.R47.Cell133PSData : ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → Type
+## CellO34T2R47Cell133TorqueSeries_v1 | constructor | Smale6AllMasses.Open34Closures.R47.Cell133PSData.mk : {m0 m1 m2 m3 m4 m5 : ℝ} →
+  (g : ℕ) →
+    0 < g →
+      (z w : Fin 6 → PowerSeries ℂ) →
+        (p : Fin 6 → Fin 6 → PowerSeries ℂ) →
+          (∀ (i j : Fin 6), p i j = p j i) →
+            (let mP := Smale6AllMasses.CurveEndToSeriesBridge.cell133MassO ↑m0 ↑m1 ↑m2 ↑m3 ↑m4 ↑m5;
+              ∀ (i : Fin 6),
+                Smale6AllMasses.Cell147PsubDeduction.acForce6 mP (Smale6AllMasses.CurveEndToSeriesBridge.cell133ZO PowerSeries.X (g - 1) z)
+                    (Smale6AllMasses.CurveEndToSeriesBridge.cell133PO PowerSeries.X (g - 1) p) i =
+                  0) →
+              (let mP := Smale6AllMasses.CurveEndToSeriesBridge.cell133MassO ↑m0 ↑m1 ↑m2 ↑m3 ↑m4 ↑m5;
+                ∀ (i : Fin 6),
+                  Smale6AllMasses.Cell147PsubDeduction.acForce6 mP (Smale6AllMasses.CurveEndToSeriesBridge.cell133WsO PowerSeries.X (g - 1) w)
+                      (Smale6AllMasses.CurveEndToSeriesBridge.cell133PO PowerSeries.X (g - 1) p) i =
+                    0) →
+                (∀ (i j : Fin 6), i = 1 ∨ i = 2 ∨ i = 3 → j = 1 ∨ j = 2 ∨ j = 3 → ¬i = j → p i j ^ 2 * (z i - z j) * (w i - w j) = 1) →
+                  (∀ (b c : Fin 6), b = 0 ∨ b = 4 ∨ b = 5 → c = 0 ∨ c = 4 ∨ c = 5 → ¬b = c → p b c ^ 2 * (z b - z c) * (w b - w c) = 1) →
+                    (∀ (i b : Fin 6),
+                        i = 1 ∨ i = 2 ∨ i = 3 → b = 0 ∨ b = 4 ∨ b = 5 → p i b ^ 2 * (z i - PowerSeries.X ^ (2 * g) * z b) * (PowerSeries.X ^ (2 * g) * w i - w b) = 1) →
+                      (let mc := fun k ↦ PowerSeries.C ↑(Smale6AllMasses.Cell147PsubDeduction.vec6 m0 m1 m2 m3 m4 m5 k);
+                        let sg2 := PowerSeries.X ^ (2 * g);
+                        let term := fun i b ↦ mc i * mc b * (-p i b + sg2 * p i b ^ 3 * (z i * w i + z b * w b) - 2 * sg2 ^ 2 * p i b ^ 3 * w i * z b);
+                        term 1 0 + term 1 4 + term 1 5 + (term 2 0 + term 2 4 + term 2 5) + (term 3 0 + term 3 4 + term 3 5) = 0) →
+                        Smale6AllMasses.Open34Closures.R47.Cell133PSData m0 m1 m2 m3 m4 m5
+## CellO34T2R47Cell133TorqueSeries_v1 | def | Smale6AllMasses.Open34Closures.R47.Cell133PSData.p : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.Open34Closures.R47.Cell133PSData m0 m1 m2 m3 m4 m5 → Fin 6 → Fin 6 → PowerSeries ℂ
+   := fun m0 m1 m2 m3 m4 m5 self ↦ self.5
+## CellO34T2R47Cell133TorqueSeries_v1 | def | Smale6AllMasses.Open34Closures.R47.Cell133PSData.w : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.Open34Closures.R47.Cell133PSData m0 m1 m2 m3 m4 m5 → Fin 6 → PowerSeries ℂ
+   := fun m0 m1 m2 m3 m4 m5 self ↦ self.4
+## CellO34T2R47Cell133TorqueSeries_v1 | def | Smale6AllMasses.Open34Closures.R47.Cell133PSData.z : {m0 m1 m2 m3 m4 m5 : ℝ} → Smale6AllMasses.Open34Closures.R47.Cell133PSData m0 m1 m2 m3 m4 m5 → Fin 6 → PowerSeries ℂ
+   := fun m0 m1 m2 m3 m4 m5 self ↦ self.3
+## CellO34T2R51Jac3BodyDef_v1 | def | Smale6AllMasses.Open34Closures.R51.R51Lin3BodySol : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 z1 z2 z3 w1 w2 w3 p12 p13 p23 fz1 fz2 fz3 fw1 fw2 fw3 dz1 dz2 dz3 dw1 dw2 dw3 dp12 dp13 dp23 ↦
+  m2 * (3 * p12 ^ 2 * dp12 * (z2 - z1) + p12 ^ 3 * (dz2 - dz1)) + m3 * (3 * p13 ^ 2 * dp13 * (z3 - z1) + p13 ^ 3 * (dz3 - dz1)) + dz1 = fz1 ∧
+    m1 * (3 * p12 ^ 2 * dp12 * (z1 - z2) + p12 ^ 3 * (dz1 - dz2)) + m3 * (3 * p23 ^ 2 * dp23 * (z3 - z2) + p23 ^ 3 * (dz3 - dz2)) + dz2 = fz2 ∧
+      m1 * (3 * p13 ^ 2 * dp13 * (z1 - z3) + p13 ^ 3 * (dz1 - dz3)) + m2 * (3 * p23 ^ 2 * dp23 * (z2 - z3) + p23 ^ 3 * (dz2 - dz3)) + dz3 = fz3 ∧
+        m2 * (3 * p12 ^ 2 * dp12 * (w2 - w1) + p12 ^ 3 * (dw2 - dw1)) + m3 * (3 * p13 ^ 2 * dp13 * (w3 - w1) + p13 ^ 3 * (dw3 - dw1)) + dw1 = fw1 ∧
+          m1 * (3 * p12 ^ 2 * dp12 * (w1 - w2) + p12 ^ 3 * (dw1 - dw2)) + m3 * (3 * p23 ^ 2 * dp23 * (w3 - w2) + p23 ^ 3 * (dw3 - dw2)) + dw2 = fw2 ∧
+            m1 * (3 * p13 ^ 2 * dp13 * (w1 - w3) + p13 ^ 3 * (dw1 - dw3)) + m2 * (3 * p23 ^ 2 * dp23 * (w2 - w3) + p23 ^ 3 * (dw2 - dw3)) + dw3 = fw3 ∧
+              2 * p12 * dp12 * (z1 - z2) * (w1 - w2) + p12 ^ 2 * (dz1 - dz2) * (w1 - w2) + p12 ^ 2 * (z1 - z2) * (dw1 - dw2) = 0 ∧
+                2 * p13 * dp13 * (z1 - z3) * (w1 - w3) + p13 ^ 2 * (dz1 - dz3) * (w1 - w3) + p13 ^ 2 * (z1 - z3) * (dw1 - dw3) = 0 ∧
+                  2 * p23 * dp23 * (z2 - z3) * (w2 - w3) + p23 ^ 2 * (dz2 - dz3) * (w2 - w3) + p23 ^ 2 * (z2 - z3) * (dw2 - dw3) = 0
+## CellO34T2R51Jac3BodyDef_v1 | theorem | Smale6AllMasses.Open34Closures.R51.R51Lin3BodySol._proof_1 : (2 + 1).AtLeastTwo
+## CellO34T2R51Jac3BodyDef_v1 | theorem | Smale6AllMasses.Open34Closures.R51.R51Lin3BodySol._proof_2 : (1 + 1).AtLeastTwo
+## CellO34T2R51Jac3BodyDef_v1 | def | Smale6AllMasses.Open34Closures.R51.R51NonDeg3BodyJac : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 z1 z2 z3 w1 w2 w3 p12 p13 p23 ↦
+  ∀ (dz1 dz2 dz3 dw1 dw2 dw3 dp12 dp13 dp23 : ℂ),
+    Smale6AllMasses.Open34Closures.R51.R51Lin3BodySol m1 m2 m3 z1 z2 z3 w1 w2 w3 p12 p13 p23 0 0 0 0 0 0 dz1 dz2 dz3 dw1 dw2 dw3 dp12 dp13 dp23 →
+      dz1 = 0 → dz2 = 0 ∧ dz3 = 0 ∧ dw1 = 0 ∧ dw2 = 0 ∧ dw3 = 0 ∧ dp12 = 0 ∧ dp13 = 0 ∧ dp23 = 0
+## CellO34T2R52Order2gDef_v1 | def | Smale6AllMasses.Open34Closures.R52.R52IsColNonLagLam2 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun m1 m2 m3 z1 z2 z3 w1 w2 w3 p12 p13 p23 ↦
+  (z3 - z1) * (w2 - w1) = (z2 - z1) * (w3 - w1) ∧ ¬(p12 ^ 3 = p13 ^ 3 ∧ p13 ^ 3 = p23 ^ 3) ∧ 2 * ((m1 + m2) * p12 ^ 3 + (m1 + m3) * p13 ^ 3 + (m2 + m3) * p23 ^ 3) = 1
+## CellO34T2R52Order2gDef_v1 | theorem | Smale6AllMasses.Open34Closures.R52.R52IsColNonLagLam2._proof_1 : (1 + 1).AtLeastTwo
+## CellO34T2R55All16Rank1Master_v1 | def | Smale6AllMasses.Open34Closures.R55.R55IsLagCol3 : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → Prop
+   := fun z1 z2 z3 w1 w2 w3 ↦ (z3 - z1) * (w2 - w1) = (z2 - z1) * (w3 - w1) ∧ Smale6Cell133L98.Llag ((z3 - z1) / (z2 - z1)) = 0
+## CellO34T2R55All16Rank1Master_v1 | def | Smale6AllMasses.Open34Closures.R55.R55Rank1Cross : {b0 m1 m2 m3 b1 b2 : ℝ} → Smale6AllMasses.Open34Closures.R47.Cell133PSData b0 m1 m2 m3 b1 b2 → Prop
+   := fun {b0 m1 m2 m3 b1 b2} D ↦
+  ((PowerSeries.coeff 0) (D.p 1 4) * (PowerSeries.coeff 0) (D.p 2 0) = (PowerSeries.coeff 0) (D.p 1 0) * (PowerSeries.coeff 0) (D.p 2 4) ∧
+      (PowerSeries.coeff 0) (D.p 1 5) * (PowerSeries.coeff 0) (D.p 2 0) = (PowerSeries.coeff 0) (D.p 1 0) * (PowerSeries.coeff 0) (D.p 2 5)) ∧
+    (PowerSeries.coeff 0) (D.p 1 4) * (PowerSeries.coeff 0) (D.p 3 0) = (PowerSeries.coeff 0) (D.p 1 0) * (PowerSeries.coeff 0) (D.p 3 4) ∧
+      (PowerSeries.coeff 0) (D.p 1 5) * (PowerSeries.coeff 0) (D.p 3 0) = (PowerSeries.coeff 0) (D.p 1 0) * (PowerSeries.coeff 0) (D.p 3 5)
+## CellO34T2R55All16Rank1Master_v1 | theorem | Smale6AllMasses.Open34Closures.R55.R55Rank1Cross._proof_1 : NeZero (5 + 1)
+## Smale6Cell133L98.SeriesTorqueDeduction | def | Smale6Cell133L98.cell133IsCross : Fin 6 → Fin 6 → Bool
+   := fun i j ↦
+  match ↑i, ↑j with
+  | 1, 0 => Bool.true
+  | 0, 1 => Bool.true
+  | 1, 4 => Bool.true
+  | 4, 1 => Bool.true
+  | 1, 5 => Bool.true
+  | 5, 1 => Bool.true
+  | 2, 0 => Bool.true
+  | 0, 2 => Bool.true
+  | 2, 4 => Bool.true
+  | 4, 2 => Bool.true
+  | 2, 5 => Bool.true
+  | 5, 2 => Bool.true
+  | 3, 0 => Bool.true
+  | 0, 3 => Bool.true
+  | 3, 4 => Bool.true
+  | 4, 3 => Bool.true
+  | 3, 5 => Bool.true
+  | 5, 3 => Bool.true
+  | x, x_1 => Bool.false
+## Smale6Cell133L98.SeriesTorqueDeduction | def | Smale6Cell133L98.cell133IsCross.match_1 : (motive : ℕ → ℕ → Sort u_1) →
+  (x x_1 : ℕ) →
+    (Unit → motive 1 0) →
+      (Unit → motive 0 1) →
+        (Unit → motive 1 4) →
+          (Unit → motive 4 1) →
+            (Unit → motive 1 5) →
+              (Unit → motive 5 1) →
+                (Unit → motive 2 0) →
+                  (Unit → motive 0 2) →
+                    (Unit → motive 2 4) →
+                      (Unit → motive 4 2) →
+                        (Unit → motive 2 5) →
+                          (Unit → motive 5 2) →
+                            (Unit → motive 3 0) →
+                              (Unit → motive 0 3) →
+                                (Unit → motive 3 4) → (Unit → motive 4 3) → (Unit → motive 3 5) → (Unit → motive 5 3) → ((x x_2 : ℕ) → motive x x_2) → motive x x_1
+   := fun motive x x_1 h_1 h_2 h_3 h_4 h_5 h_6 h_7 h_8 h_9 h_10 h_11 h_12 h_13 h_14 h_15 h_16 h_17 h_18 h_19 ↦
+  dite (x = 1)
+    (Eq.ndrec_symm
+      (dite (x_1 = 0) (Eq.ndrec_symm (h_1 ())) fun h_1 ↦ dite (x_1 = 4) (Eq.ndrec_symm (h_3 ())) fun h_2 ↦ dite (x_1 = 5) (Eq.ndrec_symm (h_5 ())) fun h_3 ↦ h_19 1 x_1))
+    fun h_1 ↦
+    dite (x = 0)
+      (Eq.ndrec_symm
+        (dite (x_1 = 1) (Eq.ndrec_symm (h_2 ())) fun h_1 ↦
+          dite (x_1 = 2) (Eq.ndrec_symm (h_8 ())) fun h_2 ↦ dite (x_1 = 3) (Eq.ndrec_symm (h_14 ())) fun h_3 ↦ h_19 0 x_1))
+      fun h_2 ↦
+      dite (x = 4)
+        (Eq.ndrec_symm
+          (dite (x_1 = 1) (Eq.ndrec_symm (h_4 ())) fun h_1 ↦
+            dite (x_1 = 2) (Eq.ndrec_symm (h_10 ())) fun h_2 ↦ dite (x_1 = 3) (Eq.ndrec_symm (h_16 ())) fun h_3 ↦ h_19 4 x_1))
+        fun h_3 ↦
+        dite (x = 5)
+          (Eq.ndrec_symm
+            (dite (x_1 = 1) (Eq.ndrec_symm (h_6 ())) fun h_1 ↦
+              dite (x_1 = 2) (Eq.ndrec_symm (h_12 ())) fun h_2 ↦ dite (x_1 = 3) (Eq.ndrec_symm (h_18 ())) fun h_3 ↦ h_19 5 x_1))
+          fun h_4 ↦
+          dite (x = 2)
+            (Eq.ndrec_symm
+              (dite (x_1 = 0) (Eq.ndrec_symm (h_7 ())) fun h_1 ↦
+                dite (x_1 = 4) (Eq.ndrec_symm (h_9 ())) fun h_2 ↦ dite (x_1 = 5) (Eq.ndrec_symm (h_11 ())) fun h_3 ↦ h_19 2 x_1))
+            fun h_5 ↦
+            dite (x = 3)
+              (Eq.ndrec_symm
+                (dite (x_1 = 0) (Eq.ndrec_symm (h_13 ())) fun h_1 ↦
+                  dite (x_1 = 4) (Eq.ndrec_symm (h_15 ())) fun h_2 ↦ dite (x_1 = 5) (Eq.ndrec_symm (h_17 ())) fun h_3 ↦ h_19 3 x_1))
+              fun h_6 ↦ h_19 x x_1
+## Smale6Cell133L98.ShapePoly401 | def | Smale6Cell133L98.Llag : {K : Type u_1} → [CommRing K] → K → K
+   := fun {K} [CommRing K] t ↦ t ^ 2 - t + 1
+
+NAMES FROM LEAN AND MATHLIB: [MvPowerSeries.instAddCommGroup, Unit.unit, NegZeroClass.toNeg, False, Real.instLE, Real, CommRing, MvPowerSeries.instZero, instHDiv, Semiring.toModule, HMul.hMul, Complex.commRing, Algebra.algebraMap, Real.instZero, AddGroupWithOne.toAddGroup, CommSemiring.toSemiring, MvPowerSeries.instAddMonoidWithOne, Complex.im, Nat.instAtLeastTwoHAddOfNat, AddGroupWithOne.toAddMonoidWithOne, LinearMap.instFunLike, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, Algebra, RingHom, Complex.instDivInvMonoid, Exists, Complex.instMul, MvPowerSeries.instMul, Complex.addGroupWithOne, Algebra.id, Fin.instOfNat, Distrib.toAdd, HDiv.hDiv, instDecidableEqBool, MvPowerSeries.instAddGroup, MvPowerSeries.instAlgebra, AddMonoidWithOne.toNatCast, PowerSeries.coeff, instSubNat, Ne, instMulNat, SubtractionMonoid.toSubNegZeroMonoid, instOfNatNat, PowerSeries.X, MvPowerSeries.instModule, LE.le, Complex.instNatCast, SubNegZeroMonoid.toNegZeroClass, MvPowerSeries.instCommRing, Fin.val, SubtractionCommMonoid.toSubtractionMonoid, Complex.ofReal, LinearMap, NPow.toPow, Complex.addCommGroup, dite, MvPowerSeries.instAddCommMonoid, instDistribOfSemiring, Real.instAdd, MvPowerSeries.instSemiring, SubNegMonoid.toSub, PowerSeries.C, AddMonoidWithOne.toOne, Real.instMonoid, Bool.true, instHAdd, And, Unit, CommRing.toCommSemiring, RingHom.instFunLike, instHSub, AddGroup.toSubNegMonoid, HPow.hPow, Distrib.toMul, HAdd.hAdd, Nat.instNeZeroSucc, Nat, Real.instMul, LT.lt, Eq.ndrec_symm, Semiring.toMonoid, DivInvMonoid.toDiv, Bool, One.toOfNat1, instAddNat, Zero.toOfNat0, instDecidableEqNat, Or, Complex.instSub, instHPow, PowerSeries, instLTNat, Complex.instAdd, CommRing.toRing, Complex, AddCommGroup.toDivisionAddCommMonoid, NeZero, OfNat.ofNat, Bool.false, Fin, RingHom.id, Semiring.toNonAssocSemiring, Ring.toSemiring, Eq, DFunLike.coe, Semiring.toAddCommMonoid, Ring.toAddGroupWithOne, instOfNatAtLeastTwo, Not, Complex.instOne, Monoid.toNPow, Neg.neg, MvPowerSeries.instOne, MulZeroClass.toZero, Nat.AtLeastTwo, instMulZeroClassOfSemiring, Complex.instSemiring, instHMul, ite]
+MODULES THAT HOLD THESE DEFINITIONS: [Smale6Cell133L98.SeriesTorqueDeduction, Cell147PsubArbitraryTailDeduction_v1, CellO34T2R51Jac3BodyDef_v1, CellO34T2R47Cell133TorqueSeries_v1, CellO34T2R55All16Rank1Master_v1, C133D2HEGI_l6e8e_v1, CellO34T2R52Order2gDef_v1, C133D2HEGI_l6e8e_v2, Cell133_17CurveEndShift_v1, C133D2HERed_l6e8e_v1, C133HEBlk_l6e8e_v1, C133Class6_l6e8e_v1, Smale6Cell133L98.ShapePoly401]

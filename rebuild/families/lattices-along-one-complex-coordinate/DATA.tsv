@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/lattices-along-one-complex-coordinate`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/lattices.tsv	362335	1064b1ecf097eced95a65527e4dcc1dfabee9c99232d2940cea48c48bd453988	tables.10309.tar

@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-from-best-trees-of-cuts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/C143L1/E4/L/mx1b4t0/Pp_mx1c2ep1_s10_8_b2a66b84.lean	402838	feb46bd506760bd167e896ea183bb37ef987308b0b0ff5270774e9d974de5c26	tables.10309.tar

@@ -1,0 +1,11 @@
+H4BH1\.E4L\.C\d+_\d+\.M\d+	14214	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	up to 200 small trees of boxes: in none of these boxes (x2 up to 15, both free complex numbers near zero) does the problem have a solution; checked in the kernel
+H4BH1\.E4L\.C\d+_\d+\.Cell	1710	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	one cell of the mass plane holds no solution (theorem cell), from its M files and the tree above them
+H4BH1\.E4L\.(?:Col\d+|Final)	27	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	the cells of one column together, and in Final all columns: the statement E4LowBoxProp
+H4BH1\.Z4M\.C\d+_\d+\.M\d+	9748	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	the same as E4L.M for the wider zone (both complex numbers up to 16, outside a thin tube)
+H4BH1\.Z4M\.C\d+_\d+\.Cell	1710	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	one cell of the wider zone holds no solution
+H4BH1\.Z4M\.(?:Col\d+|Final)	27	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	columns of the wider zone, and in Final the statement E4LowZ4OffTubeProp 16 16 (1/40)
+H4BH1\.ZB2\.C\d+_0\.M\d+	3951	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	up to 200 small trees of boxes of one of 742 single boxes that the other zones leave open
+H4BH1\.ZB2\.C\d+_0\.Cell	742	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	one of these 742 boxes holds no solution
+H4BH1\.(?:ZL|ZH2|ZH|ZO|AR4|AR|ANN)\.C\d+_\d+\.M\d+	7118	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	up to 200 small trees of boxes of one cell of an outer zone (x2 from 15 on): no solution in any of them
+H4BH1\.(?:ZL|ZH2|ZH|ZO|AR4|AR|ANN)\.C\d+_\d+\.Cell	6484	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	one cell of an outer zone holds no solution
+H4BH1\.(?:ZLA|ZH2A|ZHA|ZOA|ARA4|ARA|ANNA)\.(?:B\d+_\d+\.)?(?:K\d+|Final)	228	program	H3ExtFinalV1, in input 35	--threads=1 -DElab.async=false	the cells of one column of an outer zone together, and in Final the statement for the whole zone or band

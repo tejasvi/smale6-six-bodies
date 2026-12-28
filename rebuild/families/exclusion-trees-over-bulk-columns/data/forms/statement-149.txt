@@ -1,0 +1,38 @@
+/- {{name}}: from its {{checks}} checks ({{n}} portions) to the statement about the box
+   of every tree. -/
+import NSVQ3FDispSC01MXFLV7_v7
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+
+namespace Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSO2.HLQPack
+open Smale6AllMasses.CaseIpB2.NSVQ3F.DispD7MXFLV7.C01
+open Smale6AllMasses.CaseIpB2.NSO2.Iface
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+
+def OK (B : Box) (A : Nat) : Prop :=
+  forall qc, qc < 3 -> forall e, Nat.testBit A e = true -> KillOK (Smale6AllMasses.CaseIpB2.NSO2.Bulk.BulkHand9Qi 0 1) 0 1 qc B e
+
+theorem ok_of (B : Box) (A : Nat) (t : NSTree) (L : List (Prod Box Nat))
+    (hc : tcK B A t = (true, L)) (hL : forall x, x ∈ L -> OK x.1 x.2) : OK B A :=
+  fun qc hqc => Smale6AllMasses.CaseIpB2.NSVQ3F.DispD7MXFLV7.C01.tcD_soundZ (Smale6AllMasses.CaseIpB2.NSO2.Bulk.BulkHand9Qi 0 1) (fun q h => h) qc B A t L hc (fun x hx => hL x hx qc hqc)
+
+theorem allK : forall k, k < NCH -> okAt k = true := fun k hk =>
+{{cases}}
+theorem allR : forall i, i < NR -> okRoot i = true := fun i hi =>
+  {{chain of roots}} i (Nat.zero_le i) (Nat.lt_of_lt_of_le hi (by decide))
+
+theorem rootsOK_{{name}} :
+    forall i, i < 8 -> {{place}} * 8 + i < (8 * 2 ^ 1 / 16 * 25088) -> forall qc, qc < 3 -> RootOK (Smale6AllMasses.CaseIpB2.NSO2.Bulk.BulkHand9Qi 0 1) 0 1 qc (Smale6AllMasses.CaseIpB2.NSO2.BulkRoots2.rootBoxM 0 1 16 ({{place}} * 8 + i)) :=
+  fun i hi hc => fun qc hqc => 
+  have hiR : i < NR := hi
+  have ok_r : OK (rootBoxR i) 255 := Smale6AllMasses.CaseIpB2.NSO2.SlabK.roots_ok tcK boxK aK treeK kidsK rK rootBoxR NCH NR OK ok_of allK allR i hiR
+  have ok_c0 : OK (Smale6AllMasses.CaseIpB2.NSO2.BulkRoots2.rootBoxM 0 1 16 ({{place}} * 8 + i)) 255 := ok_r
+  fun e he => ok_c0 qc hqc e (Smale6AllMasses.CaseIpB2.NSO2.BoxC00.testBit_255 e he)
+
+end Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSO2.SlabCert.{{name}}.rootsOK_{{name}}

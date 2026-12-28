@@ -1,0 +1,4 @@
+RCN1E[A-Za-z0-9]+Base	9285	program	HKN1G.hkn1_final, by way of HREST.ClosedAllV1 in input 3	--threads=1 -DElab.async=false	the 35 constants and the box of one tree, and that eleven inequalities put a point into the box
+RCN1E[A-Za-z0-9]+K[0-9]+	54174	program	HKN1G.hkn1_final, by way of HREST.ClosedAllV1 in input 3	--threads=1 -DElab.async=false (Lean stores warnings in 47,639 of them)	on each of up to 40 small boxes the results of a fixed calculation meet a list of sign conditions, checked in the kernel
+RCN1E[A-Za-z0-9]+G[0-9]+	209	program	HKN1G.hkn1_final, by way of HREST.ClosedAllV1 in input 3	--threads=1 -DElab.async=false	the same conditions on larger boxes, each put together from its two halves (large trees only)
+RCN1E[A-Za-z0-9]+Tree	9285	program	HKN1G.hkn1_final, by way of HREST.ClosedAllV1 in input 3	--threads=1 -DElab.async=false	the same conditions on the whole box of one tree (theorems tK_root, tK_root_den, tK_coord)

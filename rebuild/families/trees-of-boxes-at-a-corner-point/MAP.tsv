@@ -1,0 +1,3 @@
+C143CORNU\.CPData\.S[0-4]\.L[0-3]+	6140	program	C143CORNU.CPAsmV3 and C143NRTOP.SkelV7 (input 20)	--threads=1; stored head changed	up to 128 boxes in two parameters: over each a polynomial with six radii holds one solution of the equations at the corner point, and neighbours fit together
+C143CORNU\.CPData\.S[0-4]\.C(root|[0-3]+)	2045	program	C143CORNU.CPAsmV3 and C143NRTOP.SkelV7 (input 20)	--threads=1; stored head changed	four such files joined to one tree of boxes
+C143CORNU\.CPData\.S[0-4]\.Top	5	program	C143CORNU.CPAsmV3 (input 20)	--threads=1; stored head changed	the tree over the whole rectangle of parameters for one of the five solutions

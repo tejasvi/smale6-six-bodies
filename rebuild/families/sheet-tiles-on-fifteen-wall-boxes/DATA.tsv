@@ -1,0 +1,20 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/sheet-tiles-on-fifteen-wall-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/tiles/rf1.xz	400152	1bcde4f41d6b1ee7f9358fd02a79d4ae7cb68ba809f4dc60358a1d2aa732706b	tables.10006.tar
+data/tiles/w00.xz	5206200	1e2fa6872d71d0142a62df2e8a867642ad92b46b6a7b8c4e49d80e2eed6b78f0	tables.10006.tar
+data/tiles/w01.xz	6850948	e3cdec13c7031068342e0dd9f1c5d759c191c1e66da0300cd1cdb43ad703e856	tables.10006.tar
+data/tiles/w02.xz	6373324	784f3fc621e8d5b70e518ba75ecf0c9b014f39c89a54f5273ba654f02eeddf1a	tables.10006.tar
+data/tiles/w03.xz	932876	1d5e97bf68457b2acff7af927a9f72605d481847b14bf6900b5ea87d50862284	tables.10006.tar
+data/tiles/w04.xz	4684312	64d4b6aedaa458b79c88823c35ed04dc0463e15ff01e07c3e76eb549db736f6b	tables.10006.tar
+data/tiles/w05.xz	4059020	ef0222645a330ea7b4afcf66a3b1aa9c67bd7f8c3a02d7df8f10ad165aefb932	tables.10006.tar
+data/tiles/w06.xz	5040564	34de06562e17eba2801121b35dc5e8973189485b45743589edae3a9f5d7cc310	tables.10006.tar
+data/tiles/w07.xz	8400556	3b2c8ff6154f8726422f398f226eae436f371a995608bf64e77172990a77b55b	tables.10006.tar
+data/tiles/w08.xz	3115452	680c5fced2ad07fdba4e06ca30316859fd6d7ca37881f4996f4a54c0e9713e67	tables.10006.tar
+data/tiles/w09.xz	8954988	ad691ca5192b18892a8a59102bf8ab7ee329502964f3be68c69980313d3a134a	tables.10006.tar
+data/tiles/w10.xz	7793008	745d5052181692b159e9e6161943fb5724534a0d2b6b201006a80e1696d48b30	tables.10006.tar
+data/tiles/w11.xz	7278928	47a74bed1d6fca407da6d8341dc4246129edcbc038dd4744df31eef45913e6d8	tables.10006.tar
+data/tiles/w12.xz	6808608	f64baed705b227ad2d334b2af181ef8b57ac90863367ab762b80984fd85b26b5	tables.10006.tar
+data/tiles/w13.xz	6242500	75ebce31999ffb795fb4e076f2df04beba5b8805fe753fa005f30ab242b14424	tables.10006.tar
+data/tiles/w13x.xz	835332	64b45bac266924e347018f7d198f6296b98ce761e8b89564b1211cf1c422a290	tables.10006.tar
+data/tiles/w14.xz	3726632	45cd7751674b51003d7ea1c35b72c3946e7d32c3466a7b03693b2a3acd0264ff	tables.10006.tar
+samples/AL2FK_w12_0123.lean	1943557	2d449e29862277dbe1f0748cce9c7edbb75632648b61fa683112966bf9ddb5ce	tables.10006.tar

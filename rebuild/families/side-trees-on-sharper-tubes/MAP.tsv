@@ -1,0 +1,4 @@
+SLR0L\..*c[0-9]+p[0-9]+	23980	program	RCSA1.Slice.FillLV16	-DElab.async=false ?	one piece of a box and one side of a tube: the kernel runs the equations over the tube with exact integers (theorem run) and walks a tree of halvings (theorem tree); on every leaf a closing test passes
+SLR0L\..*(P[0-9]+T|p[0-9]+t[0-9]+)	21243	program	RCSA1.Slice.FillLV16	-DElab.async=false ?	the tree of such a piece, or one branch of it, in a file of its own: on every leaf a closing test passes
+SLR0L\..*(P[0-9]+R|p[0-9]+r)	11001	program	RCSA1.Slice.FillLV16	-DElab.async=false ?	the exact run of the equations over such a piece in a file of its own: the outputs that the tree files read, with their error bounds
+SLR0L\..*[xX]	9967	program	RCSA1.Slice.FillLV16	-DElab.async=false ?	the sharper tube lies in the finished tube, and the data of the pieces are its expansions about their centres with the rounding in the radii: the tests cutP, str1 and chkF, computed by the kernel

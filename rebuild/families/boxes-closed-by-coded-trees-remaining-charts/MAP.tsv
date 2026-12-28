@@ -1,0 +1,10 @@
+# names	files	way	used by	options	what such a file says
+^T39WCQ_.*$	18459	program	CaseIpB2SliceFinalTop_v14	-	closes boxes of one chart: for each box the kernel evaluates a coded tree of halvings with certificates; the boxes of a unit are joined
+^GB2H2(DQ[0-9]+k|CQ[0-9]+k|CQ[0-9]+|DQe)_.*$	15903	program	CaseIpB2SliceFinalTop_v14	-	closes boxes of one chart by coded trees
+^GbSlQ?[0-9]_.*$	341	program	CaseIpB2SliceFinalTop_v14	-	closes pieces of one box of a chart by coded trees and glues them together
+^CaseIpB2SliceCFold(IP3Pipk|SP1Pspk)[0-9]+_.*$	10382	program	CaseIpB2SliceFinalTop_v14	-	closes boxes of a chart; the trees are written out as Lean terms
+^GbBUH2.*$	2210	program	CaseIpB2SliceFinalTop_v14	-	closes pieces of one box of a chart by coded trees, or glues boxes together
+list:names/files-of-G4HCZ.txt.xz	13731	program	CaseIpB2SliceFinalTop_v14	-	pieces: boxes of one chart closed by coded trees; the others glue the boxes together, define the charts and say which region the boxes cover
+list:names/files-of-GBC2H2.txt.xz	4013	program	CaseIpB2SliceFinalTop_v14	-	the same for the charts near one end of the interval of s
+list:names/files-of-G4HCs.txt.xz	3587	program	CaseIpB2SliceFinalTop_v14	-	the same for the charts of small s
+list:names/files-with-another-comment.txt.xz	10	program	CaseIpB2SliceFinalTop_v14	- ; stored head changed	definitions of the charts and theorems that join the parts of a cover

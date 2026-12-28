@@ -1,0 +1,7 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/lines-closed-by-two-trees-of-tilted-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/lines.tsv.xz	1722992	527d6a769f7db490b29a1ef65bb8040f523a36c390c5b68ddb97e9ae5757ddb9	tables.10309.tar
+data/sums.tsv.xz	365568	5eadde15da112699cc2fb41232a12eecdf4d727ea2c62193f9e7ba935aa24243	tables.10309.tar
+program/search/search_a.s.xz	468908	6a3bd95847a3f62f2de8e9b5bbb6c3b1098812520d66eea45c1eb1955b21d130	tables.10309.tar
+program/search/search_b.s.xz	398900	74f6c24c490889c6245320452f7bc464b22c20bbf278dfa821a0b113cb16f0b2	tables.10309.tar
+program/search/search_c.s.xz	407116	be83e14ca968e7992f87fac0b502525631156a7b76c3cef7ddfdcaa2953c7b30	tables.10309.tar

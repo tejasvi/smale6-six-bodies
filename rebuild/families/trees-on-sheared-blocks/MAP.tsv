@@ -1,0 +1,2 @@
+W1Fc[0-9]+r?_P0M[0-9]+_v1	191036	program	H2bP2FinalV1	-j1 -DElab.async=false ?	one part of the tree of a cell: a box in six real coordinates is halved until on every piece one of three tests in whole numbers answers yes; the pieces are those of the tree, and every test answers yes (ModOkSF)
+W1Fc[0-9]+r?_P0(?:Blk|All|Main)_v1	240	program	H2bP2FinalV1	-j1 -DElab.async=false ?	the numbers and the upper part of the tree of a cell, the parts joined (AllModsS), and the statement for the block (PSSNoFace)

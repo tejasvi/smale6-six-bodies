@@ -1,0 +1,3 @@
+(P3ZNBmmM3BaseSound_v5|P3ZTCmpM3BaseSound_v5)	2	texts	NSTopFinalFar_v3	-DElab.async=false ?	one long computation with intervals, written out node by node (some 1,500 nodes): if the inputs hold the true values, so do all outputs that the checker computes
+NSO2VSUi1WCBaseSound_v5	1	texts	NSTopFinalUinf_v8	-DElab.async=false ?	the same for one chart near infinity
+NSO2VY13TmOFCBaseG2WAdd_v1	1	texts	NSTopFinalUinf_v8	-DElab.async=false ?	the same for one such computation when a logarithm is not certified: then the logged value is the logarithm by definition, and the run stays sound

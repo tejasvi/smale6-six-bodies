@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tubes-along-one-line-of-masses`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/starts.tsv	1283226	4ca3fa172b8e7d7a60afce86cbc5b12fcdaa4e94f5cc2adb3522b265a10af878	tables.10309.tar
+data/sums.tsv.xz	1222220	4a724b4c101ad2217818b2f2a2730fea7484cdef07945e7f52a8f71b4abad42a	tables.10309.tar

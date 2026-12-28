@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/light-cells-of-tip-charts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/charts.txt	359784	47a009ac835490174ad151cbe16a7cb8cf1d1713c37b78b650b725b9125b3f98	tables.10309.tar
+data/light_0.xz	1896932400	3b860d2762859ed69a28829ed1ea8b88a0b19e8de739c249f1a3e07f68c8766c	light-cells-of-tip-charts.light_0.xz
+data/light_1.xz	1899357092	f5ca07e0d9705ca82a02f57bb44eb15fdbeb3734a08aa09624ef8a3a0088b01e	light-cells-of-tip-charts.light_1.xz
+data/light_2.xz	1899411288	d9efd5db5d3e90eb33e35a98e646624525cf9ee9b80b1ad6ec6df1e99b5b1dda	light-cells-of-tip-charts.light_2.xz
+data/light_3.xz	1898418288	6d12218974393132da952c8e6a3405f5ef2e5dcc677a46d2aa7f18f991d6cd12	light-cells-of-tip-charts.light_3.xz
+data/light_4.xz	1071897592	9973dd3bb51e53a54d3160746c6944b5f98de30bf8687d7bd53f650445dfb46d	light-cells-of-tip-charts.light_4.xz
+data/matrices_6_3.txt	1646375	8b9d4b8f2fd09f534a49eb08ff9170973bbb665d7b2aee494ee4b1a05864a99e	tables.10309.tar
+samples/PK2/T9CLbqQWH063L.lean	1382584	cb0ee0411be8ae748b100022116f3a5caed4cebdb631ecda22c3d8180b10a2d0	tables.10309.tar
+samples/PK2/T9CZ1398SZP5ZA001L.lean	1326926	278947c2a2cb0f0e0ca65a8a6dc887d53387c69da92267b16a5d8d60c78a0141	tables.10309.tar

@@ -1,0 +1,156 @@
+pass
+import math
+from fractions import Fraction as Fr
+from math import comb
+
+Z4 = (0, 0, 0, 0)
+
+def monos(D):
+    return [(d - i, i - j, j) for d in range(D + 1) for i in range(d + 1) for j in range(i + 1)]
+
+def dig(x, n, wd):
+    pass
+    m = (1 << wd) - 1
+    out = []
+    for _ in range(n):
+        f = x & m
+        out.append(-(f >> 1) if f & 1 else f >> 1)
+        x >>= wd
+    assert x == 0, 'stream longer than the monomials'
+    return out
+
+def digits(C):
+    pass
+    n, wd = len(monos(C['DC'])), C.get('wd', 96)
+    res = []
+    for l in range(C['N']):
+        assert len(C['cen_st'][l]) == 1 and C['par_st'][l] == [], 'only one-coefficient centres and empty frames'
+        re, im = C['cen_st'][l][0]
+        res.append((dig(int(re), n, wd), dig(int(im), n, wd)))
+    return res
+
+def pins(C, SC, k, a, w):
+    S = C.get('SDATA', 64)
+    cs, hs = [], []
+    for t in range(3):
+        e = [0, 0, 0]
+        e[t] = 1
+        d = {tuple(m): int(v) for m, v in C['pcs'][t]}
+        assert [tuple(m) for m, _ in C['pcs'][t]] == [(0, 0, 0), tuple(e)], 'parameters must be [(1, c), (u_t, h)]'
+        c, h = d[(0, 0, 0)], d[tuple(e)]
+        num_c, num_h = (c * 2 ** k + h * a[t]) * 2 ** SC, h * w[t] * 2 ** SC
+        assert num_c % 2 ** (S + k) == 0 and num_h % 2 ** (S + k) == 0 and num_h > 0, 'pins not exact at 2^%d' % SC
+        cs.append(num_c >> (S + k))
+        hs.append(num_h >> (S + k))
+    return cs, hs
+
+def shift(ds, ts, k, a, w):
+    pass
+    if k == 0 and list(a) == [0, 0, 0] and list(w) == [1, 1, 1]:
+        return {t: Fr(c) for t, c in zip(ts, ds) if c}
+    P = {t: Fr(c) for t, c in zip(ts, ds) if c}
+    for ax in range(3):
+        nd = {}
+        for t, c in P.items():
+            for j in range(t[ax] + 1):
+                f = comb(t[ax], j) * a[ax] ** (t[ax] - j) * w[ax] ** j
+                if f:
+                    t2 = t[:ax] + (j,) + t[ax + 1:]
+                    nd[t2] = nd.get(t2, 0) + c * f / Fr(2 ** (k * t[ax]))
+        P = nd
+    return P
+
+def rnd(q):
+    return math.floor(q + Fr(1, 2))
+
+def pack(ly, cd):
+    D = 2 * ly.d + 1
+    return sum(c << (ly.s * (t[0] + t[1] * D + t[2] * D * D)) for t, c in cd.items() if c)
+
+def uM(B, ly, k, a, w, t):
+    x = 2 ** (ly.SC - k)
+    c = B.cst(a[t] * x, 0)
+    h = w[t] * x
+    return B.add(c, (h * (1 << (ly.VSH[t])), 0, abs(h), 0))
+
+def tabM(B, ly, k, a, w, DC, ts):
+    ok = True
+    P = []
+    for t in range(3):
+        x = uM(B, ly, k, a, w, t)
+        L = [B.cst(ly.ONE, 0)]
+        for _ in range(DC):
+            m, g = B.mul(ly, L[-1], x)
+            L.append(m)
+            ok = ok and g
+        P.append(L)
+    T = []
+    for m in ts:
+        q, g1 = B.mul(ly, P[0][m[0]], P[1][m[1]])
+        r, g2 = B.mul(ly, q, P[2][m[2]])
+        T.append(r)
+        ok = ok and g1 and g2
+    return T, ok
+
+def xmul(a, b):
+    k1 = b[0] * (a[0] + a[1])
+    k2 = a[0] * (b[1] - b[0])
+    k3 = a[1] * (b[0] + b[1])
+    return (k1 - k3, k1 + k2, a[2] * b[2], a[3] * (b[2] + b[3]) + b[3] * a[2])
+
+def cenX(B, ly, sh, sl, tab, dre, dim, c):
+    row = [B.cst(-(sl * ly.ONE), 0)] + [B.cst(x * sh, y * sh) for x, y in zip(dre, dim)]
+    acc = Z4
+    for p, q in zip(row, [c] + tab):
+        y = xmul(p, q)
+        acc = (acc[0] + y[0], acc[1] + y[1], acc[2] + y[2], acc[3] + y[3])
+    _, k1, d1 = B.part(ly, acc[0])
+    _, k2, d2 = B.part(ly, acc[1])
+    return B.cdivN(k1 + d1 + k2 + d2 + acc[3], ly.SC), acc[2] < ly.HALF
+
+def isqrt_up(n):
+    r = math.isqrt(n)
+    return r if r * r == n else r + 1
+
+def part(B, ly, C, k=0, a=(0, 0, 0), w=(1, 1, 1)):
+    S, SC, N, DC = C.get('SDATA', 64), ly.SC, C['N'], C['DC']
+    assert k <= SC and all(abs(a[t]) + w[t] <= 2 ** k for t in range(3)), 'part outside the box'
+    ts = monos(DC)
+    cs, hs = pins(C, SC, k, a, w)
+    sh, sl = 2 ** max(SC - S, 0), 2 ** max(S - SC, 0)
+    tab, g = tabM(B, ly, k, a, w, DC, ts)
+    assert g, 'guard of the monomials'
+    cenD, X, rad = [], [], []
+    for l, (dre, dim) in enumerate(digits(C)):
+        pr = []
+        for ds in (dre, dim):
+            P = shift(ds, ts, k, a, w)
+            pr.append(pack(ly, {t: rnd(c * Fr(2) ** (SC - S)) for t, c in P.items() if sum(t) <= ly.d}))
+        c, ok = B.mk(ly, pr[0], pr[1])
+        assert ok, 'packed centre %d fails mk' % l
+        x, g = cenX(B, ly, sh, sl, tab, dre, dim, c)
+        assert g, 'guard of centre %d' % l
+        r1, r2 = int(C['rinN'][l]) * sh, int(C['rinN'][N + l]) * sh
+        cenD.append((pr[0], pr[1]))
+        X.append(x)
+        rad.append(-((-(isqrt_up(r1 * r1 + r2 * r2) + x)) // sl))
+    return dict(k=k, a=list(a), w=list(w), cs=cs, hs=hs, cenD=cenD, X=X, rad=rad)
+
+def num(x):
+    return 'nat_lit 0x%x' % x if x > 1 << 60 else str(x)
+
+def zz(x):
+    return '(Int.ofNat (%s))' % num(x) if x >= 0 else '(Int.negSucc (%s))' % num(-x - 1)
+
+def data_lean(p):
+    pass
+    j = ', '.join
+    return ['noncomputable def k : Nat := %d' % p['k'], 'noncomputable def a : List Int := [%s]' % j('(%d)' % x for x in p['a']), 'noncomputable def w : List Nat := [%s]' % j(str(x) for x in p['w']),
+            'noncomputable def cs : List Int := [%s]' % j(zz(x) for x in p['cs']), 'noncomputable def hs : List Nat := [%s]' % j(num(x) for x in p['hs']),
+            'noncomputable def cenD : List (Int × Int) := [%s]' % ',\n  '.join('(%s, %s)' % (zz(x), zz(y)) for x, y in p['cenD']),
+            'noncomputable def rad : List Nat := [%s]' % j(num(x) for x in p['rad'])]
+
+def part_lean(C, lay, cert):
+    pass
+    K = 'MixTMKitsW192.K%d' % C['LR']
+    return 'theorem pt : PKBR.partB %s %s %d %d %d %s.pcs %s.parSt %s.cenSt %s.rinN k a w cs hs cenD rad = true := by decide +kernel' % (lay, K, C['N'], C['DC'], C.get('wd', 96), cert, cert, cert, cert)

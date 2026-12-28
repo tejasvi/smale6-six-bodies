@@ -1,0 +1,74 @@
+{
+ "pp 16": {
+  "glue_import": [
+   "P3ZZ6BLP<f>WABoxAnnG_v2"
+  ],
+  "glue_open": [
+   "Smale6AllMasses.CaseIpB2.NSDFormGb"
+  ],
+  "binders": "(hst : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxB12.StageZ) (hcs : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxCFB12.StageZCut) (Reg : NSDFormPoint -> Prop) (hLB : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGV2.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.ZO6Kit.lamBig24 (1 : Complex) (1 : Int) p -> Reg p) (hMu : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGV2.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGV2.MuMiss {cx} {cy} {r} p -> Reg p) (hR0 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGV2.InStripA p -> norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxB12.Yv p) <= 3 -> Reg p) (hR1 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGV2.InStripA p -> 16 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxB12.Yv p) -> Reg p)",
+  "args": "hst hcs Reg hLB hMu hR0 hR1",
+  "sound": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGV2.treeCheckAll_sound_A hst hcs Reg {cx} {cy} {r} hLB hMu hR0 hR1 {qc}",
+  "killok": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGV2.KillOKA Reg"
+ },
+ "pp 32": {
+  "glue_import": [
+   "P3ZZ6BLP<f>WABoxAnnGZ32_v1"
+  ],
+  "glue_open": [
+   "Smale6AllMasses.CaseIpB2.NSDFormGb"
+  ],
+  "binders": "(hst : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxB12.StageZ) (hcs : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxCFB12.StageZCut) (Reg : NSDFormPoint -> Prop) (hLB : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGZ32.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.ZO6Kit.lamBig24 (1 : Complex) (1 : Int) p -> Reg p) (hMu : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGZ32.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGZ32.MuMiss {cx} {cy} {r} p -> Reg p) (hR0 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGZ32.InStripA p -> norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxB12.Yv p) <= 3 -> Reg p) (hR1 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGZ32.InStripA p -> 32 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxB12.Yv p) -> Reg p)",
+  "args": "hst hcs Reg hLB hMu hR0 hR1",
+  "sound": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGZ32.treeCheckAll_sound_A hst hcs Reg {cx} {cy} {r} hLB hMu hR0 hR1 {qc}",
+  "killok": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPppWABoxAnnGZ32.KillOKA Reg"
+ },
+ "pm 16": {
+  "glue_import": [
+   "P3ZZ6BLP<f>WABoxAnnG_v2"
+  ],
+  "glue_open": [
+   "Smale6AllMasses.CaseIpB2.NSDFormGb"
+  ],
+  "binders": "(hst : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxB12.StageZ) (hcs : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxCFB12.StageZCut) (Reg : NSDFormPoint -> Prop) (hLB : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGV2.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.ZO6Kit.lamBig24 (-1 : Complex) (-1 : Int) p -> Reg p) (hMu : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGV2.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGV2.MuMiss {cx} {cy} {r} p -> Reg p) (hR0 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGV2.InStripA p -> norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxB12.Yv p) <= 3 -> Reg p) (hR1 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGV2.InStripA p -> 16 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxB12.Yv p) -> Reg p)",
+  "args": "hst hcs Reg hLB hMu hR0 hR1",
+  "sound": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGV2.treeCheckAll_sound_A hst hcs Reg {cx} {cy} {r} hLB hMu hR0 hR1 {qc}",
+  "killok": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGV2.KillOKA Reg"
+ },
+ "pm 32": {
+  "glue_import": [
+   "P3ZZ6BLP<f>WABoxAnnGZ32_v1"
+  ],
+  "glue_open": [
+   "Smale6AllMasses.CaseIpB2.NSDFormGb"
+  ],
+  "binders": "(hst : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxB12.StageZ) (hcs : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxCFB12.StageZCut) (Reg : NSDFormPoint -> Prop) (hLB : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGZ32.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.ZO6Kit.lamBig24 (-1 : Complex) (-1 : Int) p -> Reg p) (hMu : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGZ32.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGZ32.MuMiss {cx} {cy} {r} p -> Reg p) (hR0 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGZ32.InStripA p -> norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxB12.Yv p) <= 3 -> Reg p) (hR1 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGZ32.InStripA p -> 32 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxB12.Yv p) -> Reg p)",
+  "args": "hst hcs Reg hLB hMu hR0 hR1",
+  "sound": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGZ32.treeCheckAll_sound_A hst hcs Reg {cx} {cy} {r} hLB hMu hR0 hR1 {qc}",
+  "killok": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPpmWABoxAnnGZ32.KillOKA Reg"
+ },
+ "mm 16": {
+  "glue_import": [
+   "P3ZZ6BLP<f>WABoxAnnG_v2"
+  ],
+  "glue_open": [
+   "Smale6AllMasses.CaseIpB2.NSDFormGb"
+  ],
+  "binders": "(hst : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxB12.StageZ) (hcs : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxCFB12.StageZCut) (Reg : NSDFormPoint -> Prop) (hLB : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGV2.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.ZO6Kit.lamBig24 (-1 : Complex) (1 : Int) p -> Reg p) (hMu : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGV2.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGV2.MuMiss {cx} {cy} {r} p -> Reg p) (hR0 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGV2.InStripA p -> norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxB12.Yv p) <= 3 -> Reg p) (hR1 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGV2.InStripA p -> 16 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxB12.Yv p) -> Reg p)",
+  "args": "hst hcs Reg hLB hMu hR0 hR1",
+  "sound": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGV2.treeCheckAll_sound_A hst hcs Reg {cx} {cy} {r} hLB hMu hR0 hR1 {qc}",
+  "killok": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGV2.KillOKA Reg"
+ },
+ "mm 32": {
+  "glue_import": [
+   "P3ZZ6BLP<f>WABoxAnnGZ32_v1"
+  ],
+  "glue_open": [
+   "Smale6AllMasses.CaseIpB2.NSDFormGb"
+  ],
+  "binders": "(hst : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxB12.StageZ) (hcs : Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxCFB12.StageZCut) (Reg : NSDFormPoint -> Prop) (hLB : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGZ32.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.ZO6Kit.lamBig24 (-1 : Complex) (1 : Int) p -> Reg p) (hMu : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGZ32.InStripA p -> Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGZ32.MuMiss {cx} {cy} {r} p -> Reg p) (hR0 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGZ32.InStripA p -> norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxB12.Yv p) <= 3 -> Reg p) (hR1 : forall p, Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGZ32.InStripA p -> 32 < norm (Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxB12.Yv p) -> Reg p)",
+  "args": "hst hcs Reg hLB hMu hR0 hR1",
+  "sound": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGZ32.treeCheckAll_sound_A hst hcs Reg {cx} {cy} {r} hLB hMu hR0 hR1 {qc}",
+  "killok": "Smale6AllMasses.CaseIpB2.NSO2.P3YS.ZZ6BLPmmWABoxAnnGZ32.KillOKA Reg"
+ }
+}

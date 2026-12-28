@@ -1,0 +1,215 @@
+A STATEMENT USED IN THE PROOF OF THE FIELD hO, FOR DIAGRAM 47 OF CHANG AND CHEN
+theorem N6Fam.fam_c25_57_claimB
+module N6Fam.C57V1
+cell 57, all other cases: the same
+
+STATEMENT, printed by Lean out of the compiled file:
+  L6E8G.C57.C57ClaimB C167FN.C57.C57Std
+
+OWN DEFINITIONS THAT IT USES: 87; NAMES FROM LEAN AND MATHLIB: 89
+
+## C167FN.C57DefsV1 | def | C167FN.C57.FPoint : (Fin 6 → ℝ) → ℝ → ℝ → Prop
+   := fun σ m5 d ↦
+  0 < C167FN.C57.Xval m5 d ∧
+    ∃ n,
+      (∀ (i : Fin 3), 0 < n i) ∧
+        C167FN.C57.dot3 (C167FN.C57.farRow σ (√(C167FN.C57.Xval m5 d)) m5 (-m5 * d ^ 3) 1) n = 0 ∧
+          C167FN.C57.dot3 (C167FN.C57.farRow σ (√(C167FN.C57.Xval m5 d)) m5 (-m5 * d ^ 3) (-1)) n = 0 ∧
+            C167FN.C57.dot3 (C167FN.C57.rab (√(C167FN.C57.Xval m5 d)) m5 (-m5 * d ^ 3)) n = 0
+## C167FN.C57DefsV1 | def | C167FN.C57.SignVec : (Fin 6 → ℝ) → Prop
+   := fun σ ↦ ∀ (i : Fin 6), σ i = 1 ∨ σ i = -1
+## C167FN.C57DefsV1 | def | C167FN.C57.Xval : ℝ → ℝ → ℝ
+   := fun m5 d ↦ m5 ^ 3 * d ^ 3 / ((1 + m5 * d) ^ 3 * (1 + m5 * d ^ 3))
+## C167FN.C57DefsV1 | def | C167FN.C57.dot3 : (Fin 3 → ℝ) → (Fin 3 → ℝ) → ℝ
+   := fun x y ↦ x 0 * y 0 + x 1 * y 1 + x 2 * y 2
+## C167FN.C57DefsV1 | def | C167FN.C57.farRow : (Fin 6 → ℝ) → ℝ → ℝ → ℝ → ℝ → Fin 3 → ℝ
+   := fun σ m3 m5 t g k ↦
+  ∑ i, if C167FN.C57.fk i = k ∧ C167FN.C57.fgrp t i = g then σ i * C167FN.C57.mT1 m3 m5 (C167FN.C57.fl i) / √|C167FN.C57.yval t (C167FN.C57.fty i)| else 0
+## C167FN.C57DefsV1 | def | C167FN.C57.fcf : Fin 6 → ℝ
+   := ![-1, 1, -1, 1, -1, 1]
+## C167FN.C57DefsV1 | def | C167FN.C57.fgrp : ℝ → Fin 6 → ℝ
+   := fun t i ↦ if 0 < C167FN.C57.fcf i * C167FN.C57.yval t (C167FN.C57.fty i) then 1 else -1
+## C167FN.C57DefsV1 | def | C167FN.C57.fk : Fin 6 → Fin 3
+   := ![0, 2, 1, 2, 0, 1]
+## C167FN.C57DefsV1 | theorem | C167FN.C57.fk._proof_1 : NeZero (2 + 1)
+## C167FN.C57DefsV1 | def | C167FN.C57.fl : Fin 6 → Fin 3
+   := ![0, 2, 0, 1, 1, 2]
+## C167FN.C57DefsV1 | def | C167FN.C57.fty : Fin 6 → Fin 3
+   := ![0, 0, 1, 1, 2, 2]
+## C167FN.C57DefsV1 | def | C167FN.C57.mT1 : ℝ → ℝ → Fin 3 → ℝ
+   := fun m3 m5 ↦ ![m3, 1, m5]
+## C167FN.C57DefsV1 | def | C167FN.C57.rab : ℝ → ℝ → ℝ → Fin 3 → ℝ
+   := fun m3 m5 t ↦ ![m3 + 1 - t, -m5 + t * (m3 + m5), -m5 - t]
+## C167FN.C57DefsV1 | def | C167FN.C57.yval : ℝ → Fin 3 → ℝ
+   := fun t ↦ ![1, t, 1 - t]
+## C167FN.C57SLPV1 | def | C167FN.C57.Dt : (Fin 6 → ℝ) → ℂ → (Fin 3 → Fin 3) → ℂ
+   := fun m r ph ↦ ∑ k, ↑(C167FN.C57.ck m k) * C167FN.C57.zt m r k * C167FN.C57.om ^ ↑(ph k)
+## C167FN.C57SLPV1 | def | C167FN.C57.E3 : (Fin 6 → ℝ) → (Fin 6 → ℤ) → Fin 6 → ℂ
+   := fun m s n ↦ C167FN.C57.eN m n ^ 3 * ↑(s n)
+## C167FN.C57SLPV1 | def | C167FN.C57.FQ : (Fin 6 → ℝ) → (Fin 6 → ℤ) → Fin 3 → ℂ
+   := fun m s ↦
+  ![↑(m 3) * C167FN.C57.E3 m s 0 * ↑(C167FN.C57.Y1 m - C167FN.C57.Y3 m) + ↑(m 4) * C167FN.C57.E3 m s 1 * ↑(C167FN.C57.Y2 m - C167FN.C57.Y3 m),
+    ↑(m 3) * C167FN.C57.E3 m s 2 * ↑(C167FN.C57.Y1 m - C167FN.C57.Y2 m) - ↑(m 5) * C167FN.C57.E3 m s 3 * ↑(C167FN.C57.Y2 m - C167FN.C57.Y3 m),
+    -(↑(m 4) * C167FN.C57.E3 m s 4 * ↑(C167FN.C57.Y1 m - C167FN.C57.Y2 m)) - ↑(m 5) * C167FN.C57.E3 m s 5 * ↑(C167FN.C57.Y1 m - C167FN.C57.Y3 m)]
+## C167FN.C57SLPV1 | def | C167FN.C57.Fz : (Fin 6 → ℝ) → ℂ → Fin 3 → ℂ
+   := fun m r ↦
+  ![-↑(m 1) / ↑(C167FN.C57.cA m) - ↑(m 2) * r / ↑(C167FN.C57.cB m),
+    ↑(m 0) / ↑(C167FN.C57.cA m) + ↑(m 2) * C167FN.C57.qv m r ^ 3 * (C167FN.C57.ze m r 1 - C167FN.C57.ze m r 2),
+    ↑(m 0) * r / ↑(C167FN.C57.cB m) + ↑(m 1) * C167FN.C57.qv m r ^ 3 * (C167FN.C57.ze m r 2 - C167FN.C57.ze m r 1)]
+## C167FN.C57SLPV1 | def | C167FN.C57.Gk : (Fin 6 → ℝ) → (Fin 6 → ℤ) → Fin 3 → ℂ
+   := fun m s k ↦
+  ↑(m (C167FN.C57.tz k)) * C167FN.C57.FQ m s k / 3 +
+    1 / 2 * ∑ n, if C167FN.C57.fkF n = k then ↑(m (C167FN.C57.tz k)) * ↑(m (C167FN.C57.flF n)) * C167FN.C57.eN m n * ↑(s n) else 0
+## C167FN.C57SLPV1 | def | C167FN.C57.L23 : (Fin 6 → ℝ) → ℂ → (Fin 3 → Fin 3) → ℝ
+   := fun m r ph ↦ C167FN.C57.pw23 (C167FN.C57.lamM m r ph).re
+## C167FN.C57SLPV1 | def | C167FN.C57.Ma : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ m 0 + m 1 + m 2
+## C167FN.C57SLPV1 | def | C167FN.C57.Mb : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ m 3 + m 4 + m 5
+## C167FN.C57SLPV1 | def | C167FN.C57.Nt : (Fin 6 → ℝ) → ℂ → (Fin 3 → Fin 3) → ℂ
+   := fun m r ph ↦ ∑ k, ↑(C167FN.C57.ck m k) * C167FN.C57.Fz m r k * C167FN.C57.om ^ ↑(ph k)
+## C167FN.C57SLPV1 | def | C167FN.C57.Sb : (Fin 6 → ℝ) → (Fin 6 → ℤ) → Fin 3 → ℂ
+   := fun m s k ↦ ↑(C167FN.C57.wst m k) * ∑ n, if C167FN.C57.fkF n = k then ↑(m (C167FN.C57.flF n)) * C167FN.C57.E3 m s n else 0
+## C167FN.C57SLPV1 | def | C167FN.C57.St : (Fin 6 → ℝ) → (Fin 6 → ℤ) → (Fin 3 → Fin 3) → ℂ
+   := fun m s ph ↦ -1 / 3 * ∑ k, C167FN.C57.Sb m s k * C167FN.C57.om ^ ↑(ph k)
+## C167FN.C57SLPV1 | def | C167FN.C57.Wv : (Fin 6 → ℝ) → ℂ → (Fin 6 → ℤ) → ℂ
+   := fun m r s ↦ ∑ k, C167FN.C57.zt m r k * C167FN.C57.Gk m s k
+## C167FN.C57SLPV1 | def | C167FN.C57.Y1 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ m 1 * m 5 - m 0 * m 4
+## C167FN.C57SLPV1 | theorem | C167FN.C57.Y1._proof_1 : NeZero (5 + 1)
+## C167FN.C57SLPV1 | def | C167FN.C57.Y2 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ m 0 * m 3 - m 2 * m 5
+## C167FN.C57SLPV1 | def | C167FN.C57.Y3 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ m 2 * m 4 - m 1 * m 3
+## C167FN.C57SLPV1 | def | C167FN.C57.al0 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ -C167FN.C57.Y3 m / (m 2 * C167FN.C57.cB m)
+## C167FN.C57SLPV1 | def | C167FN.C57.al1 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ -m 1 * C167FN.C57.cA m / (m 2 * C167FN.C57.cB m)
+## C167FN.C57SLPV1 | def | C167FN.C57.be0 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ -C167FN.C57.Y2 m / (m 2 * C167FN.C57.cC m)
+## C167FN.C57SLPV1 | def | C167FN.C57.be1 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ m 0 * C167FN.C57.cA m / (m 2 * C167FN.C57.cC m)
+## C167FN.C57SLPV1 | def | C167FN.C57.cA : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ C167FN.C57.Y2 m - C167FN.C57.Y3 m
+## C167FN.C57SLPV1 | def | C167FN.C57.cB : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ C167FN.C57.Y1 m - C167FN.C57.Y3 m
+## C167FN.C57SLPV1 | def | C167FN.C57.cC : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ C167FN.C57.Y1 m - C167FN.C57.Y2 m
+## C167FN.C57SLPV1 | def | C167FN.C57.ck : (Fin 6 → ℝ) → Fin 3 → ℝ
+   := fun m k ↦ m (C167FN.C57.tz k) * C167FN.C57.pw23 (C167FN.C57.mp m k)
+## C167FN.C57SLPV1 | def | C167FN.C57.eN : (Fin 6 → ℝ) → Fin 6 → ℂ
+   := fun m n ↦ if C167FN.C57.wh m n < 0 then ↑(√(-C167FN.C57.wh m n))⁻¹ else -Complex.I * ↑(√(C167FN.C57.wh m n))⁻¹
+## C167FN.C57SLPV1 | def | C167FN.C57.elimC : (Fin 6 → ℝ) → ℝ → ℝ → ℂ → ℂ
+   := fun sig m5 d r ↦ C167FN.C57.elimM (C167FN.C57.mass sig m5 d) r
+## C167FN.C57SLPV1 | def | C167FN.C57.elimM : (Fin 6 → ℝ) → ℂ → ℂ
+   := fun m r ↦
+  ↑(C167FN.C57.cA m) ^ 3 * ↑(C167FN.C57.cB m) ^ 3 * r ^ 6 -
+    ↑(C167FN.C57.cC m) ^ 3 * (↑(C167FN.C57.cA m) - ↑(C167FN.C57.cB m) * r ^ 2) ^ 3 * (↑(C167FN.C57.k0 m) + ↑(C167FN.C57.k3 m) * r ^ 3) ^ 2
+## C167FN.C57SLPV1 | def | C167FN.C57.farAdm : (Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → (Fin 6 → ℤ) → Prop
+   := fun sig m5 d _r _KD _ph s ↦ C167FN.C57.farAdmM (C167FN.C57.mass sig m5 d) s
+## C167FN.C57SLPV1 | def | C167FN.C57.farAdmM : (Fin 6 → ℝ) → (Fin 6 → ℤ) → Prop
+   := fun m s ↦ (∀ (n : Fin 6), s n = 1 ∨ s n = -1) ∧ C167FN.C57.vfarM m s = 0
+## C167FN.C57SLPV1 | def | C167FN.C57.fkF : Fin 6 → Fin 3
+   := ![0, 0, 1, 1, 2, 2]
+## C167FN.C57SLPV1 | def | C167FN.C57.flF : Fin 6 → Fin 6
+   := ![3, 4, 3, 5, 4, 5]
+## C167FN.C57SLPV1 | def | C167FN.C57.k0 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ C167FN.C57.be1 m - C167FN.C57.be0 m * C167FN.C57.al1 m / C167FN.C57.al0 m
+## C167FN.C57SLPV1 | def | C167FN.C57.k3 : (Fin 6 → ℝ) → ℝ
+   := fun m ↦ C167FN.C57.be0 m / C167FN.C57.al0 m
+## C167FN.C57SLPV1 | def | C167FN.C57.lamC : (Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → ℂ
+   := fun sig m5 d r _KD ph ↦ C167FN.C57.lamM (C167FN.C57.mass sig m5 d) r ph
+## C167FN.C57SLPV1 | def | C167FN.C57.lamM : (Fin 6 → ℝ) → ℂ → (Fin 3 → Fin 3) → ℂ
+   := fun m r ph ↦ ↑(C167FN.C57.al0 m) * C167FN.C57.Nt m r ph / ((r ^ 3 - ↑(C167FN.C57.al1 m)) * C167FN.C57.Dt m r ph)
+## C167FN.C57SLPV1 | def | C167FN.C57.m3v : ℝ → ℝ → ℝ
+   := fun m5 d ↦ √(C167FN.C57.Xval m5 d)
+## C167FN.C57SLPV1 | def | C167FN.C57.mass : (Fin 6 → ℝ) → ℝ → ℝ → Fin 6 → ℝ
+   := fun sig m5 d ↦
+  ![C167FN.C57.nvec sig m5 d 0 / (C167FN.C57.nvec sig m5 d 0 + C167FN.C57.nvec sig m5 d 1 + C167FN.C57.nvec sig m5 d 2),
+    C167FN.C57.nvec sig m5 d 1 / (C167FN.C57.nvec sig m5 d 0 + C167FN.C57.nvec sig m5 d 1 + C167FN.C57.nvec sig m5 d 2),
+    C167FN.C57.nvec sig m5 d 2 / (C167FN.C57.nvec sig m5 d 0 + C167FN.C57.nvec sig m5 d 1 + C167FN.C57.nvec sig m5 d 2), C167FN.C57.m3v m5 d, 1, m5]
+## C167FN.C57SLPV1 | def | C167FN.C57.mp : (Fin 6 → ℝ) → Fin 3 → ℝ
+   := fun m ↦ ![m 5, m 4, m 3]
+## C167FN.C57SLPV1 | def | C167FN.C57.nvec : (Fin 6 → ℝ) → ℝ → ℝ → Fin 3 → ℝ
+   := fun sig m5 d ↦
+  ![C167FN.C57.rowv sig m5 d 1 1 * C167FN.C57.rowv sig m5 d (-1) 2 - C167FN.C57.rowv sig m5 d 1 2 * C167FN.C57.rowv sig m5 d (-1) 1,
+    C167FN.C57.rowv sig m5 d 1 2 * C167FN.C57.rowv sig m5 d (-1) 0 - C167FN.C57.rowv sig m5 d 1 0 * C167FN.C57.rowv sig m5 d (-1) 2,
+    C167FN.C57.rowv sig m5 d 1 0 * C167FN.C57.rowv sig m5 d (-1) 1 - C167FN.C57.rowv sig m5 d 1 1 * C167FN.C57.rowv sig m5 d (-1) 0]
+## C167FN.C57SLPV1 | theorem | C167FN.C57.nvec._proof_1 : NeZero (2 + 1)
+## C167FN.C57SLPV1 | def | C167FN.C57.om : ℂ
+   := { re := -1 / 2, im := √3 / 2 }
+## C167FN.C57SLPV1 | theorem | C167FN.C57.om._proof_1 : (1 + 1).AtLeastTwo
+## C167FN.C57SLPV1 | theorem | C167FN.C57.om._proof_2 : (2 + 1).AtLeastTwo
+## C167FN.C57SLPV1 | def | C167FN.C57.onF : (Fin 6 → ℝ) → ℝ → ℝ → Prop
+   := fun sig m5 d ↦ C167FN.C57.SignVec sig ∧ 0 < m5 ∧ C167FN.C57.tv m5 d ≠ 0 ∧ C167FN.C57.tv m5 d ≠ 1 ∧ C167FN.C57.FPoint sig m5 d
+## C167FN.C57SLPV1 | def | C167FN.C57.pstr : Fin 3 → Fin 6
+   := ![5, 4, 3]
+## C167FN.C57SLPV1 | def | C167FN.C57.pw23 : ℝ → ℝ
+   := fun x ↦ x ^ (2 / 3)
+## C167FN.C57SLPV1 | def | C167FN.C57.qC : (Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → (Fin 6 → ℤ) → ℂ
+   := fun sig m5 d r KD ph s ↦ C167FN.C57.qM (C167FN.C57.mass sig m5 d) r KD ph s
+## C167FN.C57SLPV1 | def | C167FN.C57.qM : (Fin 6 → ℝ) → ℂ → Fin 3 → (Fin 3 → Fin 3) → (Fin 6 → ℤ) → ℂ
+   := fun m r KD ph s ↦ C167FN.C57.om ^ ↑KD * ↑(C167FN.C57.L23 m r ph) * (C167FN.C57.th m r ^ 2)⁻¹ * C167FN.C57.Wv m r s + 5 / 2 * C167FN.C57.St m s ph
+## C167FN.C57SLPV1 | theorem | C167FN.C57.qM._proof_1 : (4 + 1).AtLeastTwo
+## C167FN.C57SLPV1 | def | C167FN.C57.qv : (Fin 6 → ℝ) → ℂ → ℂ
+   := fun m r ↦
+  (↑(C167FN.C57.k0 m) + ↑(C167FN.C57.k3 m) * r ^ 3) * ↑(C167FN.C57.cC m) * (↑(C167FN.C57.cA m) - ↑(C167FN.C57.cB m) * r ^ 2) /
+    (r ^ 2 * ↑(C167FN.C57.cA m) * ↑(C167FN.C57.cB m))
+## C167FN.C57SLPV1 | def | C167FN.C57.rowv : (Fin 6 → ℝ) → ℝ → ℝ → ℝ → Fin 3 → ℝ
+   := fun sig m5 d g k ↦ C167FN.C57.farRow sig (C167FN.C57.m3v m5 d) m5 (C167FN.C57.tv m5 d) g k
+## C167FN.C57SLPV1 | def | C167FN.C57.th : (Fin 6 → ℝ) → ℂ → ℂ
+   := fun m r ↦ (↑(C167FN.C57.al0 m) / (r ^ 3 - ↑(C167FN.C57.al1 m))) ^ (1 / 3)
+## C167FN.C57SLPV1 | def | C167FN.C57.tv : ℝ → ℝ → ℝ
+   := fun m5 d ↦ -m5 * d ^ 3
+## C167FN.C57SLPV1 | def | C167FN.C57.tz : Fin 3 → Fin 6
+   := fun k ↦ ⟨↑k, ⋯⟩
+## C167FN.C57SLPV1 | theorem | C167FN.C57.tz._proof_2 : ∀ (k : Fin 3), ↑k < 6
+## C167FN.C57SLPV1 | def | C167FN.C57.vfarM : (Fin 6 → ℝ) → (Fin 6 → ℤ) → ℂ
+   := fun m s ↦ ∑ n, ↑(m (C167FN.C57.tz (C167FN.C57.fkF n))) * ↑(m (C167FN.C57.flF n)) * C167FN.C57.eN m n * ↑(s n)
+## C167FN.C57SLPV1 | def | C167FN.C57.wh : (Fin 6 → ℝ) → Fin 6 → ℝ
+   := fun m ↦
+  ![C167FN.C57.Y3 m - C167FN.C57.Y1 m, C167FN.C57.Y3 m - C167FN.C57.Y2 m, C167FN.C57.Y2 m - C167FN.C57.Y1 m, C167FN.C57.Y2 m - C167FN.C57.Y3 m,
+    C167FN.C57.Y1 m - C167FN.C57.Y2 m, C167FN.C57.Y1 m - C167FN.C57.Y3 m]
+## C167FN.C57SLPV1 | def | C167FN.C57.wst : (Fin 6 → ℝ) → Fin 3 → ℝ
+   := fun m k ↦ m (C167FN.C57.tz k) * C167FN.C57.pw23 (C167FN.C57.Ma m * m (C167FN.C57.pstr k) / C167FN.C57.Mb m)
+## C167FN.C57SLPV1 | def | C167FN.C57.zbar : (Fin 6 → ℝ) → ℂ → ℂ
+   := fun m r ↦ (↑(m 1) * C167FN.C57.ze m r 1 + ↑(m 2) * C167FN.C57.ze m r 2) / ↑(C167FN.C57.Ma m)
+## C167FN.C57SLPV1 | def | C167FN.C57.ze : (Fin 6 → ℝ) → ℂ → Fin 3 → ℂ
+   := fun m r ↦ ![0, 1 / ↑(C167FN.C57.cA m), 1 / (r ^ 2 * ↑(C167FN.C57.cB m))]
+## C167FN.C57SLPV1 | def | C167FN.C57.zt : (Fin 6 → ℝ) → ℂ → Fin 3 → ℂ
+   := fun m r k ↦ C167FN.C57.ze m r k - C167FN.C57.zbar m r
+## C167FN.C57StdV1 | def | C167FN.C57.C57Std : L6E8G.C57.C57SLP
+   := { OnF := C167FN.C57.onF, Elim := C167FN.C57.elimC, Lam := C167FN.C57.lamC, Q := C167FN.C57.qC, FarAdm := C167FN.C57.farAdm }
+## C57Target_l6e8g_v1 | def | L6E8G.C57.C57ClaimB : L6E8G.C57.C57SLP → Prop
+   := fun S ↦
+  ∀ (sig : Fin 6 → ℝ) (m5 d : ℝ),
+    S.OnF sig m5 d →
+      ∀ (r : ℂ),
+        S.Elim sig m5 d r = 0 →
+          ∀ (KD : Fin 3) (ph : Fin 3 → Fin 3),
+            ¬L6E8G.C57.ClaimACase r ph →
+              ∀ (s : Fin 6 → ℤ),
+                S.FarAdm sig m5 d r KD ph s →
+                  (S.Lam sig m5 d r KD ph).im = 0 → 0 < (S.Lam sig m5 d r KD ph).re → (S.Lam sig m5 d r KD ph).re < 1 → ¬S.Q sig m5 d r KD ph s = 0
+## C57Target_l6e8g_v1 | inductive | L6E8G.C57.C57SLP : Type
+## C57Target_l6e8g_v1 | def | L6E8G.C57.C57SLP.Elim : L6E8G.C57.C57SLP → (Fin 6 → ℝ) → ℝ → ℝ → ℂ → ℂ
+   := fun self ↦ self.2
+## C57Target_l6e8g_v1 | def | L6E8G.C57.C57SLP.FarAdm : L6E8G.C57.C57SLP → (Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → (Fin 6 → ℤ) → Prop
+   := fun self ↦ self.5
+## C57Target_l6e8g_v1 | def | L6E8G.C57.C57SLP.Lam : L6E8G.C57.C57SLP → (Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → ℂ
+   := fun self ↦ self.3
+## C57Target_l6e8g_v1 | def | L6E8G.C57.C57SLP.OnF : L6E8G.C57.C57SLP → (Fin 6 → ℝ) → ℝ → ℝ → Prop
+   := fun self ↦ self.1
+## C57Target_l6e8g_v1 | def | L6E8G.C57.C57SLP.Q : L6E8G.C57.C57SLP → (Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → (Fin 6 → ℤ) → ℂ
+   := fun self ↦ self.4
+## C57Target_l6e8g_v1 | constructor | L6E8G.C57.C57SLP.mk : ((Fin 6 → ℝ) → ℝ → ℝ → Prop) →
+  ((Fin 6 → ℝ) → ℝ → ℝ → ℂ → ℂ) →
+    ((Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → ℂ) →
+      ((Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → (Fin 6 → ℤ) → ℂ) → ((Fin 6 → ℝ) → ℝ → ℝ → ℂ → Fin 3 → (Fin 3 → Fin 3) → (Fin 6 → ℤ) → Prop) → L6E8G.C57.C57SLP
+## C57Target_l6e8g_v1 | def | L6E8G.C57.ClaimACase : ℂ → (Fin 3 → Fin 3) → Prop
+   := fun r ph ↦ r.im = 0 ∧ ph 0 = ph 1 ∧ ph 1 = ph 2
+## C57Target_l6e8g_v1 | theorem | L6E8G.C57.ClaimACase._proof_1 : NeZero (2 + 1)
+## N6Fam.C57V1 | theorem | N6Fam.fam_c25_57_claimB : L6E8G.C57.C57ClaimB C167FN.C57.C57Std
+
+NAMES FROM LEAN AND MATHLIB: [Int.cast, Real.instPow, Real, instHDiv, HMul.hMul, Real.lattice, Finset.univ, Real.instZero, abs, Real.instInv, Complex.im, Real.instDivInvMonoid, Real.instSub, instDecidableEqFin, Real.decidableLT, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, Complex.instPow, Complex.instDivInvMonoid, Exists, Complex.instMul, Fin.mk, Fin.instOfNat, HDiv.hDiv, Int.instNegInt, Real.instAddGroup, Ne, instOfNatNat, Int, Complex.instNatCast, Complex.instIntCast, Fin.val, Complex.ofReal, NPow.toPow, Fin.fintype, Real.instAdd, Complex.re, Real.instOne, Real.instMonoid, instHAdd, And, instHSub, Inv.inv, HPow.hPow, instOfNat, HAdd.hAdd, Nat, Real.instMul, LT.lt, Real.instNeg, Semiring.toMonoid, Matrix.vecEmpty, DivInvMonoid.toDiv, Real.instAddCommMonoid, One.toOfNat1, instAddNat, Real.sqrt, Zero.toOfNat0, Or, Complex.instSub, instHPow, instLTNat, instDecidableAnd, Complex.instAdd, Complex, NeZero, OfNat.ofNat, Real.decidableEq, Fin, Eq, Matrix.vecCons, instOfNatAtLeastTwo, Complex.mk, Not, Complex.instOne, Complex.instAddCommMonoid, Monoid.toNPow, Complex.instNeg, Finset.sum, Neg.neg, Complex.instInv, Nat.AtLeastTwo, Complex.instSemiring, instHMul, Complex.I, Real.instNatCast, ite]
+MODULES THAT HOLD THESE DEFINITIONS: [C57Target_l6e8g_v1, C167FN.C57StdV1, N6Fam.C57V1, C167FN.C57SLPV1, C167FN.C57DefsV1]

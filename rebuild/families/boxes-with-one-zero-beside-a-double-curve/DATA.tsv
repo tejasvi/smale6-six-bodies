@@ -1,0 +1,11 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-with-one-zero-beside-a-double-curve`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/fit_matrices.txt.xz	987592	2e82a0a79487f8c1755c1f8ce77271b22cb8d0f0a02bf8d0c0d7f00c74aad52e	tables.10309.tar
+data/tubes_SK0252m.tsv	671618	9ad20d40dbfe2caba98ea481387d70f436ce048f23e409f6f164c9ed225772df	tables.10309.tar
+data/tubes_SK0259m.tsv	1474048	ae41827335c5d3b38eb52b7319885224dea5ad0a91854881a87d587829f849c7	tables.10309.tar
+data/tubes_SK0259p.tsv	964446	5bce25bd914e63fe80ceb506964ef0955513a557398fa9423b25a6936bc054b1	tables.10309.tar
+data/tubes_SK0261m.tsv	1410144	cbc41e5b336ed08cdd86ea403a30184ce11ed9c978f3fb25db043cf39d8d8b18	tables.10309.tar
+data/tubes_SK0261p.tsv	880787	54902b16ff7959c831280f1bd8b24012a786ab34039ebe6a657dfd9074a6d93f	tables.10309.tar
+samples/EPBT/SK0252m/t300.lean	581311	bd9a831f5efb3b779bd9757191d3c8e39615761b1aeaf158b4aaf98f22a4b9b5	tables.10309.tar
+samples/EPBT/SK0259m/t6000.lean	581442	959a19c167968005573686775b57d0e68d3818f627048cd716004529a3f6169b	tables.10309.tar
+samples/EPBT/SK0261p/t1500.lean	581771	c347c164d432590ab488ea696a14d950408163f437105932bd055f65385a8d7e	tables.10309.tar

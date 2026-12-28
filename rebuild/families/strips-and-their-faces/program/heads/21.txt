@@ -1,0 +1,29 @@
+import H2EUWKitV1
+import H2EUJ5_%BOX%
+import AL2E3B%BOX%V1
+import E3UH_%BOX%
+
+set_option autoImplicit false
+
+noncomputable section
+
+namespace %NAME%
+
+open HpZ1.E5PieceV1 HpZ1.E5PieceBwV1 HpZ1.E5BwScaledV1 HpZ1.E5BwPSV1 HpZ1.E5BwPSSV1
+
+/-! %NAME% (hpH2, E5 + E3 node wrapper): the leaf `H2EUJ5_%BOX%.hR_node` with the E3 slot discharged by e3union1's
+`AL2E3B%BOX%V1.hE3_V4` (K3R) and `E3UH_%BOX%.hEU3` (h1 <= 2^-8), restricted from their DBox to the node box. Left: the E3 union piece
+and the E5 piece PSSet HpL1W2CellC9331Defs.PS inside U. -/
+
+theorem hR_node_full (h1 : ℝ) (hh1 : 0 < h1) (hle : h1 ≤ 1 / %R%) (U : Set ((ℝ × ℝ) × (Fin 7 → ℂ)))
+    (hU : E3U_%BOX%.piece ⊆ U) (hU5 : PSSet HpL1W2CellC9331Defs.PS ⊆ U) :
+    H2CellHRMix.HROut (H2CellHRMix.QBox (%QX0% : ℚ) (%QX1% : ℚ) (%QY0% : ℚ) (%QY1% : ℚ)) U :=
+  H2EUJ5_%BOX%.hR_node AL2E3B%BOX%V1.K3R h1 hh1 U
+    (fun p hp => AL2E3B%BOX%V1.hE3_V4 p (H2EUWKit.qbox_sub_dbox (by norm_num) (by norm_num) (by norm_num) (by norm_num) hp))
+    (fun p hp h Y h0 hn hY => hU (E3UH_%BOX%.hEU3 h1 hle p (H2EUWKit.qbox_sub_dbox (by norm_num) (by norm_num) (by norm_num) (by norm_num) hp) h Y h0 hn hY)) hU5
+
+end %NAME%
+
+end
+
+#print axioms %NAME%.hR_node_full

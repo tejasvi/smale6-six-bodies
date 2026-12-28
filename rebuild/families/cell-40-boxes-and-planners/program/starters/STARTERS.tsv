@@ -1,0 +1,93 @@
+# starter (PACKAGE/name.bin beside the command)	form	programs it starts	command modules that start it	files whose job used this form (where it is known)
+HGM40/chart3.bin	a01f45db.sh	hgm7f	HGM40.CmdW3	5963
+HGM40/chart3.bin	e43a4039.sh	hgm7f	HGM40.CmdW3	496
+HGM40/chart3.bin	fe84e4d1.sh	hgm6f	HGM40.CmdW3	410
+HGM40/chart3.bin	3824d30b.sh	hgm7f	HGM40.CmdW3	-
+HGM40/chart3.bin	41113294.sh	hgm7f	HGM40.CmdW3	-
+HGMS40/chartF1.bin	8af1181d.sh	hgmS4 hgmU4	HGMS40.CmdFS1	494
+HGMS40/chartF2.bin	86a947af.sh	hgmS6 hgmU4	HGMS40.CmdFS2	362
+HGMS40/chartF3.bin	21f1b576.sh	hgmS7 hgmU4	HGMS40.CmdFS3	345
+HGMS40/chartF3.bin	f41f5386.sh	hgmS7 hgmU4	HGMS40.CmdFS3	3
+HGMS40/chartF3.bin	14e23597.sh	hgmS7 hgmU4	HGMS40.CmdFS3	-
+HGMS40/chartF4.bin	e8fd34e5.sh	hgmS8 hgmU4	HGMS40.CmdFS4	1029
+HGMS40/chartF4.bin	2ee53390.sh	hgmS8 hgmU4	HGMS40.CmdFS4	-
+HGMS40/chartF5.bin	7cfd132a.sh	hgmS9 hgmU4	HGMS40.CmdFS5	659
+HGMS40/chartF6.bin	5aed9085.sh	hgmT1 hgmU4	HGMS40.CmdFS6	31
+HGMS40/chartF6.bin	ee6cf1f3.sh	hgmT1 hgmU4	HGMS40.CmdFS6	16
+HGMS40/chartF7.bin	9f5e5b3d.sh	hgmT2 hgmU4	HGMS40.CmdFS7	82
+HGMS40/chartF7.bin	44454e42.sh	hgmT2 hgmU4	HGMS40.CmdFS7	-
+HGMS40/chartF8.bin	e1ebf6e7.sh	hgmT21 hgmU4	HGMS40.CmdFS8	32
+HGMS40/chartF8.bin	e74c7de5.sh	hgmT15 hgmU4	HGMS40.CmdFS8	29
+HGMS40/chartF8.bin	29f76905.sh	hgmT18 hgmU4	HGMS40.CmdFS8	-
+HGMS40/chartF8.bin	dbb6ac42.sh	hgmT15 hgmU4	HGMS40.CmdFS8	-
+HGMS40/chartF9.bin	9ff414ff.sh	hgmT25 hgmU4	HGMS40.CmdFS9	799
+HGMS40/chartS1.bin	f5b6e517.sh	hgpS4 hgpU2b	HGMS40.CmdPS1	18162
+HGMS40/chartS2.bin	7f2bce71.sh	hgpS6 hgpU2b	HGMS40.CmdPS2	9
+HGMS40/chartS3.bin	d43867bc.sh	hgpS7 hgpU2b	HGMS40.CmdPS3	1730
+HGMS40/chartS3.bin	a138c650.sh	hgpS7 hgpU2b	HGMS40.CmdPS3	111
+HGMS40/chartS3.bin	c46a38b1.sh	hgpS7 hgpU2b	HGMS40.CmdPS3	-
+HGMS40/chartS4.bin	53fad6e3.sh	hgpS8 hgpU2b	HGMS40.CmdPS4	751
+HGMS40/chartS4.bin	21b4fde2.sh	hgpS8 hgpU2b	HGMS40.CmdPS4	78
+HGMS40/chartS5.bin	4875fec5.sh	hgpS9 hgpU2b	HGMS40.CmdPS5	900
+HGMS40/chartS6.bin	53dc2f95.sh	hgpT1 hgpU2b	HGMS40.CmdPS6	787
+HGMS40/chartS6.bin	aaa1d44d.sh	hgpT1 hgpU2b	HGMS40.CmdPS6	148
+HGMS40/chartS7.bin	d1fb343a.sh	hgpT2 hgpU2b	HGMS40.CmdPS7	32
+HGMS40/chartS7.bin	e784977b.sh	hgpT2 hgpU2b	HGMS40.CmdPS7	-
+HGMS40/chartS8.bin	961665fc.sh	hgpT15 hgpU2b	HGMS40.CmdPS8	6
+HGMS40/chartS8.bin	c807ef8f.sh	hgpT21 hgpU2b	HGMS40.CmdPS8	1
+HGMS40/chartS8.bin	2c9ed4df.sh	hgpT18 hgpU2b	HGMS40.CmdPS8	-
+HGMS40/chartS8.bin	7f7f158c.sh	hgpT15 hgpU2b	HGMS40.CmdPS8	-
+HGMS40/chartS9.bin	6652da40.sh	hgpT25 hgpU2b	HGMS40.CmdPS9	41
+SCLU/chartU1.bin	1030f9e7.sh	hgpU1	-	-
+SCLU/chartU2.bin	f8db7811.sh	hgpU2b	SCLU.CmdPU2	38477
+SCLU/chartU2.bin	63600c28.sh	hgpU2b	SCLU.CmdPU2	5097
+SCLU/chartU2.bin	ad9dfe7d.sh	hgpU2	SCLU.CmdPU2	2444
+SCLU/chartU2.bin	1c4f4301.sh	hgpU2	SCLU.CmdPU2	1284
+SCLU/chartU2.bin	d1f7c5bd.sh	hgpU2	SCLU.CmdPU2	-
+SCLU/chartU3.bin	b4006bcb.sh	hgpU3	-	-
+SCLU/chartU4.bin	6aa2e19c.sh	hgpU4	-	-
+HGMV40/chartV1.bin	d3ea187c.sh	hgmU4	HGMV40.CmdV2	1383
+HGMV40/chartV1.bin	6cd5fad2.sh	hgmU4	HGMV40.CmdV2	365
+HGMV40/chartV1.bin	6d64eecc.sh	hgmU4	HGMV40.CmdV2	87
+HGMV40/chartV1.bin	6ac0e047.sh	hgmU4	HGMV40.CmdV2	-
+HGMP40/chartb.bin	f4785709.sh	hgp19	HGMP40.CmdP3 HGMP40.CmdP5	2175
+HGMP40/chartb.bin	e5c18b8d.sh	hgp19	HGMP40.CmdP3 HGMP40.CmdP5	1791
+HGMP40/chartb.bin	e9388a42.sh	hgp19	HGMP40.CmdP3 HGMP40.CmdP5	-
+HGMP40/chartc.bin	ec7eb748.sh	hgp22	HGMP40.CmdP6	10770
+HGMN40/chartn.bin	261f70b9.sh	hgpN3	HGMN40.CmdN1	1633
+HGMP40/chartp.bin	016834e1.sh	hgp11	HGMP40.CmdP1	8523
+K40SZ/planner24e.bin	c7a39553.sh	planner24e_real.bin	K40SY.CmdP2 K40SZ.CmdQ2	-
+K40SZ/planner27.bin	0ec11e9e.sh	planner27r_real.bin	K40SY.CmdP5 K40SZ.CmdT5	-
+SCLU/plannerU1.bin	f55cbf53.sh	plnU1	K40SZ.CmdK1 SCLU.CmdU1	-
+SCLU/plannerU10.bin	560dcc0a.sh	plnX1	SCLU.CmdFU10 SCLU.CmdU10	-
+SCLU/plannerU11.bin	560dcc0a.sh	plnX1	SCLU.CmdFU11 SCLU.CmdU11	-
+SCLU/plannerU10.bin	d05c7122.sh	plnX1	SCLU.CmdFU10 SCLU.CmdU10	-
+SCLU/plannerU11.bin	d05c7122.sh	plnX1	SCLU.CmdFU11 SCLU.CmdU11	-
+SCLU/plannerU12.bin	f1a771d8.sh	plnX3	SCLU.CmdFU12 SCLU.CmdU12	-
+SCLU/plannerU13.bin	222f7e56.sh	plnX6	SCLU.CmdFU13 SCLU.CmdU13	-
+SCLU/plannerU14.bin	fc8493de.sh	plnX16	SCLU.CmdFU14 SCLU.CmdU14	-
+SCLU/plannerU15.bin	39f81aa9.sh	plnX23	SCLU.CmdFU15 SCLU.CmdU15	-
+SCLU/plannerU15.bin	f27332db.sh	plnX21	SCLU.CmdFU15 SCLU.CmdU15	-
+SCLU/plannerU17.bin	9f066dc6.sh	plnX27	SCLU.CmdFU17 SCLU.CmdU17	-
+SCLU/plannerU18.bin	f5f02bfb.sh	plnX28	SCLU.CmdFU18 SCLU.CmdU18	-
+SCLU/plannerU19.bin	121de794.sh	plnX29	SCLU.CmdFU19 SCLU.CmdU19	-
+SCLU/plannerU2.bin	9d398da0.sh	plnU2	SCLU.CmdU2	-
+SCLU/plannerU20.bin	ec8af252.sh	plnX32	SCLU.CmdFU20 SCLU.CmdU20	-
+SCLU/plannerU3.bin	0c431553.sh	plnU3	K40SZ.CmdJ1 SCLU.CmdU3	-
+SCLU/plannerU3.bin	be1e9c5a.sh	plnU3	K40SZ.CmdJ1 SCLU.CmdU3	-
+SCLU/plannerU4.bin	2712d9c7.sh	plnU4	SCLU.CmdFU4 SCLU.CmdU4	-
+SCLU/plannerU4.bin	0022c0cc.sh	plnS1	SCLU.CmdFU4 SCLU.CmdU4	-
+SCLU/plannerU9.bin	0022c0cc.sh	plnS1	SCLU.CmdFU9 SCLU.CmdU9	-
+SCLU/plannerU7.bin	b2e3c695.sh	plnU7	SCLU.CmdFU7 SCLU.CmdU7	-
+SCLU/plannerU9.bin	8df00b50.sh	plnU9	SCLU.CmdFU9 SCLU.CmdU9	-
+K40SY/plannerZ5.bin	e4dce814.sh	plnZ5	K40SY.CmdZ5	-
+K40T/planner.bin	the program itself	planner.bin	K40T.CmdT4	-
+K40T/planner9.bin	the program itself	planner9.bin	K40T.CmdT9	-
+K40SE/planner11.bin	the program itself	planner11.bin	K40SE.CmdZ4	-
+K40SE/planner12.bin	the program itself	planner12.bin	K40SE.CmdZ5	-
+K40SX/planner14.bin	the program itself	planner14.bin	K40SX.CmdZ5	-
+K40SZ/planner19.bin	the program itself	planner19.bin	K40SZ.CmdR1 K40SZ.CmdV1	-
+K40SZ/planner22.bin	the program itself	planner22.bin	K40SZ.CmdV5	-
+K40SZ/planner23e.bin	the program itself	planner23e.bin	K40SY.CmdP1	-
+C65S/plannerE2.bin	the program itself	plannerE2.bin	C65S.CmdE2	-
+# planner7.bin, planner27_real.bin and plnX22 lay in the kits too, no command of these files names them; hgpU2x is the older version of hgpU2 and stood in an older kit under the name hgpU2

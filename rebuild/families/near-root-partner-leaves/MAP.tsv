@@ -1,0 +1,8 @@
+NPGPME\.Mk[A-Za-z0-9]+RecV1	22226	program	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14	-DElab.async=false --threads=1 --tstack=1048576	the numbers of one partner leaf: twelve records (centres and an approximate inverse as polynomial models, radii, all integers) and the record of the last unknown, and that the box is a box
+NPGPME\.Mk[A-Za-z0-9]+r[12](Ch0V1|Ch1V1|Sep0V1|V1)	88904	program	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14	-DElab.async=false --threads=1 --tstack=1048576	the kernel computes the tests on the records of the leaf: contraction (Ch0V1, Ch1V1), two records apart (Sep0V1), and all of them put together as the facts of the leaf (V1)
+NPKPME\.[A-Z][A-Za-z0-9]+RecV1	9285	program	RCCOV1P.UK.FinalV1	-DElab.async=false --threads=1	the numbers of one partner leaf, as above, partly over boxes of other charts
+NPKPME\.[A-Z][A-Za-z0-9]+r[12](Ch0V1|Ch1V1|Sep0V1|V1)	37140	program	RCCOV1P.UK.FinalV1	-DElab.async=false --threads=1	the tests on the records of the leaf, as above
+NPGPMJ\.MkJ.*	22226	program	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14	-DElab.async=false --threads=1 --tstack=1048576 ?	a base leaf and its partner leaf joined: the tubes of the one are apart from those of the other, the discs fit; with the full count the piece itself, otherwise with the count left open
+NPGPMJ\.MkWP.*	2549	program	RCCOV1L.NPGPM.TopV14, RCCOV1L.NPGMP.TopV14	-DElab.async=false --threads=1	such a join together with the tubes of a third chart, so that the count is full: the piece
+NPKPMJ\.JB.*	3574	program	RCCOV1P.UK.FinalV1	-DElab.async=false --threads=1	a base leaf and its partner leaf joined, the count left open
+NPKPMJ\.WB.*	3574	program	RCCOV1P.UK.FinalV1	-DElab.async=false --threads=1	such a join together with the tubes of a third chart: the piece

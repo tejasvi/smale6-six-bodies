@@ -1,0 +1,170 @@
+FIELD c25_certPhi4ClOrbM5 OF ResidualAllMassesV18N
+definition L6E8G.Join.C25n.CertPhi4ClOrbM5
+module JC25n_l6e8g_v1
+diagram 47 of Chang and Chen: cells 0, 22 and 63: the number Phi4 is not 0 at one of the solutions that the symmetries make out of a given one
+
+KIND of the first, printed by Lean out of the compiled file; its value stands below among the definitions:
+  Prop
+
+OWN DEFINITIONS THAT IT USES: 56; NAMES FROM LEAN AND MATHLIB: 57
+
+## C25TSymmetry_v1 | def | Smale6AllMasses.C25TSymmetry.conjLead : RealCurve.C22.Lead → RealCurve.C22.Lead
+   := fun c ↦
+  have conj := starRingEnd ℂ;
+  { X72 := conj c.X72, X73 := conj c.X73, X91 := conj c.X91, X81 := conj c.X81, X82 := conj c.X82, Y81 := conj c.Y81, Y82 := conj c.Y82, Y71 := conj c.Y71,
+    dY7 := conj c.dY7, Y101 := conj c.Y101, Y91 := conj c.Y91, D05 := conj c.D05, D14 := conj c.D14, D23 := conj c.D23, D01 := conj c.D01, D35 := conj c.D35,
+    D45 := conj c.D45, g := conj c.g, V02 := conj c.V02, V12 := conj c.V12, V04 := conj c.V04, V13 := conj c.V13, V15 := conj c.V15, V24 := conj c.V24, V25 := conj c.V25,
+    E := conj c.E }
+## C25TSymmetry_v1 | def | Smale6AllMasses.C25TSymmetry.rotLead : ℂ → RealCurve.C22.Lead → RealCurve.C22.Lead
+   := fun w c ↦
+  { X72 := c.X72, X73 := c.X73, X91 := w * c.X91, X81 := c.X81, X82 := c.X82, Y81 := c.Y81, Y82 := c.Y82, Y71 := w * c.Y71, dY7 := w * c.dY7, Y101 := w * c.Y101,
+    Y91 := w * c.Y91, D05 := w * c.D05, D14 := w * c.D14, D23 := w * c.D23, D01 := w * c.D01, D35 := c.D35, D45 := c.D45, g := c.g, V02 := c.V02, V12 := c.V12,
+    V04 := c.V04, V13 := c.V13, V15 := c.V15, V24 := c.V24, V25 := c.V25, E := w * c.E }
+## JC25n_l6e8g_v1 | def | L6E8G.Join.C25n.Bad22 : (Fin 6 → ℝ) → RealCurve.C22.Lead → Prop
+   := fun m c ↦ RealCurve.C22.LeadEq m c ∧ RealCurve.C22.LeadNZ c ∧ c.Y71 * (↑(m 4) + ↑(m 5)) * (c.X72 - 1) = ↑(m 5) * c.Y91 + ↑(m 4) * c.Y101 ∧ RealCurve.C22.Vfar m c = 0
+## JC25n_l6e8g_v1 | theorem | L6E8G.Join.C25n.Bad22._proof_1 : NeZero (5 + 1)
+## JC25n_l6e8g_v1 | def | L6E8G.Join.C25n.CertPhi4ClOrbM5 : Prop
+   := ∀ (m : Fin 6 → ℝ),
+  (∀ (i : Fin 6), 0 < m i) →
+    m 5 = 1 → m 4 < 1 → ∀ (c : RealCurve.C22.Lead), L6E8G.Join.C25n.Bad22 m c → ∃ b w, w ^ 3 = 1 ∧ RealCurve.C22.Phi4Cl m (L6E8G.Join.C25n.orbPt b w c) ≠ 0
+## JC25n_l6e8g_v1 | def | L6E8G.Join.C25n.orbPt : Bool → ℂ → RealCurve.C22.Lead → RealCurve.C22.Lead
+   := fun b w c ↦ Smale6AllMasses.C25TSymmetry.rotLead w (bif b then Smale6AllMasses.C25TSymmetry.conjLead c else c)
+## RealCurve.C22Bridge | def | RealCurve.C22.E0ppCl : (Fin 6 → ℝ) → RealCurve.C22.Lead → ℂ
+   := fun m c ↦
+  2 * ↑(m 2) / 9 *
+    (↑(m 2) * (↑(m 5) ^ 2 * c.D05 + ↑(m 4) ^ 2 * c.D14) * (3 * c.X72 - 1) / ((↑(m 0) + ↑(m 1)) * (↑(m 4) + ↑(m 5)) * c.X72 ^ 2 * (c.X72 - 1) ^ 2) +
+      ↑(m 3) * c.D23 * (3 * c.X73 - 1) / (c.X73 ^ 2 * (c.X73 - 1) ^ 2))
+## RealCurve.C22Bridge | theorem | RealCurve.C22.E0ppCl._proof_1 : (1 + 1).AtLeastTwo
+## RealCurve.C22Bridge | theorem | RealCurve.C22.E0ppCl._proof_2 : (8 + 1).AtLeastTwo
+## RealCurve.C22Bridge | theorem | RealCurve.C22.E1v._proof_1 : (2 + 1).AtLeastTwo
+## RealCurve.C22Bridge | theorem | RealCurve.C22.spxLhs._proof_1 : NeZero (5 + 1)
+## RealCurve.C22Bridge2 | def | RealCurve.C22.E2Cl : (Fin 6 → ℝ) → RealCurve.C22.Lead → ℂ
+   := fun m c ↦ -(2 * ↑(m 0) * ↑(m 1) / (3 * (↑(m 0) + ↑(m 1)))) * c.X91 * (↑(m 4) * c.D14 - ↑(m 5) * c.D05) / (c.X72 - 1)
+## RealCurve.C22Bridge2 | theorem | RealCurve.C22.E2Cl._proof_1 : (1 + 1).AtLeastTwo
+## RealCurve.C22Bridge2 | theorem | RealCurve.C22.E2Cl._proof_2 : NeZero (5 + 1)
+## RealCurve.C22Bridge2 | theorem | RealCurve.C22.E2Cl._proof_3 : (2 + 1).AtLeastTwo
+## RealCurve.C22Bridge2 | def | RealCurve.C22.L02C : (Fin 6 → ℝ) → RealCurve.C22.Lead → ℂ
+   := fun m c ↦ (RealCurve.C22.kX72 m / (c.X72 - 1) - (RealCurve.C22.kX72 m - 1) / (c.X72 - c.X73)) / 2
+## RealCurve.C22Bridge2 | def | RealCurve.C22.L25C : (Fin 6 → ℝ) → RealCurve.C22.Lead → ℂ
+   := fun m c ↦ (RealCurve.C22.kX72 m / (c.X72 - 1) + 1 / (1 - c.X73)) / 2
+## RealCurve.C22Bridge2 | def | RealCurve.C22.Phi4Cl : (Fin 6 → ℝ) → RealCurve.C22.Lead → ℂ
+   := fun m c ↦ 9 * RealCurve.C22.E0ppCl m c * RealCurve.C22.E2Cl m c - 4 * RealCurve.C22.VfpCl m c ^ 2 / ((c.X72 - 1) * c.Y82)
+## RealCurve.C22Bridge2 | theorem | RealCurve.C22.Phi4Cl._proof_1 : (8 + 1).AtLeastTwo
+## RealCurve.C22Bridge2 | theorem | RealCurve.C22.Phi4Cl._proof_2 : (3 + 1).AtLeastTwo
+## RealCurve.C22Bridge2 | def | RealCurve.C22.VfpCl : (Fin 6 → ℝ) → RealCurve.C22.Lead → ℂ
+   := fun m c ↦ ↑(m 2) * ((↑(m 0) * c.V02 + ↑(m 1) * c.V12) * RealCurve.C22.L02C m c + (↑(m 4) * c.V24 + ↑(m 5) * c.V25) * RealCurve.C22.L25C m c)
+## RealCurve.C22Half | def | RealCurve.C22.Vfar : (Fin 6 → ℝ) → RealCurve.C22.Lead → ℂ
+   := fun m c ↦
+  c.V02 * ↑(m 0) * ↑(m 2) + c.V04 * ↑(m 0) * ↑(m 4) + c.V12 * ↑(m 1) * ↑(m 2) + c.V13 * ↑(m 1) * ↑(m 3) + c.V15 * ↑(m 1) * ↑(m 5) + c.V24 * ↑(m 2) * ↑(m 4) +
+      c.V25 * ↑(m 2) * ↑(m 5) +
+    ↑(m 0) * ↑(m 3)
+## RealCurve.C22Half | theorem | RealCurve.C22.Vfar._proof_1 : NeZero (5 + 1)
+## RealCurve.C22Kernel | def | RealCurve.C22.kX72 : (Fin 6 → ℝ) → ℂ
+   := fun m ↦ -↑(m 2) / (↑(m 0) + ↑(m 1))
+## RealCurve.C22Kernel | theorem | RealCurve.C22.kX72._proof_1 : NeZero (5 + 1)
+## RealCurve.C22Lead | inductive | RealCurve.C22.Lead : Type
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.D01 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.15
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.D05 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.12
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.D14 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.13
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.D23 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.14
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.D35 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.16
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.D45 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.17
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.E : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.26
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.V02 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.19
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.V04 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.21
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.V12 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.20
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.V13 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.22
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.V15 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.23
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.V24 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.24
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.V25 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.25
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.X72 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.1
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.X73 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.2
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.X81 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.4
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.X82 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.5
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.X91 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.3
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.Y101 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.10
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.Y71 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.8
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.Y81 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.6
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.Y82 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.7
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.Y91 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.11
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.dY7 : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.9
+## RealCurve.C22Lead | def | RealCurve.C22.Lead.g : RealCurve.C22.Lead → ℂ
+   := fun self ↦ self.18
+## RealCurve.C22Lead | constructor | RealCurve.C22.Lead.mk : ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → ℂ → RealCurve.C22.Lead
+## RealCurve.C22LeadEq | def | RealCurve.C22.LeadEq : (Fin 6 → ℝ) → RealCurve.C22.Lead → Prop
+   := fun m c ↦
+  -(c.D05 ^ 3 * c.X72 * ↑(m 5)) + c.D05 ^ 3 * ↑(m 5) + c.X72 = 0 ∧
+    -(c.D14 ^ 3 * c.X72 * ↑(m 4)) + c.D14 ^ 3 * ↑(m 4) + c.X72 = 0 ∧
+      -(c.D23 ^ 3 * c.X73 * ↑(m 3)) + c.D23 ^ 3 * ↑(m 3) + c.X73 = 0 ∧
+        c.D23 ^ 3 * c.X73 * ↑(m 2) - c.D23 ^ 3 * ↑(m 2) + c.D35 ^ 3 * c.X82 * ↑(m 5) + c.X81 * ↑(m 4) + 1 = 0 ∧
+          c.D14 ^ 3 * c.X72 * ↑(m 1) - c.D14 ^ 3 * ↑(m 1) - c.D45 ^ 3 * c.X81 * ↑(m 5) + c.D45 ^ 3 * c.X82 * ↑(m 5) - c.X81 * ↑(m 3) + 1 = 0 ∧
+            c.D05 ^ 3 * c.X72 * ↑(m 0) - c.D05 ^ 3 * ↑(m 0) - c.D35 ^ 3 * c.X82 * ↑(m 3) + c.D45 ^ 3 * c.X81 * ↑(m 4) - c.D45 ^ 3 * c.X82 * ↑(m 4) + 1 = 0 ∧
+              c.D01 ^ 3 * c.Y81 * ↑(m 1) - c.D01 ^ 3 * c.Y82 * ↑(m 1) + c.Y82 = 0 ∧
+                -(c.D01 ^ 3 * c.Y81 * ↑(m 0)) + c.D01 ^ 3 * c.Y82 * ↑(m 0) + c.Y81 = 0 ∧
+                  -(c.D23 ^ 3 * c.dY7 * ↑(m 3)) + c.Y71 + c.dY7 = 0 ∧
+                    c.D35 ^ 3 * c.Y82 * ↑(m 5) + c.Y81 * ↑(m 4) = 0 ∧
+                      -(c.D45 ^ 3 * c.Y81 * ↑(m 5)) + c.D45 ^ 3 * c.Y82 * ↑(m 5) - c.Y81 * ↑(m 3) = 0 ∧
+                        -(c.D35 ^ 3 * c.Y82 * ↑(m 3)) + c.D45 ^ 3 * c.Y81 * ↑(m 4) - c.D45 ^ 3 * c.Y82 * ↑(m 4) = 0 ∧
+                          c.D01 ^ 2 * c.X91 * c.Y81 - c.D01 ^ 2 * c.X91 * c.Y82 - 1 = 0 ∧
+                            c.V02 ^ 2 * c.X72 * c.Y82 * c.g - c.V02 ^ 2 * c.X73 * c.Y82 * c.g - 1 = 0 ∧
+                              c.X72 * c.Y82 * c.g - c.Y82 * c.g - 1 = 0 ∧
+                                -(c.V04 ^ 2 * c.X72 * c.Y81 * c.g) + c.V04 ^ 2 * c.X72 * c.Y82 * c.g + c.V04 ^ 2 * c.Y81 * c.g - c.V04 ^ 2 * c.Y82 * c.g - 1 = 0 ∧
+                                  c.D05 ^ 2 * c.X72 * c.Y91 - c.D05 ^ 2 * c.Y91 - 1 = 0 ∧
+                                    c.V12 ^ 2 * c.X72 * c.Y81 * c.g - c.V12 ^ 2 * c.X73 * c.Y81 * c.g - 1 = 0 ∧
+                                      c.V13 ^ 2 * c.X72 * c.Y81 * c.g - c.V13 ^ 2 * c.Y81 * c.g - 1 = 0 ∧
+                                        c.D14 ^ 2 * c.X72 * c.Y101 - c.D14 ^ 2 * c.Y101 - 1 = 0 ∧
+                                          c.V15 ^ 2 * c.X72 * c.Y81 * c.g - c.V15 ^ 2 * c.X72 * c.Y82 * c.g - c.V15 ^ 2 * c.Y81 * c.g + c.V15 ^ 2 * c.Y82 * c.g - 1 = 0 ∧
+                                            c.D23 ^ 2 * c.X73 * c.dY7 - c.D23 ^ 2 * c.dY7 - 1 = 0 ∧
+                                              -(c.V24 ^ 2 * c.X73 * c.Y81 * c.g) + c.V24 ^ 2 * c.Y81 * c.g - 1 = 0 ∧
+                                                -(c.V25 ^ 2 * c.X73 * c.Y82 * c.g) + c.V25 ^ 2 * c.Y82 * c.g - 1 = 0 ∧
+                                                  c.X81 * c.Y81 - 1 = 0 ∧
+                                                    c.D35 ^ 2 * c.X82 * c.Y82 - 1 = 0 ∧
+                                                      c.D45 ^ 2 * c.X81 * c.Y81 - c.D45 ^ 2 * c.X81 * c.Y82 - c.D45 ^ 2 * c.X82 * c.Y81 + c.D45 ^ 2 * c.X82 * c.Y82 - 1 =
+                                                          0 ∧
+                                                        -(c.D01 * ↑(m 0) * ↑(m 1)) - c.D05 * ↑(m 0) * ↑(m 5) - c.D14 * ↑(m 1) * ↑(m 4) - c.D23 * ↑(m 2) * ↑(m 3) + c.E = 0
+## RealCurve.C22LeadEq | theorem | RealCurve.C22.LeadEq._proof_1 : NeZero (5 + 1)
+## RealCurve.C22LeadEq | def | RealCurve.C22.LeadNZ : RealCurve.C22.Lead → Prop
+   := fun c ↦
+  c.X72 ≠ 0 ∧
+    c.X73 ≠ 0 ∧
+      c.X91 ≠ 0 ∧
+        c.X81 ≠ 0 ∧
+          c.X82 ≠ 0 ∧
+            c.Y81 ≠ 0 ∧
+              c.Y82 ≠ 0 ∧
+                c.Y71 ≠ 0 ∧
+                  c.dY7 ≠ 0 ∧
+                    c.Y101 ≠ 0 ∧
+                      c.Y91 ≠ 0 ∧
+                        c.D05 ≠ 0 ∧
+                          c.D14 ≠ 0 ∧
+                            c.D23 ≠ 0 ∧
+                              c.D01 ≠ 0 ∧ c.D35 ≠ 0 ∧ c.D45 ≠ 0 ∧ c.g ≠ 0 ∧ c.V02 ≠ 0 ∧ c.V12 ≠ 0 ∧ c.V04 ≠ 0 ∧ c.V13 ≠ 0 ∧ c.V15 ≠ 0 ∧ c.V24 ≠ 0 ∧ c.V25 ≠ 0 ∧ c.E ≠ 0
+
+NAMES FROM LEAN AND MATHLIB: [cond, Real, instHDiv, HMul.hMul, Real.instZero, CommSemiring.toSemiring, Zero.ofOfNat0, HSub.hSub, Complex.instZero, Real.instLT, RingHom, Complex.instDivInvMonoid, Exists, Complex.instMul, Fin.instOfNat, HDiv.hDiv, Ne, instOfNatNat, Complex.instNatCast, Complex.ofReal, NPow.toPow, Real.instOne, instHAdd, And, RingHom.instFunLike, instHSub, HPow.hPow, HAdd.hAdd, Complex.instCommSemiring, Nat, LT.lt, Complex.instStarRing, Semiring.toMonoid, DivInvMonoid.toDiv, Bool, One.toOfNat1, instAddNat, Zero.toOfNat0, Complex.instSub, instHPow, Complex.instAdd, Complex, NeZero, starRingEnd, OfNat.ofNat, Fin, Semiring.toNonAssocSemiring, Eq, DFunLike.coe, instOfNatAtLeastTwo, Complex.instOne, Monoid.toNPow, Complex.instNeg, Neg.neg, Nat.AtLeastTwo, Complex.instSemiring, instHMul]
+MODULES THAT HOLD THESE DEFINITIONS: [RealCurve.C22Kernel, C25TSymmetry_v1, RealCurve.C22Bridge2, JC25n_l6e8g_v1, RealCurve.C22Bridge, RealCurve.C22LeadEq, RealCurve.C22Half, RealCurve.C22Lead]

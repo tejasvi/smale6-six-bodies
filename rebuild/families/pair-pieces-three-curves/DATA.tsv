@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/pair-pieces-three-curves`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/NPPC1.xz	157309280	23f3fe184f81c7ca675c4a37ec70852e0c5f45ca38a3d57c764b5f13afdd2df3	tables.9904.tar
+samples/NPPC1/c2/w3681d4096q345d400t404d500/L4.lean	461418	854c20344d6aab14be2b6411ba8dafa02ec5cd5b4b16dede1d74162f659338f9	tables.9904.tar

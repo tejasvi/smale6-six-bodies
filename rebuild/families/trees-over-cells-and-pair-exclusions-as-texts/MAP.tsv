@@ -1,0 +1,3 @@
+SCPK\.[A-Za-z0-9]+\.[A-Za-z0-9_]+	17765	texts	CoreTopFinalV41	-j 1 -DElab.async=false -Dlinter.all=false ?	for one certificate of a pair of close solutions: every zero of the pair lies in one excluded rest box, handed on for all lifts of the pair
+list:names/S716JD_trees.txt	9884	texts	D3ASM1.LastThmR23	--threads=1 -DElab.async=false	a tree over cells with one solution each: every leaf passed its check, neighbouring cells follow the same solution; the last file of a tree gives one continuous solution over the region
+list:names/JDPK_trees.txt	4621	texts	D3ASM1.LastThmR23	-j 1 -DElab.async=false	the kit of the charts, the trees over cells with one solution each, and the joins of these trees

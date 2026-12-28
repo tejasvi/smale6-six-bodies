@@ -1,0 +1,7 @@
+bash make.sh --all OUT
+  files written                                                            145,818
+  SHA-256 the same as in the published list                                143,718
+  another sum (FC1OCS.*, listed in data/new_sums.tsv.zst)                    2,100
+      of these: the sum of the list again when the old words are put back
+      into the one comment (one place in each file)                          2,100
+  names of the list without a file, files without a name of the list             0

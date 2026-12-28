@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-with-strips-and-moving-groups`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+samples/T1S_C1XTm_xM15_tM29_h5_q00002_L0_D.lean	2107249	45ea91604e448d12344e2f76988b7f2f5fa96e60bc47844525e7e14f3388ae20	tables.10309.tar

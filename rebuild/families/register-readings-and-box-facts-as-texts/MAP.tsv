@@ -1,0 +1,4 @@
+L13Low\.L1\..*	1376	texts	L13Low.Br	-DElab.async=false ?	for every register of one straight-line program over a chart near the end of a curve: a closed formula in the variables of the chart (theorems r0, .., e<n>, f<n>)
+L13Low\.Br\..*	1376	texts	RealCurve.C25OrbM5Final, by way of RealCurve	-DElab.async=false ?	the formulas of one program give the statement about its chart: at every point of the domain one of the listed tests holds (theorems bridge and hbr)
+(?!(?:L13Low\.Base1|L13Low\.L2f|L13Low\.L2w2)$)L13Low\.(?!L1\.|Br\.).*	14	texts	L13Low.Br	-DElab.async=false ?	written by hand: lemmas on the charts at the low end that the files Br use
+RCEngG9B[0-9]+MainV1	4928	texts	RCOLFacts.. and RCOLHcov.. in input 3	-DElab.async=false ?	strict inequalities between the quantities of a chart on one whole box, out of the program of the box, the reading of its registers and its tree of tests

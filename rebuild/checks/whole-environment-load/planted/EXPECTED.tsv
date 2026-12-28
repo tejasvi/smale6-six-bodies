@@ -1,0 +1,115 @@
+fastcheck-whole	loader	1_false_theorem	FASTCHECK FAIL FT.Bad: while replaying declaration 'FT.bad._proof_1_1': | (kernel) application type mismatch |   id (Eq.refl Bool.true) | argument has
+fastcheck-whole	loader	2_declared_axiom	FASTCHECK FAIL FT.Ax: AXIOM constants in the module: [FT.ax]
+fastcheck-whole	loader	3_doubled_name	FASTCHECK FAIL import FT.A2 failed, environment already contains 'FT.x' from FT.A1
+fastcheck-whole	loader	4_constant_gone	FASTCHECK FAIL FT.S1: while replaying declaration 'FT.stale': | (kernel) unknown constant 'FT.gone'
+fastcheck-whole	loader	5_missing_file	FASTCHECK FAIL loader: NO FILE: FT.A3 FT/nothing_here.olean (errno 2)
+fastcheck-whole	loader	6_other_version	FASTCHECK FAIL loader: OTHER HEADER (Lean version or build): FT.A3 old/A3other.olean (errno 0)
+fastcheck-whole	loader	7_good_module	FASTCHECK OK FT.Good: 25 constants through the kernel (unsafe or partial, not checked: 0) over 654 modules, 65974 names; doubled names 128, names of T
+fastcheck-whole	loader	8_theorem_twice	FASTCHECK OK FT.U13: 1 constants through the kernel (unsafe or partial, not checked: 0) over 655 modules, 65974 names; doubled names 129, names of TOP
+fastcheck-whole	loader	9_second_pass	FASTCHECK FAIL ALSO: 1 of 1 modules refused
+fastcheck-both	loader	1_false_theorem	FASTCHECK FAIL FT.Bad: while replaying declaration 'FT.bad._proof_1_1': | (kernel) application type mismatch |   id (Eq.refl Bool.true) | argument has
+fastcheck-both	loader	2_declared_axiom	FASTCHECK FAIL FT.Ax: AXIOM constants in the module: [FT.ax]
+fastcheck-both	loader	3_doubled_name	FASTCHECK FAIL import FT.A2 failed, environment already contains 'FT.x' from FT.A1
+fastcheck-both	loader	4_constant_gone	FASTCHECK FAIL FT.S1: while replaying declaration 'FT.stale': | (kernel) unknown constant 'FT.gone'
+fastcheck-both	loader	5_missing_file	FASTCHECK FAIL loader: NO FILE: FT.A3 FT/nothing_here.olean (errno 2)
+fastcheck-both	loader	6_other_version	FASTCHECK FAIL loader: OTHER HEADER (Lean version or build): FT.A3 old/A3other.olean (errno 0)
+fastcheck-both	loader	7_good_module	FASTCHECK OK FT.Good: 25 constants through the kernel (unsafe or partial, not checked: 0) over 654 modules, 65974 names; doubled names 128, names of T
+fastcheck-both	loader	8_theorem_twice	FASTCHECK OK FT.U13: 1 constants through the kernel (unsafe or partial, not checked: 0) over 655 modules, 65974 names; doubled names 129, names of TOP
+fastcheck-both	loader	9_second_pass	FASTCHECK FAIL ALSO: 1 of 1 modules refused
+fastcheck-whole, whole	second pass	FL.Bad	FAIL while replaying declaration 'G1Again.FL.bad': | (kernel) declaration type mismatch, 'G1Again.FL.bad' has type |   Eq 1 1 | but it is expected to have 
+fastcheck-whole, whole	second pass	FL.Sorry	OK 1 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	FL.Ax	FAIL AXIOM constants in the module: [FL.ax]
+fastcheck-whole, whole	second pass	FL.Cycle	FAIL while replaying declaration 'G1Again.FL.c2': | (kernel) unknown constant 'G1Again.FL.c1'
+fastcheck-whole, whole	second pass	FL.RecNum	FAIL Invalid recursor G1Again.FL.t.rec
+fastcheck-whole, whole	second pass	FL.Hash	OK 3 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	FL.BadB	FAIL while replaying declaration 'G1Again.FL.badb': | (kernel) declaration type mismatch, 'G1Again.FL.badb' has type |    (b : Bool), Eq b b | but it is ex
+fastcheck-whole, whole	second pass	FL.Left	FAIL while replaying declaration 'G1Again.FL.left': | (kernel) declaration type mismatch, 'G1Again.FL.left' has type |   Eq Bool.true Bool.true | but it is
+fastcheck-whole, whole	second pass	FL.Use	FAIL while replaying declaration 'G1Again.FL.use': | (kernel) application type mismatch |   Eq.mp (Eq.refl Bool.true) | argument has type |   Eq Bool.true 
+fastcheck-whole, whole	second pass	FI.Rec	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.t]
+fastcheck-whole, whole	second pass	NL1PFalse	FAIL while replaying declaration 'G1Again.NL1PFalse.a': | (kernel) declaration type mismatch, 'G1Again.NL1PFalse.a' has type |    (n : Nat), Eq n n | but i
+fastcheck-whole, whole	second pass	NL1PRing	FAIL while replaying declaration 'G1Again.NL1PRing.b': | (kernel) unknown constant 'G1Again.NL1PRing.a'
+fastcheck-whole, whole	second pass	NL1PRec	FAIL Invalid recursor G1Again.NL1PRec.I.rec
+fastcheck-whole, whole	second pass	NL1PGap	OK 1 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	NL1PAx	FAIL AXIOM constants in the module: [NL1PAx.x]
+fastcheck-whole, whole	second pass	NL1PCalc	FAIL while replaying declaration 'G1Again.NL1PCalc.a': | (kernel) declaration type mismatch, 'G1Again.NL1PCalc.a' has type |   Eq Bool.true Bool.true | but
+fastcheck-whole, whole	second pass	NL1PFar	OK 1 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	NL1PGood	OK 2 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	NL1PType	OK 3 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	LvG	OK 2 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	last line	PlantedTogether	FASTCHECK OK PlantedTogether: 1 constants through the kernel .. planted faults in the list 13, each refused
+fastcheck-both, whole	second pass	FL.Bad	FAIL while replaying declaration 'G1Again.FL.bad': | (kernel) declaration type mismatch, 'G1Again.FL.bad' has type |   Eq 1 1 | but it is expected to have 
+fastcheck-both, whole	second pass	FL.Sorry	OK 1 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, whole	second pass	FL.Ax	FAIL AXIOM constants in the module: [FL.ax]
+fastcheck-both, whole	second pass	FL.Cycle	FAIL while replaying declaration 'G1Again.FL.c2': | (kernel) unknown constant 'G1Again.FL.c1'
+fastcheck-both, whole	second pass	FL.RecNum	FAIL Invalid recursor G1Again.FL.t.rec
+fastcheck-both, whole	second pass	FL.Hash	OK 3 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, whole	second pass	FL.BadB	FAIL while replaying declaration 'G1Again.FL.badb': | (kernel) declaration type mismatch, 'G1Again.FL.badb' has type |    (b : Bool), Eq b b | but it is ex
+fastcheck-both, whole	second pass	FL.Left	FAIL while replaying declaration 'G1Again.FL.left': | (kernel) declaration type mismatch, 'G1Again.FL.left' has type |   Eq Bool.true Bool.true | but it is
+fastcheck-both, whole	second pass	FL.Use	FAIL while replaying declaration 'G1Again.FL.use': | (kernel) application type mismatch |   Eq.mp (Eq.refl Bool.true) | argument has type |   Eq Bool.true 
+fastcheck-both, whole	second pass	FI.Rec	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.t]
+fastcheck-both, whole	second pass	NL1PFalse	FAIL while replaying declaration 'G1Again.NL1PFalse.a': | (kernel) declaration type mismatch, 'G1Again.NL1PFalse.a' has type |    (n : Nat), Eq n n | but i
+fastcheck-both, whole	second pass	NL1PRing	FAIL while replaying declaration 'G1Again.NL1PRing.b': | (kernel) unknown constant 'G1Again.NL1PRing.a'
+fastcheck-both, whole	second pass	NL1PRec	FAIL Invalid recursor G1Again.NL1PRec.I.rec
+fastcheck-both, whole	second pass	NL1PGap	OK 1 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, whole	second pass	NL1PAx	FAIL AXIOM constants in the module: [NL1PAx.x]
+fastcheck-both, whole	second pass	NL1PCalc	FAIL while replaying declaration 'G1Again.NL1PCalc.a': | (kernel) declaration type mismatch, 'G1Again.NL1PCalc.a' has type |   Eq Bool.true Bool.true | but
+fastcheck-both, whole	second pass	NL1PFar	OK 1 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, whole	second pass	NL1PGood	OK 2 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, whole	second pass	NL1PType	OK 3 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, whole	second pass	LvG	OK 2 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, whole	last line	PlantedTogether	FASTCHECK OK PlantedTogether: 1 constants through the kernel .. planted faults in the list 13, each refused
+fastcheck-both, light	second pass	FL.Bad	FAIL while replaying declaration 'G1Again.FL.bad': | (kernel) declaration type mismatch, 'G1Again.FL.bad' has type |   Eq 1 1 | but it is expected to have 
+fastcheck-both, light	second pass	FL.Sorry	FAIL names the axiom [sorryAx]
+fastcheck-both, light	second pass	FL.Ax	FAIL AXIOM constants in the module: [FL.ax]
+fastcheck-both, light	second pass	FL.Cycle	FAIL while replaying declaration 'G1Again.FL.c2': | (kernel) unknown constant 'G1Again.FL.c1'
+fastcheck-both, light	second pass	FL.RecNum	FAIL Invalid recursor G1Again.FL.t.rec
+fastcheck-both, light	second pass	FL.Hash	FAIL a number that the file stores with the terms of FL.r3 (hash, loose variables) is wrong
+fastcheck-both, light	second pass	FL.BadB	FAIL while replaying declaration 'G1Again.FL.badb': | (kernel) declaration type mismatch, 'G1Again.FL.badb' has type |    (b : Bool), Eq b b | but it is ex
+fastcheck-both, light	second pass	FL.Left	OK LOGIC ok, left 1 computations of 1 constants, sum a33f7a6139801b3f (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	FL.Use	FAIL while replaying declaration 'G1Again.FL.use': | (kernel) application type mismatch |   Eq.mp (Eq.refl Bool.true) | argument has type |   Eq Bool.true 
+fastcheck-both, light	second pass	FI.Rec	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.t]
+fastcheck-both, light	second pass	NL1PFalse	FAIL while replaying declaration 'G1Again.NL1PFalse.a': | (kernel) declaration type mismatch, 'G1Again.NL1PFalse.a' has type |    (n : Nat), Eq n n | but i
+fastcheck-both, light	second pass	NL1PRing	FAIL while replaying declaration 'G1Again.NL1PRing.b': | (kernel) unknown constant 'G1Again.NL1PRing.a'
+fastcheck-both, light	second pass	NL1PRec	FAIL Invalid recursor G1Again.NL1PRec.I.rec
+fastcheck-both, light	second pass	NL1PGap	FAIL names the axiom [sorryAx]
+fastcheck-both, light	second pass	NL1PAx	FAIL AXIOM constants in the module: [NL1PAx.x]
+fastcheck-both, light	second pass	NL1PCalc	OK LOGIC ok, left 1 computations of 1 constants, sum 4a1586dc0dd35127 (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	NL1PFar	OK LOGIC ok, left 0 computations of 1 constants (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	NL1PGood	OK LOGIC ok, left 1 computations of 2 constants, sum 0de952674fd20f08 (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	NL1PType	OK LOGIC ok, left 0 computations of 3 constants (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	LvG	OK LOGIC ok, left 0 computations of 2 constants (unsafe or partial, not checked: 0)
+fastcheck-both, light	last line	PlantedTogether	FASTCHECK OK PlantedTogether: 1 constants through the kernel .. planted faults in the list 14, each refused
+fastcheck-whole, whole	second pass	FL.Right	OK 3 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	FL.Right	OK LOGIC ok, left 1 computations of 3 constants, sum 0de952674fd20f08 (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	FL.Taken	OK 2 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	FL.Taken	OK LOGIC ok, left 0 computations of 2 constants, whole because the name G1Again.FL.t1.cut.0 is taken (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	FI.Right	OK 18 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	FI.Right	OK LOGIC ok, left 0 computations of 18 constants (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	FI.Idx	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.i]
+fastcheck-both, light	second pass	FI.Idx	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.i]
+fastcheck-whole, whole	second pass	FI.Par	FAIL while replaying declaration 'G1Again.FI.p': | (kernel) invalid occurrence of datatype 'G1Again.FI.p' being declared: it must be applied to the paramet
+fastcheck-both, light	second pass	FI.Par	FAIL while replaying declaration 'G1Again.FI.p': | (kernel) invalid occurrence of datatype 'G1Again.FI.p' being declared: it must be applied to the paramet
+fastcheck-whole, whole	second pass	FI.Refl	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.r]
+fastcheck-both, light	second pass	FI.Refl	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.r]
+fastcheck-whole, whole	second pass	FI.Nest	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.n]
+fastcheck-both, light	second pass	FI.Nest	FAIL 1 inductive types whose data in the file are not those that the kernel makes: [G1Again.FI.n]
+fastcheck-whole, whole	second pass	FI.All	FAIL while replaying declaration 'G1Again.FI.t': | (kernel) invalid empty (mutual) inductive datatype declaration, it must contain at least one inductive t
+fastcheck-both, light	second pass	FI.All	FAIL while replaying declaration 'G1Again.FI.t': | (kernel) invalid empty (mutual) inductive datatype declaration, it must contain at least one inductive t
+fastcheck-whole, whole	second pass	FI.Ctor	FAIL Invalid constructor G1Again.FI.t.b
+fastcheck-both, light	second pass	FI.Ctor	FAIL Invalid constructor G1Again.FI.t.b
+fastcheck-whole, whole	second pass	FI.Quot	FAIL FI.no is there already
+fastcheck-both, light	second pass	FI.Quot	FAIL FI.no is there already
+fastcheck-whole, whole	second pass	K0	FAIL while replaying declaration 'G1Again.t0': | (kernel) declaration type mismatch, 'G1Again.t0' has type |   Eq Bool.true Bool.true | but it is expected 
+fastcheck-both, light	second pass	K0	OK LOGIC ok, left 1 computations of 1 constants, sum 650a1677c0ace0c7 (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	K1	FAIL while replaying declaration 'G1Again.t1': | (kernel) declaration type mismatch, 'G1Again.t1' has type |   Eq Bool.true Bool.true | but it is expected 
+fastcheck-both, light	second pass	K1	FAIL while replaying declaration 'G1Again.t1': | (kernel) declaration type mismatch, 'G1Again.t1' has type |   Eq Bool.true Bool.true | but it is expected 
+fastcheck-whole, whole	second pass	K2	FAIL while replaying declaration 'G1Again.u2': | (kernel) unknown constant 't2.cut.0'
+fastcheck-both, light	second pass	K2	FAIL while replaying declaration 'G1Again.u2': | (kernel) unknown constant 't2.cut.0'
+fastcheck-whole, whole	second pass	K4	FAIL while replaying declaration 'G1Again.t4.cut.0': | (kernel) declaration type mismatch, 'G1Again.t4.cut.0' has type |   Eq Bool.true Bool.true | but it 
+fastcheck-both, light	second pass	K4	FAIL while replaying declaration 'G1Again.t4.cut.0': | (kernel) declaration type mismatch, 'G1Again.t4.cut.0' has type |   Eq Bool.true Bool.true | but it 
+fastcheck-whole, whole	second pass	K5	OK 1 constants through the kernel (unsafe or partial, not checked: 0)
+fastcheck-both, light	second pass	K5	OK LOGIC ok, left 1 computations of 1 constants, sum 0cf8995ce05971dc (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	K6	FAIL while replaying declaration 'G1Again.t6': | (kernel) application type mismatch |   Eq.refl | argument has type |   Type | but function has type |    {
+fastcheck-both, light	second pass	K6	OK LOGIC ok, left 1 computations of 1 constants, sum 0cf8995ce05971dc (unsafe or partial, not checked: 0)
+fastcheck-whole, whole	second pass	K7	FAIL while replaying declaration 'G1Again.u7': | (kernel) unknown constant 'G1Again.t7.cut.0'
+fastcheck-both, light	second pass	K7	OK LOGIC ok, left 1 computations of 2 constants, sum 650a1677c0ace0c7 (unsafe or partial, not checked: 0)

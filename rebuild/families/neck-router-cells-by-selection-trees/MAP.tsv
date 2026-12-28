@@ -1,0 +1,9 @@
+NPSOWN1\.RCS2\..*\.C[0-9]+	13872	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	sub-trees of the selection tree of one record: which certified cell covers which part of the box of the record; the kernel checks the selection test on each (theorems h_0, h_1, ..)
+NPSOWN1\.RCS2\.(?!.*\.C[0-9]+$).*	5010	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	one record of the router: its selection tree put together out of the sub-trees, and the piece of the chart that follows (R)
+NPSOWN1\.RC\..*	18	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	the same for one record in the older form
+NPSOWN1\.LS2\..*	8921	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	one cell of the router: the pieces of its records and the theorem leaf that every lead point over the cell lies in one of them
+NPSOWN1\.L\..*	383	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	one cell of the router in the older form (theorem leaf)
+NPSOWN1\.QC\..*	1405	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	the statements for some cells of the cover, taken from the leaves of the router (theorems q_..)
+NPSOWN1\.QCH\..*	122	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	the statements of one hundred cells of the cover, taken together as one step (theorem stage)
+NPSOWN1\.CovNPS[NP]V2(C[0-9]+|Defs)	150	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	some parts of the tree that shows that the cells cover the region (coverOK3), checked by the kernel, or its data
+NPSOWN1\.OUTB2\.K[0-9]+	15	texts	NPSOWN1.NPSClosedV1 (inputs 24 to 27)	-DElab.async=false ?	boxes of the router that hold no point of the region: each is empty (theorems e_..)

@@ -1,0 +1,13 @@
+HpH1bR\.C[0-9A-Za-z]+\.D[0-9]+	5556	program	GBC127B1.HpPkg1FinalV2 in input 35	--threads=1 -DElab.async=false	up to 400 small boxes of one tree of pairs: for each the numbers of a tube about an ordinary zero and of an explicit collinear zero beside it, and the kernel computes that its test holds (theorem ok)
+HpH1bR\.C[0-9A-Za-z]+\.L	32	program	GBC127B1.HpPkg1FinalV2 in input 35	--threads=1 -DElab.async=false	the list of all small boxes of one tree of pairs, and that all their tests hold (theorem hS)
+HpH1bR\.C[0-9A-Za-z]+\.K[0-9]+	4540	program	GBC127B1.HpPkg1FinalV2 in input 35	--threads=1 -DElab.async=false	small parts of a tree of pairs: they fill the part and fit together along its cuts, computed in the kernel
+HpH1bR\.C[0-9A-Za-z]+\.(Tree|TD|SP[0-9]+|TS[0-9]+)	582	program	GBC127B1.HpPkg1FinalV2 in input 35	--threads=1 -DElab.async=false	the upper part of a tree of pairs with the tests along its cuts, up to the certificate for the whole box (theorem cert_ok in Tree)
+HpH1bR\.C1976S37(Ext|Tun)V1	2	program	GBC127B1.HpPkg1FinalV2 in input 35	--threads=1 -DElab.async=false	small boxes about four zeros at one point lie in the tubes of four trees of pairs
+HpH1bP\.C[0-9A-Za-z]+\.S[0-9]+	3296	program	GBC127B1.HpPkg1FinalV2 in input 35	-	up to 600 small boxes of the sheets of one cell: for each the numbers of a tube about a zero, and the kernel computes that its test holds (theorem ok)
+HpH1bP\.C[0-9A-Za-z]+\.L	34	program	GBC127B1.HpPkg1FinalV2 in input 35	-	the list of all small boxes of a cell, and that all their tests hold (theorem hS)
+HpH1bP\.C[0-9A-Za-z]+\.T[0-9]+	406	program	GBC127B1.HpPkg1FinalV2 in input 35	-	trees of sheets of one cell: the small boxes fill the cell and fit together along the cuts, computed in the kernel
+HpH1bP\.C[0-9A-Za-z]+\.(Cell|Node)	51	program	GBC127B1.HpPkg1FinalV2 in input 35	-	all sheets of a cell put together (Cell), and the cell with its further tubes for pairs of zeros (Node)
+HpH1bP\.C[0-9A-Za-z]+\.F[0-9]+	977	program	GBC127B1.HpPkg1FinalV2 in input 35	-	small boxes in which two zeros meet: packed fold certificates, and the kernel computes that their test holds
+HpH1bP\.C[0-9A-Za-z]+\.Q[0-9F].*	3549	program	GBC127B1.HpPkg1FinalV2 in input 35	-	one tree over a cell for two zeros together: its small parts, the tests along its cuts, the list of its fold certificates (QF), and at the top that the tree gives a valid tube (theorem valid)
+HpH1bP\.C[0-9A-Za-z]+\.QRefsV1	7	program	GBC127B1.HpPkg1FinalV2 in input 35	-	the references of a tree are right when those of its two halves are
+HpH1bP\.E\.C[0-9A-Za-z]+_C[0-9A-Za-z]+	12	program	GBC127B1.HpPkg1FinalV2 in input 35	-	the step from one cell to the next: at a common point every zero in the tubes of the first cell lies in those of the second

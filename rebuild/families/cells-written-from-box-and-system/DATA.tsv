@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-written-from-box-and-system`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/cells-01.zst	1398579258	7e74125c08dafa294a3ef1077ff848c582bd27e6e2541629a39fad8605756acd	tables.0901.tar
+data/cells-02.zst	1399044422	85032508d13b5b4ce6424d21f091ab614060c4966e032a83cfde7e0a67ae9f86	tables.1001.tar
+data/cells-03.zst	624437478	e4b69f2f3a425e8ab86da7ff949d281639a957ed49fe72f4dd404f94d7a0838a	tables.1101.tar
+data/names.tsv.zst	1404486	0ae300277dcfd932f6ebce46109308ee9d08d6387388bc3da98fcb14af6a025d	tables.1001.tar

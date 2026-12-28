@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/trees-joined-from-their-certificates`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/SUMS_OF_THE_TEXTS.tsv.zst	2825369	82746197d8904480c7f928b4be0d64e6c34a2cbac5459d34c56b86a3abfc29a6	tables.9101.tar
+data/corners.tsv	479734	bb39cbe986f5587d57cb095ec215830bf2001d2304350c93acd535ed644323f6	tables.9101.tar

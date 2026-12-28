@@ -1,0 +1,166 @@
+{
+ "openings": [
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_061_Z0501 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 18 certificates of zero tr_061_Z0501 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_062_Z0804 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 16 certificates of zero tr_062_Z0804 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_063_Z0501 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 4 certificates of zero tr_063_Z0501 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_064_Z0804 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 24 certificates of zero tr_064_Z0804 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_065_Z0501 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_066_Z0804 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 17 certificates of zero tr_066_Z0804 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_067_Z0501 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 19 certificates of zero tr_067_Z0501 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_068_Z0804 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 6 certificates of zero tr_068_Z0804 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_081_Z0502 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 2 certificates of zero tr_081_Z0502 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_082_Z0805 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 23 certificates of zero tr_082_Z0805 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_083_Z0502 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 11 certificates of zero tr_083_Z0502 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_084_Z0805 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 1 certificates of zero tr_084_Z0805 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_085_Z0502 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 1 certificates of zero tr_085_Z0502 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_086_Z0805 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 19 certificates of zero tr_086_Z0805 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_087_Z0502 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 22 certificates of zero tr_087_Z0502 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 25 certificates of zero tr_088_Z0805 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\nset_option autoImplicit false\n\n/-! # \u0001 (k2h11B1, py_cert/k2h_certpack_v2.py = s11memB1 rb_certpack_v1 + version 2): 5 certificates of zero tr_088_Z0805 (version 2) -/\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV1\n\n/-! # \u0001 (e1h7W1, generated by ring_mods_v2.py): exact certificates of nkdSharp2, one zero over one slanted mass box each, checked by the kernel. -/\n\nset_option autoImplicit false\n\nopen NKDSharp.V1\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV2\n\n/-! # \u0001 (farBoxP1, generated by py/cert_mods_v3.py): \u0005 exact certificates of nkdSharp2 (one zero over one whole mass box each), checked by the kernel with nkdSharp1's check (version 1: checkNK, version 2: checkNK2). -/\n\nset_option autoImplicit false\n\nopen NKDSharp.V1\n\n",
+   "\u0006"
+  ],
+  [
+   "import NKDSharp.CheckV1\n\n/-! # \u0001 (farBoxP1, generated by py/cert_mods_v3.py): \u0005 exact certificates of nkdSharp2 (one zero over one whole mass box each), checked by the kernel with nkdSharp1's check (version 1: checkNK, version 2: checkNK2). -/\n\nset_option autoImplicit false\n\nopen NKDSharp.V1\n\n",
+   "\u0006"
+  ],
+  [
+   "import FGCE2.NK1.RowsG2\nimport NKDSharp.CheckV2\n\n/-! # \u0001 (farBoxP1, py/cert_mods_v4.py): \u0005 exact certificates of nkdSharp2 (one zero over one whole mass box each), nkdSharp1's check by the kernel. -/\n\nset_option autoImplicit false\n\nopen NKDSharp.V1\n\n",
+   "\u0006"
+  ]
+ ],
+ "forms": [
+  [
+   "namespace \u0002.\u0004\nnoncomputable def cert : NKDSharp.V2.NKCert2 where\n",
+   "theorem cert_ok : NKDSharp.V2.checkNK2 cert = true := by decide +kernel\nend \u0002.\u0004\n\n",
+   "G E rhoC ucR ucI xA xB lam rd ell degUsed uPolys ys kP"
+  ],
+  [
+   "namespace \u0002.\u0004\n\nnoncomputable def cert : NKCert where\n",
+   "\ntheorem cert_ok : checkNK cert = true := by decide +kernel\n\nend \u0002.\u0004\n\n",
+   "G E rhoC ucR ucI xA xB lam rd ell uPolys ys degUsed"
+  ],
+  [
+   "namespace \u0002.\u0004\n\nnoncomputable def cert : NKDSharp.V2.NKCert2 where\n",
+   "\ntheorem cert_ok : NKDSharp.V2.checkNK2 cert = true := by decide +kernel\n\nend \u0002.\u0004\n\n",
+   "G E rhoC ucR ucI xA xB lam rd ell uPolys ys degUsed kP"
+  ],
+  [
+   "namespace \u0002.\u0004\n\nnoncomputable def cert : NKDSharp.V2.NKCert2 where\n",
+   "\ntheorem cert_ok : NKDSharp.V2.checkNK2 cert = true := FGCE2.NK1.V2.ok_of_fast2_v2 cert (by decide +kernel)\n\nend \u0002.\u0004\n\n",
+   "G E rhoC ucR ucI xA xB lam rd ell uPolys ys degUsed kP"
+  ]
+ ]
+}

@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/joints-of-packed-box-trees`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv	668839	e16cde659c456f6b634766d9d442a873f40fe12b36464d857874e72db6e5f1cb	tables.10309.tar
+data/units.tsv.zst	522083	55639516bc33ebd493914575cbe2dd619713b761c5a4207dbac8e1cba9005b5e	tables.10309.tar
+samples/SQ0HG6n0165.lean	1400751	c6927901f0a68520c603109e582ee252e6b7ce3ddfde962043d6eafae7d80e9f	tables.10309.tar

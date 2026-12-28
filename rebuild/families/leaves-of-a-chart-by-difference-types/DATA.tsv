@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaves-of-a-chart-by-difference-types`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+CHANGED.tsv	1372184	b62c1d723df4edf3fe2b91c9da63675cf4660556755c9dac89b397879b17f10c	tables.10309.tar
+data/leaves.zip	13698712	07ebd6cc56b0cba45e16cb49acf1b62c6aa08c5c61eb3b0482994cc4cd8b6dd3	tables.10309.tar
+data/sums.tsv.xz	318308	7b65a5f3eee4e8ac36293a1b3bb2566083d4d53464060e2c48b35322a073a35c	tables.10309.tar

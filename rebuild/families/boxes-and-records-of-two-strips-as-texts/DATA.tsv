@@ -1,0 +1,3 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/boxes-and-records-of-two-strips-as-texts`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/new_sums.tsv.zst	1051134	6305c9def39d1732bced2f7373df7ac255fdbeb445e1dad4510084499fbe2c05	tables.10309.tar

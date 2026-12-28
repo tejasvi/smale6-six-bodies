@@ -1,0 +1,62 @@
+{
+ "PKW.LE3KPf22pc2B0013": {
+  "import": "PKW.LE3KPf22dr1B0286",
+  "note": "The pair boxes E3KPF22DR0068k1, E3KPF22DR0069k0 stood here and in `PKW.LE3KPf22dr1B0286`; the files could not be loaded together. They come from there now, by import; every other block is unchanged.",
+  "out": [
+   [
+    8,
+    "E3KPF22DR0068k1"
+   ],
+   [
+    9,
+    "E3KPF22DR0069k0"
+   ]
+  ]
+ },
+ "PKW.LE3KPf22pc2B0015": {
+  "import": "PKW.LE3KPf22dr1B0361",
+  "note": "The pair boxes E3KPF22DR0156k0 stood here and in `PKW.LE3KPf22dr1B0361`; the files could not be loaded together. They come from there now, by import; every other block is unchanged.",
+  "out": [
+   [
+    0,
+    "E3KPF22DR0156k0"
+   ]
+  ]
+ },
+ "PKW.LE3KPf22s1B0109": {
+  "import": "PKW.LE3KPf22pc2B0000",
+  "note": "The pair boxes E3KPF22C0244k1, E3KPF22C0245k1, E3KPF22C0246k0, E3KPF22C0247k0 stood here and in `PKW.LE3KPf22pc2B0000`; both files could not be loaded together. They come from there now, by import; every other block is unchanged.",
+  "out": [
+   [
+    1,
+    "E3KPF22C0244k1"
+   ],
+   [
+    3,
+    "E3KPF22C0245k1"
+   ],
+   [
+    4,
+    "E3KPF22C0246k0"
+   ],
+   [
+    5,
+    "E3KPF22C0247k0"
+   ]
+  ]
+ },
+ "PKW.LE3KPf22s1B0110": {
+  "import": "PKW.LE3KPf22pc2B0000",
+  "note": "The pair boxes E3KPF22C0267k1, E3KPF22C0269k0 stood here and in `PKW.LE3KPf22pc2B0000`; both files could not be loaded together. They come from there now, by import; every other block is unchanged.",
+  "out": [
+   [
+    1,
+    "E3KPF22C0267k1"
+   ],
+   [
+    3,
+    "E3KPF22C0269k0"
+   ]
+  ]
+ }
+}

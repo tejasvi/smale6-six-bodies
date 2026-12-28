@@ -1,0 +1,4 @@
+list:names/records-of-tube-leaves	726	texts	D3ASM1.LastThmR23 (input 33)	--threads=1 ?	the numbers of some records of a certified tube along a leg of the path (`LeafD`), in the ring files with the proof that each passes its leaf check
+list:names/pieces-of-the-families	539	texts	D3ASM1.LastThmR23 (input 33)	--threads=1 ?	a block of the pieces of a family along a leg: every piece is one record with its window in the parameter of the leg
+list:names/heavy-leg-facts	730	texts	D3ASM1.LastThmR23 (input 33)	--threads=1 ?	for the records of such a block over their windows: the point of the leg lies in the box of the record, and the facts on the heavy bodies hold there
+list:names/facts-at-the-way-points	80	texts	D3ASM1.LastThmR23 (input 33)	--threads=1 ?	for two hundred pieces of a family each: the piece keeps away from the way points (`WpPieceOK`)

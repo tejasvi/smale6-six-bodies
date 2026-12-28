@@ -1,0 +1,5 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/tiles-class-at-infinity`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/start.npz.xz	7811504	9071f701c16b0c14b3364ec81686ae358235b1149f7916ea6074858e35c7c1b6	tables.10309.tar
+data/start_other.tsv	4753758	c73cfb3d63893c5755e936126ce4407896cf0ba8e1cd6b4d08bb5ebb520a5dd6	tables.10309.tar
+data/tiles.tsv.xz	3960784	f2bdf798dd82f726beb13f28efe26e81763ba9cc04d711bcd6799029957194e4	tables.10309.tar

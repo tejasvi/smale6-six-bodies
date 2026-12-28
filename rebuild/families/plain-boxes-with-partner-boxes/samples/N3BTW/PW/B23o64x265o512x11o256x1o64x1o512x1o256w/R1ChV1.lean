@@ -1,0 +1,27 @@
+import N3BTW.PW.B23o64x265o512x11o256x1o64x1o512x1o256w.R1RecV1
+import T2H1.PMW.KindV1
+
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+/-! # N3BTW.PW.B23o64x265o512x11o256x1o64x1o512x1o256w.R1 ChV1: the PM W kind tube checks of the W records (one `decide +kernel` per record). -/
+
+namespace N3BTW.PW.B23o64x265o512x11o256x1o64x1o512x1o256w.R1
+
+open PTM PTMCore1
+
+theorem t0 : PTMCore1.chunkBC PTMCore1.LAY_n3d8s184 T2H1.PMW.KTPW (PTMCore1.pins PTMCore1.LAY_n3d8s184 N3BTW.PL.D3PTMT.PMk7wB23o64x265o512x11o256x1o64x1o512x1o256r1.CS N3BTW.PL.D3PTMT.PMk7wB23o64x265o512x11o256x1o64x1o512x1o256r1.HS) RW 0 1 = true := by decide +kernel
+
+theorem t1 : PTMCore1.chunkBC PTMCore1.LAY_n3d8s184 T2H1.PMW.KTPW (PTMCore1.pins PTMCore1.LAY_n3d8s184 N3BTW.PL.D3PTMT.PMk7wB23o64x265o512x11o256x1o64x1o512x1o256r1.CS N3BTW.PL.D3PTMT.PMk7wB23o64x265o512x11o256x1o64x1o512x1o256r1.HS) RW 1 1 = true := by decide +kernel
+
+theorem t2 : PTMCore1.chunkBC PTMCore1.LAY_n3d8s184 T2H1.PMW.KTPW (PTMCore1.pins PTMCore1.LAY_n3d8s184 N3BTW.PL.D3PTMT.PMk7wB23o64x265o512x11o256x1o64x1o512x1o256r1.CS N3BTW.PL.D3PTMT.PMk7wB23o64x265o512x11o256x1o64x1o512x1o256r1.HS) RW 2 1 = true := by decide +kernel
+
+theorem t3 : PTMCore1.chunkBC PTMCore1.LAY_n3d8s184 T2H1.PMW.KTPW (PTMCore1.pins PTMCore1.LAY_n3d8s184 N3BTW.PL.D3PTMT.PMk7wB23o64x265o512x11o256x1o64x1o512x1o256r1.CS N3BTW.PL.D3PTMT.PMk7wB23o64x265o512x11o256x1o64x1o512x1o256r1.HS) RW 3 1 = true := by decide +kernel
+
+end N3BTW.PW.B23o64x265o512x11o256x1o64x1o512x1o256w.R1
+
+#print axioms N3BTW.PW.B23o64x265o512x11o256x1o64x1o512x1o256w.R1.t0
+#print axioms N3BTW.PW.B23o64x265o512x11o256x1o64x1o512x1o256w.R1.t1
+#print axioms N3BTW.PW.B23o64x265o512x11o256x1o64x1o512x1o256w.R1.t2
+#print axioms N3BTW.PW.B23o64x265o512x11o256x1o64x1o512x1o256w.R1.t3

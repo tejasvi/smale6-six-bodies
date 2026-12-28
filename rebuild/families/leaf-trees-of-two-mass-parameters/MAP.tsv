@@ -1,0 +1,4 @@
+C143C10H3\.[A-Z0-9]+\.[A-Za-z0-9]+\.P[0-9]+	6720	program	C143NRTOP.SkelV7 in input 20	-DElab.async=false	evaluated test (checkSheetTreeG) of certificates for all zeros over boxes of two masses in the strip along m3 = 0; many small boxes in one file (theorems U<box>.trees_ok)
+C143C10H3\.[A-Z0-9]+\.[A-Za-z0-9]+\.M[A-Za-z0-9]+P[0-9]+	24225	program	C143C10H3.<batch>.M<box> or ..Q<tree>	-DElab.async=false	a part of one large box: the same certificates and their evaluated tests, at most 240 leaves
+C143C10H3\.[A-Z0-9]+\.[A-Za-z0-9]+\.M[A-Za-z0-9]+Q[0-9]+(_r[0-3]+)?	1163	program	C143C10H3.<batch>.M<box>	-DElab.async=false	the upper nodes of one tree that was cut over several files: four quarters give the whole, and neighbours agree along their common edges
+C143C10H3\.[A-Z0-9]+\.[A-Za-z0-9]+\.M(C[0-9]|S)v5c[0-9]+(s[0-9]+)?[a-z]*m[0-9]+[A-Za-z]*	1037	program	C143NRTOP.SkelV7 in input 20	-DElab.async=false	a whole large box put together from its parts (theorem boxTrees_ok)

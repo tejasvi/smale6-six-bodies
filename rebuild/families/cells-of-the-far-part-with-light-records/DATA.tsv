@@ -1,0 +1,10 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/cells-of-the-far-part-with-light-records`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/NPAP1T.xz	93110716	2f2f795d72cd45b0956870af95101ae0a6fbb7220e4773d6ab7370c5ba0bbe8f	tables.10705.tar
+data/NPAST1.xz	222296556	340a57f12057a0fb170474b0c2f2832e9f841c6155e941511b234d5c09abb59f	tables.10705.tar
+data/NPAST1M.xz	4485268	da064401d5fd53c0e71d8efba157defcdad4d98699a90e1deb3f6e979f7be3c3	tables.10705.tar
+data/NPAST2.xz	104211444	ce2b3f68b7d9fdfdc55ecfb6e3c5f32cfe76cd3955e7175012c34aba83f445a0	tables.10705.tar
+data/new_sums.tsv	991484	4eab3c1efb97a6de4693856a06c524534f1052b72d942ed898e037644ed417c7	tables.10705.tar
+samples/NPAP1T/MMF3B/NFpq0t9w961/B29.lean	763586	9dd2329664aeadfdcdcd7610cbc3819f9526d3275fc82b34230b486354a53cf1	tables.10705.tar
+samples/NPAST2/V4N/FmK112/P507/B7.lean	864626	31429b6806e2712aadb92a10de06bbe195a9238ece4ad103fcab1816cc77a521	tables.10705.tar
+samples/NPAST2/V4P/RLFpK116/P509S1/L7.lean	351641	0024bc7ce3eb956d756d31dfce0cc204f2b926cb2ffb6f53c0bb26dd4618e34a	tables.10705.tar

@@ -1,0 +1,4 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/sharper-tubes-on-whole-boxes`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/matrices.txt.zst	3771791	f40aa2aefb10d2b9660f8d7e61bf4583204cc2ab7804092bf1a753ef5be700a0	tables.10309.tar
+data/tubes.tsv.zst	1252176	cc347c2d2b590641c4a4034a105c2fff7ae4eef31b15a65b4f7997630aab8759	tables.10309.tar

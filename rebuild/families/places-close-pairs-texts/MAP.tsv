@@ -1,0 +1,11 @@
+H17LP\.[VW][A-Za-z0-9]+\.A\d+	78379	texts	the files T, L of the same place	-DElab.async=false	what a tube gives at a point of the place: masses, order of the rows, exclusion on both sides (both signs of a square root), one rectangle that holds the solution
+H17LP\.[VW][A-Za-z0-9]+\.C\d+	76347	texts	the files L of the same place	-DElab.async=false	the same for the tubes of the solutions that come close to each other in the place
+H17LP\.[VW][A-Za-z0-9]+\.F\d+	59043	texts	the files L of the same place	-DElab.async=false	the same as in the files C, with the rectangle over a single leaf of the cut place
+H17LP\.[VW][A-Za-z0-9]+\.T\d+	23677	texts	the files B, E, L, M, PlaceV1 of the same place	-DElab.async=false	T0: the box of the place, its mass window, the tubes of the solutions that keep apart and the covers of the box by them; T1: at every point these solutions are valid, inside their rectangles and pairwise different
+H17LP\.[VW][A-Za-z0-9]+\.B\d+	4086	texts	T1 of the same place	-DElab.async=false	pairs of tubes that their rectangles do not separate: different at one point of the common box, so on all of it
+H17LP\.[VW][A-Za-z0-9]+\.E\d+	411999	texts	the files L of the same place	-DElab.async=false	pairs of solutions on a leaf that one rectangle a tube does not separate: different at one point of the leaf, so on the leaf
+H17LP\.[VW][A-Za-z0-9]+\.L\d+	143206	texts	PlaceV1 of the same place	-DElab.async=false	row leaves: on the leaf all tubes together are 120 different solutions
+H17LP\.[VW][A-Za-z0-9]+\.M\d+	4071	texts	PlaceV1 of the same place	-DElab.async=false	leaves on which no point has both masses in the window of the place
+H17LP\.[VW][A-Za-z0-9]+\.U\d+	14663	texts	T1 and the files L of the same place	-DElab.async=false	pairs of tubes that the rectangles of their blocks do not separate: apart by their unknowns
+H17LP\.[VW][A-Za-z0-9]+\.R\d+	2071	texts	the files L of the same place	-DElab.async=false	one rectangle for each member tube of the solutions that keep apart
+H17LP\.[VW][A-Za-z0-9]+\.PlaceV\d+	12369	texts	the theorems of the cells near the double curve (FF2P, GAPJ, H17UV) and, for a part of a cut place, PlaceV1 of the whole place	-DElab.async=false	the theorem of the place (place): the census at every point of the box with masses in the window, M1LA.HcenW2: all solutions are known and each one is excluded

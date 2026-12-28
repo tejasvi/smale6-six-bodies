@@ -1,0 +1,13 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certified-cells-of-twenty-three-families`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/SUMS.tsv.zst	2089491	c34eea3292bc5f93a00b91799594dab92c240ce43dff6018a01c69ceeeddfbab	tables.10104.tar
+data/cells_00.zst	1176803104	f0d7a89889905a3317842e9cf9bc2e7496045debe9f93a48f2c028d1e0e07c53	certified-cells-of-twenty-three-families.cells_00.zst
+data/charts.txt	1443871	6278f4840e611a851e74731ee54a814189662e21b827139541e03274f2bcce4e	tables.10104.tar
+data/texts_00.tar.zst	14702469	a4c891564605b2a0342ee58998b0fbc0750568257fa7bdade62980b6ef89a8e1	tables.10104.tar
+data/texts_01.tar.zst	14020113	c5722f5f13b9a7fa6f3609de856132fe6d91bb985546e0797410bcce76da7918	tables.10104.tar
+data/texts_02.tar.zst	7937778	55833445e55f172e5da9cf8dfd2c6c6c91876a6cdb11715f0df3daa32016871f	tables.10104.tar
+data/texts_03.tar.zst	12915303	f237918e091a2bff461cb1ccaf5202e9f7dabdd9ed5bf5b1bd4137770daddb69	tables.10104.tar
+data/texts_04.tar.zst	2084334	cc2c9d1394ed534f556f58eb7710da7a2da678c9940afff4c51233f62715748b	tables.10104.tar
+data/where.tsv.zst	415786	5386ff2f79432015938eee7e76e0f615bbe6e5f2295e2a68c40f9fbf761892e2	tables.10104.tar
+samples/LBMIXW/CBR/C106.lean	638842	4145d3bd2bb751e9b47241503c192337a3415ebabe6e39d4fba73f04beb8140a	tables.10104.tar
+samples/ULHN1/PBK/UHPBNKSK0229P3N79C0000.lean	554498	3d5d5030061bbd6dec5491735ef89a196cd14d21ba2458bd6dae5847acc05455	tables.10104.tar

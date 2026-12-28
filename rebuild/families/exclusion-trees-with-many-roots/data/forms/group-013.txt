@@ -1,0 +1,28 @@
+/- {{name}}: from the statements about its {{count}} parts to the statement about the whole box. -/
+import NSVGZTop_v1
+import NSVZQhWIfaceW3Ogb_v1
+{{imports}}
+set_option autoImplicit false
+set_option maxRecDepth 100000
+set_option Elab.async false
+
+namespace Smale6AllMasses.CaseIpB2.NSVGZ.Prod.{{name}}
+
+open Smale6AllMasses.CaseIpB2.NSO2.Tree
+open Smale6AllMasses.CaseIpB2.NSDFormGb
+open Smale6AllMasses.CaseIpB2.NSVZQxGB
+
+def gbox : Box := {{box}}
+
+def gtree : NSTree := {{tree}}
+
+theorem ok (Dom : NSDFormPoint -> Prop) (Reg : NSDFormPoint -> Prop) (hReg : forall q : NSDFormPoint, HandQZW3O q -> Reg q) : KillOKZQ Dom 3 (4 / 5) Reg gbox :=
+  Smale6AllMasses.CaseIpB2.NSVGZ.Top.top_sound_list (fun B => KillOKZQ Dom 3 (4 / 5) Reg B)
+    (fun B ax hl hu => killOKZQ_split Dom 3 (4 / 5) Reg B ax hl hu) gtree gbox
+{{list}}
+    (by decide +kernel)
+{{proof}}
+
+end Smale6AllMasses.CaseIpB2.NSVGZ.Prod.{{name}}
+
+#print axioms Smale6AllMasses.CaseIpB2.NSVGZ.Prod.{{name}}.ok

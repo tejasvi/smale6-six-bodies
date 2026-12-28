@@ -1,0 +1,1 @@
+list:names/certificate-modules.zst	182150	census-certificates	the texts of the certificates whose lifts these modules rule out: box, starting values, radii, orders and names are read out of them; which ones a module needs: python3 make_one.py --needs MODULE

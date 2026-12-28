@@ -1,0 +1,9 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/certificates-many-in-a-file`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/certificates/RCO17C.HX.E.P2.xz	17889560	831527d5151334f7d76a7a944ca627b9ae60b4e2532bf8770a6f3c2d3f59d710	tables.10206.tar
+data/certificates/RCO17C.HX.E.P3.xz	11634896	788fbf1819a417a0b0d8a0b464e58dec084b7d2e38bce993570bf70eb877d0ee	tables.10206.tar
+data/certificates/RCO17C.HX.E.c5.xz	3056112	b5ab297c8452ce7667d66725c0340eeda19ed050cef2be34e433a0f004c5655b	tables.10206.tar
+data/certificates/RCO17C.HX.E.hx1.xz	1954888	3bb41a0420210b019cdab00ca14a7cc38641fce06aad9b1c030175ec29953de4	tables.10206.tar
+data/certificates/RCO17C.HX.E.indP1.xz	10786024	2022af30e3689a3e88d45ca0ef4b5296fa8679d2daf54bc5d3afccfa7c9a10e8	tables.10206.tar
+data/certificates/RCO17C.HX.E.sgf1.xz	771608	2730db1eece82eddc836a26a623389ea3890bb72f48c253d6ef93d996430eb70	tables.10206.tar
+samples/RCO17C/HX/E/c5S10a_certs_q2_c004.lean	936293	bf43d58ef32f1f1b924f69710505dea388a29eb021fba0ce4eecd9dfa424ff3b	tables.10206.tar

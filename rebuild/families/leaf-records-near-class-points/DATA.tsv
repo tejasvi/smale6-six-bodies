@@ -1,0 +1,6 @@
+# these files of the folder lie outside of the repository; `python3 rebuild.py fetch families/leaf-records-near-class-points`, called in the folder rebuild, brings them and compares the sums
+# file	bytes	SHA-256	file of the release that holds it
+data/leaves.tsv	5323894	ec8b927dc5762742d5d3075e423e3ccb29a3810f4fa1c872819e60d0b44321f7	tables.10309.tar
+data/patterns.json	965772	b2270e91667bf6ea160dc21388780e009d8923145c01f71ae9374d33e070519b	tables.10309.tar
+data/starts.txt	5348366	1af214feade766f32d8144195f3cdeb27e94ca044df601e08093e90c194509cc	tables.10309.tar
+data/sums.tsv	426951	77fe599c90e6afd1587a068cb73eb71503781ff0a5d57112432fa1c457554424	tables.10309.tar

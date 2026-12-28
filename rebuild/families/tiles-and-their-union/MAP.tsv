@@ -1,0 +1,5 @@
+list:names/tile-trees.txt.zst	10142	texts	HREST.ClosedAllV1	-DElab.async=false ?	the stored tree of one tile: constants, masks, the root box, and the parts that cover it
+list:names/tile-facts.txt.zst	3354	texts	HREST.ClosedAllV1	-DElab.async=false ?	the numerical facts of one tree, and that no point with the properties of a true configuration lies in the region of the tree
+list:names/tile-items.txt.zst	3354	texts	HREST.ClosedAllV1	-DElab.async=false ?	one cell of a tile: a point of it is led to the nearest sheet, and the tree of that sheet excludes it
+list:names/unions.txt.zst	914	texts	HREST.ClosedAllV1	-DElab.async=false ?	the tiles put together over a whole band or a whole far region: no point with the properties of a true configuration is left there
+list:names/shared.txt.zst	53	texts	HREST.ClosedAllV1	-DElab.async=false ?	general lemmas on these trees and charts that the tiles share
