@@ -42,6 +42,9 @@ To compile such a file:
    (a folder of `LEAN_PATH`). It needs `LEAN_HOME`, `MATHLIB_PACKAGES`, `g++` and `ld` (`program/planners/README.md`, point 3), and in `OUT/lib` the compiled files of the modules in
    `program/planners/NEEDED_LIBRARY.tsv`; some seven minutes with 40 to 60 processes, 35 GB of memory and 10 GB of disk. A planner that cannot be built stops it with its name, and then
    nothing is laid.
+   The modules of `program/planners/NEEDED_LIBRARY.tsv` that do not lie below your files, but for the three that this folder makes itself, have to be planned and built too; the
+   script writes their names, one a line, into `OUT/lib.planners/log/missing.lst`. `python3 rebuild.py plan OUT NAME.. @OUT/lib.planners/log/missing.lst --packs`, with your own
+   names again, then `fetch`, `texts` and `build`, bring them into the same `OUT/lib`; then call the script again.
 2. compile the file as any other, with the options of `MAP.tsv`.
 
 What the script does can be done by hand: build the planners (`program/planners/README.md`); for each line of `program/starters/STARTERS.tsv` that you need, put the starter under its name

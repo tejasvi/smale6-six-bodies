@@ -12,7 +12,7 @@ What it does
 Two forms
   whole (--whole, or no option for the writer): nothing is left out.
   cut (--cut): in the proofs of the modules under test every place `@Eq.refl Bool b` where an equation between two closed Booleans is expected becomes an axiom of exactly this equation. What nanoda accepts then says: the theorems follow from the borrowed statements and from these equations. Every equation is counted and listed by a number of 64 bits. That they are true is not shown in this form; another pass has to compute them.
-  If a slice is too large, a definition of another module with more than 2,000 terms can be written by its type only (way "types" or "thin"). What is accepted then holds whatever this definition says. What is rejected in this form says nothing about the module; it has to be asked again with the definition in full.
+  If a slice is too large, a definition of another module with more than 2,000 terms can be written by its type only (way "types" or "thin"). What is accepted then holds whatever this definition says. What is rejected in this form says nothing about the module; it has to be asked again with the definition in full. So the program writes REFUSED only for a module that nanoda has refused with every definition in full, alone or in a slice with other modules. A rejection of the shortened form alone stands as NO ANSWER, and so does a slice beyond a limit of nanoda itself (2^31 terms, or a definition of height above 65,535). More time for a module: --limit=SECONDS.
 
 How to call it
   bash test.sh                       builds everything in a new folder and compares with expected.tsv (about a minute; needs lean, leanc and nanoda_bin of Lean 4.35.0 in PATH, python3, g++)
@@ -35,4 +35,5 @@ The planted modules (planted.lean writes them; no kernel has seen them)
 
 How it was used for this proof
   For the numbers in the paper the writer still called its axioms t.cut.N. On 1,600 files both versions gave the same lines. That no file of the proof uses a name that nobody declares was shown by a separate test over all files.
+  The programs were run over 300 modules drawn at random from the list of the proof: in the cut form, with the equations between closed Booleans taken as given, nanoda accepted 300 of 300 (104 of them with large definitions of other modules by their type only), and in the whole form, with every calculation (--whole --limit=1800), 290 with every definition in full and 4 more with large definitions of other modules by their type only; six had no answer within half an hour each, and none was refused in full.
   Our runs needed tables with the paths of all modules and the compiled files themselves. Without them nobody can repeat the whole run; but every single module can be asked by the call above after it and what lies below it have been compiled.

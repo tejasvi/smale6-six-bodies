@@ -7,7 +7,7 @@
 set -euo pipefail; export LC_ALL=C; H=$(cd "$(dirname "$0")" && pwd); m=${1:?MODULE}; o=${2:?OUT}; l=${3:?LIB}; L=${LEAN:-lean}
 mkdir -p "$o"; o=$(cd "$o" && pwd); w="$o/.assembled"; mkdir -p "$w"
 for t in files parts; do [ -s "$w/$t.tsv" ] || { zstd -q -dc "$H/data/$t.tsv.zst" > "$w/$t.$$" && mv "$w/$t.$$" "$w/$t.tsv"; }; done   # unpacked once
-line() { grep -m 1 -F -- "$m	" "$1" || { echo "make.sh: $m is no assembled file" >&2; exit 1; }; }                                       # the name with the TAB behind it stands only at the beginning of its own line
+line() { awk -F '\t' -v m="$m" '($1 "") == (m "") { print; f = 1; exit } END { exit !f }' "$1" || { echo "make.sh: $m is no assembled file" >&2; exit 1; }; }      # the line whose FIRST field is the name; a name can also stand at the end of the imports of another line
 t="$w/$m.$$"; line "$w/files.tsv" > "$t.f"; line "$w/parts.tsv" | cut -f 2 | tr ',' '\n' > "$t.parts"; name=$(cut -f 2 "$t.f"); cut -f 3 "$t.f" | tr ',' '\n' > "$t.imports"
 f="$o/$(tr '.' '/' <<< "$m").olean"
 "$L" --run "$H/program/assemble.lean" "$l" "$t.parts" "$t.imports" "$name" "$f" "$t.log"

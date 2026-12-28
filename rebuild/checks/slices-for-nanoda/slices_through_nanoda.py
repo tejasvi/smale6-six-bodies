@@ -6,8 +6,8 @@
 LIST: module TAB place, neighbours side by side (landing folders). BELOW: module TAB place, everything below them (more does no harm). PLANT: folder with these modules (.olean); no module of the last table has one of these names. WORK: a new folder in memory.
 For every part of LIST one exporter (slice_logic, --jobs) writes slices of up to --group modules and up to --own MB of their files out of one landing folder (small folders share a slice; a part holds up to --part modules and eight times --own MB); every slice goes to nanoda as soon as it is written, one thread, a ceiling of 60 GB and --limit seconds; then the slice is emptied. While nanoda reads a slice above 20 MB the writer stands still, and above --mem GB of memory (file pages aside) no writer goes on but two.
 A slice that would hold more than --first terms is not written; its modules go, up to 60 together, into slices once more in which definitions of OTHER modules above 2,000 terms stand by their type only (way types). That asks more, not less: the logic then holds whatever these definitions say.
-A slice counts when nanoda ends with 0, says "Checked N declarations with no errors" and N is the number of constants that the exporter has written. It does not count either when the writer has no line for one of its modules, or when an axiom stands in it that is not propext, Classical.choice or Quot.sound (AXIOM, by name; borrowed theorems and cut equations are no axioms in this sense). A slice that does not count otherwise is no word on its modules: each of them is asked alone, with up to --maxterms terms, (1) in the same form, (2) whole, nothing cut out, (3) in the same form with definitions of other modules above 2,000 terms by their type only. The last word stands in its line.
---whole: every module alone and whole, computations and all; what does not come out is asked once more with definitions of other modules above 2,000 terms by their type only.
+A slice counts when nanoda ends with 0, says "Checked N declarations with no errors" and N is the number of constants that the exporter has written. It does not count either when the writer has no line for one of its modules, or when an axiom stands in it that is not propext, Classical.choice or Quot.sound (AXIOM, by name; borrowed theorems and cut equations are no axioms in this sense). A slice that does not count otherwise is no word on its modules: each of them is asked alone, with up to --maxterms terms, (1) in the same form, (2) whole, nothing cut out, (3) in the same form with definitions of other modules above 2,000 terms by their type only (way thin). A module that was refused with every definition in full, or that rests on a further axiom, keeps this word and is not asked in the shortened form. The shortened form can only bring a yes: when it is rejected, that says nothing about the module, and its line says NO ANSWER. The last word stands in its line.
+--whole: every module alone and whole, computations and all; what has no answer so (time, memory, size) is asked once more with definitions of other modules above 2,000 terms by their type only, and there too only a yes counts.
 In front of and behind every exporter process, also of those that ask modules alone, stand planted modules (PF, PZ below); each must come out as it must, else no module of this process counts (NO ANSWER, plants of the part). By name: PFalse (a theorem that says False), Self and Cir (theorems that prove themselves), NPos (a type that is not positive), LvB (a level at Bool where a computation is cut out): REFUSED by nanoda. PAx (an axiom of its own), Sry (the library's sorryAx): AXIOM. StrC (a constructor whose type is not declared there), CC (a theorem with the name of a constructor of AA), BB (another type of the same name as AA's), SHY (declares again, with another value, a constant of SHX that it imports), TW2 and TV2 (a definition of the same name as TW1's with another value, and its user): not written. PGood, AA, SHX, TW1, TV1 and PNoCut accepted. PCutF, a statement that is false over today's PCut0: accepted with exactly one equation, whose sum is known: this pass says nothing about the equations (a process that cuts nothing out must refuse it).
 OUT.tsv, one line a module: module, sha256 of its file (with --sha), bytes, constants that it declares, of these left out (unsafe, partial), theorems, definitions, axioms, equations cut out, 16 digits over these equations, way (ok | types | alone | alone_after_REFUSED | whole | thin | REFUSED | AXIOM | NO ANSWER | NOT WRITTEN), slice or words. alone_after_REFUSED: the slice with whole definitions was refused by nanoda, the module alone was not; a refusal of a slice of the way types is named in the words only. Last lines begin with #.
 OUT.tsv.heads: the function at the head of the equations that were cut out (when it is one of the library, the functions of our own that stand first below it), number of equations, one module.
@@ -72,6 +72,7 @@ def nano(f, n):
     w = r.stdout.decode(errors='replace'); g = re.fullmatch(r'Checked (\d+) declarations with no errors', (w.strip().split('\n') or [''])[-1].strip())
     if r.returncode == 0 and g: return ('ok', '') if int(g[1]) == n else ('NO ANSWER', 'nanoda has checked %s constants, %d were written' % (g[1], n))
     w = ' '.join(w.split())[-300:]
+    if re.search(r'exceeds 31-bit capacity|expected u16', w): return 'NO ANSWER', 'the slice is beyond a limit of nanoda itself: ' + w          # more than 2^31 terms; a definition of height above 65,535
     if r.returncode in (101, 1) and ('panicked' in w or 'Error' in w) and 'memory allocation' not in w: return 'REFUSED', w
     return 'NO ANSWER', 'code %s %s' % (r.returncode, w)
 def read(d, s):
@@ -152,14 +153,16 @@ def run(i, tag, jobs, more, most):
     if good != NP:
         with LOCK: BADPLANT.append('%s: %d of %d' % (tag, good, NP))
     return out, good == NP
+def said(t): return 'no answer in %d s' % LIM if t == 'nanoda, %d s' % LIM else t[:160]
 def one(i):
-    alone = []; big = []; first = {}; jobs = [('s%05d_%03d' % (i, j), ms) for j, ms in enumerate(parts[i])]; out, fine = run(i, 'p%05d' % i, jobs, CUT, MOST if WH else FIRST)
+    alone = []; big = []; first = {}; full = {}; jobs = [('s%05d_%03d' % (i, j), ms) for j, ms in enumerate(parts[i])]; out, fine = run(i, 'p%05d' % i, jobs, CUT, MOST if WH else FIRST)
     for s, ms, w, t, R in out:
         if not fine: put(ms, R, 'NO ANSWER', 'plants of part %d not as they must' % i)
         elif w == 'ok': put(ms, R, 'ok', s); heads('%s/p%05d' % (W, i), s)
         elif w == 'NOT WRITTEN' and '(--maxterms)' in t and not WH: big += [('t%05d_%03d_%03d' % (i, len(big), k), ms[k:k + 60]) for k in range(0, len(ms), 60)]
         else:
             alone += ms; first.update((m, '%s %s: %s' % (s, w, t[:160])) for m in ms); say('SLICE', s, len(ms), 'modules:', w, t[:200])
+            if WH: full.update((m, (w, 'in full: ' + said(t), R)) for m in ms)
     # slices that were too large: once more, large definitions of other modules by their type only
     if big:
         tag = 'p%05d_types' % i; out, fine = run(i, tag, big, ['--cut', '--thin=2000'], MOST)
@@ -168,8 +171,10 @@ def one(i):
             if w == 'ok': put(ms, R, 'types', s); heads('%s/%s' % (W, tag), s)
             else: alone += ms; first.update((m, '%s, by types, %s: %s' % (s, w, t[:160])) for m in ms); say('SLICE', s, len(ms), 'modules, by types:', w, t[:200])
     # one by one: the same form, whole, thin
-    last = {m: ('NOT WRITTEN', '', {}) for m in alone}
+    last = {m: full.get(m, ('NOT WRITTEN', '', {})) for m in alone}
     for k, (way, more) in enumerate((('thin', ['--thin=2000']),) if WH else (('alone', ['--cut']), ('whole', []), ('thin', ['--cut', '--thin=2000']))):
+        if way == 'thin':          # refused, or resting on a further axiom, with every definition in full: that is the last word
+            for m in [m for m in alone if last[m][0] in ('REFUSED', 'AXIOM')]: alone.remove(m); put([m], last[m][2], last[m][0], last[m][1]); say(last[m][0], m, last[m][1][:300])
         if not alone: break
         left = []; tag = 'p%05d_%s' % (i, way)
         with HEAVY: out, fine = run(i, tag, [('m%06d' % j, [m]) for j, m in enumerate(alone)], more, MOST)
@@ -181,7 +186,10 @@ def one(i):
                 if way != 'whole': heads('%s/%s' % (W, tag), s)
             else:
                 left += ms
-                if RANK.index(w) >= RANK.index(last[m][0]): last[m] = (w, (last[m][1] + ' | ' if last[m][1] else '') + way + ': ' + t[:160], R or last[m][2])
+                if way == 'thin' and w == 'REFUSED':          # says nothing about the module; was its first slice, with other modules in it, refused with every definition in full, that refusal stands
+                    hard = ' REFUSED: ' in first[m] and ', by types,' not in first[m]
+                    last[m] = ('REFUSED', 'its slice ' + first[m] + '; ' + last[m][1], R or last[m][2]) if hard else ('NO ANSWER', (last[m][1] + '; ' if last[m][1] else '') + 'the shortened form was rejected, which says nothing about the module', R or last[m][2])
+                elif RANK.index(w) >= RANK.index(last[m][0]): last[m] = (w, (last[m][1] + ' | ' if last[m][1] else '') + way + ': ' + said(t), R or last[m][2])
         alone = left
     for m in alone: put([m], last[m][2], last[m][0], last[m][1]); say(last[m][0], m, last[m][1][:300])
     if (i + 1) % 10 == 0: say('part', i + 1, 'of', len(parts))

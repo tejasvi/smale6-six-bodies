@@ -6,7 +6,7 @@
 # 1. every direct import of TEXT that does not lie below LIGHT is taken with all its constants, only its import list is cut to LIGHT (cut_import_lists.lean compares every constant and every stored axiom list)
 # 2. everything at or below LIGHT is linked into one folder; the cut copies come beside it
 # 3. Lean compiles TEXT over this folder: its kernel takes every theorem of TEXT. OUT/<module as path>.olean; the messages of Lean stand in OUT/lean.log
-# The compiled file is the same, byte for byte, as over the whole files: it stores the names of its imports, not their contents.
+# The compiled file is the same, byte for byte, as over the whole files (it stores the names of its imports, not their contents), unless Lean gives a warning: that is stored with the path of the text.
 # What this does NOT ask: whether the imported theorems are right. That is the matter of their own files.
 main(){ set -uo pipefail; T=$1 M=$2 LL=$3 F=$4 O=$5; H=$(cd "$(dirname "$0")" && pwd); [ -e "$O" ] && { echo "STOP $O is there"; exit 2; }; mkdir -p "$O/cut" "$O/first"; F=$(echo "$F" | tr ':' '\n' | while read -r d; do (cd "$d" && pwd); done | paste -sd:); O=$(cd "$O" && pwd)
 lean --run "$H/below.lean" "$LL" "$F" "$O/tree" ${MOST:-400000} | tail -n 1 | grep BELOW_DONE || { echo "STOP what lies below LIGHT"; exit 3; }

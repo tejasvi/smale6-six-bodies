@@ -74,11 +74,20 @@ Lean or Mathlib, and that no chain of imports closes.
   test. In the last 28.5 million, among them all that had not been compared before, 167 wrong sources were found and
   replaced; 816 differ from the compiled file only in a comment and 87 only in an import line that is not used. The
   test does not compile a source. So sources were also compiled again with Lean and compared with the files of the
-  proof constant by constant: 327,198 of the 357,895 texts in the packs of the library gave the same constants again,
-  71 did not (`rebuild/checks/library-through-lean` says for each of these why; where the text was wrong, the right
-  one has taken its place). 28,425 texts outside of the library, 4,545 of them as the programs of this release write
-  them, gave the same constants too; they come from every folder that gives texts but one, whose files stand only
-  inside of the assembled files; its texts were accepted by Lean. In this way 1,111 more wrong copies, in four
+  proof, constant by constant; `rebuild/checks/library-through-lean` says what this comparison looks at and what it
+  does not. By it 327,198 of the 357,895 texts in the packs of the library gave the same constants again, 71 did not
+  (that folder says for each of these why; where the text was wrong, the right one has taken its place). 28,653 texts
+  outside of the library, 4,547 of them as the programs of this release write them, gave the same constants too. They
+  come from at least 826 of the 873 folders of [`rebuild/families`](rebuild/families), among them 594 of the 596 whose
+  program writes the texts. Some 370 more were tried at first without such an answer, most of them because a program
+  that they start, memory or time was missing. The 64 among them whose answer had been a refusal or another content
+  were compiled once more as this release has them, and none was refused. 56 gave the same content and three the same
+  statements: `WQS.C4LowV1` and `CPZS.CPLQ00000` with another proof of one theorem each, and `C46G.C49V1`, which gives
+  the content of the proof when it is compiled under the module name `C49V1`. The files that import these three use
+  nothing in which they differ. The other five belong to cell 40, where Lean starts a search while it compiles the
+  text. In three of them the search found another cover, and the theorem that the next file uses says the same; in
+  `HGM40Q.x1_00275` it left a part open, so that the text gave no theorem; and one was not through after more than an
+  hour. By compiling texts again 1,111 more wrong copies, in four
   families, were found and replaced. 144.8 of the 152.4 million names belong to a family of which at least one text
   was compiled again (a family here means all names that are the same once each number is replaced by one sign and the
   end of the name is left out). A few wrong copies may still remain among the sources; the compiled files do not

@@ -30,10 +30,11 @@ digits there, as their pages say; Lean accepted 255 such files that were tried a
 (`FWSG.L..`) of `cells-of-the-mass-ratios`, nine of ten. 23 folders need AVX-512 for some of their files. In 16
 folders some of the drawn files did not come, because their time was up or a table was missing there, and all that
 came had the published bytes; in the last two a file came out otherwise for a reason other than the processor. On an
-Intel processor with AVX-512 we tried 496 of the folders, some 3,700 files drawn at random: 490 folders gave the
-published bytes for every file, and in six some files come out with other last digits, as their pages say. The files
-of one piece compare numbers with each other, so write a piece whole on one machine, or take all its files from the
-packs if they lie there. What Lean checks does not depend on the processor.
+Intel processor with AVX-512 we tried 496 of the folders, some 3,800 files drawn at random: 487 folders gave the
+published bytes for every file, and in eight some files come out with other last digits, as their pages say. In the
+last one, `tiles-by-following-the-roots`, one of three files was not through after two and a half hours. The files of
+one piece compare numbers with each other, so write a piece whole on one machine, or take all its files from the packs
+if they lie there. What Lean checks does not depend on the processor.
 
 You need Lean 4.35.0 with Mathlib (`lake exe cache get` in [`statement`](../statement) fetches both), Python 3.11 or
 later (where the page of a folder names an older version, take its newest patch release, 3.10.7, 3.9.14 or later), a

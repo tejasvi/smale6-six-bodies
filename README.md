@@ -4,8 +4,8 @@ Lean 4 files for the paper "Finiteness of central configurations of six bodies i
 by Tejasvi Singh Tomar (ORCID [0000-0003-4668-3639](https://orcid.org/0000-0003-4668-3639)).
 
 * Paper: <https://doi.org/10.5281/zenodo.25666398>
-* Software and data: <https://doi.org/10.5281/zenodo.25666396> (this repository as one archive, and the lists of all
-  files of the proof)
+* Software and data: <https://doi.org/10.5281/zenodo.25707532> (version 1.1: this repository as one archive, and the
+  lists of all files of the proof; version 1: <https://doi.org/10.5281/zenodo.25666396>)
 
 **Status.** Preprint, December 28, 2026. The proof is formalized in Lean and was checked by computer, as described
 [below](#how-the-proof-was-checked). Please report errors in the
@@ -154,7 +154,7 @@ anything. On the day of the release every pack of Lean texts and every large tab
 [`short-files-v1`](https://github.com/tejasvi/smale6-six-bodies/releases/tag/short-files-v1) and
 [`tables-v1`](https://github.com/tejasvi/smale6-six-bodies/releases/tag/tables-v1) of this repository. Zenodo holds
 the paper (https://doi.org/10.5281/zenodo.25666398), this archive with the lists of all files
-(https://doi.org/10.5281/zenodo.25666396), and in a further record (https://doi.org/10.5281/zenodo.25680065) the
+(https://doi.org/10.5281/zenodo.25707532), and in a further record (https://doi.org/10.5281/zenodo.25680065) the
 library of Lean texts with the lists for comparing. In a random sample of 2,000 files half had at most 263 files below
 them, and all but two fewer than 20,000. To compile all files would take about 7.8 million vCPU-hours, estimated from
 1,000 files drawn at random (standard error 12 percent). For 961 of these files the check by the kernel was also timed
@@ -217,6 +217,76 @@ every file.
 
 Lean 4.35.0 (commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc) and Mathlib at commit
 56a005855ea17e0b0958f73ec801ae140b0a1679.
+
+## Corrections
+
+**Version 1.1 (December 28, 2026).** No statement, no proof, no Lean text, no table, no pack and no sum of a compiled
+file has changed against version 1. Corrected were scripts with which files are made again or checked, and sentences
+that said too much:
+
+One line of the script [`rebuild/assembled/make.sh`](rebuild/assembled/make.sh), which puts an assembled file together
+from its compiled parts, was wrong in version 1. The script looked for the name of the file anywhere in its table. For
+941 of the 16,410 assembled files the name also stands in an earlier line of the table, the line of another file, as
+the last of its imports, and the script took that line. The file that it wrote held the right declarations, but it had
+the stored name and the imports of the other file, and so it did not have the published sum. The script now takes the
+line that begins with the name. The 941 names, which all begin with `X12HR`, are in
+[`names_corrected_in_v1.1.txt`](rebuild/assembled/names_corrected_in_v1.1.txt) beside the script. With the corrected
+script all 941 files and 300 files drawn at random from the 16,410 were put together again from their compiled parts;
+all of them have the published sum. If you use version 1, replace this script. Files of this list that you made with
+version 1 have to be made again, in a new folder `OUT` or after you have taken their lines out of `OUT/RESULT.tsv`,
+because `rebuild.py build` does not make a file again that it has already counted as accepted.
+
+A second script, `rebuild/checks/whole-environment-load/program/table.sh`, writes the list of compiled files that one
+of the checks reads. When a folder named to it was missing, it left out this folder and all folders after it, and
+still ended with exit code 0. The check then fails, because files have no line in the list, so no wrong file could
+pass. The script now stops with an error.
+
+The program `slices_through_nanoda.py` in `rebuild/checks/slices-for-nanoda` wrote `REFUSED` for a module whose slice
+had no answer in the time that it was given, when a shortened form of the slice was rejected; that says nothing about
+the module. It now writes `NO ANSWER`, and so it does for a slice beyond a limit of nanoda itself. It also no longer
+asks a module that nanoda refused with every definition in full once more in the shortened form, whose yes version 1
+wrote as `thin`; in the runs for the paper that did not happen.
+
+The page `rebuild/checks/last-theorem-tools/CHECK.md` said that a text compiled with `compile_light.sh` always gives
+the same bytes as over all files below it. That holds only when Lean gives no warning, because Lean stores a warning
+together with the path of the text. The closing text has two such warnings, so a file that you compile yourself under
+another path has another sum than the published one. The pages now say so.
+
+`VERIFICATION.md` said that the texts outside of the library that were compiled again "come from every folder that
+gives texts but one". They come from at least 826 of the 873 folders, and their number is now 28,653. The page of
+`rebuild/checks/library-through-lean` said that these texts and those of the library were compared "term by term". The
+program looks at a little less; the page now says at what.
+
+The first version of the paper says of the texts (page 50) that, but for comments and the paths of data files, they
+are as they were. We know of one text of which this is not true: the compiled file of `CPZS.CPLQ00000` was made from
+another version of it. In the published text the proof of one theorem, `CPZS.CPLQ00000.R001.side`, has other numbers.
+Lean accepts this text, and it gives the same statements.
+
+The first version of the paper says of the texts of files that belong to no family (page 51): "For 327,198 of them
+every definition, statement and proof is the same as ours." This sentence rests on the same comparison and has to be
+read in this way. As a test 3,000 of the 327,198 were drawn at random, compiled again and compared by the sum CONTENT
+of the release, which counts every constant with its statement and its definition or proof, down to bound variables,
+universe levels and binders, and reads helpers that Lean numbers itself, and names of the same form, by their content.
+2,998 of them had the same sum, none had another one, and two were not compiled again to the end.
+
+`rebuild/README.md` said that on an Intel processor with AVX-512 490 of the 496 folders that we tried gave the
+published bytes for every file, and six gave some files with other last digits. Files of 32 of these folders were not
+through at that time. With more time it is 487 folders, and eight with other last digits. In one a file was not
+through.
+
+The script `rebuild/families/cell-40-boxes-and-planners/program/put_planners.sh`, which builds the search programs
+that Lean starts while it compiles the texts of that folder, did not take the relative path that `rebuild.py` printed,
+and did not say that some of its sources have to be fetched first. It now makes the path full, names the command that
+brings them, and copies anew a work folder that an earlier call left incomplete. The line that `rebuild.py` prints now
+has full paths and, where tables of that folder are missing, begins with that command.
+
+Some smaller sentences were corrected as well: `CHECK.md` counts seven programs, not six, and gives the time of Lean
+apart from that of the links before it; `rebuild/assembled/README.md` says which imports `check.lean` compares; the
+line that `rebuild.py` prints for texts that cannot be made on the reader's machine names AVX2, a compiler or a
+package, and other last digits as reasons too, not AVX-512 alone; `VERIFICATION.md` gives 4,547 in place of 4,545.
+
+The files of the published list were not made with `make.sh`. The help text of `rebuild.py` now gives the right size
+of the lists, 19 GB in place of 16.
 
 ## Citation
 

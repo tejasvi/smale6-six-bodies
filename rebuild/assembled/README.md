@@ -24,7 +24,7 @@ An assembled file holds every declaration of its parts, unchanged and under its 
 * `program/assemble.lean` reads the parts in the order of the list and writes one compiled file. The order matters for the sum, not for the content. A theorem that several parts hold under the same name with the same
   statement is written once (Lean writes the equation lemmas of a definition into each file that needs them). Anything else that stands in two parts stops the program. The lists of the axioms used, which Lean stores
   beside the theorems, are kept, so that `#print axioms` reads them as before.
-* `program/check.lean` compares such a file with its parts: every declaration with name, statement, value or proof, term by term; no declaration more, none less; every import accounted for.
+* `program/check.lean` compares such a file with its parts: every declaration with name, statement, value or proof, term by term; no declaration more, none less; every import of a part accounted for. It does not compare the name under which the file is stored, nor imports beyond those of the parts: the sum shows them.
 
 Neither of them asks the kernel. Whether an assembled file is right is decided by the kernel when it reads that file.
 
@@ -55,3 +55,4 @@ which took some two times its size. No large file was made again with this progr
   15,591 parts of eleven assembled files and 12,930 other texts. All 15,591 are the texts that were compiled, byte for byte; of the others 12,655 are, and 275 have the changed comment that the list of the texts gives for them.
 * Five of these files were also made from Lean texts alone, 344 texts and the 58 files below them: Lean compiled the texts, `make.sh` put the files together, and all five have the published sum. The five were chosen, not drawn by lot; four of them have a single part, one has 107.
 * `planted/test.sh`: nine questions with known answers, among them five that must be refused or must give another result.
+* Version 1 of `make.sh` took the line of another file for the 941 files in `names_corrected_in_v1.1.txt`; see "Corrections" in the README of the repository. The look-up of the corrected script was asked for all 16,410 names, and each gets its own line in both tables. With it all 941 files and 300 files drawn at random from the 16,410 were put together again from their compiled parts: `check.lean` says `SAME` for each, and each has the published sum.

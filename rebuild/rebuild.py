@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """rebuild.py: makes files of the proof again, together with everything below them, and compares them with ours.
 
-  python3 rebuild.py fetch lists --lists LISTS            bring the lists of the whole proof into the folder LISTS (some 16 GB); you can also download them by hand
+  python3 rebuild.py fetch lists --lists LISTS            bring the lists of the whole proof into the folder LISTS (some 19 GB); you can also download them by hand
   python3 rebuild.py plan  OUT NAME [NAME ..] | @FILE    which files are needed, in which order, and where the text of each one comes from; texts that a program reads and that do not lie
                                                           below its file are added (INPUTS.tsv of its folder, fifth field): they are written and not compiled
   python3 rebuild.py fetch OUT                            bring the packs of texts and the large tables that the plan needs; `fetch families/NAME` brings the tables of one folder
@@ -165,9 +165,9 @@ def beside(a, m, R):
     return E + R
 def guides(a): return sorted(os.path.relpath(p, a.root).rsplit('/', 3)[0] for p in glob.glob(os.path.join(a.root, 'families', '*', 'program', 'starters', 'STARTERS.tsv')))      # folders whose texts start a search program while Lean compiles them; it is no part of a proof, Lean checks what it answers
 def planners(a):
-    """how the reader gets these programs: the line to type, when their folder has the script for it"""
-    d = guides(a)[0]; p = os.path.join(a.root, d, 'program', 'put_planners.sh')
-    return (f'`MATHLIB_PACKAGES={a.lake or "DIR"}/.lake/packages bash {p} {a.out}/lib {max(8, a.jobs)}` builds them and lays them into {a.out}/lib' if os.path.exists(p) else f'they are to be built and laid into {a.out}/lib') + f' ({d}/README.md)'
+    """how the reader gets these programs: the line to type, when their folder has the script for it; with full paths, because the script changes its folder, and first the fetch of the tables of that folder that are not here yet"""
+    d = guides(a)[0]; p = os.path.abspath(os.path.join(a.root, d, 'program', 'put_planners.sh')); o = os.path.abspath(a.out) + '/lib'; z = lacking(a, d) if os.path.exists(p) else []
+    return (f'`python3 rebuild.py fetch {d}` brings the tables of that folder that are not here yet ({len(z):,}), and then ' if z else '') + (f'`MATHLIB_PACKAGES={os.path.abspath(a.lake) if a.lake else "DIR"}/.lake/packages bash {p} {o} {max(8, a.jobs)}` builds the programs and lays them into {o}' if os.path.exists(p) else f'they are to be built and laid into {o}') + f' ({d}/README.md)'
 def plan(a):
     names = []
     for n in a.names: names += [x.split('\t')[0].strip() for x in open(n[1:], encoding='utf-8') if x.strip()] if n.startswith('@') else [n]
@@ -569,7 +569,7 @@ def texts(a):
     if c:
         diff = [n for n, x in no.items() if x == 'other']; open(a.out + '/TEXTS_WITH_ANOTHER_SUM.txt', 'w').write(''.join(n + '\n' for n in diff))
         print(f'texts with the published sum {count["right"]:,}, with another one {len(diff):,}' + (f', for instance {diff[:3]}' if diff else '') + (f', without a published sum {count["unknown"]:,}' if count['unknown'] else ''))
-    if three: print(f'{len(three):>10,} texts can not be made on this processor, as their programs say (AVX-512 is missing), for instance {sorted(three)[:2]}')
+    if three: print(f'{len(three):>10,} texts can not be made here, as their programs say (code 3: AVX-512, AVX2, a compiler or a package that they need is missing, or other last digits come out), for instance {sorted(three)[:2]}')
     help_ = [n for n in no if n not in taken]; k = in_packs(a, help_)
     if k: print(f'{k:>10,} of the texts that are missing or have another sum lie in the packs too: `python3 rebuild.py plan {a.out} --packs`, then `fetch {a.out}` and `texts {a.out}` take them from there')
     no = [n for n, x in no.items() if x == 'missing']; print(f'texts there {len(R) - len(no):,} of {len(R):,}' + (f'; missing for instance {no[:3]}' if no else ''))

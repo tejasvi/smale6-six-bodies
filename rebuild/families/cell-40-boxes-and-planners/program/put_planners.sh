@@ -10,7 +10,9 @@ set -u; export LC_ALL=C; [ $# -ge 2 ] && [ -d "$1" ] || { sed -n '2,8p' "$0"; ex
 H=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd); L=$(cd "$1" && pwd); N=$2; W=${3:-$L.planners}; stop() { echo "put_planners.sh: STOP: $*" >&2; exit 1; }
 case "$L$W" in *[[:space:]]*) stop "a path with a space: $L, $W (the script that builds the planners can not read it)";; esac
 export LEAN_HOME=${LEAN_HOME:-$(lean --print-prefix)} LIBRARY=$L; [ -x "$LEAN_HOME/bin/leanc" ] || stop "no Lean in LEAN_HOME ($LEAN_HOME)"; [ -d "${MATHLIB_PACKAGES:-}" ] || stop "MATHLIB_PACKAGES has to name the folder .lake/packages of the compiled Mathlib"
-mkdir -p "$W" && W=$(cd "$W" && pwd) || exit 1; [ -e "$W/build_planners.sh" ] || cp -r "$H/planners/." "$W/" || stop "no copy of the sources in $W"
+MATHLIB_PACKAGES=$(cd "$MATHLIB_PACKAGES" && pwd) || exit 1; export MATHLIB_PACKAGES       # a full path: the building goes on in another folder
+while IFS=$'\t' read -r x _; do [ -s "$H/../$x" ] || stop "$x is not here. Some of the sources lie outside of this folder: \`python3 rebuild.py fetch families/$(basename "${H%/program}")\`, called in the folder rebuild, brings them"; done < <(grep '^program/' "$H/../DATA.tsv")
+mkdir -p "$W" && W=$(cd "$W" && pwd) || exit 1; [ -s "$W/build_planners.sh" ] && [ -s "$W/fast/chains.inc" ] || cp -r "$H/planners/." "$W/" || stop "no copy of the sources in $W"
 mapfile -t ALL < <(awk -F'\t' '!/^#/ && NF {print $1}' "$H/planners/KEPT.tsv"); lack() { for x in "${ALL[@]}"; do [ -x "$W/bin/$x" ] || echo "$x"; done; }
 if [ -n "$(lack)" ]; then
   echo "building ${#ALL[@]} planners in $W with $N processes, the log is $W/build.log"; bash "$W/build_planners.sh" "$W" "$N" fast lib comp link > "$W/build.log" 2>&1 || { grep -h STOP "$W/build.log" >&2; stop "the building ended early, see $W/build.log"; }

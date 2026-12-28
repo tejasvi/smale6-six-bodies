@@ -25,3 +25,7 @@ all files are needed.
 
 SHA-256 of the compiled file of the module `N6Final.MainAllMassesW4`:
 `fa30f187274df4b19b6028d1bea9b955c703d3d17fcc2dd057bfe14cf5ebd44c`.
+Lean gives two warnings for this text (a variable that is not used) and stores them together with the path of the
+text. A file that you compile under another path therefore has another sum, and so does this copy, whose comments were
+written for the release; `same_statement.lean` in `rebuild/checks/last-theorem-tools/program` says whether its
+contents are the same.
