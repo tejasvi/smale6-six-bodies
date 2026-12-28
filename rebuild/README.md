@@ -65,6 +65,15 @@ uses neither `sorry` nor an axiom of its own nor a calculation by compiled code 
 texts pass; `rebuild.py` looks for them in every file that is not ours to the last constant. The comparison only says
 whether it is the file that we checked.
 
+Lean can also take a file without its theorem. Some commands start a search program while Lean compiles the file, and
+where the search leaves a part open, they only write `PART .. OPEN` and leave its theorem out. Where the comparison
+alone would say `ACCEPTED` and the file lacks a theorem of that name that our file has, `rebuild.py` says `NO THEOREM`:
+the file is not counted as accepted, the next call of `build` asks it again, and a file above it that Lean then refuses
+is `LEFT OUT`. Where a search program has several forms and `program/starters/FORMS_BY_FILE.tsv.zst` of its folder
+names the one with which our file was made, `build` gives Lean that form, and if the file comes out without its
+theorem, once more the starter under its own name; the page of
+[`cell-40-boxes-and-planners`](families/cell-40-boxes-and-planners) says how the forms are laid.
+
 `fetch` takes files that are too large for this repository from the releases
 [`texts-v1`](https://github.com/tejasvi/smale6-six-bodies/releases/tag/texts-v1),
 [`texts-v2`](https://github.com/tejasvi/smale6-six-bodies/releases/tag/texts-v2),
@@ -125,7 +134,8 @@ constant with the original.
   the list `files.*.tsv.zst` is that of the layout in which we keep a file; [`checks/stored-form`](checks/stored-form)
   brings a compiled file into this layout. `rebuild.py` says for each file how far it agrees with ours: `FILE` (the
   same bytes as Lean wrote for us), `STORED` (the same bytes in the layout in which we keep it), `CONTENT` (every
-  definition, statement and proof is the same) or `STATEMENTS` (every definition and statement is the same).
+  definition, statement and proof is the same) or `STATEMENTS` (the same theorems and axioms as ours, with the same
+  definitions where a statement of the file names them; its proofs and its other definitions can differ).
 * **Options.** Some files were compiled with options that do not stand in their texts. `MAP.tsv` gives them. With
   other options the definitions and statements of a text are the same, but some bytes can differ, and so can the
   numbers in the names of helpers that Lean makes (`f.match_3`). A few files name such helpers of files below them;
@@ -133,7 +143,8 @@ constant with the original.
   `MAP.tsv` are the ones with which everything fits together. `module=NAME` means that the file was compiled under
   another module name. Some files of the oldest part of the library were compiled under a longer module name that is
   not given here; Lean builds its first word into the names of a few instances, so these files, and files that name
-  such an instance, come out as `STATEMENTS` or are only accepted.
+  such an instance, come out as `STATEMENTS` or are only accepted. So do a few newer files, of cell 40 for instance, in
+  which only the height of some definitions is one more than in ours.
 * **Four empty files.** 202,713 texts of the packages `NPKHL`, `NPKH2` and `NPKHR`, most of them `NPKHL.cfr1.*`, make
   helper constants whose names hold a hash over all fast forms registered in the modules below. To get exactly the
   constants of the proof, compile the texts of these three packages with four modules below that they do not use as
@@ -145,10 +156,10 @@ constant with the original.
   `K40C6.mm8_255_57_99_s4`, start a planner of cell 40 while Lean reads them, and stop with a message when it is not
   there. The folder [`cell-40-boxes-and-planners`](families/cell-40-boxes-and-planners) builds it and says where to
   put it.
-* **Warnings.** Where Lean gives a warning, it stores it in the compiled file, together with the place of the text on
-  the disk. Such a file never has our sum, and `rebuild.py` says `CONTENT`.
+* **Warnings.** A warning of one of Lean's linters is stored in the compiled file, together with the path under which
+  Lean was given the text. Such a file hardly ever has our sum, and `rebuild.py` says `CONTENT`.
   [`checks/stored-warnings`](checks/stored-warnings) names the lines of the map where this was seen: 275 lines, in
-  which 7.3 million files stand. It is a lower bound.
+  which 7.3 million files stand. It is a lower bound. A notice that a name is deprecated is not stored.
 * **Comments.** In the released texts, comments that spoke of our machines or of the course of the work were taken out
   or shortened; the number of lines is the same, and the code was not touched, except that in a small part of the
   texts the path of a data file that Lean reads is another one, with the same numbers in the file. Lean drops a plain
@@ -213,14 +224,14 @@ puts the file together.
 
 | folder | question |
 |---|---|
-| [`checks/content-sums`](checks/content-sums) | two sums of a compiled file: over the content of all its constants, and over their names and statements |
+| [`checks/content-sums`](checks/content-sums) | two sums of a compiled file: over the content of all its constants, and over the names and statements of its theorems |
 | [`checks/homes-circles-axioms`](checks/homes-circles-axioms) | does every constant that a file uses stand in it or below it; does any file stand below itself; which axioms are declared or used |
 | [`checks/kernel-over-compiled-files`](checks/kernel-over-compiled-files) | lets the kernel of Lean go over compiled files, with or without the closed calculations |
 | [`checks/last-theorem-tools`](checks/last-theorem-tools) | finds what lies below a file, and writes copies of files in which only the list of imports is shortened |
 | [`checks/library-through-lean`](checks/library-through-lean) | what Lean answered when the texts of the library were compiled again as they are released, one line for each text |
 | [`checks/slices-for-nanoda`](checks/slices-for-nanoda) | writes the declarations of a compiled file in the form that nanoda reads |
 | [`checks/stored-form`](checks/stored-form) | brings a compiled file into the layout in which we keep it, so that its sum can be compared |
-| [`checks/stored-warnings`](checks/stored-warnings) | which lines of the map have files in which Lean stored a warning, so that their bytes differ from ours |
+| [`checks/stored-warnings`](checks/stored-warnings) | which lines of the map have files in which Lean stored a warning, so that their bytes nearly always differ from ours |
 | [`checks/whole-environment-load`](checks/whole-environment-load) | loads a file with everything below it into one environment and gives every constant of it, and of further files that are named, to the kernel of Lean |
 
 ## Licences

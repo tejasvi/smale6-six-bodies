@@ -18,13 +18,21 @@ such texts pass; `build` looks for them in every file that is not ours to the la
   FILE         the file has the sum that it had when Lean wrote it for us
   STORED       after storing it with the program in checks/stored-form it has the published sum of the file that we keep
   CONTENT      all constants have the same names, statements and values (sums of the content; a file with a stored warning or a changed comment can only come this far)
-  STATEMENTS   all constants have the same names and statements (files whose numbers were searched anew)
+  STATEMENTS   it states the same theorems and axioms as ours, with the same definitions where a statement of the file names them; its proofs and its other definitions can differ (files
+               whose numbers were searched anew)
   ACCEPTED     Lean accepts it; it differs in more, or there is nothing to compare it with
                (a file with one of the last two words is also asked for `sorry`, for axioms of its own and for calculations by compiled code, which Lean lets pass: with any of them it is FAILED)
+  NO THEOREM   it would be ACCEPTED, but a search that Lean started while it compiled the file left a part open (`PART .. OPEN` in what Lean wrote), the file has no theorem of that name, and
+               ours has (OPEN_IN_OURS, below); a file above it that Lean then refuses is LEFT OUT. A file compiled with the form of FORMS_BY_FILE is compiled once more with the starter
+               under its own name before it is called so, and the next call of `build` asks it again
   FAILED       Lean does not accept it
   STOPPED      Lean did not come to the end, and nothing is said about the file: the time limit (--minutes), too little memory, a full disk; the remark says which. Call `build` again, with fewer
                --jobs or on a machine with more memory: what is there stays, only the rest is tried again
   LEFT OUT     something below it is missing
+Search programs: some texts start a program while Lean compiles them (folders with program/starters/STARTERS.tsv). Where program/starters/FORMS_BY_FILE.tsv.zst of such a folder names the form
+with which our file was made (file, variable, starter, form), `build` sets that variable of the environment, which the command reads before it looks beside itself, to the form, if it lies
+there as PACKAGE/NAME.FORM.sh (put_planners.sh lays it so); otherwise the command takes the starter under its own name. program/starters/OPEN_IN_OURS.tsv.zst of the folder (file, theorem)
+names the parts that our own files lack as well. Where a part was left open, Lean's words stay beside the compiled file as NAME.olean.txt.
 OUT/RESULT.tsv: name, word, seconds, processor seconds, largest memory in MB, remark ("with large limits": with its usual options Lean stopped at a limit of its own, stack, depth of
 recursion or heartbeats, and took the file when it was called once more with large ones; a limit is no part of a proof)."""
 import argparse, collections, concurrent.futures, glob, hashlib, http.client, itertools, lzma, os, queue, random, re, shutil, subprocess, sys, tarfile, tempfile, threading, time, urllib.error, urllib.request
@@ -168,6 +176,24 @@ def planners(a):
     """how the reader gets these programs: the line to type, when their folder has the script for it; with full paths, because the script changes its folder, and first the fetch of the tables of that folder that are not here yet"""
     d = guides(a)[0]; p = os.path.abspath(os.path.join(a.root, d, 'program', 'put_planners.sh')); o = os.path.abspath(a.out) + '/lib'; z = lacking(a, d) if os.path.exists(p) else []
     return (f'`python3 rebuild.py fetch {d}` brings the tables of that folder that are not here yet ({len(z):,}), and then ' if z else '') + (f'`MATHLIB_PACKAGES={os.path.abspath(a.lake) if a.lake else "DIR"}/.lake/packages bash {p} {o} {max(8, a.jobs)}` builds the programs and lays them into {o}' if os.path.exists(p) else f'they are to be built and laid into {o}') + f' ({d}/README.md)'
+def forms(a, lib, N):
+    """program/starters/FORMS_BY_FILE.tsv.zst (or .tsv) of the folders whose texts start search programs: file TAB variable TAB starter TAB form, the form with which our file was made, where it
+    is known, and the variable of the environment that the command of that starter reads before it looks beside itself. For the files of N: variable -> LIB/STARTER.FORM.sh; and how many lines
+    were passed over (a variable that is not K40CHART.., a starter or a form with other signs); and OPEN_IN_OURS.tsv.zst (or .tsv) of the same folders, file TAB theorem: the parts whose
+    theorem our own compiled file lacks as well (the command writes PART <theorem> OPEN for them too)"""
+    z = collections.defaultdict(dict); odd = 0; lack = collections.defaultdict(set)
+    lines = lambda p: (l.rstrip('\n').split('\t') for l in (zcat(p) if p.endswith('.zst') else open(p, encoding='utf-8')) if l.strip() and l[0] != '#') if os.path.exists(p) else ()
+    for d in guides(a):
+        q = os.path.join(a.root, d, 'program', 'starters', 'OPEN_IN_OURS.tsv.zst'); q = q if os.path.exists(q) else q[:-4]
+        for r in lines(q):
+            if len(r) != 2: odd += 1
+            elif r[0] in N: lack[r[0]].add(r[1])
+        p = os.path.join(a.root, d, 'program', 'starters', 'FORMS_BY_FILE.tsv.zst'); p = p if os.path.exists(p) else p[:-4]
+        if os.path.exists(p) and not os.path.exists(q): print(f'remark: {d}/program/starters/OPEN_IN_OURS.tsv.zst is not there; without it a file that lacks only a part that our own file lacks too is called NO THEOREM')
+        for r in lines(p):
+            if len(r) != 4 or not (re.fullmatch(r'K40CHART[A-Z0-9]*', r[1]) and re.fullmatch(r'[\w.-]+/[\w.-]+', r[2]) and re.fullmatch(r'[\w.-]+', r[3])): odd += 1
+            elif r[0] in N: z[r[0]][r[1]] = os.path.join(lib, r[2] + '.' + r[3] + '.sh')
+    return z, odd, lack
 def plan(a):
     names = []
     for n in a.names: names += [x.split('\t')[0].strip() for x in open(n[1:], encoding='utf-8') if x.strip()] if n.startswith('@') else [n]
@@ -591,21 +617,25 @@ def code(s):
     return ''.join(z)
 OWN = r'''import Lean
 open Lean
-/-- what a compiled file declares or names that no file of the proof does: an axiom of its own, `sorry`, a calculation that only compiled code has done; one line for each, then END -/
-def main (files : List String) : IO Unit := do
-  for f in files do
-    let parts : Array System.FilePath := #[f, f ++ ".server", f ++ ".private"]      -- a file with the line `module` keeps its proofs in a part of its own
-    let there ← parts.allM (fun p => p.pathExists)
-    let all ← if there then readModuleDataParts parts else (fun x => #[x]) <$> readModuleData f
-    let some (d, _) := all.back? | throw (IO.userError "no data")
-    let mut seen : NameSet := {}
-    for c in d.constants do
-      if let .axiomInfo v := c then IO.println s!"it declares the axiom {v.name}"
-      let used := c.getUsedConstantsAsSet
-      for x in [`sorryAx, `Lean.ofReduceBool, `Lean.ofReduceNat, `Lean.trustCompiler] do
-        if !seen.contains x && used.contains x then seen := seen.insert x; IO.println s!"{c.name} uses {x}"
+/-- what a compiled file declares or names that no file of the proof does: an axiom of its own, `sorry`, a calculation that only compiled code has done; one line for each, then END.
+  The words after the file are theorems that a search left open while Lean compiled it (PART .. OPEN): a line `- no theorem NAME` for each one that the file does not declare -/
+def main (args : List String) : IO Unit := do
+  let some f := args.head? | throw (IO.userError "no file")
+  let parts : Array System.FilePath := #[f, f ++ ".server", f ++ ".private"]      -- a file with the line `module` keeps its proofs in a part of its own
+  let there ← parts.allM (fun p => p.pathExists)
+  let all ← if there then readModuleDataParts parts else (fun x => #[x]) <$> readModuleData f
+  let some (d, _) := all.back? | throw (IO.userError "no data")
+  let mut seen : NameSet := {}
+  for c in d.constants do
+    if let .axiomInfo v := c then IO.println s!"it declares the axiom {v.name}"
+    let used := c.getUsedConstantsAsSet
+    for x in [`sorryAx, `Lean.ofReduceBool, `Lean.ofReduceNat, `Lean.trustCompiler] do
+      if !seen.contains x && used.contains x then seen := seen.insert x; IO.println s!"{c.name} uses {x}"
+  for x in args.drop 1 do
+    unless d.constants.any (·.name.toString == x) do IO.println s!"- no theorem {x}"
   IO.println "END"
 '''
+NONE = '- no theorem '; PART_OPEN = re.compile(r'(?m)(?:^|\binfo: )PART (\S+) OPEN[ \t\r]*$')      # what a command with chart_box in its name writes when its search leaves a part open
 def build(a):
     R = [r for r in rows(a) if r.get('use') != 'text only']; src, lib, alt = (os.path.abspath(a.out + '/' + x) for x in ('src', 'lib', 'alt')); os.makedirs(lib, exist_ok=True)
     if a.lean and a.lean_path: lean, lp = a.lean, a.lean_path
@@ -625,17 +655,25 @@ def build(a):
             if len(z) == 2: return 'CONTENT' if z[0].startswith(con) else 'STATEMENTS' if z[1].startswith(sta) else 'ACCEPTED'
         return 'ACCEPTED'
     own = os.path.abspath(a.out + '/own_axioms.lean'); open(own, 'w', encoding='utf-8').write(OWN)
-    def judge(n, o, want):
+    def judge(n, o, want, opened=(), how=''):
         """the word for a file that Lean has taken, and what speaks against it. Lean ends well on `sorry` (with a warning that a text can switch off), on an axiom that the text declares and on a calculation that only compiled code has done; a file that is not ours to the last constant is asked for these"""
         w = word(n, o, want)
         if w not in ('STATEMENTS', 'ACCEPTED'): return w, ''
-        x = subprocess.run([lean, '--run', own, o], capture_output=True, text=True, env=env); z = [y for y in x.stdout.split('\n') if y]
+        x = subprocess.run([lean, '--run', own, o] + (list(opened) if w == 'ACCEPTED' else []), capture_output=True, text=True, env=env); z = [y for y in x.stdout.split('\n') if y]
         if x.returncode or z[-1:] != ['END']: return 'STOPPED', 'the look for `sorry` and for axioms did not come to its end: ' + ' '.join((x.stdout + x.stderr).split())[-200:]
+        gone = [y[len(NONE):] for y in z if y.startswith(NONE)]; z = [y for y in z if not y.startswith(NONE)]      # parts left open that the file has no theorem for (a command can prove a part in another way after that line)
         text = open(src + '/' + path(n, '.lean'), encoding='utf-8', errors='replace').read(); text = code(text) + ' ' + by[n]['opt']      # the words in the code or in a string of the text, or in the options of the call
         z = z[:-1] + [f'its text or its options name {y}, {what}' for y, what in (('skipKernelTC', "the option that switches the kernel's check off"), ('WithoutChecking', 'which puts a constant past the kernel'), ('doCheck', 'with which a constant can be put past the kernel')) if y in text]
-        return ('FAILED', 'Lean took the file, but ' + '; '.join(z[:3])) if z else (w, '')
+        return ('FAILED', 'Lean took the file, but ' + '; '.join(z[:3])) if z else ('NO THEOREM', f'a search that Lean started for it left {len(gone)} part{"s" * (len(gone) > 1)} open, and the file has no theorem of that name, for instance {gone[0]}{how}') if gone else (w, '')
     env = dict(os.environ, LEAN_PATH=lib + ':' + lp, LEAN=os.path.abspath(lean) if os.path.sep in lean else lean); by = {r['name']: r for r in R}; res = {}
-    if os.path.exists(a.out + '/RESULT.tsv'): res = {r[0]: r[1] for r in tsv(a.out + '/RESULT.tsv') if r[1] in GOOD}
+    if os.path.exists(a.out + '/RESULT.tsv'): res = {n: w for n, w in {r[0]: r[1] for r in tsv(a.out + '/RESULT.tsv')}.items() if w in GOOD}      # the last word about a file counts
+    twice = {n for n, w in ({r[0]: r[1] for r in tsv(a.out + '/RESULT.tsv')} if os.path.exists(a.out + '/RESULT.tsv') else {}).items() if w == 'NO THEOREM'}; hollow = {}; form, odd, lack = forms(a, lib, set(by))      # twice: without the form of the table this time; hollow: file -> a file below it without its theorem
+    if odd: print(f'remark: {odd:,} lines of FORMS_BY_FILE or OPEN_IN_OURS are passed over (four fields: file, a variable K40CHART.., PACKAGE/NAME, the form; two: file, theorem)')
+    again = []; k = -1
+    while k != len(again):                                       # a file accepted above one that is made again now was held against its older form: it is asked again too. Once more until nothing is new: rows that `texts` puts in front of the plan stand before their imports
+        k = len(again)
+        for r in R:
+            if r['name'] in res and any(x in by and x not in res for x in r['imp'].split(',') if x): del res[r['name']]; again.append(r['name'])
     up = collections.defaultdict(list); wait = {}; high = {}
     for r in R:
         i = [x for x in r['imp'].split(',') if x]
@@ -644,6 +682,7 @@ def build(a):
         for x in i: up[x].append(r['name'])
     for r in reversed(R): high[r['name']] = 1 + max((high.get(x, 0) for x in up[r['name']]), default=0)      # length of the longest chain of files above it: long chains first
     q = queue.PriorityQueue(); lock = threading.Lock(); left = [len(wait)]; log = open(a.out + '/RESULT.tsv', 'a', encoding='utf-8'); t0 = time.time(); last = [t0]
+    log.writelines(f'{n}\tLEFT OUT\t0.0\t0.0\t0\ta file below it is made again\n' for n in again); log.flush()      # its old word ends here, also when this call does not come to its end
     def finish(n, w, wall=0.0, cpu=0.0, mem=0, why=''):
         with lock:
             stack = [(n, w, wall, cpu, mem, why)]
@@ -655,13 +694,17 @@ def build(a):
                     if x in res: continue
                     if w in ('FAILED', 'STOPPED', 'LEFT OUT'): stack.append((x, 'LEFT OUT', 0.0, 0.0, 0, 'a file below it is missing'))
                     else:
+                        if w == 'NO THEOREM' or n in hollow: hollow.setdefault(x, n if w == 'NO THEOREM' else hollow[n])      # Lean is asked about it all the same: it may not need that theorem
                         wait[x] -= 1
                         if not wait[x]: q.put((-high[x], x))
             log.flush()
             if time.time() - last[0] > 60 or not left[0]: last[0] = time.time(); print(f'{time.time() - t0:7.0f} s  ' + ', '.join(f'{k:,} {w}' for w, k in sorted(collections.Counter(res.values()).items())) + f', to do {left[0]:,}', flush=True)
             if not left[0]:
                 for _ in range(a.jobs): q.put((1, ''))
-    def one(n):
+    for r in R:                                                  # an import that is neither in the plan nor accepted would be waited for without an end
+        none = [x for x in r['imp'].split(',') if x and x not in by and x not in res]
+        if none and r['name'] not in res: finish(r['name'], 'LEFT OUT', why=f'it imports {none[0]}, which is not in the plan')
+    def one(n, first=None):
         r = by[n]; f = path(n, '.lean')
         if r['way'] == 'assembled':
             t = time.time(); x = subprocess.run(['bash', 'make.sh', n, lib, lib], cwd=os.path.join(a.root, r['folder']), env=env, capture_output=True, text=True); o = lib + '/' + path(n, '.olean')
@@ -671,22 +714,26 @@ def build(a):
         o = lib + '/' + path(n, '.olean'); os.makedirs(os.path.dirname(o), exist_ok=True); opt = options(r['opt']); cwd, g = src, f
         for x in [x for x in opt if x.startswith('module=')]:      # our file was compiled under another module name: the names of private helpers carry it
             opt.remove(x); g = path(x[7:], '.lean'); cwd = alt; os.makedirs(os.path.dirname(cwd + '/' + g), exist_ok=True); open(cwd + '/' + g, 'wb').write(open(src + '/' + f, 'rb').read())
-        err = o + '.txt'; late = []
+        err = o + '.txt'; late = []; mine = {k: v for k, v in ({} if n in twice or first else form.get(n, {})).items() if os.path.exists(v)}; e = dict(env, **mine)      # the form with which our file was made, as the variable that its command reads first
         def call(opt):
             late.clear()
             t = time.time()
-            with open(err, 'wb') as h: x = subprocess.Popen([lean, *opt, '-o', o, '-i', o[:-5] + 'ilean', g], cwd=cwd, env=env, stdout=h, stderr=subprocess.STDOUT)
+            with open(err, 'wb') as h: x = subprocess.Popen([lean, *opt, '-o', o, '-i', o[:-5] + 'ilean', g], cwd=cwd, env=e, stdout=h, stderr=subprocess.STDOUT)
             clock = threading.Timer(a.minutes * 60, lambda: (late.append(n), x.kill())); clock.start(); _, st, u = os.wait4(x.pid, 0); clock.cancel(); x.returncode = os.waitstatus_to_exitcode(st)
             return x.returncode, time.time() - t, u.ru_utime + u.ru_stime, u.ru_maxrss // 1024, open(err, encoding='utf-8', errors='replace').read()
         code, t, cpu, mem, w = call(opt); wide = ''
         if (code or not os.path.exists(o)) and (code in (-6, -11) or re.search(r'recursion|[Ss]tack overflow|heartbeats|deterministic timeout', w)):      # Lean stopped at one of its limits, not at an error of the text: once more with large ones (some files were first compiled so; a limit leaves no trace in the compiled file)
             code, t1, cpu1, mem1, w = call([x for x in opt if not re.match(r'--tstack|-T|-DmaxRecDepth|-DmaxHeartbeats', x)] + ['--tstack=4194304', '-DmaxRecDepth=1000000', '-DmaxHeartbeats=0']); t += t1; cpu += cpu1; mem = max(mem, mem1); wide = 'with large limits'
+        if first: t, cpu, mem = t + first[0], cpu + first[1], max(mem, first[2])      # the first call, with the form of the table, counts too
         m = re.search(r'no planner: .*?\bput (\S+) into a folder of LEAN_PATH', w) if code else None
         if m: return finish(n, 'LEFT OUT', t, cpu, mem, f'Lean starts the search program {m.group(1)} while it compiles this file, and it is not there' + ''.join(f': {d}/README.md' for d in guides(a)[:1]))
         h = re.search(r"[Uu]nknown (?:constant|identifier|declaration)[^\n]*?([\w.!?']+\.(?:match|_proof|_simp|_aux|_eq|eq|_unary|proof|_lambda)_\d+)", w) if code else None
         if h: return finish(n, 'FAILED', t, cpu, mem, f'it names {h.group(1)}, a helper that Lean itself has numbered in a file below; the numbers depend on Elab.async, so that file was compiled here with the other setting than ours (README.md, Options); code {code} ' + ' '.join(w.split())[:200])
-        if code or not os.path.exists(o): z = stopped(code, w, f'{a.minutes} minutes' if late else ''); return finish(n, 'STOPPED' if z else 'FAILED', t, cpu, mem, z + f'code {code} ' + ' '.join(w.split())[:300])
-        os.remove(err); x, y = judge(n, o, r['sum']); finish(n, x, t, cpu, mem, y or ', '.join(x for x in ('warning' if 'warning' in w else '', wide) if x))
+        if code or not os.path.exists(o): z = stopped(code, w, f'{a.minutes} minutes' if late else ''); return finish(n, 'STOPPED' if z else 'LEFT OUT' if n in hollow else 'FAILED', t, cpu, mem, z + ('' if z or n not in hollow else f'{hollow[n]} below it has no theorem; ') + f'code {code} ' + ' '.join(w.split())[:300])
+        how = (f'; first with {first[3]}, the form that FORMS_BY_FILE names, then with the starter under its own name' if first else '') + ': the next call of `build` asks it again (a starter that stops by the clock can close it with fewer --jobs; the README.md of its folder names the forms of its starter)'
+        PART_OPEN.search(w) or os.remove(err); x, y = judge(n, o, r['sum'], [p for p in PART_OPEN.findall(w) if p not in lack.get(n, ())], how)      # Lean's words stay where a part was left open; a part that our own file lacks too is no fault
+        if x == 'NO THEOREM' and mine: return one(n, (t, cpu, mem, ', '.join(sorted(os.path.basename(v) for v in mine.values()))))      # the form of the table left a part open (its clock, on a busy machine): once more, with the starter under its own name
+        finish(n, x, t, cpu, mem, y or ', '.join(x for x in ('warning' if 'warning' in w else '', wide, f'with the starter under its own name; {first[3]}, the form that FORMS_BY_FILE names, had left a part open' if first else '') if x))
     def worker():
         while True:
             _, n = q.get()
@@ -704,11 +751,11 @@ def report(a):
         with open(a.out + '/RESULT.tsv.part', 'w', encoding='utf-8') as f: f.writelines('\t'.join(r) + '\n' for r in z.values())
         os.replace(a.out + '/RESULT.tsv.part', a.out + '/RESULT.tsv')
     c = collections.Counter(r[1] for r in z.values()); v = [r for r in z.values() if r[1] in GOOD]
-    print(f'accepted by Lean {len(v):,}: ' + ', '.join(f'{c[w]:,} {w}' for w in GOOD if c[w]) + f'; NOT accepted {c["FAILED"]:,}; left out {c["LEFT OUT"]:,}' + (f'; STOPPED {c["STOPPED"]:,}: nothing is said about them, call build again, with fewer --jobs or on a machine with more memory' if c['STOPPED'] else ''))
+    print(f'accepted by Lean {len(v):,}: ' + ', '.join(f'{c[w]:,} {w}' for w in GOOD if c[w]) + f'; NOT accepted {c["FAILED"]:,}' + (f'; WITHOUT A THEOREM {c["NO THEOREM"]:,} (a search left a part open; the next call of build asks them again)' if c['NO THEOREM'] else '') + f'; left out {c["LEFT OUT"]:,}' + (f'; STOPPED {c["STOPPED"]:,}: nothing is said about them, call build again, with fewer --jobs or on a machine with more memory' if c['STOPPED'] else ''))
     if v: print(f'processor hours {sum(float(r[3]) for r in v) / 3600:.2f}, longest file {max(float(r[3]) for r in v):.0f} processor seconds, largest memory {max(int(r[4]) for r in v) / 1024:.1f} GB')
     k = [r for r in z.values() if r[1] == 'LEFT OUT' and r[5].startswith('Lean starts')]
     if k: print(f'{len(k):,} of the files left out wait for a search program that Lean starts, for instance {k[0][0]}: {planners(a)}. Then call build once more')
-    for w in ('ACCEPTED', 'FAILED', 'STOPPED'):
+    for w in ('ACCEPTED', 'NO THEOREM', 'FAILED', 'STOPPED'):
         for r in [r for r in z.values() if r[1] == w][:5]: print(' ', w, r[0], r[5])
 p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument('step', choices=('fetch', 'plan', 'texts', 'build', 'report')); p.add_argument('out'); p.add_argument('names', nargs='*')
 p.add_argument('--lists'); p.add_argument('--lake'); p.add_argument('--jobs', type=int, default=max(1, (os.cpu_count() or 2) // 4)); p.add_argument('--minutes', type=int, default=600, help='time limit for one file'); p.add_argument('--idle', type=float, default=30, help='texts: a program that stands still for so many minutes is ended')

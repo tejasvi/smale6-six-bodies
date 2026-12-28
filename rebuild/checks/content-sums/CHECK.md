@@ -10,7 +10,10 @@ what the section "What is not compared" names.
 the usual case for a certificate whose numbers were searched anew. Whether the new proofs are right is not said here: that Lean accepted the file when it was compiled says it. A file
 that uses `sorry`, an axiom of its own or a proof by compiled code (`native_decide`) never has the sum of a file that does not.
 
-**Neither is the same.** The files differ in a statement. It is another text, or a wrong one.
+**Neither is the same.** The files can differ in a statement, or in a definition that a statement names; then it is another text, or a wrong one. But the same text gives this too
+when our file was compiled under another module name (then private names and the names of some instances are others), or over another build of a file below it, in which a definition
+had another height, the number by which Lean orders the unfolding of definitions (then every statement, definition and proof is the same). A text that starts a search while Lean
+compiles it (`cell-40-boxes-and-planners`) can come out with another plan, and it can lack a theorem when the search left a part open.
 
 ## What is not compared
 

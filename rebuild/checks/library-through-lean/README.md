@@ -4,9 +4,10 @@ The texts of the library were compiled again with Lean 4.35.0, each over the com
 as the file of the proof and the same constants at the same places of the text, each of the same kind and, in its statement and in its definition or proof, with the same constants and numbers in the same
 order. Helpers that Lean makes and numbers itself (`X._proof_1`, `X._simp_1`, `X.match_1`, `X.eq_1` and a few kinds more) are compared by their content, because their numbers depend on how Lean is called;
 names that Lean makes out of the name of the module are compared as they stand. The program takes a name for a helper by its form, so 53,026 constants that 969 of these texts declare themselves, with names
-that begin with `eq_` or `match_`, were compared in the same way. This comparison does not look at which bound variable stands at a place or how it is named, at universe levels, and at the kind of a
-binder; a proof with more than 3,000 distinct parts, and any term whose written-out form is more than sixteen times as long as its distinct parts, is compared by its distinct parts. The sum CONTENT of the
-folder `content-sums`, with which you can compare a file that you compiled, looks at all of these.
+that begin with `eq_` or `match_`, were compared in the same way. This comparison does not look at which bound variable stands at a place or how it is named, at universe levels, at the kind of a
+binder, and at the height of a definition (the number by which Lean orders the unfolding of definitions); a proof with more than 3,000 distinct parts, and any term whose written-out form is more than
+sixteen times as long as its distinct parts, is compared by its distinct parts. The sum CONTENT of the folder `content-sums`, with which you can compare a file that you compiled, looks at all of
+these.
 
 | texts of the library | 357,895 |
 |---|---|
@@ -27,6 +28,9 @@ folder `content-sums`, with which you can compare a file that you compiled, look
   With all four as they are, Lean accepts them too and they prove the same theorems, but for many of them the helper constants that a tactic makes and numbers itself come out more and under other
   names, and `rebuild.py`, which does not lay these four files, does not say `CONTENT` for those.
 
-`LEAN_RUN_OF_THE_LIBRARY.tsv.zst`, one row for each text: module; first 16 digits of the text's SHA-256; answer; modules below; option of Lean (`-DElab.async=false` or none); code; statements (`SAME`, `OTHER`); remark.
+`LEAN_RUN_OF_THE_LIBRARY.tsv.zst`, one row for each text: module; first 16 digits of the text's SHA-256; answer; modules below; option of Lean (`-DElab.async=false` or none); code; statements (`SAME`, `OTHER`, `-`); remark.
 Code is `as written`, or `without code`: then the line `run_cmd do let f ← Lean.compileDeclsRef.get; Lean.compileDeclsRef.set fun d o => do try f d o catch _ => pure ()` stood behind the last import line, because our stored
 files carry no compiled code. Who compiles everything from the texts does not need it.
+Statements: for `OTHER CONTENT`, whether the sum STATEMENTS of the folder `content-sums` is the same for the new file and ours (`-`: not taken, or no file to compare); for `SAME CONTENT` it only
+repeats the answer. The sum counts names that Lean makes out of the name of the module, and helpers of a form that it does not know (`X._f` for instance), like names of the text. So 19 of the 29 texts
+that are right as published say `OTHER`, although every statement and every definition is the same.

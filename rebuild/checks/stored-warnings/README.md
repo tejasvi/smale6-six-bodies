@@ -1,8 +1,8 @@
 # Stored warnings
 
-Where Lean gives a warning, it stores it in the compiled file together with the place of the text on the disk. A file that a reader compiles then has the same definitions, statements and proofs as ours,
-but not our SHA-256, and `rebuild.py` says `CONTENT` for it. All warnings seen here are remarks of linters: a variable or an argument that is not used, a tactic that does nothing, a name that stands twice in
-the path of a declaration, the form of a name. They say nothing against a proof.
+A warning of one of Lean's linters is stored in the compiled file together with the path under which Lean was given the text. A file that a reader compiles then has the same definitions, statements and proofs as
+ours, but hardly ever our SHA-256, and `rebuild.py` says `CONTENT` for it. All warnings seen here are remarks of linters: a variable or an argument that is not used, a tactic that does nothing, a name that stands
+twice in the path of a declaration, the form of a name. They say nothing against a proof.
 
 `WARNINGS_BY_MAP_LINE.tsv` names the lines of the maps with the way `program` in which this was seen: 275 lines in 125 folders, and 7.3 million files stand in these lines. In 173 of the lines every file looked
 at has a stored warning, in the others only some.

@@ -22,6 +22,7 @@ How to call it
   a list of modules:
     SLICE=slice_logic ASKD=lookup BASE=Mathlib python3 slices_through_nanoda.py WORK list.tsv below.tsv planted OUT.tsv --procs=8 --sha     (list.tsv: module TAB path; below.tsv: the same for everything below them; the first lines of the program say the rest)
   A writer that ends with "Stack overflow detected" needs a larger stack: LEAN_STACK_SIZE_KB=33554432.
+  The program gives nanoda 60 GB of address space (`60 << 30` in nano(); `--mem` is something else). A module with a long calculation can need more, whatever the size of its slice (75 GB is the most that we have seen in one that was accepted); the program then says NO ANSWER with the words "memory allocation of .. bytes failed", and a larger number there helps, until nanoda's own limit of 2^31 terms is met. A very large slice can need a larger --maxterms; the program then says NOT WRITTEN with that word.
 
 What it does not do
   - It does not check the borrowed theorems. Each module has to be asked itself, and that no module leans on itself through others is a question to the imports, which another program answers.
@@ -32,6 +33,7 @@ What it does not do
 
 The planted modules (planted.lean writes them; no kernel has seen them)
   They must be refused: False proved by True.intro; theorems that prove themselves, alone and in a circle of two; a type that is not positive; Eq.refl at the wrong level. Named as axioms: an axiom of its own, and sorryAx. Not written: a constructor without its type, a second type and a theorem with names that are taken, a constant declared twice with two values. Accepted: seven right ones. PCutF, a false statement by computation: accepted in the cut form with exactly one equation, whose number is known, and refused as a whole. K1 and K2 use a name that the writer could have given to its own axioms; since these names are drawn anew by every process, both are "unknown constant".
+  One planted module has the name of a file of the proof, `CC`, and hides it. A file of the proof that uses a constant of that `CC` gets NOT WRITTEN with the words "unknown constant", and `CC` itself gets no yes either; a wrong yes cannot come of it. Give the planted one another name then, in the lists PF and PZ, in right() and as the file planted/CC.olean.
 
 How it was used for this proof
   For the numbers in the paper the writer still called its axioms t.cut.N. On 1,600 files both versions gave the same lines. That no file of the proof uses a name that nobody declares was shown by a separate test over all files.

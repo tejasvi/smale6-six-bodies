@@ -3,9 +3,11 @@
 Lean 4 files for the paper "Finiteness of central configurations of six bodies in the plane for all positive masses"
 by Tejasvi Singh Tomar (ORCID [0000-0003-4668-3639](https://orcid.org/0000-0003-4668-3639)).
 
-* Paper: <https://doi.org/10.5281/zenodo.25666398>
-* Software and data: <https://doi.org/10.5281/zenodo.25707532> (version 1.1: this repository as one archive, and the
-  lists of all files of the proof; version 1: <https://doi.org/10.5281/zenodo.25666396>)
+* Paper: <https://doi.org/10.5281/zenodo.25666398> (version 1; all versions:
+  <https://doi.org/10.5281/zenodo.25666397>)
+* Software and data: <https://doi.org/10.5281/zenodo.25725906> (version 1.2: this repository as one archive, and the
+  lists of all files of the proof; version 1.1: <https://doi.org/10.5281/zenodo.25707532>; version 1:
+  <https://doi.org/10.5281/zenodo.25666396>)
 
 **Status.** Preprint, December 28, 2026. The proof is formalized in Lean and was checked by computer, as described
 [below](#how-the-proof-was-checked). Please report errors in the
@@ -154,7 +156,7 @@ anything. On the day of the release every pack of Lean texts and every large tab
 [`short-files-v1`](https://github.com/tejasvi/smale6-six-bodies/releases/tag/short-files-v1) and
 [`tables-v1`](https://github.com/tejasvi/smale6-six-bodies/releases/tag/tables-v1) of this repository. Zenodo holds
 the paper (https://doi.org/10.5281/zenodo.25666398), this archive with the lists of all files
-(https://doi.org/10.5281/zenodo.25707532), and in a further record (https://doi.org/10.5281/zenodo.25680065) the
+(https://doi.org/10.5281/zenodo.25725906), and in a further record (https://doi.org/10.5281/zenodo.25680065) the
 library of Lean texts with the lists for comparing. In a random sample of 2,000 files half had at most 263 files below
 them, and all but two fewer than 20,000. To compile all files would take about 7.8 million vCPU-hours, estimated from
 1,000 files drawn at random (standard error 12 percent). For 961 of these files the check by the kernel was also timed
@@ -219,6 +221,60 @@ Lean 4.35.0 (commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc) and Mathlib at com
 56a005855ea17e0b0958f73ec801ae140b0a1679.
 
 ## Corrections
+
+**Version 1.2 (December 29, 2026).** No statement, no proof, no Lean text, no pack and no sum of a compiled file has
+changed against version 1.1. Two scripts, one table and sentences of some pages were corrected; two tables and one
+small script are new:
+
+`rebuild.py` said `ACCEPTED` for a file that had come out without a theorem that our file has. That can happen in
+107,400 files of `rebuild/families/cell-40-boxes-and-planners`: a command with `chart_box` in its name starts a search
+program while Lean compiles the file, and if the search leaves a part open, Lean reports no fault. The files that use
+the theorem were then refused. `rebuild.py` now says `NO THEOREM` for such a file, does not count it as accepted, and
+makes it again when it is called once more; a file above it that Lean then refuses is called `LEFT OUT`. When a file
+is made again, the accepted files above it are asked again, too.
+
+`put_planners.sh` in that folder laid only one form of each small script that starts a search program, the form that
+had been used for most files. But 13,444 files of the proof had been made with another form, and with the form that
+was laid their search can stay open. (The notes of version 1.1 count 12,360 such cases. 1,285 more, files with the
+command `chart_box2`, were missing in the last column of the table `program/starters/STARTERS.tsv`, which now has
+them; 201 files have two such cases.) The script now lays all forms of the 14 starters `chart..` that have several,
+with their programs. The new table `program/starters/FORMS_BY_FILE.tsv.zst` names the form for 107,364 of the 107,400
+files, the other 36 have only one, and `rebuild.py` uses it. Under its own name each of the 14 calls its forms one
+after the other until one closes the search. A text can also ask for a box whose search stayed open in our own run.
+The new table `program/starters/OPEN_IN_OURS.tsv.zst` names these boxes, 17,374 in 11,615 files; nothing in the proof
+takes their theorems from these files, and they do not make a file `NO THEOREM`. As a test 172 files of this folder
+that start a search were made again in this way, and 166 of them came out byte for byte as ours. The other six give
+the files above them the same theorems with the same statements: in four the search found another plan, so that the
+helper theorems inside the file are others, and two hold in addition theorems of boxes that stayed open in ours.
+
+`rebuild.py build` waited without an end when a file imports a file that is neither in the plan nor accepted. It now
+leaves such a file out and names the import.
+
+Three pages said too much or too little about the sums of the content. `rebuild/checks/content-sums/CHECK.md` said
+that a file for which neither sum is ours is another text or a wrong one. It can also be the right text: when our file
+was compiled over another build of a file below it, in which a definition had another height, the number by which Lean
+orders the unfolding of definitions, both sums can differ although every statement, definition and proof is the same.
+`rebuild/README.md` and the help of `rebuild.py` said that a file with the word `STATEMENTS` has the same definitions
+as ours. It states the same theorems and axioms, with the same definitions where one of these statements names them;
+its proofs and its other definitions can differ. `rebuild/checks/library-through-lean/README.md` now names the height
+of a definition among the things that the comparison there does not look at, and says what the column `statements` of
+its table means.
+
+`rebuild/README.md` and `rebuild/checks/stored-warnings/README.md` also said that a compiled file in which Lean stored
+a warning never has our sum; a few have it.
+
+`VERIFICATION.md` said of 64 texts that 56 gave the same content, that one was not through, and that `HGM40Q.x1_00275`
+gave no theorem. The first of these two is through now, and the second was compiled with the form of its starter with
+which our file was made; both came out byte for byte as ours, so it is 58. It also gave older counts of nanoda; it now
+gives those of December 28, which stand in the second version of the paper, too, and says what nanoda has read at the
+top of the proof.
+
+`VERIFICATION.md`, `closing-text/README.md` and `rebuild/checks/homes-circles-axioms/README.txt` said that no file uses
+an axiom other than `propext`, `Classical.choice` and `Quot.sound`. No theorem rests on another one, but one file,
+`K40RN.CntV3`, holds an unsafe counter, `K40RN.V3.tickU`, that rests on `lcProof`, an axiom of Lean's own compiler; no
+theorem can use it. The three pages now say so, and also why 314 theorems and definitions in 29 files can look like
+axioms. The first two pages now also say which of these questions were asked file by file and which in one load of all
+files.
 
 **Version 1.1 (December 28, 2026).** No statement, no proof, no Lean text, no table, no pack and no sum of a compiled
 file has changed against version 1. Corrected were scripts with which files are made again or checked, and sentences

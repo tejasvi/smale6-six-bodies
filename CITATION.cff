@@ -5,9 +5,9 @@ authors:
   - family-names: Tomar
     given-names: Tejasvi Singh
     orcid: "https://orcid.org/0000-0003-4668-3639"
-doi: 10.5281/zenodo.25707532
-version: "1.1"
-date-released: "2026-12-28"
+doi: 10.5281/zenodo.25725906
+version: "1.2"
+date-released: "2026-12-29"
 repository-code: "https://github.com/tejasvi/smale6-six-bodies"
 license:
   - Apache-2.0

@@ -12,12 +12,17 @@ is that of the compiled files, letter by letter, which a program has compared; t
 release, and the files were not compiled again with them.
 
 For the final theorem Lean printed the axioms `propext`, `Classical.choice` and `Quot.sound`; it had then loaded only
-a part of the files below it (202,019 of them, 41 as copies in which only the list of imports is shortened). That no
-file declares an axiom, that none uses another axiom than these three, that no name stands for two different
-statements and that no reference is circular was checked by programs of the author, in one load of all files, which
-does not compute their proofs again, and in separate readings of all of them. A program of the author loaded all files
-into one memory; over them Lean's kernel accepted once more the final theorem and the 1,505 files that were made last.
-Lean's own import has never been run over all files at once.
+a part of the files below it (202,019 of them, 41 as copies in which only the list of imports is shortened). Programs
+of the author settled the question for all files. Reading them one by one, they found that no file declares an axiom,
+that no theorem rests on another axiom than these three, and that each name that a file uses is declared in that file
+or in a file below it. In one load of all files, which does not compute their proofs again, they found that no name
+stands for two different statements and that each file comes after all files that it imports; so no reference is
+circular. Two things can look otherwise. One file, `K40RN.CntV3`, holds an unsafe counter, `K40RN.V3.tickU`, that
+rests on `lcProof`, an axiom of Lean's own compiler; Lean's kernel lets no theorem use an unsafe constant. And 29
+files in Lean's module system show 314 theorems and definitions as axioms, because their proofs and values stand in a
+second file beside them; the page in `rebuild/checks/homes-circles-axioms` says more. A program of the author loaded
+all files into one memory; over them Lean's kernel accepted once more the final theorem and the 1,505 files that were
+made last. Lean's own import has never been run over all files at once.
 
 For a theorem out of an imported file Lean takes the list of axioms that it stored in that file when the file was
 compiled; what a proof names in files that are not loaded is not looked up again. That is why the separate readings of
